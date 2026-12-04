@@ -2,9 +2,11 @@
 	(version 20260306)
 	(generator "eeschema")
 	(generator_version "10.0")
-	(uuid "653dc89a-72de-4c80-863f-bbc10ec2e207")
+	(uuid "64109651-9afd-4d60-a276-0fb9390b57b9")
 	(paper "A4")
 	(title_block
+		(date "2026-12-04")
+		(rev "0.1")
 		(company "Universidade de Leiria e Oeste - Escola Supeior de Tecnologia e Gestão")
 	)
 	(lib_symbols
