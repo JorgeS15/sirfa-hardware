@@ -661,7 +661,7 @@
         "uuid": "d919106d-9758-4d74-9133-dc92fb12733b"
       }
     ],
-    "used_designators": "D1-4,#PWR100-112,C107-113,J3-4,R63-69,TP7-8,U23",
+    "used_designators": "D4,#PWR110,#PWR112,J4",
     "variants": []
   },
   "sheets": [
@@ -774,7 +774,7 @@
       "AntenaTX"
     ],
     [
-      "87fe05d3-576b-4fb5-8933-bfb7bca6fa82",
+      "76ca227f-f265-474c-88bc-dd7a68916b27",
       "AntenaRX"
     ],
     [

@@ -153,19 +153,6 @@
 		)
 	)
 	(rectangle
-		(start 214.63 143.51)
-		(end 233.68 161.29)
-		(stroke
-			(width 0)
-			(type dash_dot)
-			(color 255 0 0 1)
-		)
-		(fill
-			(type none)
-		)
-		(uuid "99e3bae3-c9bd-4250-ad83-45d010a678e3")
-	)
-	(rectangle
 		(start -30.48 -66.04)
 		(end -11.43 -8.89)
 		(stroke
@@ -296,6 +283,16 @@
 	)
 	(wire
 		(pts
+			(xy 213.36 154.94) (xy 222.25 154.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3f6de0bf-ec42-441f-9fca-eb45790b68b5")
+	)
+	(wire
+		(pts
 			(xy 175.26 152.4) (xy 175.26 149.86)
 		)
 		(stroke
@@ -303,6 +300,16 @@
 			(type default)
 		)
 		(uuid "4722c979-2bb3-46e3-aad0-cf2641478124")
+	)
+	(wire
+		(pts
+			(xy 252.73 78.74) (xy 267.97 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "48d3c4fe-a221-4cbd-a543-446c695ac539")
 	)
 	(wire
 		(pts
@@ -1984,7 +1991,7 @@
 			)
 		)
 		(pin "CE" input
-			(at 21.59 85.09 180)
+			(at 48.26 96.52 270)
 			(uuid "74f8e0c1-fdf6-4063-9474-2e3350ebbe52")
 			(effects
 				(font
@@ -1994,7 +2001,7 @@
 			)
 		)
 		(pin "CS" input
-			(at 21.59 87.63 180)
+			(at 35.56 96.52 270)
 			(uuid "172e290d-6c05-4a75-b181-95eb270dda8e")
 			(effects
 				(font
@@ -2004,7 +2011,7 @@
 			)
 		)
 		(pin "SCLK" input
-			(at 21.59 90.17 180)
+			(at 38.1 96.52 270)
 			(uuid "d7741fb1-8e43-4d76-83d0-56d71d5539f4")
 			(effects
 				(font
@@ -2014,7 +2021,7 @@
 			)
 		)
 		(pin "SDIO" bidirectional
-			(at 21.59 92.71 180)
+			(at 40.64 96.52 270)
 			(uuid "84cd734b-e34b-4cde-a7ed-342c7fb4fc81")
 			(effects
 				(font
@@ -2024,7 +2031,7 @@
 			)
 		)
 		(pin "MUXOUT" output
-			(at 21.59 95.25 180)
+			(at 27.94 96.52 270)
 			(uuid "daaa3880-25da-43a9-b370-ee8df2809730")
 			(effects
 				(font
@@ -2365,6 +2372,62 @@
 			(project "SIRFA_RF"
 				(path "/d919106d-9758-4d74-9133-dc92fb12733b"
 					(page "5")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 222.25 148.59)
+		(size 12.7 12.7)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "76ca227f-f265-474c-88bc-dd7a68916b27")
+		(property "Sheetname" "AntenaRX"
+			(at 222.25 147.8784 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "antRX.kicad_sch"
+			(at 222.25 161.8746 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "RF_OUT" output
+			(at 222.25 154.94 180)
+			(uuid "06ba8912-274a-4ca3-bbac-07bba3beb756")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "SIRFA_RF"
+				(path "/d919106d-9758-4d74-9133-dc92fb12733b"
+					(page "28")
 				)
 			)
 		)
@@ -2895,52 +2958,6 @@
 		)
 	)
 	(sheet
-		(at 240.03 147.32)
-		(size 12.7 11.43)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(fill
-			(color 0 0 0 0)
-		)
-		(uuid "87fe05d3-576b-4fb5-8933-bfb7bca6fa82")
-		(property "Sheetname" "AntenaRX"
-			(at 240.03 146.6084 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Sheetfile" "antena.kicad_sch"
-			(at 240.03 159.3346 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(instances
-			(project "SIRFA_RF"
-				(path "/d919106d-9758-4d74-9133-dc92fb12733b"
-					(page "28")
-				)
-			)
-		)
-	)
-	(sheet
 		(at -11.43 -35.56)
 		(size 12.7 19.05)
 		(exclude_from_sim no)
@@ -3095,7 +3112,7 @@
 		)
 	)
 	(sheet
-		(at 269.24 77.47)
+		(at 267.97 73.66)
 		(size 12.7 11.43)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -3111,7 +3128,7 @@
 		)
 		(uuid "ad87c595-eb7b-4f9a-a2bc-dc49bc7a42cb")
 		(property "Sheetname" "AntenaTX"
-			(at 269.24 76.7584 0)
+			(at 267.97 72.9484 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3121,8 +3138,9 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "antena.kicad_sch"
-			(at 269.24 89.4846 0)
+		(property "Sheetfile" "antTX.kicad_sch"
+			(at 267.97 85.6746 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3130,6 +3148,16 @@
 					(size 1.27 1.27)
 				)
 				(justify left top)
+			)
+		)
+		(pin "RF_IN" input
+			(at 267.97 78.74 180)
+			(uuid "0a105745-be7c-4bce-8826-452edfc19cd9")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
 			)
 		)
 		(instances
