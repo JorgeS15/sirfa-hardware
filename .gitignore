@@ -1,0 +1,13 @@
+# KiCad – ficheiros locais e temporários
+*.kicad_prl
+*.lck
+~*.lck
+fp-info-cache
+*-backups/
+_autosave-*
+*.bak
+*.tmp
+.history/
+
+# Ficheiros de conflito do ownCloud
+*conflict*
