@@ -7,7 +7,7 @@
 	(title_block
 		(title "Sistema de Interrogação por RF para Autenticação")
 		(date "2026-12-04")
-		(rev "0.1")
+		(rev "0.2")
 		(company "Universidade de Leiria e Oeste - Escola Supeior de Tecnologia e Gestão")
 		(comment 1 "Licenciatura em Engenharia Eletrotécnica e de Computadores")
 		(comment 2 "Jorge Santos")
@@ -484,23 +484,23 @@
 			)
 		)
 		(pin "5"
-			(uuid "59cb6c24-3cf8-4ef3-af61-a08d5470efc7")
+			(uuid "4143e0c6-c2f6-4c9d-8e31-f57cdd76256f")
 		)
 		(pin "2"
-			(uuid "0fba2745-52e5-4c80-863b-ab27f0ddcb03")
+			(uuid "c87e9c13-1e59-413e-8a31-a13104d71bfe")
 		)
 		(pin "1"
-			(uuid "c5067608-b7ec-4b17-8f1e-e9b18f8b4b9f")
+			(uuid "d62b5a37-180f-41ae-9a31-bc802259b3ac")
 		)
 		(pin "3"
-			(uuid "063da501-308d-4c44-9888-cdb543c0fca8")
+			(uuid "ae4b781e-6174-4704-bd59-933283b5c0c3")
 		)
 		(pin "4"
-			(uuid "469cb639-2b56-49e7-9d25-bd9cfb1084f8")
+			(uuid "8dd56e6a-0e28-4939-ae7f-1b966129a9a5")
 		)
 		(instances
 			(project "SIRFA_RF"
-				(path "/d919106d-9758-4d74-9133-dc92fb12733b/7c292ed2-93a0-470d-9ed8-fb20de96ebcd"
+				(path "/d919106d-9758-4d74-9133-dc92fb12733b/b6a8fbbb-1b49-4415-9369-9b4436f8291d/9f6dd8a8-613d-44a5-85f3-d8dd149acdac"
 					(reference "U4")
 					(unit 1)
 				)
@@ -574,11 +574,11 @@
 			)
 		)
 		(pin "1"
-			(uuid "830ceb96-3332-480c-86ce-23cbdf51c6be")
+			(uuid "36788dd5-2497-4d7e-be36-2c9228f91975")
 		)
 		(instances
 			(project "SIRFA_RF"
-				(path "/d919106d-9758-4d74-9133-dc92fb12733b/7c292ed2-93a0-470d-9ed8-fb20de96ebcd"
+				(path "/d919106d-9758-4d74-9133-dc92fb12733b/b6a8fbbb-1b49-4415-9369-9b4436f8291d/9f6dd8a8-613d-44a5-85f3-d8dd149acdac"
 					(reference "#PWR07")
 					(unit 1)
 				)

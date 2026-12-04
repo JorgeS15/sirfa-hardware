@@ -7,7 +7,7 @@
 	(title_block
 		(title "Sistema de Interrogação por RF para Autenticação")
 		(date "2026-12-04")
-		(rev "0.1")
+		(rev "0.2")
 		(company "Universidade de Leiria e Oeste - Escola Supeior de Tecnologia e Gestão")
 		(comment 1 "Licenciatura em Engenharia Eletrotécnica e de Computadores")
 		(comment 2 "Jorge Santos")
@@ -521,25 +521,25 @@
 			)
 		)
 		(pin "1"
-			(uuid "d4759952-5e97-410a-9477-2f035de1d82a")
+			(uuid "0980ebf4-ef61-4b69-9cee-ada4a7563fe2")
 		)
 		(pin "3"
-			(uuid "c63261c3-ef23-49ec-8b58-15c66bde8ded")
+			(uuid "5b28a3f8-0f89-4b32-850c-f58ce547fcc9")
 		)
 		(pin "2"
-			(uuid "df3d389a-3e89-457b-9c67-0e7d8f97aeca")
+			(uuid "9377762b-deca-4105-94dc-38fb4312b504")
 		)
 		(pin "4"
-			(uuid "7b20d387-7451-4914-ba18-5148b476096a")
+			(uuid "042c834c-64a7-409e-8ef6-d2836a7fbfda")
 		)
 		(instances
 			(project "SIRFA_RF"
-				(path "/d919106d-9758-4d74-9133-dc92fb12733b/34266b7c-7f0e-4984-99f1-85fb381fb6b8"
-					(reference "U18")
+				(path "/d919106d-9758-4d74-9133-dc92fb12733b/5ad4870f-0167-4b81-9d08-991e153d652c/06e5250b-978d-444e-be32-2724ed3f225e"
+					(reference "U19")
 					(unit 1)
 				)
-				(path "/d919106d-9758-4d74-9133-dc92fb12733b/6dd20072-04ba-4932-aa5a-d67c71f9e641"
-					(reference "U19")
+				(path "/d919106d-9758-4d74-9133-dc92fb12733b/b6a8fbbb-1b49-4415-9369-9b4436f8291d/397223fc-699f-457b-bb23-e672804bffea"
+					(reference "U18")
 					(unit 1)
 				)
 			)
@@ -612,16 +612,16 @@
 			)
 		)
 		(pin "1"
-			(uuid "089f736c-eef8-404e-93f1-c1506dd5e59a")
+			(uuid "19fc6adc-7365-4550-bbef-5054bee8d95b")
 		)
 		(instances
 			(project "SIRFA_RF"
-				(path "/d919106d-9758-4d74-9133-dc92fb12733b/34266b7c-7f0e-4984-99f1-85fb381fb6b8"
-					(reference "#PWR080")
+				(path "/d919106d-9758-4d74-9133-dc92fb12733b/5ad4870f-0167-4b81-9d08-991e153d652c/06e5250b-978d-444e-be32-2724ed3f225e"
+					(reference "#PWR081")
 					(unit 1)
 				)
-				(path "/d919106d-9758-4d74-9133-dc92fb12733b/6dd20072-04ba-4932-aa5a-d67c71f9e641"
-					(reference "#PWR081")
+				(path "/d919106d-9758-4d74-9133-dc92fb12733b/b6a8fbbb-1b49-4415-9369-9b4436f8291d/397223fc-699f-457b-bb23-e672804bffea"
+					(reference "#PWR080")
 					(unit 1)
 				)
 			)

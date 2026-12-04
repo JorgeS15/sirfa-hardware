@@ -7,7 +7,7 @@
 	(title_block
 		(title "Sistema de Interrogação por RF para Autenticação")
 		(date "2026-12-04")
-		(rev "0.1")
+		(rev "0.2")
 		(company "Universidade de Leiria e Oeste - Escola Supeior de Tecnologia e Gestão")
 		(comment 1 "Licenciatura em Engenharia Eletrotécnica e de Computadores")
 		(comment 2 "Jorge Santos")
@@ -1377,7 +1377,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "07e236da-65f7-4a93-862b-309f51a1844c")
-		(property "Reference" "R24"
+		(property "Reference" "R61"
 			(at 173.99 95.2499 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1433,18 +1433,18 @@
 			)
 		)
 		(pin "1"
-			(uuid "369c7d12-b296-4faf-ba94-76281e2b68f1")
+			(uuid "14a4a1e4-521d-47b1-8139-bfac967b87a8")
 		)
 		(pin "2"
-			(uuid "5491267c-fcc2-4faa-bb86-262ebe6cd119")
+			(uuid "f0c89577-433e-4854-a6e5-978b5ce002c9")
 		)
 		(instances
 			(project "SIRFA_RF"
-				(path "/d919106d-9758-4d74-9133-dc92fb12733b/70627992-ac6e-496e-b8bf-549763c403c8"
+				(path "/d919106d-9758-4d74-9133-dc92fb12733b/50308338-9b76-41e4-800d-24eeca08a1cd/c9b494c2-8ff2-43ac-bc9e-698bac0a8715"
 					(reference "R24")
 					(unit 1)
 				)
-				(path "/d919106d-9758-4d74-9133-dc92fb12733b/7f041791-fce5-4818-b116-1e9037efd2ca"
+				(path "/d919106d-9758-4d74-9133-dc92fb12733b/50308338-9b76-41e4-800d-24eeca08a1cd/d10746ca-dba7-4491-a35f-06953e58b71c"
 					(reference "R61")
 					(unit 1)
 				)
@@ -1462,7 +1462,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "227e804d-2473-4242-9f1e-e1f592fb9354")
-		(property "Reference" "#PWR029"
+		(property "Reference" "#PWR084"
 			(at 105.41 97.79 0)
 			(hide yes)
 			(show_name no)
@@ -1517,15 +1517,15 @@
 			)
 		)
 		(pin "1"
-			(uuid "4e552e73-0291-4679-8335-5810adc422c9")
+			(uuid "1c72c8f5-9c7f-411e-90d9-65dbe45b0486")
 		)
 		(instances
 			(project "SIRFA_RF"
-				(path "/d919106d-9758-4d74-9133-dc92fb12733b/70627992-ac6e-496e-b8bf-549763c403c8"
+				(path "/d919106d-9758-4d74-9133-dc92fb12733b/50308338-9b76-41e4-800d-24eeca08a1cd/c9b494c2-8ff2-43ac-bc9e-698bac0a8715"
 					(reference "#PWR029")
 					(unit 1)
 				)
-				(path "/d919106d-9758-4d74-9133-dc92fb12733b/7f041791-fce5-4818-b116-1e9037efd2ca"
+				(path "/d919106d-9758-4d74-9133-dc92fb12733b/50308338-9b76-41e4-800d-24eeca08a1cd/d10746ca-dba7-4491-a35f-06953e58b71c"
 					(reference "#PWR084")
 					(unit 1)
 				)
@@ -1543,7 +1543,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "259d5da4-b5a5-4b81-8ba6-642cb216469f")
-		(property "Reference" "#PWR028"
+		(property "Reference" "#PWR083"
 			(at 93.98 97.79 0)
 			(hide yes)
 			(show_name no)
@@ -1598,15 +1598,15 @@
 			)
 		)
 		(pin "1"
-			(uuid "4fe642ed-611f-41a4-a5a7-0ce54fbb4942")
+			(uuid "c12f03d7-c524-4442-b7c6-3ae4e33bfa5a")
 		)
 		(instances
 			(project "SIRFA_RF"
-				(path "/d919106d-9758-4d74-9133-dc92fb12733b/70627992-ac6e-496e-b8bf-549763c403c8"
+				(path "/d919106d-9758-4d74-9133-dc92fb12733b/50308338-9b76-41e4-800d-24eeca08a1cd/c9b494c2-8ff2-43ac-bc9e-698bac0a8715"
 					(reference "#PWR028")
 					(unit 1)
 				)
-				(path "/d919106d-9758-4d74-9133-dc92fb12733b/7f041791-fce5-4818-b116-1e9037efd2ca"
+				(path "/d919106d-9758-4d74-9133-dc92fb12733b/50308338-9b76-41e4-800d-24eeca08a1cd/d10746ca-dba7-4491-a35f-06953e58b71c"
 					(reference "#PWR083")
 					(unit 1)
 				)
@@ -1625,7 +1625,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "4169f375-84d9-4df5-8b21-f067e596ce14")
-		(property "Reference" "C55"
+		(property "Reference" "C95"
 			(at 107.95 87.6299 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1681,18 +1681,18 @@
 			)
 		)
 		(pin "1"
-			(uuid "4af5b185-3a00-41a0-96d8-70cdb5e43fd7")
+			(uuid "93dcd6bb-6ce7-4422-94d8-679f5c8b05b6")
 		)
 		(pin "2"
-			(uuid "49c4cc08-c587-4a4c-a4f8-d5027bfdaf7b")
+			(uuid "6b2e2a38-54d3-42eb-8da9-02bb33dda17b")
 		)
 		(instances
 			(project "SIRFA_RF"
-				(path "/d919106d-9758-4d74-9133-dc92fb12733b/70627992-ac6e-496e-b8bf-549763c403c8"
+				(path "/d919106d-9758-4d74-9133-dc92fb12733b/50308338-9b76-41e4-800d-24eeca08a1cd/c9b494c2-8ff2-43ac-bc9e-698bac0a8715"
 					(reference "C55")
 					(unit 1)
 				)
-				(path "/d919106d-9758-4d74-9133-dc92fb12733b/7f041791-fce5-4818-b116-1e9037efd2ca"
+				(path "/d919106d-9758-4d74-9133-dc92fb12733b/50308338-9b76-41e4-800d-24eeca08a1cd/d10746ca-dba7-4491-a35f-06953e58b71c"
 					(reference "C95")
 					(unit 1)
 				)
@@ -1711,7 +1711,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "5bc595fa-cde9-4539-88a6-edc9ee09e21b")
-		(property "Reference" "R23"
+		(property "Reference" "R59"
 			(at 119.38 102.8699 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1767,18 +1767,18 @@
 			)
 		)
 		(pin "1"
-			(uuid "e5403ca4-097c-4978-aa6f-f621e2110bb9")
+			(uuid "429cbbf9-27ad-4459-8c0f-b963aee5d9be")
 		)
 		(pin "2"
-			(uuid "79331eda-a969-4242-b2ab-d21a8f0f3f22")
+			(uuid "a1b46c03-4bf2-4061-a1fa-fd99f2d3d1c2")
 		)
 		(instances
 			(project "SIRFA_RF"
-				(path "/d919106d-9758-4d74-9133-dc92fb12733b/70627992-ac6e-496e-b8bf-549763c403c8"
+				(path "/d919106d-9758-4d74-9133-dc92fb12733b/50308338-9b76-41e4-800d-24eeca08a1cd/c9b494c2-8ff2-43ac-bc9e-698bac0a8715"
 					(reference "R23")
 					(unit 1)
 				)
-				(path "/d919106d-9758-4d74-9133-dc92fb12733b/7f041791-fce5-4818-b116-1e9037efd2ca"
+				(path "/d919106d-9758-4d74-9133-dc92fb12733b/50308338-9b76-41e4-800d-24eeca08a1cd/d10746ca-dba7-4491-a35f-06953e58b71c"
 					(reference "R59")
 					(unit 1)
 				)
@@ -1798,7 +1798,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "64779e23-54b2-441f-85e7-56e7580d0500")
-		(property "Reference" "C52"
+		(property "Reference" "C96"
 			(at 109.22 102.8699 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1854,18 +1854,18 @@
 			)
 		)
 		(pin "1"
-			(uuid "46e22b9b-a8c2-4699-af28-951b9e6432b8")
+			(uuid "3ddc18bc-27d3-442f-b09f-43f1ff6b63fd")
 		)
 		(pin "2"
-			(uuid "ea1be422-d4f5-4dc1-aced-8e69c063a7e8")
+			(uuid "6e0e6d4c-965a-4378-9aa7-e5084739f8fb")
 		)
 		(instances
 			(project "SIRFA_RF"
-				(path "/d919106d-9758-4d74-9133-dc92fb12733b/70627992-ac6e-496e-b8bf-549763c403c8"
+				(path "/d919106d-9758-4d74-9133-dc92fb12733b/50308338-9b76-41e4-800d-24eeca08a1cd/c9b494c2-8ff2-43ac-bc9e-698bac0a8715"
 					(reference "C52")
 					(unit 1)
 				)
-				(path "/d919106d-9758-4d74-9133-dc92fb12733b/7f041791-fce5-4818-b116-1e9037efd2ca"
+				(path "/d919106d-9758-4d74-9133-dc92fb12733b/50308338-9b76-41e4-800d-24eeca08a1cd/d10746ca-dba7-4491-a35f-06953e58b71c"
 					(reference "C96")
 					(unit 1)
 				)
@@ -1884,7 +1884,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "6496eca5-6980-485b-9e96-b87878d0eb92")
-		(property "Reference" "U7"
+		(property "Reference" "U21"
 			(at 147.32 67.31 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1940,51 +1940,51 @@
 			)
 		)
 		(pin "11"
-			(uuid "b58c4989-a3e7-4aa5-8168-d03af191f0cd")
+			(uuid "9089d563-c19e-41a8-82d1-d57d47f80901")
 		)
 		(pin "6"
-			(uuid "499c8c34-fd9e-4a53-a693-ce3491703fdf")
+			(uuid "6fc0049f-98fc-457f-ad67-278cf0c8e166")
 		)
 		(pin "EPAD"
-			(uuid "740acdda-5236-41d5-836c-d8c723542034")
+			(uuid "e07fd5b0-339e-456b-953f-8cd958c844af")
 		)
 		(pin "9"
-			(uuid "ca5db1dc-4914-473d-bbf3-a99dbf031d20")
+			(uuid "a5cd27c4-8691-45a2-877c-a45270c3e334")
 		)
 		(pin "3"
-			(uuid "c72e8e92-4ea6-4152-a027-55905116e69d")
+			(uuid "a9039051-bfff-4a3a-ba02-0c2d475b410d")
 		)
 		(pin "5"
-			(uuid "c0fd7bef-ea5f-412d-8ed3-eda4e5876c35")
+			(uuid "30b6b6da-d9a7-4d12-8d23-2b3520ef6f7a")
 		)
 		(pin "8"
-			(uuid "86055e6f-ddcd-4e42-92eb-3e1eb4bd1637")
+			(uuid "dbc8bfa2-0012-41db-9070-c2e909e4129c")
 		)
 		(pin "4"
-			(uuid "05f82aec-233f-4ea2-b0ae-65b4f181daed")
+			(uuid "ecc8d73e-ea5a-4ecf-b483-4bcd5003ea91")
 		)
 		(pin "7"
-			(uuid "01bec583-ae00-4599-94d8-8471e182ba30")
+			(uuid "39f2ce21-16ec-4607-9efc-f1fa4a81932b")
 		)
 		(pin "1"
-			(uuid "7668f5ab-ae8e-4cf4-bef4-0dc6a200f94b")
+			(uuid "5a1bb7ae-b100-42f3-9cd9-0d7ad1501469")
 		)
 		(pin "2"
-			(uuid "36ab5445-593b-4d19-9ec9-f0b3eaf38e10")
+			(uuid "5a2c5c45-9333-452d-a229-870e6c3da911")
 		)
 		(pin "10"
-			(uuid "28224b76-1e4a-4af9-a309-3a7b30e49d71")
+			(uuid "e12e03de-7299-4409-b327-683c1919680f")
 		)
 		(pin "12"
-			(uuid "dbae32cf-c6c7-4ca5-aa27-6a9f6148d558")
+			(uuid "25ce1e14-64d8-4e71-8ca8-3a599cfab787")
 		)
 		(instances
 			(project "SIRFA_RF"
-				(path "/d919106d-9758-4d74-9133-dc92fb12733b/70627992-ac6e-496e-b8bf-549763c403c8"
+				(path "/d919106d-9758-4d74-9133-dc92fb12733b/50308338-9b76-41e4-800d-24eeca08a1cd/c9b494c2-8ff2-43ac-bc9e-698bac0a8715"
 					(reference "U7")
 					(unit 1)
 				)
-				(path "/d919106d-9758-4d74-9133-dc92fb12733b/7f041791-fce5-4818-b116-1e9037efd2ca"
+				(path "/d919106d-9758-4d74-9133-dc92fb12733b/50308338-9b76-41e4-800d-24eeca08a1cd/d10746ca-dba7-4491-a35f-06953e58b71c"
 					(reference "U21")
 					(unit 1)
 				)
@@ -2003,7 +2003,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "97f40f4a-625c-4908-ada4-b4d742318158")
-		(property "Reference" "R25"
+		(property "Reference" "R60"
 			(at 173.99 81.2799 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2059,18 +2059,18 @@
 			)
 		)
 		(pin "1"
-			(uuid "a5f4ea79-4006-4f4d-9028-84abea0bb286")
+			(uuid "1a35438c-c7ec-4c59-9dcd-79c1d4fd5d21")
 		)
 		(pin "2"
-			(uuid "93407434-12a5-492f-94a0-6c5b916c9ff2")
+			(uuid "ed90ddeb-ae2d-48ef-8ce7-dea8be3a61f1")
 		)
 		(instances
 			(project "SIRFA_RF"
-				(path "/d919106d-9758-4d74-9133-dc92fb12733b/70627992-ac6e-496e-b8bf-549763c403c8"
+				(path "/d919106d-9758-4d74-9133-dc92fb12733b/50308338-9b76-41e4-800d-24eeca08a1cd/c9b494c2-8ff2-43ac-bc9e-698bac0a8715"
 					(reference "R25")
 					(unit 1)
 				)
-				(path "/d919106d-9758-4d74-9133-dc92fb12733b/7f041791-fce5-4818-b116-1e9037efd2ca"
+				(path "/d919106d-9758-4d74-9133-dc92fb12733b/50308338-9b76-41e4-800d-24eeca08a1cd/d10746ca-dba7-4491-a35f-06953e58b71c"
 					(reference "R60")
 					(unit 1)
 				)
@@ -2089,7 +2089,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "9bbd24ba-e806-40e2-ac9d-a6d4c940f1b1")
-		(property "Reference" "C54"
+		(property "Reference" "C94"
 			(at 96.52 87.6299 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2145,18 +2145,18 @@
 			)
 		)
 		(pin "1"
-			(uuid "965512db-f058-4cbd-add2-e36dec7b38ef")
+			(uuid "db65ca62-7fcf-4f37-b615-41b4e2e19b4e")
 		)
 		(pin "2"
-			(uuid "dc39e81e-ccd0-4e4e-9068-c86aa229339a")
+			(uuid "04264de5-cbda-4160-af4c-1c7f8b089184")
 		)
 		(instances
 			(project "SIRFA_RF"
-				(path "/d919106d-9758-4d74-9133-dc92fb12733b/70627992-ac6e-496e-b8bf-549763c403c8"
+				(path "/d919106d-9758-4d74-9133-dc92fb12733b/50308338-9b76-41e4-800d-24eeca08a1cd/c9b494c2-8ff2-43ac-bc9e-698bac0a8715"
 					(reference "C54")
 					(unit 1)
 				)
-				(path "/d919106d-9758-4d74-9133-dc92fb12733b/7f041791-fce5-4818-b116-1e9037efd2ca"
+				(path "/d919106d-9758-4d74-9133-dc92fb12733b/50308338-9b76-41e4-800d-24eeca08a1cd/d10746ca-dba7-4491-a35f-06953e58b71c"
 					(reference "C94")
 					(unit 1)
 				)
@@ -2174,7 +2174,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b68b3ff0-5a7f-491e-af7d-6cfe19a20bb3")
-		(property "Reference" "#PWR025"
+		(property "Reference" "#PWR086"
 			(at 127 124.46 0)
 			(hide yes)
 			(show_name no)
@@ -2229,15 +2229,15 @@
 			)
 		)
 		(pin "1"
-			(uuid "e8d545cc-15c7-4315-975a-10b2e7442821")
+			(uuid "aae2c632-cf43-41e7-a60c-248d2cfc0c49")
 		)
 		(instances
 			(project "SIRFA_RF"
-				(path "/d919106d-9758-4d74-9133-dc92fb12733b/70627992-ac6e-496e-b8bf-549763c403c8"
+				(path "/d919106d-9758-4d74-9133-dc92fb12733b/50308338-9b76-41e4-800d-24eeca08a1cd/c9b494c2-8ff2-43ac-bc9e-698bac0a8715"
 					(reference "#PWR025")
 					(unit 1)
 				)
-				(path "/d919106d-9758-4d74-9133-dc92fb12733b/7f041791-fce5-4818-b116-1e9037efd2ca"
+				(path "/d919106d-9758-4d74-9133-dc92fb12733b/50308338-9b76-41e4-800d-24eeca08a1cd/d10746ca-dba7-4491-a35f-06953e58b71c"
 					(reference "#PWR086")
 					(unit 1)
 				)
@@ -2256,7 +2256,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "cee30c0b-7329-4004-bc29-617d1f3531d5")
-		(property "Reference" "C53"
+		(property "Reference" "C97"
 			(at 182.88 74.9299 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2312,18 +2312,18 @@
 			)
 		)
 		(pin "1"
-			(uuid "0871b52b-2dfa-42b0-ab52-2f77ec004677")
+			(uuid "e04de9f3-3d59-40c3-83bc-5c1c0e2cf155")
 		)
 		(pin "2"
-			(uuid "0bfab815-85eb-4662-80da-eb3e649e6332")
+			(uuid "3988ea9f-daeb-4cc2-b78f-c05d73f7d300")
 		)
 		(instances
 			(project "SIRFA_RF"
-				(path "/d919106d-9758-4d74-9133-dc92fb12733b/70627992-ac6e-496e-b8bf-549763c403c8"
+				(path "/d919106d-9758-4d74-9133-dc92fb12733b/50308338-9b76-41e4-800d-24eeca08a1cd/c9b494c2-8ff2-43ac-bc9e-698bac0a8715"
 					(reference "C53")
 					(unit 1)
 				)
-				(path "/d919106d-9758-4d74-9133-dc92fb12733b/7f041791-fce5-4818-b116-1e9037efd2ca"
+				(path "/d919106d-9758-4d74-9133-dc92fb12733b/50308338-9b76-41e4-800d-24eeca08a1cd/d10746ca-dba7-4491-a35f-06953e58b71c"
 					(reference "C97")
 					(unit 1)
 				)
@@ -2341,7 +2341,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d1921172-0cd4-4dd5-83cc-71adbb5f5dcb")
-		(property "Reference" "#PWR026"
+		(property "Reference" "#PWR088"
 			(at 185.42 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -2396,15 +2396,15 @@
 			)
 		)
 		(pin "1"
-			(uuid "bc9b2ad0-fcd7-46c7-ab8c-78a759f24c41")
+			(uuid "a3b89146-acd3-411b-8ced-86c9cd29de0b")
 		)
 		(instances
 			(project "SIRFA_RF"
-				(path "/d919106d-9758-4d74-9133-dc92fb12733b/70627992-ac6e-496e-b8bf-549763c403c8"
+				(path "/d919106d-9758-4d74-9133-dc92fb12733b/50308338-9b76-41e4-800d-24eeca08a1cd/c9b494c2-8ff2-43ac-bc9e-698bac0a8715"
 					(reference "#PWR026")
 					(unit 1)
 				)
-				(path "/d919106d-9758-4d74-9133-dc92fb12733b/7f041791-fce5-4818-b116-1e9037efd2ca"
+				(path "/d919106d-9758-4d74-9133-dc92fb12733b/50308338-9b76-41e4-800d-24eeca08a1cd/d10746ca-dba7-4491-a35f-06953e58b71c"
 					(reference "#PWR088")
 					(unit 1)
 				)
@@ -2422,7 +2422,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d8f703ad-3f32-4144-81c5-76df3844d0f3")
-		(property "Reference" "#PWR023"
+		(property "Reference" "#PWR079"
 			(at 80.01 92.71 0)
 			(hide yes)
 			(show_name no)
@@ -2477,15 +2477,15 @@
 			)
 		)
 		(pin "1"
-			(uuid "f9650a69-509f-41ed-8462-7d3674f49b1b")
+			(uuid "1089810c-b235-4576-8367-fbbcee1b9b1b")
 		)
 		(instances
 			(project "SIRFA_RF"
-				(path "/d919106d-9758-4d74-9133-dc92fb12733b/70627992-ac6e-496e-b8bf-549763c403c8"
+				(path "/d919106d-9758-4d74-9133-dc92fb12733b/50308338-9b76-41e4-800d-24eeca08a1cd/c9b494c2-8ff2-43ac-bc9e-698bac0a8715"
 					(reference "#PWR023")
 					(unit 1)
 				)
-				(path "/d919106d-9758-4d74-9133-dc92fb12733b/7f041791-fce5-4818-b116-1e9037efd2ca"
+				(path "/d919106d-9758-4d74-9133-dc92fb12733b/50308338-9b76-41e4-800d-24eeca08a1cd/d10746ca-dba7-4491-a35f-06953e58b71c"
 					(reference "#PWR079")
 					(unit 1)
 				)
@@ -2504,7 +2504,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e8b4d654-11be-41a9-978c-982d1fa865b6")
-		(property "Reference" "R22"
+		(property "Reference" "R58"
 			(at 77.47 81.2799 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2560,18 +2560,18 @@
 			)
 		)
 		(pin "1"
-			(uuid "e771f469-de1a-479d-83a8-affb24b95630")
+			(uuid "03b5e794-384b-41db-80e6-452d239487ac")
 		)
 		(pin "2"
-			(uuid "84d19372-6fce-413e-b258-7a4a1ec4c541")
+			(uuid "783ae392-bd23-46c2-856c-2180aeca16b7")
 		)
 		(instances
 			(project "SIRFA_RF"
-				(path "/d919106d-9758-4d74-9133-dc92fb12733b/70627992-ac6e-496e-b8bf-549763c403c8"
+				(path "/d919106d-9758-4d74-9133-dc92fb12733b/50308338-9b76-41e4-800d-24eeca08a1cd/c9b494c2-8ff2-43ac-bc9e-698bac0a8715"
 					(reference "R22")
 					(unit 1)
 				)
-				(path "/d919106d-9758-4d74-9133-dc92fb12733b/7f041791-fce5-4818-b116-1e9037efd2ca"
+				(path "/d919106d-9758-4d74-9133-dc92fb12733b/50308338-9b76-41e4-800d-24eeca08a1cd/d10746ca-dba7-4491-a35f-06953e58b71c"
 					(reference "R58")
 					(unit 1)
 				)
@@ -2589,7 +2589,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f452221b-706f-42c0-8d9e-e8561b9297e8")
-		(property "Reference" "#PWR024"
+		(property "Reference" "#PWR085"
 			(at 114.3 115.57 0)
 			(hide yes)
 			(show_name no)
@@ -2644,15 +2644,15 @@
 			)
 		)
 		(pin "1"
-			(uuid "bcfe5b58-e96d-4c16-b5ec-8f97599b6801")
+			(uuid "74969248-48b6-4f49-8d67-19fc8a3176f3")
 		)
 		(instances
 			(project "SIRFA_RF"
-				(path "/d919106d-9758-4d74-9133-dc92fb12733b/70627992-ac6e-496e-b8bf-549763c403c8"
+				(path "/d919106d-9758-4d74-9133-dc92fb12733b/50308338-9b76-41e4-800d-24eeca08a1cd/c9b494c2-8ff2-43ac-bc9e-698bac0a8715"
 					(reference "#PWR024")
 					(unit 1)
 				)
-				(path "/d919106d-9758-4d74-9133-dc92fb12733b/7f041791-fce5-4818-b116-1e9037efd2ca"
+				(path "/d919106d-9758-4d74-9133-dc92fb12733b/50308338-9b76-41e4-800d-24eeca08a1cd/d10746ca-dba7-4491-a35f-06953e58b71c"
 					(reference "#PWR085")
 					(unit 1)
 				)
@@ -2670,7 +2670,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f5b10a93-5729-404b-82b6-8f8ae247ee56")
-		(property "Reference" "#PWR027"
+		(property "Reference" "#PWR087"
 			(at 171.45 107.95 0)
 			(hide yes)
 			(show_name no)
@@ -2725,15 +2725,15 @@
 			)
 		)
 		(pin "1"
-			(uuid "7c77523b-661c-408c-b2fb-60c66539ef8f")
+			(uuid "c0d907ec-c700-4dfb-b9b0-60d367a3318d")
 		)
 		(instances
 			(project "SIRFA_RF"
-				(path "/d919106d-9758-4d74-9133-dc92fb12733b/70627992-ac6e-496e-b8bf-549763c403c8"
+				(path "/d919106d-9758-4d74-9133-dc92fb12733b/50308338-9b76-41e4-800d-24eeca08a1cd/c9b494c2-8ff2-43ac-bc9e-698bac0a8715"
 					(reference "#PWR027")
 					(unit 1)
 				)
-				(path "/d919106d-9758-4d74-9133-dc92fb12733b/7f041791-fce5-4818-b116-1e9037efd2ca"
+				(path "/d919106d-9758-4d74-9133-dc92fb12733b/50308338-9b76-41e4-800d-24eeca08a1cd/d10746ca-dba7-4491-a35f-06953e58b71c"
 					(reference "#PWR087")
 					(unit 1)
 				)

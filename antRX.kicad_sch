@@ -2,12 +2,15 @@
 	(version 20260306)
 	(generator "eeschema")
 	(generator_version "10.0")
-	(uuid "a6e40d41-017e-4630-86cf-1b88a9e3bb06")
+	(uuid "da1f0159-bdf9-47d2-b114-5318b948ec72")
 	(paper "A4")
 	(title_block
+		(title "Sistema de Interrogação por RF para Autenticação")
 		(date "2026-12-04")
-		(rev "0.1")
+		(rev "0.2")
 		(company "Universidade de Leiria e Oeste - Escola Supeior de Tecnologia e Gestão")
+		(comment 1 "Licenciatura em Engenharia Eletrotécnica e de Computadores")
+		(comment 2 "Jorge Santos")
 	)
 	(lib_symbols
 		(symbol "Connector:Conn_Coaxial"
@@ -683,14 +686,14 @@
 			)
 		)
 		(pin "2"
-			(uuid "5db4420d-f8d8-41af-b50b-4996e2b7e99c")
+			(uuid "73f39ac1-b495-4d20-b93e-56a54de8be9f")
 		)
 		(pin "1"
-			(uuid "1de6ef16-5793-46b1-8d11-87696629b733")
+			(uuid "0e9d8545-8e06-42f5-9bfc-03e656cb6ff8")
 		)
 		(instances
 			(project "SIRFA_RF"
-				(path "/d919106d-9758-4d74-9133-dc92fb12733b/76ca227f-f265-474c-88bc-dd7a68916b27"
+				(path "/d919106d-9758-4d74-9133-dc92fb12733b/5ad4870f-0167-4b81-9d08-991e153d652c/d07b1708-6d4b-48a3-930a-c1ca53027562"
 					(reference "J4")
 					(unit 1)
 				)
@@ -764,11 +767,11 @@
 			)
 		)
 		(pin "1"
-			(uuid "15d67964-a0f8-4a3f-927c-39fb70ecdb17")
+			(uuid "09f496a7-ab60-400a-8dc7-184c9d3f28ff")
 		)
 		(instances
 			(project "SIRFA_RF"
-				(path "/d919106d-9758-4d74-9133-dc92fb12733b/76ca227f-f265-474c-88bc-dd7a68916b27"
+				(path "/d919106d-9758-4d74-9133-dc92fb12733b/5ad4870f-0167-4b81-9d08-991e153d652c/d07b1708-6d4b-48a3-930a-c1ca53027562"
 					(reference "#PWR0110")
 					(unit 1)
 				)
@@ -842,11 +845,11 @@
 			)
 		)
 		(pin "1"
-			(uuid "10dabc07-94e1-4ff3-a5aa-aac21ce64a5b")
+			(uuid "9ac07f98-78b9-41d7-97fd-a2bab513095b")
 		)
 		(instances
 			(project "SIRFA_RF"
-				(path "/d919106d-9758-4d74-9133-dc92fb12733b/76ca227f-f265-474c-88bc-dd7a68916b27"
+				(path "/d919106d-9758-4d74-9133-dc92fb12733b/5ad4870f-0167-4b81-9d08-991e153d652c/d07b1708-6d4b-48a3-930a-c1ca53027562"
 					(reference "#PWR0112")
 					(unit 1)
 				)
@@ -921,14 +924,14 @@
 			)
 		)
 		(pin "2"
-			(uuid "09148d4b-9c83-4af0-8259-c193c156ed09")
+			(uuid "14f7b2e4-d4e3-4bf0-86b0-65f9f30be8ef")
 		)
 		(pin "1"
-			(uuid "97a78e48-78b7-4939-97dd-9463522a251e")
+			(uuid "02d42434-4fa6-4357-bf08-36c6965e2721")
 		)
 		(instances
 			(project "SIRFA_RF"
-				(path "/d919106d-9758-4d74-9133-dc92fb12733b/76ca227f-f265-474c-88bc-dd7a68916b27"
+				(path "/d919106d-9758-4d74-9133-dc92fb12733b/5ad4870f-0167-4b81-9d08-991e153d652c/d07b1708-6d4b-48a3-930a-c1ca53027562"
 					(reference "D4")
 					(unit 1)
 				)

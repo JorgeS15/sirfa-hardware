@@ -7,7 +7,7 @@
 	(title_block
 		(title "Sistema de Interrogação por RF para Autenticação")
 		(date "2026-12-04")
-		(rev "0.1")
+		(rev "0.2")
 		(company "Universidade de Leiria e Oeste - Escola Supeior de Tecnologia e Gestão")
 		(comment 1 "Licenciatura em Engenharia Eletrotécnica e de Computadores")
 		(comment 2 "Jorge Santos")
@@ -465,7 +465,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "50963e98-0149-49ef-b651-a9735b2e2769")
-		(property "Reference" "U20"
+		(property "Reference" "U22"
 			(at 137.16 82.55 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -521,25 +521,25 @@
 			)
 		)
 		(pin "1"
-			(uuid "f9bacef6-0b8c-4ae6-85b7-195af91ae55d")
+			(uuid "c39e8dbd-a6ee-4415-a581-58fae090de3c")
 		)
 		(pin "2"
-			(uuid "392d36ce-85bd-4335-9d9f-35e1087d8774")
+			(uuid "9df23b69-e9d1-484d-987e-a703801f0799")
 		)
 		(pin "4"
-			(uuid "d30a171b-da47-4d34-8305-aea30a05c22a")
+			(uuid "66837173-7aaa-44ef-b753-e00a19fb0e71")
 		)
 		(pin "3"
-			(uuid "80632d6a-57c5-44f9-8bcd-633814bf7d4b")
+			(uuid "d8e83ca4-8823-4ac4-b017-19dbe62c5121")
 		)
 		(instances
 			(project "SIRFA_RF"
-				(path "/d919106d-9758-4d74-9133-dc92fb12733b/38d29c72-f0c7-4000-87a7-d95ff8d09dcb"
+				(path "/d919106d-9758-4d74-9133-dc92fb12733b/5ad4870f-0167-4b81-9d08-991e153d652c/507ac093-4f40-4cbd-aaa0-8476712b8187"
 					(reference "U20")
 					(unit 1)
 				)
-				(path "/d919106d-9758-4d74-9133-dc92fb12733b/a3a93964-2bc0-4f05-8aaf-3d79f42d0b7a"
-					(reference "U20")
+				(path "/d919106d-9758-4d74-9133-dc92fb12733b/b6a8fbbb-1b49-4415-9369-9b4436f8291d/fe0115bf-1325-4d06-b710-520bab95a138"
+					(reference "U22")
 					(unit 1)
 				)
 			)
@@ -557,7 +557,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "54e290ab-1b10-48fc-b445-7aba757d388c")
-		(property "Reference" "#PWR082"
+		(property "Reference" "#PWR094"
 			(at 111.76 121.92 0)
 			(hide yes)
 			(show_name no)
@@ -612,16 +612,16 @@
 			)
 		)
 		(pin "1"
-			(uuid "73e74dff-dec4-4738-802a-b5022204846b")
+			(uuid "423aae07-24ff-4726-a8cd-7ed157e6c99a")
 		)
 		(instances
 			(project "SIRFA_RF"
-				(path "/d919106d-9758-4d74-9133-dc92fb12733b/38d29c72-f0c7-4000-87a7-d95ff8d09dcb"
+				(path "/d919106d-9758-4d74-9133-dc92fb12733b/5ad4870f-0167-4b81-9d08-991e153d652c/507ac093-4f40-4cbd-aaa0-8476712b8187"
 					(reference "#PWR082")
 					(unit 1)
 				)
-				(path "/d919106d-9758-4d74-9133-dc92fb12733b/a3a93964-2bc0-4f05-8aaf-3d79f42d0b7a"
-					(reference "#PWR082")
+				(path "/d919106d-9758-4d74-9133-dc92fb12733b/b6a8fbbb-1b49-4415-9369-9b4436f8291d/fe0115bf-1325-4d06-b710-520bab95a138"
+					(reference "#PWR094")
 					(unit 1)
 				)
 			)

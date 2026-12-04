@@ -1,0 +1,1245 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "d3c9ec8c-5896-4fad-803b-c8ec7e0a84a2")
+	(paper "A4")
+	(title_block
+		(title "Sistema de Interrogação por RF para Autenticação")
+		(date "2026-12-04")
+		(rev "0.2")
+		(company "Universidade de Leiria e Oeste - Escola Supeior de Tecnologia e Gestão")
+		(comment 1 "Licenciatura em Engenharia Eletrotécnica e de Computadores")
+		(comment 2 "Jorge Santos")
+	)
+	(lib_symbols)
+	(wire
+		(pts
+			(xy 128.27 92.71) (xy 128.27 95.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "038adf22-437c-45c0-82b2-85685d7e1108")
+	)
+	(wire
+		(pts
+			(xy 195.58 99.06) (xy 193.04 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0fb35ecc-a778-4993-879e-2eba2fc6d9d1")
+	)
+	(wire
+		(pts
+			(xy 195.58 101.6) (xy 195.58 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "198f4f6d-5f99-4f3f-bed0-d86622db3005")
+	)
+	(wire
+		(pts
+			(xy 184.15 92.71) (xy 184.15 95.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "24492c9e-50b5-46ca-a477-9cb8f898c660")
+	)
+	(wire
+		(pts
+			(xy 110.49 100.33) (xy 111.76 100.33)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "265be863-0b9d-4ad1-9402-c0e1957310d0")
+	)
+	(wire
+		(pts
+			(xy 92.71 100.33) (xy 93.98 100.33)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "29245abd-a9f4-4021-a6b4-f369b07cf3b3")
+	)
+	(wire
+		(pts
+			(xy 68.58 104.14) (xy 69.85 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2cd757d0-2d2c-4cc2-a76a-7fe88a74a7ab")
+	)
+	(wire
+		(pts
+			(xy 212.09 104.14) (xy 214.63 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "58f71c6d-9881-490e-bbb9-0266565a02cb")
+	)
+	(wire
+		(pts
+			(xy 152.4 104.14) (xy 153.67 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "59178965-2eea-4ce3-ae81-e18c10c7e8ed")
+	)
+	(wire
+		(pts
+			(xy 53.34 92.71) (xy 53.34 95.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "65ceecf5-edbc-4d93-86b7-67730bd09854")
+	)
+	(wire
+		(pts
+			(xy 173.99 104.14) (xy 175.26 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6f611548-c4df-4ec4-b4bc-15ab4640e571")
+	)
+	(wire
+		(pts
+			(xy 195.58 101.6) (xy 196.85 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7102b977-73b5-405a-9d36-0493268b8777")
+	)
+	(wire
+		(pts
+			(xy 85.09 92.71) (xy 85.09 95.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9b7edd0b-ab27-4ce2-813c-f2d9c00c3efd")
+	)
+	(wire
+		(pts
+			(xy 119.38 92.71) (xy 119.38 95.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c3217a0c-25d1-41de-a91d-6d3a3fdd7279")
+	)
+	(wire
+		(pts
+			(xy 134.62 104.14) (xy 135.89 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c788e4b7-3f72-4851-9d37-ac7bc4ab1672")
+	)
+	(wire
+		(pts
+			(xy 76.2 92.71) (xy 76.2 95.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e0a720ad-aa5b-4d45-962d-6914ba2fd272")
+	)
+	(wire
+		(pts
+			(xy 163.83 92.71) (xy 163.83 95.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ebfd43bd-627a-4920-8a0a-d5a3e7a0fcad")
+	)
+	(wire
+		(pts
+			(xy 92.71 106.68) (xy 111.76 106.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f66612d8-6267-4d1f-9ba7-51613de16cba")
+	)
+	(wire
+		(pts
+			(xy 224.79 95.25) (xy 224.79 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fa7ac9db-5f0a-4a54-8b95-4a4412e0fdbe")
+	)
+	(wire
+		(pts
+			(xy 233.68 104.14) (xy 242.57 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fddeafa1-2ca9-4ec1-a88c-ff3b4660e97e")
+	)
+	(label "-2V5"
+		(at 85.09 92.71 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "06dd62cc-8c2f-4cd0-9f90-9e93f0512500")
+	)
+	(label "3V3_CTRL"
+		(at 184.15 92.71 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "3d16b59b-f5a8-469d-bdf8-44a0774fe086")
+	)
+	(label "3V3_CTRL"
+		(at 163.83 92.71 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "4a8efd2d-bb25-48d3-9d15-12f3b4fb3860")
+	)
+	(label "5V_DET"
+		(at 53.34 92.71 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "85d01cd4-86f1-4525-ac63-8729147cf82e")
+	)
+	(label "6V_AMP"
+		(at 224.79 95.25 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "9eaf41ba-b800-4f4b-911c-5b813f74a535")
+	)
+	(label "3V3_CTRL"
+		(at 76.2 92.71 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "a4a2e3c9-0505-4f74-8880-bc2dcd84ad9b")
+	)
+	(label "3V3_CTRL"
+		(at 119.38 92.71 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "b5331693-aa0b-412d-8a78-d1567cbde203")
+	)
+	(label "-2V5"
+		(at 128.27 92.71 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "ee3d79b4-3771-4997-a259-bb8f762dc628")
+	)
+	(sheet
+		(at 93.98 95.25)
+		(size 16.51 10.16)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "06e5250b-978d-444e-be32-2724ed3f225e")
+		(property "Sheetname" "LPF_6G_RX"
+			(at 93.98 94.5384 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "lpf6g.kicad_sch"
+			(at 93.98 105.9946 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "RF_IN" input
+			(at 110.49 100.33 0)
+			(uuid "73ee08ff-4b7f-475b-866d-ba51e04e92fd")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "RF_OUT" output
+			(at 93.98 100.33 180)
+			(uuid "bba74dc2-b69b-4ffd-9154-c54ddcf1837c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "SIRFA_RF"
+				(path "/d919106d-9758-4d74-9133-dc92fb12733b/5ad4870f-0167-4b81-9d08-991e153d652c"
+					(page "23")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 175.26 95.25)
+		(size 17.78 19.05)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "32255f74-497c-4286-aa8a-51e64c610011")
+		(property "Sheetname" "AtenuadorRX1"
+			(at 175.26 94.5384 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "atenuador.kicad_sch"
+			(at 175.26 114.8846 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "RF_IN" input
+			(at 193.04 99.06 0)
+			(uuid "062e77f2-594b-4873-97f9-cc436fd2d5e0")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "RF_OUT" output
+			(at 175.26 104.14 180)
+			(uuid "405114a7-5ca2-4b80-9251-97ba9d58b5ca")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "V1" input
+			(at 190.5 114.3 270)
+			(uuid "56933673-5214-4376-b303-9def8cfda3eb")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "V2" input
+			(at 187.96 114.3 270)
+			(uuid "88eeec77-4d3d-4942-a918-7464aeff8adf")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "V3" input
+			(at 185.42 114.3 270)
+			(uuid "5d94b0f1-c7fc-4685-99ac-bb1cc6abbdce")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "V4" input
+			(at 182.88 114.3 270)
+			(uuid "5d91b483-5f8e-40ec-95f7-83d93486eecf")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "V5" input
+			(at 180.34 114.3 270)
+			(uuid "15106697-a002-484d-91cc-d38922504751")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "V6" input
+			(at 177.8 114.3 270)
+			(uuid "b3975b62-6eb1-4709-950f-81f47b0e35c9")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "VDD" input
+			(at 184.15 95.25 90)
+			(uuid "b2b41699-d369-4a4c-be24-15a3a60a458d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "SIRFA_RF"
+				(path "/d919106d-9758-4d74-9133-dc92fb12733b/5ad4870f-0167-4b81-9d08-991e153d652c"
+					(page "13")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 40.64 95.25)
+		(size 27.94 16.51)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "47a7de53-499f-4501-9943-54e2d713dea7")
+		(property "Sheetname" "Detetor TX"
+			(at 40.64 94.5384 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "detetor.kicad_sch"
+			(at 40.64 112.3446 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "ENBL" input
+			(at 59.69 111.76 270)
+			(uuid "538f3663-2b41-45dc-9bbc-3be35fdc895c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "RFIN" input
+			(at 68.58 104.14 0)
+			(uuid "c95f6d6a-dac2-4eea-adbc-278c9c997ec7")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "TEMP" output
+			(at 54.61 111.76 270)
+			(uuid "0fbda107-4ec8-4fd3-ae20-3256cfc04073")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "VDD" input
+			(at 53.34 95.25 90)
+			(uuid "c6bc7dfb-b136-4cc0-946c-d7559d2f2e10")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "VOUT" output
+			(at 49.53 111.76 270)
+			(uuid "65018391-336f-4a34-8b15-123de59d4820")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "SIRFA_RF"
+				(path "/d919106d-9758-4d74-9133-dc92fb12733b/5ad4870f-0167-4b81-9d08-991e153d652c"
+					(page "16")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 111.76 95.25)
+		(size 22.86 15.24)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "483a7914-a89e-4a64-9df8-aea4a588f895")
+		(property "Sheetname" "InterruptorRX1"
+			(at 111.76 94.5384 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "interruptor.kicad_sch"
+			(at 111.76 111.0746 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "LS" input
+			(at 121.92 110.49 270)
+			(uuid "f98eada5-5fab-467f-a2ff-1610088f44cf")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "RF1" passive
+			(at 111.76 100.33 180)
+			(uuid "d2103444-c8fd-4adf-ba9e-6031f559e9d5")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "RF2" passive
+			(at 111.76 106.68 180)
+			(uuid "93c2bade-41f3-4b64-8e87-ed036e8635b3")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "RFC" passive
+			(at 134.62 104.14 0)
+			(uuid "105407c3-f196-4a73-85d0-c782fec2c493")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "VCRTL" input
+			(at 125.73 110.49 270)
+			(uuid "5d04f27b-22da-4017-8aed-bbff6bc13285")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "VDD" input
+			(at 128.27 95.25 90)
+			(uuid "e0f30219-b5fc-477c-ad40-9b03e08941d8")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "VSS" input
+			(at 119.38 95.25 90)
+			(uuid "c8f2dbcc-9ae8-4600-93f3-dbfca2fc0e37")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "SIRFA_RF"
+				(path "/d919106d-9758-4d74-9133-dc92fb12733b/5ad4870f-0167-4b81-9d08-991e153d652c"
+					(page "21")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 135.89 97.79)
+		(size 16.51 12.7)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "507ac093-4f40-4cbd-aaa0-8476712b8187")
+		(property "Sheetname" "LPF_8G_RX"
+			(at 135.89 97.0784 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "lpf8g.kicad_sch"
+			(at 135.89 111.0746 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "RF_IN" input
+			(at 152.4 104.14 0)
+			(uuid "4151699a-23e8-4926-8155-a55d480b37d0")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "RF_OUT" input
+			(at 135.89 104.14 180)
+			(uuid "36ca5f3b-e214-44ba-b6a7-72080c338f91")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "SIRFA_RF"
+				(path "/d919106d-9758-4d74-9133-dc92fb12733b/5ad4870f-0167-4b81-9d08-991e153d652c"
+					(page "28")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 153.67 95.25)
+		(size 20.32 19.05)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "7a3d3205-a229-4aae-890c-18916d0ba2f5")
+		(property "Sheetname" "AtenuadorRX2"
+			(at 153.67 94.5384 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "atenuador.kicad_sch"
+			(at 153.67 114.8846 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "RF_IN" input
+			(at 173.99 104.14 0)
+			(uuid "21e9b4b3-f8c6-4432-bf56-3026dd17cfeb")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "RF_OUT" output
+			(at 153.67 104.14 180)
+			(uuid "7576ca30-92ba-4149-b3c2-373514a88142")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "V1" input
+			(at 170.18 114.3 270)
+			(uuid "3f000bdd-40d5-4372-8697-d75d6904c13a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "V2" input
+			(at 167.64 114.3 270)
+			(uuid "d16a2975-cfa9-4137-b8d1-ff727255aeca")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "V3" input
+			(at 165.1 114.3 270)
+			(uuid "348278bd-0689-4495-b689-d04896b78cf1")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "V4" input
+			(at 162.56 114.3 270)
+			(uuid "5aa82c4f-1112-4d56-aa3e-2aa8978eb190")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "V5" input
+			(at 160.02 114.3 270)
+			(uuid "c2cf2593-bf5b-40f0-a051-ec6369317d4b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "V6" input
+			(at 157.48 114.3 270)
+			(uuid "c406868d-e55d-4c38-abe4-c0818703c681")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "VDD" input
+			(at 163.83 95.25 90)
+			(uuid "4c5d0072-2a07-46bd-9c39-3bbfad019baf")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "SIRFA_RF"
+				(path "/d919106d-9758-4d74-9133-dc92fb12733b/5ad4870f-0167-4b81-9d08-991e153d652c"
+					(page "15")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 214.63 97.79)
+		(size 19.05 10.16)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "9790255f-2dc7-4cfe-b685-230a65e7ea33")
+		(property "Sheetname" "AmplificadorRX"
+			(at 214.63 97.0784 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "amplificador.kicad_sch"
+			(at 214.63 108.5346 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "RF_IN" input
+			(at 233.68 104.14 0)
+			(uuid "e5bea1ae-0645-4580-8290-2d162ce0a813")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "RF_OUT" output
+			(at 214.63 104.14 180)
+			(uuid "abcb7819-46dc-4a9e-9255-e563304357ef")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "VDD" input
+			(at 224.79 97.79 90)
+			(uuid "8bbc9cbc-61b7-4f27-9c72-e083f421e74b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "SIRFA_RF"
+				(path "/d919106d-9758-4d74-9133-dc92fb12733b/5ad4870f-0167-4b81-9d08-991e153d652c"
+					(page "8")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 242.57 97.79)
+		(size 12.7 12.7)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "d07b1708-6d4b-48a3-930a-c1ca53027562")
+		(property "Sheetname" "AntenaRX"
+			(at 242.57 97.0784 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "antRX.kicad_sch"
+			(at 242.57 111.0746 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "RF_OUT" output
+			(at 242.57 104.14 180)
+			(uuid "69e47fbf-dca4-4324-b8af-11b7dce04b40")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "SIRFA_RF"
+				(path "/d919106d-9758-4d74-9133-dc92fb12733b/5ad4870f-0167-4b81-9d08-991e153d652c"
+					(page "12")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 69.85 95.25)
+		(size 22.86 15.24)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "ede68bb5-1835-45d5-afd5-7d47df9701bc")
+		(property "Sheetname" "InterruptorRX2"
+			(at 69.85 94.5384 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "interruptor.kicad_sch"
+			(at 69.85 111.0746 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "LS" input
+			(at 82.55 110.49 270)
+			(uuid "60c7336d-ccc2-4ad1-9fdd-0442ad95af7f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "RF1" passive
+			(at 92.71 100.33 0)
+			(uuid "a410e6b0-0f2e-46bf-afcb-c50c4f871723")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "RF2" passive
+			(at 92.71 106.68 0)
+			(uuid "64430340-1cd5-4084-aa21-fb11ca45807c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "RFC" passive
+			(at 69.85 104.14 180)
+			(uuid "b4404f3b-707d-4331-a0ae-70a2d7e7a97e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "VCRTL" input
+			(at 78.74 110.49 270)
+			(uuid "1fed04a7-0920-4112-893c-e15ee66c01cb")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "VDD" input
+			(at 76.2 95.25 90)
+			(uuid "fd848a9c-dc6e-4b8c-b7ac-eb67ea423f03")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "VSS" input
+			(at 85.09 95.25 90)
+			(uuid "e90a49d2-87eb-4a7c-80a5-025438779708")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "SIRFA_RF"
+				(path "/d919106d-9758-4d74-9133-dc92fb12733b/5ad4870f-0167-4b81-9d08-991e153d652c"
+					(page "22")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 196.85 99.06)
+		(size 15.24 10.16)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "ee1a31a5-bedf-4b8c-b058-7829e2bab500")
+		(property "Sheetname" "Divisor"
+			(at 196.85 98.3484 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "divisor.kicad_sch"
+			(at 196.85 109.8046 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "COMMON" passive
+			(at 212.09 104.14 0)
+			(uuid "3fcb1bc4-5fb4-4080-b605-e28366cc5d6f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "OUT1" passive
+			(at 196.85 101.6 180)
+			(uuid "c2c9d387-4a62-4bd3-ace2-3a4e58a1519a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "OUT2" passive
+			(at 196.85 106.68 180)
+			(uuid "13fd1b5a-1946-4cf4-9af2-018e7009cc52")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "SIRFA_RF"
+				(path "/d919106d-9758-4d74-9133-dc92fb12733b/5ad4870f-0167-4b81-9d08-991e153d652c"
+					(page "17")
+				)
+			)
+		)
+	)
+)
