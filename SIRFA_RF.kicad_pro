@@ -685,7 +685,7 @@
         "uuid": "d919106d-9758-4d74-9133-dc92fb12733b"
       }
     ],
-    "used_designators": "J6-7,#FLG3,#PWR132-138",
+    "used_designators": "J6-7,#FLG3-10,#PWR7,#PWR132-138",
     "variants": []
   },
   "sheets": [
@@ -816,6 +816,10 @@
     [
       "47a7de53-499f-4501-9943-54e2d713dea7",
       "Detetor RX"
+    ],
+    [
+      "ca5ad1e5-a899-4f36-8a96-d5105009a034",
+      "Conectores"
     ]
   ],
   "text_variables": {},

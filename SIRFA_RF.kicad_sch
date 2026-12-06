@@ -14,8 +14,8 @@
 	)
 	(lib_symbols)
 	(sheet
-		(at 135.89 31.75)
-		(size 17.78 15.24)
+		(at 208.28 30.48)
+		(size 24.13 19.05)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -30,7 +30,7 @@
 		)
 		(uuid "50308338-9b76-41e4-800d-24eeca08a1cd")
 		(property "Sheetname" "Reguladores"
-			(at 135.89 31.0384 0)
+			(at 208.28 29.7684 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -41,7 +41,7 @@
 			)
 		)
 		(property "Sheetfile" "reguladores.kicad_sch"
-			(at 135.89 47.5746 0)
+			(at 208.28 50.1146 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -61,8 +61,8 @@
 		)
 	)
 	(sheet
-		(at 72.39 105.41)
-		(size 147.32 34.29)
+		(at 34.29 104.14)
+		(size 146.05 34.29)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -77,7 +77,7 @@
 		)
 		(uuid "5ad4870f-0167-4b81-9d08-991e153d652c")
 		(property "Sheetname" "Cadeia RX"
-			(at 72.39 104.6984 0)
+			(at 34.29 103.4284 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -88,7 +88,7 @@
 			)
 		)
 		(property "Sheetfile" "cadeia_rx.kicad_sch"
-			(at 72.39 140.2846 0)
+			(at 34.29 139.0146 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -108,7 +108,7 @@
 		)
 	)
 	(sheet
-		(at 72.39 60.96)
+		(at 34.29 59.69)
 		(size 146.05 38.1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -124,7 +124,7 @@
 		)
 		(uuid "b6a8fbbb-1b49-4415-9369-9b4436f8291d")
 		(property "Sheetname" "Cadeia TX"
-			(at 72.39 60.2484 0)
+			(at 34.29 58.9784 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -135,7 +135,7 @@
 			)
 		)
 		(property "Sheetfile" "cadeia_tx.kicad_sch"
-			(at 72.39 99.6446 0)
+			(at 34.29 98.3746 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -150,6 +150,53 @@
 			(project "SIRFA_RF"
 				(path "/d919106d-9758-4d74-9133-dc92fb12733b"
 					(page "10")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 208.28 59.69)
+		(size 24.13 78.74)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "ca5ad1e5-a899-4f36-8a96-d5105009a034")
+		(property "Sheetname" "Conectores"
+			(at 208.28 58.9784 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "conectores.kicad_sch"
+			(at 208.28 139.0146 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "SIRFA_RF"
+				(path "/d919106d-9758-4d74-9133-dc92fb12733b"
+					(page "33")
 				)
 			)
 		)
