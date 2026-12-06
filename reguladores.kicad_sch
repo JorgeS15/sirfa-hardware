@@ -853,7 +853,7 @@
 			)
 		)
 	)
-	(hierarchical_label "PG_RF"
+	(hierarchical_label "LDO4_PG"
 		(shape output)
 		(at 147.32 114.3 270)
 		(effects
@@ -864,7 +864,7 @@
 		)
 		(uuid "2c69242b-bc63-487b-8038-1dc5643b77f9")
 	)
-	(hierarchical_label "PG_RF"
+	(hierarchical_label "LDO5_PG"
 		(shape output)
 		(at 167.64 114.3 270)
 		(effects
@@ -897,7 +897,7 @@
 		)
 		(uuid "7a6a8302-0646-44bf-ae26-b78c66d57074")
 	)
-	(hierarchical_label "PG_RF"
+	(hierarchical_label "LDO2_PG"
 		(shape output)
 		(at 106.68 114.3 270)
 		(effects
@@ -908,7 +908,7 @@
 		)
 		(uuid "8168399c-a3c1-4f7d-9a09-cc667bb1973f")
 	)
-	(hierarchical_label "PG_RF"
+	(hierarchical_label "LDO1_PG"
 		(shape output)
 		(at 86.36 114.3 270)
 		(effects
@@ -963,7 +963,7 @@
 		)
 		(uuid "d1eb2933-f8e6-4ec4-9f28-b17733b2327f")
 	)
-	(hierarchical_label "PG_RF"
+	(hierarchical_label "LDO6_PG"
 		(shape output)
 		(at 187.96 114.3 270)
 		(effects
@@ -974,7 +974,7 @@
 		)
 		(uuid "e076fd88-d412-4d6b-a6e3-24903600375e")
 	)
-	(hierarchical_label "PG_RF"
+	(hierarchical_label "LDO3_PG"
 		(shape output)
 		(at 127 114.3 270)
 		(effects
