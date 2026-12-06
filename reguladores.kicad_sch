@@ -6,8 +6,8 @@
 	(paper "A4")
 	(title_block
 		(title "Sistema de Interrogação por RF para Autenticação")
-		(date "2026-12-06")
-		(rev "0.6")
+		(date "2026-12-08")
+		(rev "0.7")
 		(company "Universidade de Leiria e Oeste - Escola Superior de Tecnologia e Gestão")
 		(comment 1 "Licenciatura em Engenharia Eletrotécnica e de Computadores")
 		(comment 2 "Jorge Santos")
@@ -421,6 +421,16 @@
 	)
 	(wire
 		(pts
+			(xy 127 111.76) (xy 127 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "099b1d30-1767-4ec6-b935-a53da34df7ca")
+	)
+	(wire
+		(pts
 			(xy 57.15 39.37) (xy 57.15 43.18)
 		)
 		(stroke
@@ -448,6 +458,36 @@
 			(type default)
 		)
 		(uuid "1d999f83-162f-40a2-a2bb-82f988c07a61")
+	)
+	(wire
+		(pts
+			(xy 86.36 111.76) (xy 86.36 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3614dc37-a0fd-4f5e-851c-8530421a69ea")
+	)
+	(wire
+		(pts
+			(xy 104.14 111.76) (xy 104.14 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "42dc7103-e3d3-4d10-a45a-42640a88e3e7")
+	)
+	(wire
+		(pts
+			(xy 165.1 111.76) (xy 165.1 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "46d67c8b-cb14-4a2c-9dfc-4a9c4c99b598")
 	)
 	(wire
 		(pts
@@ -481,6 +521,16 @@
 	)
 	(wire
 		(pts
+			(xy 147.32 111.76) (xy 147.32 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "69404f83-2ba4-491b-b389-65b3cbc8187f")
+	)
+	(wire
+		(pts
 			(xy 93.98 111.76) (xy 93.98 116.84)
 		)
 		(stroke
@@ -511,6 +561,26 @@
 	)
 	(wire
 		(pts
+			(xy 124.46 111.76) (xy 124.46 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "862843c5-e193-40c1-b665-76f2444a09d7")
+	)
+	(wire
+		(pts
+			(xy 185.42 111.76) (xy 185.42 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8b05cfa9-a453-4593-8d78-408c2277ad78")
+	)
+	(wire
+		(pts
 			(xy 175.26 111.76) (xy 175.26 116.84)
 		)
 		(stroke
@@ -528,6 +598,36 @@
 			(type default)
 		)
 		(uuid "8fbd49c8-faf4-4aec-867a-635d8317ab82")
+	)
+	(wire
+		(pts
+			(xy 144.78 111.76) (xy 144.78 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9fbbc876-172b-43eb-b59d-b3876396d97f")
+	)
+	(wire
+		(pts
+			(xy 187.96 111.76) (xy 187.96 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a78e5d0f-2a75-416c-8398-c3be66f7b331")
+	)
+	(wire
+		(pts
+			(xy 167.64 111.76) (xy 167.64 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a98e38c5-26b1-484f-8522-85587bf6b93e")
 	)
 	(wire
 		(pts
@@ -571,6 +671,26 @@
 	)
 	(wire
 		(pts
+			(xy 106.68 111.76) (xy 106.68 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d768bf84-40a0-4a43-9bd1-20a7d637aaec")
+	)
+	(wire
+		(pts
+			(xy 137.16 71.12) (xy 139.7 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e37287d8-cd0e-439b-9490-6ba43cf81632")
+	)
+	(wire
+		(pts
 			(xy 175.26 91.44) (xy 175.26 86.36)
 		)
 		(stroke
@@ -578,6 +698,16 @@
 			(type default)
 		)
 		(uuid "ed615343-488c-4bdf-a269-4eee49d3c607")
+	)
+	(wire
+		(pts
+			(xy 83.82 111.76) (xy 83.82 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fe584c35-5b2c-4f38-8505-fff6ba487322")
 	)
 	(global_label "5V_DET"
 		(shape output)
@@ -722,6 +852,149 @@
 				(justify right)
 			)
 		)
+	)
+	(hierarchical_label "PG_RF"
+		(shape output)
+		(at 147.32 114.3 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "2c69242b-bc63-487b-8038-1dc5643b77f9")
+	)
+	(hierarchical_label "PG_RF"
+		(shape output)
+		(at 167.64 114.3 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "30ec9923-ce1a-4ad4-8a7c-a479f3dcc42b")
+	)
+	(hierarchical_label "LDO2_EN"
+		(shape input)
+		(at 104.14 114.3 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "6e83ba41-434c-40c0-b708-39b2b0beb6ce")
+	)
+	(hierarchical_label "LDO5_EN"
+		(shape input)
+		(at 165.1 114.3 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "7a6a8302-0646-44bf-ae26-b78c66d57074")
+	)
+	(hierarchical_label "PG_RF"
+		(shape output)
+		(at 106.68 114.3 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "8168399c-a3c1-4f7d-9a09-cc667bb1973f")
+	)
+	(hierarchical_label "PG_RF"
+		(shape output)
+		(at 86.36 114.3 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "8274486d-2029-4308-b9ef-3b17bff605f3")
+	)
+	(hierarchical_label "LDO6_EN"
+		(shape input)
+		(at 185.42 114.3 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "96831cf6-dfbd-4c0b-900d-16cf45385b2d")
+	)
+	(hierarchical_label "LDO3_EN"
+		(shape input)
+		(at 124.46 114.3 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "96dafbb0-843f-48da-a787-336ac212b920")
+	)
+	(hierarchical_label "CPI_EN"
+		(shape input)
+		(at 139.7 71.12 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "b2cd50f0-d503-4531-985e-1a43aa3b728f")
+	)
+	(hierarchical_label "LDO4_EN"
+		(shape input)
+		(at 144.78 114.3 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "d1eb2933-f8e6-4ec4-9f28-b17733b2327f")
+	)
+	(hierarchical_label "PG_RF"
+		(shape output)
+		(at 187.96 114.3 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "e076fd88-d412-4d6b-a6e3-24903600375e")
+	)
+	(hierarchical_label "PG_RF"
+		(shape output)
+		(at 127 114.3 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "e18b65b4-1ba2-450d-9eb7-f6973d6fd884")
+	)
+	(hierarchical_label "LDO1_EN"
+		(shape input)
+		(at 83.82 114.3 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "e3bc885a-1ed7-4eff-aef4-405415a8aff2")
 	)
 	(symbol
 		(lib_id "power:VBUS")
@@ -1699,23 +1972,23 @@
 			)
 		)
 		(pin "EN" input
-			(at 137.16 99.06 0)
+			(at 124.46 111.76 270)
 			(uuid "f5836edb-3014-4d06-b928-3925bec00af6")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
+				(justify left)
 			)
 		)
 		(pin "PG" output
-			(at 137.16 104.14 0)
+			(at 127 111.76 270)
 			(uuid "4cf5052e-1fd2-4f7b-b11f-875ccd08f711")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
+				(justify left)
 			)
 		)
 		(pin "VIN" input
@@ -1786,7 +2059,7 @@
 			)
 		)
 		(pin "EN_SHDN" input
-			(at 137.16 68.58 0)
+			(at 137.16 71.12 0)
 			(uuid "a3042500-3e6d-481e-871f-a5e47fcb0726")
 			(effects
 				(font
@@ -1863,23 +2136,23 @@
 			)
 		)
 		(pin "EN" input
-			(at 177.8 99.06 0)
+			(at 165.1 111.76 270)
 			(uuid "594c6c6a-fc8f-4e03-a873-f9c512f273c2")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
+				(justify left)
 			)
 		)
 		(pin "PG" output
-			(at 177.8 104.14 0)
+			(at 167.64 111.76 270)
 			(uuid "8aa64a17-415a-4189-8596-d4b4c328ce49")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
+				(justify left)
 			)
 		)
 		(pin "VIN" input
@@ -1950,23 +2223,23 @@
 			)
 		)
 		(pin "EN" input
-			(at 198.12 99.06 0)
+			(at 185.42 111.76 270)
 			(uuid "279f2ef6-b8fe-4b97-88b0-4a011d6352a7")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
+				(justify left)
 			)
 		)
 		(pin "PG" output
-			(at 198.12 104.14 0)
+			(at 187.96 111.76 270)
 			(uuid "0803a04f-a406-43b3-8d12-5c045df02c86")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
+				(justify left)
 			)
 		)
 		(pin "VIN" input
@@ -2037,23 +2310,23 @@
 			)
 		)
 		(pin "EN" input
-			(at 157.48 99.06 0)
+			(at 144.78 111.76 270)
 			(uuid "9e74556d-5ba2-4ac6-8314-c00263258e9f")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
+				(justify left)
 			)
 		)
 		(pin "PG" output
-			(at 157.48 104.14 0)
+			(at 147.32 111.76 270)
 			(uuid "4f7f2bc8-1c26-4486-9669-379fc2ca32c6")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
+				(justify left)
 			)
 		)
 		(pin "VIN" input
@@ -2124,23 +2397,23 @@
 			)
 		)
 		(pin "EN" input
-			(at 116.84 99.06 0)
+			(at 104.14 111.76 270)
 			(uuid "495ade1c-5c6d-4e97-bdc8-ff3e743948b1")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
+				(justify left)
 			)
 		)
 		(pin "PG" output
-			(at 116.84 104.14 0)
+			(at 106.68 111.76 270)
 			(uuid "0f301482-0a0a-4c04-b610-89dd353c839e")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
+				(justify left)
 			)
 		)
 		(pin "VIN" input
@@ -2211,23 +2484,23 @@
 			)
 		)
 		(pin "EN" input
-			(at 96.52 99.06 0)
+			(at 83.82 111.76 270)
 			(uuid "cad7fbf2-4209-46d3-82c8-347d4f59de04")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
+				(justify left)
 			)
 		)
 		(pin "PG" output
-			(at 96.52 104.14 0)
+			(at 86.36 111.76 270)
 			(uuid "2f449999-6aa6-4073-b8ab-c6821e81ed40")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
+				(justify left)
 			)
 		)
 		(pin "VIN" input

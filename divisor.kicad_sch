@@ -6,8 +6,8 @@
 	(paper "A4")
 	(title_block
 		(title "Sistema de Interrogação por RF para Autenticação")
-		(date "2026-12-06")
-		(rev "0.6")
+		(date "2026-12-08")
+		(rev "0.7")
 		(company "Universidade de Leiria e Oeste - Escola Superior de Tecnologia e Gestão")
 		(comment 1 "Licenciatura em Engenharia Eletrotécnica e de Computadores")
 		(comment 2 "Jorge Santos")
@@ -185,7 +185,7 @@
 		)
 		(uuid "aafafd71-35ff-4371-b8bc-119269b1a13b")
 	)
-	(hierarchical_label "COMMON"
+	(hierarchical_label "COM"
 		(shape passive)
 		(at 133.35 97.79 180)
 		(effects

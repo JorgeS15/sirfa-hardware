@@ -6,13 +6,165 @@
 	(paper "A4")
 	(title_block
 		(title "Sistema de Interrogação por RF para Autenticação")
-		(date "2026-12-06")
-		(rev "0.6")
+		(date "2026-12-08")
+		(rev "0.7")
 		(company "Universidade de Leiria e Oeste - Escola Superior de Tecnologia e Gestão")
 		(comment 1 "Licenciatura em Engenharia Eletrotécnica e de Computadores")
 		(comment 2 "Jorge Santos")
 	)
-	(lib_symbols)
+	(lib_symbols
+		(symbol "power:GNDREF"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#PWR"
+				(at 0 -6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "GNDREF"
+				(at 0 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Power symbol creates a global label with name \"GNDREF\" , reference supply ground"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "global power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "GNDREF_0_1"
+				(polyline
+					(pts
+						(xy -0.635 -1.905) (xy 0.635 -1.905)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.127 -2.54) (xy 0.127 -2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -1.27) (xy 0 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 -1.27) (xy -1.27 -1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "GNDREF_1_1"
+				(pin power_in line
+					(at 0 0 270)
+					(length 0)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+	)
 	(wire
 		(pts
 			(xy 217.17 104.14) (xy 214.63 104.14)
@@ -35,6 +187,16 @@
 	)
 	(wire
 		(pts
+			(xy 148.59 81.28) (xy 148.59 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0d303709-a61e-4897-aedf-0591071eb38b")
+	)
+	(wire
+		(pts
 			(xy 160.02 86.36) (xy 185.42 86.36)
 		)
 		(stroke
@@ -45,6 +207,36 @@
 	)
 	(wire
 		(pts
+			(xy 24.13 81.28) (xy 24.13 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0f825f8a-c32e-4594-8e08-124eaaf8d434")
+	)
+	(wire
+		(pts
+			(xy 223.52 111.76) (xy 223.52 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1467a9eb-71ad-4f7d-a693-e6a41587f57c")
+	)
+	(wire
+		(pts
+			(xy 187.96 111.76) (xy 187.96 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "16d01828-a66a-486b-909c-f40a9c242e11")
+	)
+	(wire
+		(pts
 			(xy 40.64 66.04) (xy 40.64 63.5)
 		)
 		(stroke
@@ -52,6 +244,16 @@
 			(type default)
 		)
 		(uuid "179bd5b5-2519-417f-adb1-b20451a99552")
+	)
+	(wire
+		(pts
+			(xy 67.31 81.28) (xy 67.31 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "17ae54eb-8c22-4579-9768-19265296af2e")
 	)
 	(wire
 		(pts
@@ -85,6 +287,16 @@
 	)
 	(wire
 		(pts
+			(xy 233.68 111.76) (xy 233.68 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4adcc54b-649b-4345-95e3-f6b5d94b1586")
+	)
+	(wire
+		(pts
 			(xy 223.52 88.9) (xy 187.96 88.9)
 		)
 		(stroke
@@ -112,6 +324,16 @@
 			(type default)
 		)
 		(uuid "68f923e5-8f25-48c8-9b4b-c7fbed5f700d")
+	)
+	(wire
+		(pts
+			(xy 228.6 111.76) (xy 228.6 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "72ddbc6a-81cf-4f9e-b1cf-986915c01936")
 	)
 	(wire
 		(pts
@@ -145,6 +367,16 @@
 	)
 	(wire
 		(pts
+			(xy 69.85 81.28) (xy 69.85 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7d5f9215-bd45-4984-b6cd-d70c921de3f2")
+	)
+	(wire
+		(pts
 			(xy 185.42 86.36) (xy 185.42 78.74)
 		)
 		(stroke
@@ -162,6 +394,26 @@
 			(type default)
 		)
 		(uuid "85fabe85-e910-42a0-be75-11cf30e934ee")
+	)
+	(wire
+		(pts
+			(xy 205.74 81.28) (xy 205.74 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "878cb27d-325f-410a-b8e4-16ef4dad3b48")
+	)
+	(wire
+		(pts
+			(xy 201.93 81.28) (xy 201.93 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "87f5887d-6451-4cf0-810c-8935ad177f9d")
 	)
 	(wire
 		(pts
@@ -215,6 +467,16 @@
 	)
 	(wire
 		(pts
+			(xy 64.77 81.28) (xy 64.77 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bb21c96b-653b-48f9-b386-daf21f5a96da")
+	)
+	(wire
+		(pts
 			(xy 157.48 73.66) (xy 165.1 73.66)
 		)
 		(stroke
@@ -222,6 +484,46 @@
 			(type default)
 		)
 		(uuid "c04461b4-dc92-4727-92e6-661a41db232d")
+	)
+	(wire
+		(pts
+			(xy 193.04 111.76) (xy 193.04 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c48583e1-3b7e-44de-878b-9ceaf9798fb5")
+	)
+	(wire
+		(pts
+			(xy 34.29 81.28) (xy 34.29 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c6739d4f-ebbf-4017-812d-d1de0c8acfd7")
+	)
+	(wire
+		(pts
+			(xy 143.51 81.28) (xy 143.51 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c86018a2-b5a9-40a3-992e-6c77d6b949b7")
+	)
+	(wire
+		(pts
+			(xy 44.45 81.28) (xy 44.45 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c97673b3-6709-4ffb-b0a5-becb78458386")
 	)
 	(wire
 		(pts
@@ -255,6 +557,16 @@
 	)
 	(wire
 		(pts
+			(xy 72.39 81.28) (xy 72.39 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d9017a92-db27-4a16-a022-f0fafa4a4caf")
+	)
+	(wire
+		(pts
 			(xy 76.2 73.66) (xy 83.82 73.66)
 		)
 		(stroke
@@ -262,6 +574,16 @@
 			(type default)
 		)
 		(uuid "dfd9f87d-2328-48c2-b2ff-87d45437f5a2")
+	)
+	(wire
+		(pts
+			(xy 39.37 81.28) (xy 39.37 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e00fdeea-973d-4882-a50d-6ce90b143a46")
 	)
 	(wire
 		(pts
@@ -275,6 +597,26 @@
 	)
 	(wire
 		(pts
+			(xy 62.23 81.28) (xy 62.23 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e9dde949-30ef-405e-b237-5a82d9853208")
+	)
+	(wire
+		(pts
+			(xy 182.88 111.76) (xy 182.88 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "eb1941e3-d8ba-4921-b6ed-2e15da0a11f1")
+	)
+	(wire
+		(pts
 			(xy 187.96 88.9) (xy 187.96 96.52)
 		)
 		(stroke
@@ -282,6 +624,26 @@
 			(type default)
 		)
 		(uuid "f2bb464a-07bb-4e3a-94d9-61e1408c4685")
+	)
+	(wire
+		(pts
+			(xy 29.21 81.28) (xy 29.21 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fe1909f9-6cd6-46b2-9fd1-987fcfc59b5d")
+	)
+	(wire
+		(pts
+			(xy 59.69 81.28) (xy 59.69 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fe9f7d24-47e9-4400-b177-c1bfa3cdeb95")
 	)
 	(wire
 		(pts
@@ -557,6 +919,369 @@
 			)
 		)
 	)
+	(hierarchical_label "DET_TXC_EN"
+		(shape input)
+		(at 233.68 114.3 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "014b4459-3bf8-48cb-a2b7-b08fafaceb53")
+	)
+	(hierarchical_label "DET_TXI_EN"
+		(shape input)
+		(at 193.04 114.3 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "1f0805ac-001f-4a6b-b212-eb765bf54001")
+	)
+	(hierarchical_label "SYN_MUXOUT"
+		(shape output)
+		(at 24.13 83.82 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "2aca44e3-7227-4aec-9337-a5e0e9100d58")
+	)
+	(hierarchical_label "DET_TXC_TEMP"
+		(shape output)
+		(at 228.6 114.3 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "2d17ef1c-60f9-4ac2-8910-436ee4e89f58")
+	)
+	(hierarchical_label "SYN_CE"
+		(shape input)
+		(at 44.45 83.82 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "33e58139-dd93-4604-ad59-ff7b20f011f4")
+	)
+	(hierarchical_label "TX_ATT4"
+		(shape input)
+		(at 67.31 83.82 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "356373f9-15a9-47fd-bca2-ebb958d4fa03")
+	)
+	(hierarchical_label "SYN_SCLK"
+		(shape input)
+		(at 34.29 83.82 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "569d912d-8838-4a32-86b2-4a39f8aecde3")
+	)
+	(hierarchical_label "TX_ATT3"
+		(shape input)
+		(at 64.77 83.82 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "5a8bd2cc-9eb0-4283-992b-6750463d6746")
+	)
+	(hierarchical_label "TX_ATT2"
+		(shape input)
+		(at 62.23 83.82 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "608eeded-d558-43bd-89b4-df7b361537cc")
+	)
+	(hierarchical_label "FILT_SEL"
+		(shape input)
+		(at 143.51 83.82 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "a26c176d-0d85-4b56-bd73-70070493d684")
+	)
+	(hierarchical_label "SYN_CS"
+		(shape input)
+		(at 29.21 83.82 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "ac4f8931-5e75-43ee-b961-4af5bc418190")
+	)
+	(hierarchical_label "SYN_SDIO"
+		(shape bidirectional)
+		(at 39.37 83.82 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "ae197c73-f1a1-49c7-9f77-685951b34e55")
+	)
+	(hierarchical_label "TX_ATT6"
+		(shape input)
+		(at 72.39 83.82 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "be7130a2-f148-4a8d-8184-bdf17471e8b9")
+	)
+	(hierarchical_label "DET_TXI_TEMP"
+		(shape output)
+		(at 187.96 114.3 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "c39d8023-d2c1-4825-9328-4a051e352ea8")
+	)
+	(hierarchical_label "DET_TXI_VOUT"
+		(shape output)
+		(at 182.88 114.3 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "cd41c4bb-9269-48e9-b03a-3682ca2f946c")
+	)
+	(hierarchical_label "TX_ATT5"
+		(shape input)
+		(at 69.85 83.82 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "cfc59788-82c0-4995-b40e-8d10aee08e50")
+	)
+	(hierarchical_label "DET_TXC_VOUT"
+		(shape output)
+		(at 223.52 114.3 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "f03544da-cc8e-409b-bc24-4ab6942f0b3b")
+	)
+	(hierarchical_label "TX_ATT1"
+		(shape input)
+		(at 59.69 83.82 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "fca27775-480c-413b-86b3-52b8194f786a")
+	)
+	(hierarchical_label "FILT_SEL"
+		(shape input)
+		(at 205.74 83.82 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "fd6cc664-feba-4133-83c9-c5cfb5d45e7f")
+	)
+	(symbol
+		(lib_id "power:GNDREF")
+		(at 148.59 83.82 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "c941bdfa-1465-4a6a-aafb-94ff612a6fc9")
+		(property "Reference" "#PWR0139"
+			(at 148.59 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 148.59 88.9 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 148.59 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 148.59 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GNDREF\" , reference supply ground"
+			(at 148.59 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "8fb168d8-563f-40f4-980d-bdc12a784ef4")
+		)
+		(instances
+			(project "SIRFA_RF"
+				(path "/d919106d-9758-4d74-9133-dc92fb12733b/b6a8fbbb-1b49-4415-9369-9b4436f8291d"
+					(reference "#PWR0139")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GNDREF")
+		(at 201.93 83.82 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "e4e4ffc4-a212-46ed-965a-0939a8b0838c")
+		(property "Reference" "#PWR0140"
+			(at 201.93 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 201.93 88.9 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 201.93 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 201.93 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GNDREF\" , reference supply ground"
+			(at 201.93 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "98d146e2-6d4a-483e-9c24-42d31ba1f25b")
+		)
+		(instances
+			(project "SIRFA_RF"
+				(path "/d919106d-9758-4d74-9133-dc92fb12733b/b6a8fbbb-1b49-4415-9369-9b4436f8291d"
+					(reference "#PWR0140")
+					(unit 1)
+				)
+			)
+		)
+	)
 	(sheet
 		(at 83.82 66.04)
 		(size 20.32 15.24)
@@ -714,7 +1439,7 @@
 			)
 		)
 		(pin "VCRTL" input
-			(at 196.85 81.28 270)
+			(at 205.74 81.28 270)
 			(uuid "44a327a6-ab5b-4895-9d48-37574e5c2ff5")
 			(effects
 				(font
