@@ -7,14 +7,14 @@
 	(title_block
 		(title "Sistema de Interrogação por RF para Autenticação")
 		(date "2026-12-06")
-		(rev "0.5")
+		(rev "0.6")
 		(company "Universidade de Leiria e Oeste - Escola Superior de Tecnologia e Gestão")
 		(comment 1 "Licenciatura em Engenharia Eletrotécnica e de Computadores")
 		(comment 2 "Jorge Santos")
 	)
 	(lib_symbols)
 	(sheet
-		(at 208.28 30.48)
+		(at 35.56 26.67)
 		(size 24.13 19.05)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -30,7 +30,7 @@
 		)
 		(uuid "50308338-9b76-41e4-800d-24eeca08a1cd")
 		(property "Sheetname" "Reguladores"
-			(at 208.28 29.7684 0)
+			(at 35.56 25.9584 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -41,7 +41,7 @@
 			)
 		)
 		(property "Sheetfile" "reguladores.kicad_sch"
-			(at 208.28 50.1146 0)
+			(at 35.56 46.3046 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -61,8 +61,8 @@
 		)
 	)
 	(sheet
-		(at 34.29 104.14)
-		(size 146.05 34.29)
+		(at 34.29 109.22)
+		(size 146.05 38.1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -77,7 +77,7 @@
 		)
 		(uuid "5ad4870f-0167-4b81-9d08-991e153d652c")
 		(property "Sheetname" "Cadeia RX"
-			(at 34.29 103.4284 0)
+			(at 34.29 108.5084 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -88,7 +88,7 @@
 			)
 		)
 		(property "Sheetfile" "cadeia_rx.kicad_sch"
-			(at 34.29 139.0146 0)
+			(at 34.29 147.9046 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -156,7 +156,7 @@
 	)
 	(sheet
 		(at 208.28 59.69)
-		(size 24.13 78.74)
+		(size 24.13 87.63)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -182,7 +182,7 @@
 			)
 		)
 		(property "Sheetfile" "conectores.kicad_sch"
-			(at 208.28 139.0146 0)
+			(at 208.28 147.9046 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

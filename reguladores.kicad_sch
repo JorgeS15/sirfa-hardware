@@ -7,7 +7,7 @@
 	(title_block
 		(title "Sistema de Interrogação por RF para Autenticação")
 		(date "2026-12-06")
-		(rev "0.5")
+		(rev "0.6")
 		(company "Universidade de Leiria e Oeste - Escola Superior de Tecnologia e Gestão")
 		(comment 1 "Licenciatura em Engenharia Eletrotécnica e de Computadores")
 		(comment 2 "Jorge Santos")
@@ -431,53 +431,23 @@
 	)
 	(wire
 		(pts
-			(xy 177.165 110.49) (xy 177.165 115.57)
+			(xy 134.62 81.28) (xy 134.62 91.44)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "2216e05f-6401-45ff-8cbd-006bb3b47dce")
+		(uuid "1c35ec88-807a-47a4-97af-8f97347c07f1")
 	)
 	(wire
 		(pts
-			(xy 177.165 86.36) (xy 177.165 91.44)
+			(xy 134.62 60.96) (xy 134.62 55.88)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "37562e92-e834-4f23-babe-13db0df72116")
-	)
-	(wire
-		(pts
-			(xy 156.845 110.49) (xy 156.845 115.57)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3e5dbc69-9438-41f9-a07f-34018c7b13a6")
-	)
-	(wire
-		(pts
-			(xy 137.795 110.49) (xy 137.795 114.3)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4219df74-15ce-437b-8a82-a6184b1075ae")
-	)
-	(wire
-		(pts
-			(xy 122.555 62.23) (xy 122.555 66.04)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "467e3be3-bb44-46ab-aec0-6ce967fc0fdf")
+		(uuid "1d999f83-162f-40a2-a2bb-82f988c07a61")
 	)
 	(wire
 		(pts
@@ -501,87 +471,117 @@
 	)
 	(wire
 		(pts
-			(xy 122.555 85.09) (xy 122.555 91.44)
+			(xy 114.3 91.44) (xy 114.3 86.36)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "5bedac7b-e29c-48aa-8319-529e76ad6276")
+		(uuid "5cea8c34-b7f6-4070-afeb-6305bb648fc5")
 	)
 	(wire
 		(pts
-			(xy 86.995 110.49) (xy 86.995 114.3)
+			(xy 93.98 111.76) (xy 93.98 116.84)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "6d2cd7cb-ec60-4882-bb9c-a17e3d13bdf1")
+		(uuid "6d18e2ff-cadd-48c1-9548-90b5bb1b8c5c")
 	)
 	(wire
 		(pts
-			(xy 158.75 86.36) (xy 158.75 91.44)
+			(xy 195.58 111.76) (xy 195.58 116.84)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "741ed7ca-95c5-4cb5-bc64-6ee648c91454")
+		(uuid "74494920-a138-477c-9c14-852dfb4bafc7")
 	)
 	(wire
 		(pts
-			(xy 139.065 86.36) (xy 139.065 91.44)
+			(xy 114.3 111.76) (xy 114.3 116.84)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "767393e9-ab72-4151-a14a-76f0706f802a")
+		(uuid "7c96b170-928b-4baf-8f92-6fcddcec7aac")
 	)
 	(wire
 		(pts
-			(xy 122.555 110.49) (xy 122.555 114.3)
+			(xy 175.26 111.76) (xy 175.26 116.84)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "7878a31d-e02f-4bc0-b0b3-dd8af8e3c224")
+		(uuid "8cf8c6a0-3ad2-4298-b24e-5f14e1ff9623")
 	)
 	(wire
 		(pts
-			(xy 103.505 110.49) (xy 103.505 114.3)
+			(xy 134.62 111.76) (xy 134.62 116.84)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "87bac3b0-6e1b-4f2c-a8d1-a454161c36e6")
+		(uuid "8fbd49c8-faf4-4aec-867a-635d8317ab82")
 	)
 	(wire
 		(pts
-			(xy 104.14 85.09) (xy 104.14 91.44)
+			(xy 154.94 91.44) (xy 154.94 86.36)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "e5cca241-ec6b-4dda-8c1e-99e6a4242c8b")
+		(uuid "bd33c98a-77f2-402a-88e0-c51f6937f462")
 	)
 	(wire
 		(pts
-			(xy 86.995 85.09) (xy 86.995 91.44)
+			(xy 154.94 111.76) (xy 154.94 116.84)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "e9269530-a26c-40a6-a417-4c25887c59f3")
+		(uuid "bea4f58a-4b87-47d0-a49f-5ee483319fc0")
 	)
-	(global_label "3V3_SYN"
+	(wire
+		(pts
+			(xy 93.98 91.44) (xy 93.98 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bfc26afc-e8c0-4f0c-982a-734405f64ed4")
+	)
+	(wire
+		(pts
+			(xy 195.58 91.44) (xy 195.58 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cf0a5204-6949-4830-a3f5-ffe22114b5b5")
+	)
+	(wire
+		(pts
+			(xy 175.26 91.44) (xy 175.26 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ed615343-488c-4bdf-a269-4eee49d3c607")
+	)
+	(global_label "5V_DET"
 		(shape output)
-		(at 86.995 114.3 270)
+		(at 175.26 116.84 270)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -589,81 +589,9 @@
 			)
 			(justify right)
 		)
-		(uuid "52bcb95e-0131-421f-b027-501ad0f1f992")
+		(uuid "08220b71-ef5e-44b3-a44c-4ef6a0a2e39e")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 86.995 125.389 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
-	(global_label "6V_AMP"
-		(shape output)
-		(at 177.165 115.57 270)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "6207b0cc-1cc2-4823-be7c-7edf1105cbf4")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 177.165 125.6309 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
-	(global_label "3V3_CTRL"
-		(shape output)
-		(at 103.505 114.3 270)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "7ef60d8b-f08b-4c6d-a7ab-4ff95401c182")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 103.505 126.2961 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
-	(global_label "-2V5"
-		(shape output)
-		(at 122.555 114.3 270)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "883a5d07-d41b-4ec7-8ebb-00b93bbfcefb")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 122.555 122.3652 90)
+			(at 175.26 126.4775 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -677,7 +605,7 @@
 	)
 	(global_label "5V_VCO"
 		(shape output)
-		(at 137.795 114.3 270)
+		(at 154.94 116.84 270)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -685,9 +613,9 @@
 			)
 			(justify right)
 		)
-		(uuid "bfbb8ae7-5739-4b70-b4c3-ff3c8bb69cef")
+		(uuid "4af0454a-6ec9-4dcb-8290-87d2f54c9f2f")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 137.795 124.24 90)
+			(at 154.94 126.78 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -699,9 +627,9 @@
 			)
 		)
 	)
-	(global_label "5V_DET"
+	(global_label "3V3_CTRL"
 		(shape output)
-		(at 156.845 115.57 270)
+		(at 114.3 116.84 270)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -709,9 +637,81 @@
 			)
 			(justify right)
 		)
-		(uuid "d3964f3b-408b-454b-ab08-525f379ace2d")
+		(uuid "52339b78-6131-47ac-a53e-fbbc3cc43a74")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 156.845 125.2075 90)
+			(at 114.3 128.8361 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "6V_AMP"
+		(shape output)
+		(at 195.58 116.84 270)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "6c2cfd3b-db03-4c37-875d-99488a63991e")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 195.58 126.9009 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "3V3_SYN"
+		(shape output)
+		(at 93.98 116.84 270)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "7cbf381a-03ab-42c8-bc72-6304bf6330dd")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 93.98 127.929 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "-2V5"
+		(shape output)
+		(at 134.62 116.84 270)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "f9daf985-c77a-447a-96ee-ec644dd140ad")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 134.62 124.9052 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -881,7 +881,7 @@
 	)
 	(symbol
 		(lib_id "power:VBUS")
-		(at 104.14 85.09 0)
+		(at 114.3 86.36 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -892,7 +892,7 @@
 		(fields_autoplaced yes)
 		(uuid "582696ec-5d96-4fcb-a637-131b5f6d2f3d")
 		(property "Reference" "#PWR092"
-			(at 104.14 88.9 0)
+			(at 114.3 90.17 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -903,7 +903,7 @@
 			)
 		)
 		(property "Value" "VBUCK"
-			(at 104.14 80.01 0)
+			(at 114.3 81.28 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -913,7 +913,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 104.14 85.09 0)
+			(at 114.3 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -924,7 +924,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 104.14 85.09 0)
+			(at 114.3 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -935,7 +935,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"VBUS\""
-			(at 104.14 85.09 0)
+			(at 114.3 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -959,7 +959,7 @@
 	)
 	(symbol
 		(lib_id "power:VBUS")
-		(at 177.165 86.36 0)
+		(at 195.58 86.36 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -969,7 +969,7 @@
 		(dnp no)
 		(uuid "6166f76f-a446-4b9a-805c-60ddd2af7254")
 		(property "Reference" "#PWR093"
-			(at 177.165 90.17 0)
+			(at 195.58 90.17 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -980,7 +980,7 @@
 			)
 		)
 		(property "Value" "VBOOST"
-			(at 173.482 82.55 0)
+			(at 191.897 82.55 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -991,7 +991,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 177.165 86.36 0)
+			(at 195.58 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1002,7 +1002,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 177.165 86.36 0)
+			(at 195.58 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1013,7 +1013,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"VBUS\""
-			(at 177.165 86.36 0)
+			(at 195.58 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1037,7 +1037,7 @@
 	)
 	(symbol
 		(lib_id "power:VBUS")
-		(at 158.75 86.36 0)
+		(at 175.26 86.36 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1048,7 +1048,7 @@
 		(fields_autoplaced yes)
 		(uuid "65fe8a38-8b38-478b-a381-ebb9eedf7401")
 		(property "Reference" "#PWR090"
-			(at 158.75 90.17 0)
+			(at 175.26 90.17 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1059,7 +1059,7 @@
 			)
 		)
 		(property "Value" "VBOOST"
-			(at 158.75 81.28 0)
+			(at 175.26 81.28 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1069,7 +1069,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 158.75 86.36 0)
+			(at 175.26 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1080,7 +1080,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 158.75 86.36 0)
+			(at 175.26 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1091,7 +1091,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"VBUS\""
-			(at 158.75 86.36 0)
+			(at 175.26 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1115,7 +1115,7 @@
 	)
 	(symbol
 		(lib_id "power:VBUS")
-		(at 122.555 62.23 0)
+		(at 134.62 55.88 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1126,7 +1126,7 @@
 		(fields_autoplaced yes)
 		(uuid "72b5e946-20b0-4f50-a211-5414901e1a11")
 		(property "Reference" "#PWR0126"
-			(at 122.555 66.04 0)
+			(at 134.62 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1137,7 +1137,7 @@
 			)
 		)
 		(property "Value" "VBUCK"
-			(at 122.555 57.15 0)
+			(at 134.62 50.8 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1147,7 +1147,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 122.555 62.23 0)
+			(at 134.62 55.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1158,7 +1158,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 122.555 62.23 0)
+			(at 134.62 55.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1169,7 +1169,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"VBUS\""
-			(at 122.555 62.23 0)
+			(at 134.62 55.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1193,7 +1193,7 @@
 	)
 	(symbol
 		(lib_id "power:VBUS")
-		(at 86.995 85.09 0)
+		(at 93.98 86.36 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1203,7 +1203,7 @@
 		(dnp no)
 		(uuid "7639cc3b-bf62-4e26-8c80-cdf2dc5382a0")
 		(property "Reference" "#PWR091"
-			(at 86.995 88.9 0)
+			(at 93.98 90.17 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1214,7 +1214,7 @@
 			)
 		)
 		(property "Value" "VBUCK"
-			(at 84.455 80.01 0)
+			(at 91.44 81.28 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1225,7 +1225,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 86.995 85.09 0)
+			(at 93.98 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1236,7 +1236,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 86.995 85.09 0)
+			(at 93.98 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1247,7 +1247,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"VBUS\""
-			(at 86.995 85.09 0)
+			(at 93.98 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1583,7 +1583,7 @@
 	)
 	(symbol
 		(lib_id "power:VBUS")
-		(at 139.065 86.36 0)
+		(at 154.94 86.36 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1594,7 +1594,7 @@
 		(fields_autoplaced yes)
 		(uuid "e237b849-b879-4532-b402-3c456cbdf2fd")
 		(property "Reference" "#PWR089"
-			(at 139.065 90.17 0)
+			(at 154.94 90.17 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1605,7 +1605,7 @@
 			)
 		)
 		(property "Value" "VBOOST"
-			(at 139.065 81.28 0)
+			(at 154.94 81.28 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1615,7 +1615,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 139.065 86.36 0)
+			(at 154.94 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1626,7 +1626,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 139.065 86.36 0)
+			(at 154.94 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1637,7 +1637,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"VBUS\""
-			(at 139.065 86.36 0)
+			(at 154.94 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1660,8 +1660,8 @@
 		)
 	)
 	(sheet
-		(at 115.57 91.44)
-		(size 12.7 19.05)
+		(at 121.92 91.44)
+		(size 15.24 20.32)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -1676,7 +1676,7 @@
 		)
 		(uuid "1a35b22f-e5e0-43dd-b43f-4d0c2a0e68b5")
 		(property "Sheetname" "LDO3_-2V5"
-			(at 115.57 90.7284 0)
+			(at 121.92 90.7284 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1687,7 +1687,7 @@
 			)
 		)
 		(property "Sheetfile" "ldo_neg.kicad_sch"
-			(at 115.57 111.0746 0)
+			(at 121.92 112.3446 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1699,7 +1699,7 @@
 			)
 		)
 		(pin "EN" input
-			(at 128.27 95.25 0)
+			(at 137.16 99.06 0)
 			(uuid "f5836edb-3014-4d06-b928-3925bec00af6")
 			(effects
 				(font
@@ -1709,7 +1709,7 @@
 			)
 		)
 		(pin "PG" output
-			(at 128.27 104.14 0)
+			(at 137.16 104.14 0)
 			(uuid "4cf5052e-1fd2-4f7b-b11f-875ccd08f711")
 			(effects
 				(font
@@ -1719,7 +1719,7 @@
 			)
 		)
 		(pin "VIN" input
-			(at 122.555 91.44 90)
+			(at 134.62 91.44 90)
 			(uuid "5badd926-46d1-4c5e-94da-fd21bc0b8134")
 			(effects
 				(font
@@ -1729,7 +1729,7 @@
 			)
 		)
 		(pin "VOUT" output
-			(at 122.555 110.49 270)
+			(at 134.62 111.76 270)
 			(uuid "cf02a428-0dac-469b-b56b-3953f068735c")
 			(effects
 				(font
@@ -1747,8 +1747,8 @@
 		)
 	)
 	(sheet
-		(at 115.57 66.04)
-		(size 12.7 19.05)
+		(at 121.92 60.96)
+		(size 15.24 20.32)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -1763,7 +1763,7 @@
 		)
 		(uuid "268d4fed-3131-4947-89c1-15cd442d2bb4")
 		(property "Sheetname" "CPI"
-			(at 115.57 65.3284 0)
+			(at 121.92 60.2484 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1774,7 +1774,7 @@
 			)
 		)
 		(property "Sheetfile" "cpi.kicad_sch"
-			(at 115.57 85.6746 0)
+			(at 121.92 81.8646 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1786,7 +1786,7 @@
 			)
 		)
 		(pin "EN_SHDN" input
-			(at 128.27 74.93 0)
+			(at 137.16 68.58 0)
 			(uuid "a3042500-3e6d-481e-871f-a5e47fcb0726")
 			(effects
 				(font
@@ -1796,7 +1796,7 @@
 			)
 		)
 		(pin "VIN" input
-			(at 122.555 66.04 90)
+			(at 134.62 60.96 90)
 			(uuid "071f566b-ed55-4b88-9a11-42546656e0e1")
 			(effects
 				(font
@@ -1806,7 +1806,7 @@
 			)
 		)
 		(pin "VOUT" output
-			(at 122.555 85.09 270)
+			(at 134.62 81.28 270)
 			(uuid "a85b1298-f978-40c7-a185-43437bbd7cb0")
 			(effects
 				(font
@@ -1824,8 +1824,8 @@
 		)
 	)
 	(sheet
-		(at 151.13 91.44)
-		(size 12.7 19.05)
+		(at 162.56 91.44)
+		(size 15.24 20.32)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -1840,7 +1840,7 @@
 		)
 		(uuid "49183bf2-c56e-4f94-b995-f8a7f25b5b7d")
 		(property "Sheetname" "LDO5_5V"
-			(at 151.13 90.7284 0)
+			(at 162.56 90.7284 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1851,7 +1851,7 @@
 			)
 		)
 		(property "Sheetfile" "ldo_5v.kicad_sch"
-			(at 151.13 111.0746 0)
+			(at 162.56 112.3446 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1863,7 +1863,7 @@
 			)
 		)
 		(pin "EN" input
-			(at 163.83 95.25 0)
+			(at 177.8 99.06 0)
 			(uuid "594c6c6a-fc8f-4e03-a873-f9c512f273c2")
 			(effects
 				(font
@@ -1873,7 +1873,7 @@
 			)
 		)
 		(pin "PG" output
-			(at 163.83 105.41 0)
+			(at 177.8 104.14 0)
 			(uuid "8aa64a17-415a-4189-8596-d4b4c328ce49")
 			(effects
 				(font
@@ -1883,7 +1883,7 @@
 			)
 		)
 		(pin "VIN" input
-			(at 158.75 91.44 90)
+			(at 175.26 91.44 90)
 			(uuid "aceba0b0-4236-497a-b084-ae5e0c016474")
 			(effects
 				(font
@@ -1893,7 +1893,7 @@
 			)
 		)
 		(pin "VOUT" output
-			(at 156.845 110.49 270)
+			(at 175.26 111.76 270)
 			(uuid "e72a0100-1aa9-4773-9a11-bdccd4687c31")
 			(effects
 				(font
@@ -1911,8 +1911,8 @@
 		)
 	)
 	(sheet
-		(at 170.18 91.44)
-		(size 12.7 19.05)
+		(at 182.88 91.44)
+		(size 15.24 20.32)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -1927,7 +1927,7 @@
 		)
 		(uuid "5a6e6d37-cb72-445f-841d-92ebe9d3a8ca")
 		(property "Sheetname" "LDO6_6V"
-			(at 170.18 90.7284 0)
+			(at 182.88 90.7284 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1938,7 +1938,7 @@
 			)
 		)
 		(property "Sheetfile" "ldo_6v.kicad_sch"
-			(at 170.18 111.0746 0)
+			(at 182.88 112.3446 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1950,7 +1950,7 @@
 			)
 		)
 		(pin "EN" input
-			(at 182.88 96.52 0)
+			(at 198.12 99.06 0)
 			(uuid "279f2ef6-b8fe-4b97-88b0-4a011d6352a7")
 			(effects
 				(font
@@ -1960,7 +1960,7 @@
 			)
 		)
 		(pin "PG" output
-			(at 182.88 104.14 0)
+			(at 198.12 104.14 0)
 			(uuid "0803a04f-a406-43b3-8d12-5c045df02c86")
 			(effects
 				(font
@@ -1970,7 +1970,7 @@
 			)
 		)
 		(pin "VIN" input
-			(at 177.165 91.44 90)
+			(at 195.58 91.44 90)
 			(uuid "273caa2b-fd04-471e-9de8-58538b4b58c2")
 			(effects
 				(font
@@ -1980,7 +1980,7 @@
 			)
 		)
 		(pin "VOUT" output
-			(at 177.165 110.49 270)
+			(at 195.58 111.76 270)
 			(uuid "2bffaaef-73eb-46b0-b454-8196f6813c53")
 			(effects
 				(font
@@ -1998,8 +1998,8 @@
 		)
 	)
 	(sheet
-		(at 132.08 91.44)
-		(size 12.7 19.05)
+		(at 142.24 91.44)
+		(size 15.24 20.32)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -2014,7 +2014,7 @@
 		)
 		(uuid "82c252a7-edcb-4fe5-93a3-73ce5176a094")
 		(property "Sheetname" "LDO4_5V"
-			(at 132.08 90.7284 0)
+			(at 142.24 90.7284 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2025,7 +2025,7 @@
 			)
 		)
 		(property "Sheetfile" "ldo_5v.kicad_sch"
-			(at 132.08 111.0746 0)
+			(at 142.24 112.3446 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2037,7 +2037,7 @@
 			)
 		)
 		(pin "EN" input
-			(at 144.78 95.25 0)
+			(at 157.48 99.06 0)
 			(uuid "9e74556d-5ba2-4ac6-8314-c00263258e9f")
 			(effects
 				(font
@@ -2047,7 +2047,7 @@
 			)
 		)
 		(pin "PG" output
-			(at 144.78 105.41 0)
+			(at 157.48 104.14 0)
 			(uuid "4f7f2bc8-1c26-4486-9669-379fc2ca32c6")
 			(effects
 				(font
@@ -2057,7 +2057,7 @@
 			)
 		)
 		(pin "VIN" input
-			(at 139.065 91.44 90)
+			(at 154.94 91.44 90)
 			(uuid "2fb2b2a7-0869-4ed2-8069-65c76f36ed98")
 			(effects
 				(font
@@ -2067,7 +2067,7 @@
 			)
 		)
 		(pin "VOUT" output
-			(at 137.795 110.49 270)
+			(at 154.94 111.76 270)
 			(uuid "8d23d6d6-7168-42c2-9f33-9ad1bb6e585a")
 			(effects
 				(font
@@ -2085,8 +2085,8 @@
 		)
 	)
 	(sheet
-		(at 97.79 91.44)
-		(size 12.7 19.05)
+		(at 101.6 91.44)
+		(size 15.24 20.32)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -2101,7 +2101,7 @@
 		)
 		(uuid "c9b494c2-8ff2-43ac-bc9e-698bac0a8715")
 		(property "Sheetname" "LDO2_3V3"
-			(at 97.79 90.7284 0)
+			(at 101.6 90.7284 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2112,7 +2112,7 @@
 			)
 		)
 		(property "Sheetfile" "ldo_3v3.kicad_sch"
-			(at 97.79 111.0746 0)
+			(at 101.6 112.3446 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2124,7 +2124,7 @@
 			)
 		)
 		(pin "EN" input
-			(at 110.49 95.25 0)
+			(at 116.84 99.06 0)
 			(uuid "495ade1c-5c6d-4e97-bdc8-ff3e743948b1")
 			(effects
 				(font
@@ -2134,7 +2134,7 @@
 			)
 		)
 		(pin "PG" output
-			(at 110.49 104.14 0)
+			(at 116.84 104.14 0)
 			(uuid "0f301482-0a0a-4c04-b610-89dd353c839e")
 			(effects
 				(font
@@ -2144,7 +2144,7 @@
 			)
 		)
 		(pin "VIN" input
-			(at 104.14 91.44 90)
+			(at 114.3 91.44 90)
 			(uuid "c3debb15-da6a-4c53-838a-bd8a10cb2cff")
 			(effects
 				(font
@@ -2154,7 +2154,7 @@
 			)
 		)
 		(pin "VOUT" output
-			(at 103.505 110.49 270)
+			(at 114.3 111.76 270)
 			(uuid "54e083dc-240f-43a5-9b52-5d6c608ad15a")
 			(effects
 				(font
@@ -2173,7 +2173,7 @@
 	)
 	(sheet
 		(at 81.28 91.44)
-		(size 12.7 19.05)
+		(size 15.24 20.32)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -2199,7 +2199,7 @@
 			)
 		)
 		(property "Sheetfile" "ldo_3v3.kicad_sch"
-			(at 81.28 111.0746 0)
+			(at 81.28 112.3446 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2211,7 +2211,7 @@
 			)
 		)
 		(pin "EN" input
-			(at 93.98 95.25 0)
+			(at 96.52 99.06 0)
 			(uuid "cad7fbf2-4209-46d3-82c8-347d4f59de04")
 			(effects
 				(font
@@ -2221,7 +2221,7 @@
 			)
 		)
 		(pin "PG" output
-			(at 93.98 104.14 0)
+			(at 96.52 104.14 0)
 			(uuid "2f449999-6aa6-4073-b8ab-c6821e81ed40")
 			(effects
 				(font
@@ -2231,7 +2231,7 @@
 			)
 		)
 		(pin "VIN" input
-			(at 86.995 91.44 90)
+			(at 93.98 91.44 90)
 			(uuid "f9144ef6-7083-4bfa-b732-75222505d68d")
 			(effects
 				(font
@@ -2241,7 +2241,7 @@
 			)
 		)
 		(pin "VOUT" output
-			(at 86.995 110.49 270)
+			(at 93.98 111.76 270)
 			(uuid "2c9b5637-5ec1-4fc5-84e2-a84e636b5d3f")
 			(effects
 				(font
