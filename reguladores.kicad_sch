@@ -320,7 +320,7 @@
 	)
 	(wire
 		(pts
-			(xy 21.59 30.48) (xy 31.75 30.48)
+			(xy 22.86 31.75) (xy 33.02 31.75)
 		)
 		(stroke
 			(width 0)
@@ -330,7 +330,7 @@
 	)
 	(wire
 		(pts
-			(xy 21.59 22.86) (xy 31.75 22.86)
+			(xy 22.86 24.13) (xy 33.02 24.13)
 		)
 		(stroke
 			(width 0)
@@ -564,7 +564,7 @@
 	)
 	(symbol
 		(lib_id "power:VBUS")
-		(at 31.75 30.48 0)
+		(at 33.02 31.75 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -575,7 +575,7 @@
 		(fields_autoplaced yes)
 		(uuid "216a2099-f39b-416d-ad4c-0d37964cab54")
 		(property "Reference" "#PWR0131"
-			(at 31.75 34.29 0)
+			(at 33.02 35.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -586,7 +586,7 @@
 			)
 		)
 		(property "Value" "VBOOST"
-			(at 31.75 25.4 0)
+			(at 33.02 26.67 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -596,7 +596,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 31.75 30.48 0)
+			(at 33.02 31.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -607,7 +607,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 31.75 30.48 0)
+			(at 33.02 31.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -618,7 +618,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"VBUS\""
-			(at 31.75 30.48 0)
+			(at 33.02 31.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1032,7 +1032,7 @@
 	)
 	(symbol
 		(lib_id "power:PWR_FLAG")
-		(at 21.59 30.48 0)
+		(at 22.86 31.75 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1043,7 +1043,7 @@
 		(fields_autoplaced yes)
 		(uuid "86692688-ea5c-4a5b-a447-65b5e34ec1cb")
 		(property "Reference" "#FLG02"
-			(at 21.59 28.575 0)
+			(at 22.86 29.845 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1054,7 +1054,7 @@
 			)
 		)
 		(property "Value" "PWR_FLAG"
-			(at 21.59 25.4 0)
+			(at 22.86 26.67 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1064,7 +1064,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 21.59 30.48 0)
+			(at 22.86 31.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1075,7 +1075,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 21.59 30.48 0)
+			(at 22.86 31.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1086,7 +1086,7 @@
 			)
 		)
 		(property "Description" "Special symbol for telling ERC where power comes from"
-			(at 21.59 30.48 0)
+			(at 22.86 31.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1110,7 +1110,7 @@
 	)
 	(symbol
 		(lib_id "power:VBUS")
-		(at 31.75 22.86 0)
+		(at 33.02 24.13 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1121,7 +1121,7 @@
 		(fields_autoplaced yes)
 		(uuid "9f7c1eb0-08da-4f97-856a-15228772cca9")
 		(property "Reference" "#PWR0130"
-			(at 31.75 26.67 0)
+			(at 33.02 27.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1132,7 +1132,7 @@
 			)
 		)
 		(property "Value" "VBUCK"
-			(at 31.75 17.78 0)
+			(at 33.02 19.05 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1142,7 +1142,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 31.75 22.86 0)
+			(at 33.02 24.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1153,7 +1153,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 31.75 22.86 0)
+			(at 33.02 24.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1164,7 +1164,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"VBUS\""
-			(at 31.75 22.86 0)
+			(at 33.02 24.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1188,7 +1188,7 @@
 	)
 	(symbol
 		(lib_id "power:PWR_FLAG")
-		(at 21.59 22.86 0)
+		(at 22.86 24.13 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1199,7 +1199,7 @@
 		(fields_autoplaced yes)
 		(uuid "d94c3215-cac8-47bb-87f2-1aaa3e0d9377")
 		(property "Reference" "#FLG01"
-			(at 21.59 20.955 0)
+			(at 22.86 22.225 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1210,7 +1210,7 @@
 			)
 		)
 		(property "Value" "PWR_FLAG"
-			(at 21.59 17.78 0)
+			(at 22.86 19.05 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1220,7 +1220,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 21.59 22.86 0)
+			(at 22.86 24.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1231,7 +1231,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 21.59 22.86 0)
+			(at 22.86 24.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1242,7 +1242,7 @@
 			)
 		)
 		(property "Description" "Special symbol for telling ERC where power comes from"
-			(at 21.59 22.86 0)
+			(at 22.86 24.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

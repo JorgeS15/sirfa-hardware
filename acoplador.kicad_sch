@@ -13,7 +13,7 @@
 		(comment 2 "Jorge Santos")
 	)
 	(lib_symbols
-		(symbol "Sirfa:FPC06076"
+		(symbol "SIRFA:FPC06076"
 			(pin_names
 				(offset 0.762)
 			)
@@ -42,7 +42,7 @@
 					)
 				)
 			)
-			(property "Footprint" "FPC06076:FPC06076"
+			(property "Footprint" "SIRFA:FPC06076"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -419,7 +419,7 @@
 		(uuid "e1efdb83-7fe9-4711-9a89-c23dce5f3880")
 	)
 	(symbol
-		(lib_id "Sirfa:FPC06076")
+		(lib_id "SIRFA:FPC06076")
 		(at 138.43 85.09 0)
 		(unit 1)
 		(body_style 1)
@@ -450,7 +450,7 @@
 				)
 			)
 		)
-		(property "Footprint" "FPC06076:FPC06076"
+		(property "Footprint" "SIRFA:FPC06076"
 			(at 138.43 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -518,8 +518,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "340c6c95-a96b-495b-a666-8a75b969f86f")
-		(property "Reference" "#PWR07"
+		(uuid "5fb85918-7414-4d4e-bba5-92664022fe5d")
+		(property "Reference" "#PWR0136"
 			(at 138.43 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -540,7 +540,7 @@
 				)
 			)
 		)
-		(property "Footprint" "FPC06076:FPC06076"
+		(property "Footprint" ""
 			(at 138.43 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -574,12 +574,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "36788dd5-2497-4d7e-be36-2c9228f91975")
+			(uuid "1c0b416b-b56f-42d6-ad7b-1f4cd0e33c08")
 		)
 		(instances
 			(project "SIRFA_RF"
 				(path "/d919106d-9758-4d74-9133-dc92fb12733b/b6a8fbbb-1b49-4415-9369-9b4436f8291d/9f6dd8a8-613d-44a5-85f3-d8dd149acdac"
-					(reference "#PWR07")
+					(reference "#PWR0136")
 					(unit 1)
 				)
 			)

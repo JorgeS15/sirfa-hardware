@@ -194,7 +194,7 @@
 				)
 			)
 			(property "Description" "Unpolarized capacitor, small symbol"
-				(at 0 -10.16 0)
+				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -244,7 +244,7 @@
 						(xy -1.524 -0.508) (xy 1.524 -0.508)
 					)
 					(stroke
-						(width 0.3048)
+						(width 0.3302)
 						(type default)
 					)
 					(fill
@@ -475,7 +475,7 @@
 					)
 				)
 			)
-			(property "Footprint" "CP_16_23_ADI"
+			(property "Footprint" "SIRFA:CP_16_23_ADI"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -591,7 +591,7 @@
 						(type none)
 					)
 				)
-				(pin unspecified line
+				(pin power_in line
 					(at 0 -22.86 0)
 					(length 7.62)
 					(name "CMIP"
@@ -609,7 +609,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin power_in line
 					(at 0 -25.4 0)
 					(length 7.62)
 					(name "CMIP"
@@ -663,7 +663,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin passive line
 					(at 45.72 -12.7 180)
 					(length 7.62)
 					(name "CLPF"
@@ -681,7 +681,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin output line
 					(at 45.72 -10.16 180)
 					(length 7.62)
 					(name "VOUT"
@@ -699,7 +699,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin input line
 					(at 45.72 -7.62 180)
 					(length 7.62)
 					(name "VSET"
@@ -717,7 +717,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin power_in line
 					(at 45.72 -22.86 180)
 					(length 7.62)
 					(name "CMOP"
@@ -753,7 +753,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin passive line
 					(at 45.72 0 180)
 					(length 7.62)
 					(name "TADJ"
@@ -771,7 +771,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin power_in line
 					(at 0 -27.94 0)
 					(length 7.62)
 					(name "CMIP"
@@ -789,7 +789,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin power_in line
 					(at 0 -30.48 0)
 					(length 7.62)
 					(name "CMIP"
@@ -807,7 +807,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin output line
 					(at 0 -7.62 0)
 					(length 7.62)
 					(name "TEMP"
@@ -825,7 +825,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin passive line
 					(at 0 -15.24 0)
 					(length 7.62)
 					(name "INHI"
@@ -843,7 +843,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin passive line
 					(at 0 -17.78 0)
 					(length 7.62)
 					(name "INLO"
@@ -861,7 +861,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin input line
 					(at 0 0 0)
 					(length 7.62)
 					(name "ENBL"
@@ -879,7 +879,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin power_in line
 					(at 45.72 -27.94 180)
 					(length 7.62)
 					(name "EP(GND)"
@@ -2509,7 +2509,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric_Pad0.72x0.64mm_HandSolder"
 			(at 114.3 74.93 0)
 			(hide yes)
 			(show_name no)
@@ -2597,7 +2597,7 @@
 				)
 			)
 		)
-		(property "Footprint" "CP_16_23_ADI"
+		(property "Footprint" "SIRFA:CP_16_23_ADI"
 			(at 127 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -3607,7 +3607,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric_Pad0.72x0.64mm_HandSolder"
 			(at 172.72 74.93 0)
 			(hide yes)
 			(show_name no)

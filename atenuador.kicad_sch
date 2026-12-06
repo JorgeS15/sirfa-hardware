@@ -71,7 +71,7 @@
 				)
 			)
 			(property "Description" "Unpolarized capacitor, small symbol"
-				(at 0 -10.16 0)
+				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -121,7 +121,7 @@
 						(xy -1.524 -0.508) (xy 1.524 -0.508)
 					)
 					(stroke
-						(width 0.3048)
+						(width 0.3302)
 						(type default)
 					)
 					(fill
@@ -352,7 +352,7 @@
 					)
 				)
 			)
-			(property "Footprint" "CP_16_50_ADI"
+			(property "Footprint" "SIRFA:CP_16_50_ADI"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -468,7 +468,7 @@
 						(type none)
 					)
 				)
-				(pin unspecified line
+				(pin power_in line
 					(at 0 -30.48 0)
 					(length 7.62)
 					(name "GND"
@@ -486,7 +486,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin passive line
 					(at 0 0 0)
 					(length 7.62)
 					(name "RFIN"
@@ -504,7 +504,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin power_in line
 					(at 0 -33.02 0)
 					(length 7.62)
 					(name "GND"
@@ -522,7 +522,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin input line
 					(at 50.8 -15.24 180)
 					(length 7.62)
 					(name "V6"
@@ -540,7 +540,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin input line
 					(at 50.8 -12.7 180)
 					(length 7.62)
 					(name "V5"
@@ -558,7 +558,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin input line
 					(at 50.8 -10.16 180)
 					(length 7.62)
 					(name "V4"
@@ -576,7 +576,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin input line
 					(at 50.8 -7.62 180)
 					(length 7.62)
 					(name "V3"
@@ -594,7 +594,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin input line
 					(at 50.8 -5.08 180)
 					(length 7.62)
 					(name "V2"
@@ -612,7 +612,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin input line
 					(at 50.8 -2.54 180)
 					(length 7.62)
 					(name "V1"
@@ -630,7 +630,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin power_in line
 					(at 0 -35.56 0)
 					(length 7.62)
 					(name "GND"
@@ -648,7 +648,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin passive line
 					(at 50.8 2.54 180)
 					(length 7.62)
 					(name "RFOUT"
@@ -666,7 +666,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin power_in line
 					(at 0 -38.1 0)
 					(length 7.62)
 					(name "GND"
@@ -684,7 +684,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin no_connect line
 					(at 0 -5.08 0)
 					(length 7.62)
 					(name "NC"
@@ -702,7 +702,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin no_connect line
 					(at 0 -7.62 0)
 					(length 7.62)
 					(name "NC"
@@ -720,7 +720,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin power_in line
 					(at 0 -20.32 0)
 					(length 7.62)
 					(name "VDD"
@@ -738,7 +738,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin no_connect line
 					(at 0 -10.16 0)
 					(length 7.62)
 					(name "NC"
@@ -756,7 +756,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin power_in line
 					(at 0 -25.4 0)
 					(length 7.62)
 					(name "EP(GND)"
@@ -1604,7 +1604,7 @@
 				)
 			)
 		)
-		(property "Footprint" "CP_16_50_ADI"
+		(property "Footprint" "SIRFA:CP_16_50_ADI"
 			(at 115.57 73.66 0)
 			(hide yes)
 			(show_name no)

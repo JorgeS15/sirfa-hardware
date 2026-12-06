@@ -13,7 +13,7 @@
 		(comment 2 "Jorge Santos")
 	)
 	(lib_symbols
-		(symbol "Sirfa:PDR06390"
+		(symbol "SIRFA:PDR06390"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -39,7 +39,7 @@
 					)
 				)
 			)
-			(property "Footprint" "SIRFA_RF:Knowles_PDR06390"
+			(property "Footprint" "SIRFA:Knowles_PDR06390"
 				(at 0 -7.62 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -219,7 +219,7 @@
 		(uuid "ed663ed6-41c6-4fd3-8dff-713e40b7db7c")
 	)
 	(symbol
-		(lib_id "Sirfa:PDR06390")
+		(lib_id "SIRFA:PDR06390")
 		(at 144.78 97.79 0)
 		(unit 1)
 		(body_style 1)
@@ -250,7 +250,7 @@
 				)
 			)
 		)
-		(property "Footprint" "SIRFA_RF:Knowles_PDR06390"
+		(property "Footprint" "SIRFA:Knowles_PDR06390"
 			(at 144.78 105.41 0)
 			(hide yes)
 			(show_name no)
