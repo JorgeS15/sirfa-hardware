@@ -7,7 +7,7 @@
 	(title_block
 		(title "Sistema de Interrogação por RF para Autenticação")
 		(date "2026-12-06")
-		(rev "0.3")
+		(rev "0.4")
 		(company "Universidade de Leiria e Oeste - Escola Supeior de Tecnologia e Gestão")
 		(comment 1 "Licenciatura em Engenharia Eletrotécnica e de Computadores")
 		(comment 2 "Jorge Santos")
@@ -17,7 +17,7 @@
 		(at 24.13 62.23)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "d46a464a-8bc9-4b07-8a9d-2c30c907037a")
+		(uuid "e39dd863-2190-41e3-8e1b-b2214d87756f")
 	)
 	(wire
 		(pts
@@ -91,6 +91,16 @@
 	)
 	(wire
 		(pts
+			(xy 219.71 63.5) (xy 219.71 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "324da2ad-dee9-400c-a06c-7dcd5a734e00")
+	)
+	(wire
+		(pts
 			(xy 29.21 64.77) (xy 29.21 62.23)
 		)
 		(stroke
@@ -111,7 +121,7 @@
 	)
 	(wire
 		(pts
-			(xy 24.13 60.96) (xy 24.13 62.23)
+			(xy 24.13 59.69) (xy 24.13 62.23)
 		)
 		(stroke
 			(width 0)
@@ -289,105 +299,245 @@
 		)
 		(uuid "f51ea1d1-8904-4638-972b-5e510a3e52fc")
 	)
-	(label "-2V5"
-		(at 219.71 66.04 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "4c9290bc-4970-4fa6-a99d-b83785e35b8b")
-	)
-	(label "6V_AMP"
-		(at 111.76 66.04 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "7d32e259-128e-4550-a54c-644081dc8271")
-	)
-	(label "-2V5"
-		(at 165.1 63.5 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "7e0e8507-dc94-442d-affe-199855162ed4")
-	)
-	(label "5V_DET"
+	(global_label "5V_DET"
+		(shape input)
 		(at 222.25 106.68 180)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right bottom)
+			(justify right)
 		)
-		(uuid "a829a3c4-8499-40b4-9140-d958454f88ec")
-	)
-	(label "3V3_SYN"
-		(at 24.13 60.96 90)
-		(effects
-			(font
-				(size 1.27 1.27)
+		(uuid "28abeaa9-17c1-4d77-b2ef-ef575ddcec3d")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 212.6125 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
 			)
-			(justify left bottom)
 		)
-		(uuid "ab792e14-2cc7-4f44-b0bd-6ce3e135624d")
 	)
-	(label "5V_DET"
-		(at 184.15 92.71 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "c9125b26-29f5-4d94-bc7c-5963786e19a9")
-	)
-	(label "5V_VCO"
-		(at 20.32 60.96 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "d7cbb1a6-ee30-415b-bc25-47e0eabd675c")
-	)
-	(label "3V3_CTRL"
-		(at 76.2 63.5 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "e7b3991f-8c2a-4876-b4c0-a395079ddac4")
-	)
-	(label "3V3_CTRL"
+	(global_label "3V3_CTRL"
+		(shape input)
 		(at 210.82 62.23 90)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify left)
 		)
-		(uuid "e985f0b5-51d8-4263-85e4-58b843b34b44")
+		(uuid "4359801a-a959-4e07-bdbd-7420aed3790a")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 210.82 50.2339 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
 	)
-	(label "3V3_CTRL"
+	(global_label "3V3_CTRL"
+		(shape input)
 		(at 156.21 62.23 90)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify left)
 		)
-		(uuid "f7a96218-4679-4409-9f24-8fc8ba111b25")
+		(uuid "4a9ba840-c9ac-4d0a-8172-9f2012f59815")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 156.21 50.2339 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "3V3_CTRL"
+		(shape input)
+		(at 76.2 63.5 90)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "76f8ae62-4fa5-41d5-b7a6-84ce22248df2")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 76.2 51.5039 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "5V_VCO"
+		(shape input)
+		(at 20.32 60.96 90)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "c4d811be-e226-41f4-8f19-db09976417d8")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 20.32 51.02 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "5V_DET"
+		(shape input)
+		(at 184.15 92.71 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "cc93f7ef-463a-46f7-80ba-2dcc1eba87b6")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 174.5125 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "6V_AMP"
+		(shape input)
+		(at 111.76 66.04 90)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "d2434e43-1eb5-4aef-9115-4e69ffd46017")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 111.76 55.9791 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "3V3_SYN"
+		(shape input)
+		(at 24.13 59.69 90)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "d6a03d8c-6c40-4938-9399-20874f8c2406")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 24.13 48.601 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "-2V5"
+		(shape input)
+		(at 219.71 63.5 90)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "e4304c36-373e-4789-996b-3fab47ce7c7b")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 219.71 55.4348 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "-2V5"
+		(shape input)
+		(at 165.1 63.5 90)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "e898b8ce-1659-4cd0-bf34-ebdd3bbea0bb")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 165.1 55.4348 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
 	)
 	(sheet
 		(at 100.33 68.58)

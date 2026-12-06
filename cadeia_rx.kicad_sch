@@ -7,7 +7,7 @@
 	(title_block
 		(title "Sistema de Interrogação por RF para Autenticação")
 		(date "2026-12-06")
-		(rev "0.3")
+		(rev "0.4")
 		(company "Universidade de Leiria e Oeste - Escola Supeior de Tecnologia e Gestão")
 		(comment 1 "Licenciatura em Engenharia Eletrotécnica e de Computadores")
 		(comment 2 "Jorge Santos")
@@ -353,16 +353,6 @@
 	)
 	(wire
 		(pts
-			(xy 128.27 92.71) (xy 128.27 95.25)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "038adf22-437c-45c0-82b2-85685d7e1108")
-	)
-	(wire
-		(pts
 			(xy 213.36 99.06) (xy 193.04 99.06)
 		)
 		(stroke
@@ -433,6 +423,16 @@
 	)
 	(wire
 		(pts
+			(xy 118.11 92.71) (xy 118.11 95.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "48869c9a-363f-432b-a2c0-9325518c9e6f")
+	)
+	(wire
+		(pts
 			(xy 229.87 104.14) (xy 232.41 104.14)
 		)
 		(stroke
@@ -493,7 +493,7 @@
 	)
 	(wire
 		(pts
-			(xy 119.38 92.71) (xy 119.38 95.25)
+			(xy 128.27 92.71) (xy 128.27 95.25)
 		)
 		(stroke
 			(width 0)
@@ -561,85 +561,197 @@
 		)
 		(uuid "fddeafa1-2ca9-4ec1-a88c-ff3b4660e97e")
 	)
-	(label "-2V5"
-		(at 85.09 92.71 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "06dd62cc-8c2f-4cd0-9f90-9e93f0512500")
-	)
-	(label "3V3_CTRL"
-		(at 184.15 92.71 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "3d16b59b-f5a8-469d-bdf8-44a0774fe086")
-	)
-	(label "3V3_CTRL"
-		(at 163.83 92.71 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "4a8efd2d-bb25-48d3-9d15-12f3b4fb3860")
-	)
-	(label "5V_DET"
-		(at 53.34 92.71 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "85d01cd4-86f1-4525-ac63-8729147cf82e")
-	)
-	(label "6V_AMP"
-		(at 242.57 95.25 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "9eaf41ba-b800-4f4b-911c-5b813f74a535")
-	)
-	(label "3V3_CTRL"
+	(global_label "3V3_CTRL"
+		(shape input)
 		(at 76.2 92.71 90)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify left)
 		)
-		(uuid "a4a2e3c9-0505-4f74-8880-bc2dcd84ad9b")
+		(uuid "230c9d9b-6623-4969-9436-59c23f3ecc7a")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 76.2 80.7139 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
 	)
-	(label "3V3_CTRL"
-		(at 119.38 92.71 90)
+	(global_label "6V_AMP"
+		(shape input)
+		(at 242.57 95.25 90)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify left)
 		)
-		(uuid "b5331693-aa0b-412d-8a78-d1567cbde203")
+		(uuid "2acb49c8-b7ad-48a8-92f2-bc09b1f4fd5e")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 242.57 85.1891 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
 	)
-	(label "-2V5"
+	(global_label "3V3_CTRL"
+		(shape input)
+		(at 118.11 92.71 90)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "332f9998-f4ef-4a1d-8b45-f2e1376e0274")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 118.11 80.7139 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "-2V5"
+		(shape input)
 		(at 128.27 92.71 90)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify left)
 		)
-		(uuid "ee3d79b4-3771-4997-a259-bb8f762dc628")
+		(uuid "38cf1f34-61ad-4b2c-9cb6-b526d2cc62f7")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 128.27 84.6448 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "3V3_CTRL"
+		(shape input)
+		(at 184.15 92.71 90)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "5eaff7db-c046-4a73-a8a3-984979e83a62")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 184.15 80.7139 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "5V_DET"
+		(shape input)
+		(at 53.34 92.71 90)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "653c287d-1293-489f-bcfc-e613d792b768")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 53.34 83.0725 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "-2V5"
+		(shape input)
+		(at 85.09 92.71 90)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "84d0e278-ff4d-4906-a0b7-78d0fd07506c")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 85.09 84.6448 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "3V3_CTRL"
+		(shape input)
+		(at 163.83 92.71 90)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "c01faae9-49eb-4b76-ba77-df43dfeca98f")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 163.83 80.7139 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
 	)
 	(symbol
 		(lib_id "Connector:Conn_Coaxial")
@@ -1021,7 +1133,7 @@
 			(color 0 0 0 0)
 		)
 		(uuid "47a7de53-499f-4501-9943-54e2d713dea7")
-		(property "Sheetname" "Detetor TX"
+		(property "Sheetname" "Detetor RX"
 			(at 40.64 94.5384 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1109,7 +1221,6 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(stroke
 			(width 0.1524)
 			(type solid)
@@ -1192,7 +1303,7 @@
 			)
 		)
 		(pin "VDD" input
-			(at 128.27 95.25 90)
+			(at 118.11 95.25 90)
 			(uuid "e0f30219-b5fc-477c-ad40-9b03e08941d8")
 			(effects
 				(font
@@ -1202,7 +1313,7 @@
 			)
 		)
 		(pin "VSS" input
-			(at 119.38 95.25 90)
+			(at 128.27 95.25 90)
 			(uuid "c8f2dbcc-9ae8-4600-93f3-dbfca2fc0e37")
 			(effects
 				(font

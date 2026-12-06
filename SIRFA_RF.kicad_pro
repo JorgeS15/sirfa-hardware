@@ -240,7 +240,7 @@
       "internal_id": "",
       "mfg": "",
       "mpn": "",
-      "sch_revision": "0.3"
+      "sch_revision": "0.4"
     },
     "layer_pairs": [],
     "layer_presets": [],
@@ -661,7 +661,7 @@
         "uuid": "d919106d-9758-4d74-9133-dc92fb12733b"
       }
     ],
-    "used_designators": "U26-28,#PWR114-127,C1-3,C114-117,J5,R70-74",
+    "used_designators": "U26-28,#PWR114-129,C1-3,C114-119,J5,R70-74",
     "variants": []
   },
   "sheets": [
@@ -791,7 +791,7 @@
     ],
     [
       "47a7de53-499f-4501-9943-54e2d713dea7",
-      "Detetor TX"
+      "Detetor RX"
     ]
   ],
   "text_variables": {},

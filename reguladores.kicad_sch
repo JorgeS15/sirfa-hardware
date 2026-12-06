@@ -7,7 +7,7 @@
 	(title_block
 		(title "Sistema de Interrogação por RF para Autenticação")
 		(date "2026-12-06")
-		(rev "0.3")
+		(rev "0.4")
 		(company "Universidade de Leiria e Oeste - Escola Supeior de Tecnologia e Gestão")
 		(comment 1 "Licenciatura em Engenharia Eletrotécnica e de Computadores")
 		(comment 2 "Jorge Santos")
@@ -355,7 +355,7 @@
 			)
 		)
 	)
-	(global_label "3V3_CTRL"
+	(global_label "-2V5"
 		(shape output)
 		(at 149.86 100.33 270)
 		(fields_autoplaced yes)
@@ -367,7 +367,7 @@
 		)
 		(uuid "883a5d07-d41b-4ec7-8ebb-00b93bbfcefb")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 149.86 112.3261 90)
+			(at 149.86 108.3952 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
