@@ -153,19 +153,6 @@
 			(embedded_fonts no)
 		)
 	)
-	(rectangle
-		(start 140.335 46.99)
-		(end 159.385 104.14)
-		(stroke
-			(width 0)
-			(type dash_dot)
-			(color 255 0 0 1)
-		)
-		(fill
-			(type none)
-		)
-		(uuid "88a4fa41-8d8d-4308-8d35-6097c9459c24")
-	)
 	(wire
 		(pts
 			(xy 204.47 96.52) (xy 204.47 101.6)
@@ -175,6 +162,16 @@
 			(type default)
 		)
 		(uuid "2216e05f-6401-45ff-8cbd-006bb3b47dce")
+	)
+	(wire
+		(pts
+			(xy 204.47 72.39) (xy 204.47 77.47)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "37562e92-e834-4f23-babe-13db0df72116")
 	)
 	(wire
 		(pts
@@ -195,6 +192,26 @@
 			(type default)
 		)
 		(uuid "4219df74-15ce-437b-8a82-a6184b1075ae")
+	)
+	(wire
+		(pts
+			(xy 149.86 48.26) (xy 149.86 52.07)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "467e3be3-bb44-46ab-aec0-6ce967fc0fdf")
+	)
+	(wire
+		(pts
+			(xy 149.86 71.12) (xy 149.86 77.47)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5bedac7b-e29c-48aa-8319-529e76ad6276")
 	)
 	(wire
 		(pts
@@ -228,6 +245,16 @@
 	)
 	(wire
 		(pts
+			(xy 149.86 96.52) (xy 149.86 100.33)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7878a31d-e02f-4bc0-b0b3-dd8af8e3c224")
+	)
+	(wire
+		(pts
 			(xy 130.81 96.52) (xy 130.81 100.33)
 		)
 		(stroke
@@ -235,16 +262,6 @@
 			(type default)
 		)
 		(uuid "87bac3b0-6e1b-4f2c-a8d1-a454161c36e6")
-	)
-	(wire
-		(pts
-			(xy 203.835 74.93) (xy 203.835 77.47)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b0ee96b2-2e6b-43f0-9f63-241c44e9e12e")
 	)
 	(wire
 		(pts
@@ -327,6 +344,30 @@
 		(uuid "7ef60d8b-f08b-4c6d-a7ab-4ff95401c182")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 130.81 112.3261 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "3V3_CTRL"
+		(shape output)
+		(at 149.86 100.33 270)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "883a5d07-d41b-4ec7-8ebb-00b93bbfcefb")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 149.86 112.3261 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -466,7 +507,7 @@
 	)
 	(symbol
 		(lib_id "power:VBUS")
-		(at 203.835 74.93 0)
+		(at 204.47 72.39 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -474,10 +515,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "6166f76f-a446-4b9a-805c-60ddd2af7254")
 		(property "Reference" "#PWR093"
-			(at 203.835 78.74 0)
+			(at 204.47 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -488,7 +528,7 @@
 			)
 		)
 		(property "Value" "VBOOST"
-			(at 203.8351 71.12 90)
+			(at 200.787 68.58 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -499,7 +539,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 203.835 74.93 0)
+			(at 204.47 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -510,7 +550,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 203.835 74.93 0)
+			(at 204.47 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -521,7 +561,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"VBUS\""
-			(at 203.835 74.93 0)
+			(at 204.47 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -623,7 +663,7 @@
 	)
 	(symbol
 		(lib_id "power:VBUS")
-		(at 114.3 71.12 0)
+		(at 149.86 48.26 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -632,6 +672,83 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
+		(uuid "72b5e946-20b0-4f50-a211-5414901e1a11")
+		(property "Reference" "#PWR0126"
+			(at 149.86 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "VBUCK"
+			(at 149.86 43.18 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 149.86 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 149.86 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"VBUS\""
+			(at 149.86 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "8f458633-c104-47a0-b634-0ed93a18ac09")
+		)
+		(instances
+			(project "SIRFA_RF"
+				(path "/d919106d-9758-4d74-9133-dc92fb12733b/50308338-9b76-41e4-800d-24eeca08a1cd"
+					(reference "#PWR0126")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:VBUS")
+		(at 114.3 71.12 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
 		(uuid "7639cc3b-bf62-4e26-8c80-cdf2dc5382a0")
 		(property "Reference" "#PWR091"
 			(at 114.3 74.93 0)
@@ -644,14 +761,15 @@
 				)
 			)
 		)
-		(property "Value" "VBOOST"
-			(at 114.3 66.04 0)
+		(property "Value" "VBUCK"
+			(at 111.76 66.04 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(property "Footprint" ""
@@ -816,6 +934,46 @@
 				(justify left top)
 			)
 		)
+		(pin "EN" input
+			(at 155.575 81.28 0)
+			(uuid "f5836edb-3014-4d06-b928-3925bec00af6")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "PG" output
+			(at 155.575 90.17 0)
+			(uuid "4cf5052e-1fd2-4f7b-b11f-875ccd08f711")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "VIN" input
+			(at 149.86 77.47 90)
+			(uuid "5badd926-46d1-4c5e-94da-fd21bc0b8134")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "VOUT" output
+			(at 149.86 96.52 270)
+			(uuid "cf02a428-0dac-469b-b56b-3953f068735c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
 		(instances
 			(project "SIRFA_RF"
 				(path "/d919106d-9758-4d74-9133-dc92fb12733b/50308338-9b76-41e4-800d-24eeca08a1cd"
@@ -861,6 +1019,36 @@
 					(size 1.27 1.27)
 				)
 				(justify left top)
+			)
+		)
+		(pin "EN_SHDN" input
+			(at 155.575 60.96 0)
+			(uuid "a3042500-3e6d-481e-871f-a5e47fcb0726")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "VIN" input
+			(at 149.86 52.07 90)
+			(uuid "071f566b-ed55-4b88-9a11-42546656e0e1")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "VOUT" output
+			(at 149.86 71.12 270)
+			(uuid "a85b1298-f978-40c7-a185-43437bbd7cb0")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
 			)
 		)
 		(instances
@@ -940,7 +1128,7 @@
 				(justify right)
 			)
 		)
-		(pin "VOUT" input
+		(pin "VOUT" output
 			(at 184.15 96.52 270)
 			(uuid "e72a0100-1aa9-4773-9a11-bdccd4687c31")
 			(effects
@@ -960,7 +1148,7 @@
 	)
 	(sheet
 		(at 197.485 77.47)
-		(size 10.16 19.05)
+		(size 12.7 19.05)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -998,27 +1186,27 @@
 			)
 		)
 		(pin "EN" input
-			(at 197.485 82.55 180)
+			(at 210.185 82.55 0)
 			(uuid "279f2ef6-b8fe-4b97-88b0-4a011d6352a7")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
 		(pin "PG" output
-			(at 197.485 88.9 180)
+			(at 210.185 90.17 0)
 			(uuid "0803a04f-a406-43b3-8d12-5c045df02c86")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
 		(pin "VIN" input
-			(at 203.835 77.47 90)
+			(at 204.47 77.47 90)
 			(uuid "273caa2b-fd04-471e-9de8-58538b4b58c2")
 			(effects
 				(font
@@ -1027,7 +1215,7 @@
 				(justify right)
 			)
 		)
-		(pin "VOUT" input
+		(pin "VOUT" output
 			(at 204.47 96.52 270)
 			(uuid "2bffaaef-73eb-46b0-b454-8196f6813c53")
 			(effects
@@ -1114,7 +1302,7 @@
 				(justify right)
 			)
 		)
-		(pin "VOUT" input
+		(pin "VOUT" output
 			(at 165.1 96.52 270)
 			(uuid "8d23d6d6-7168-42c2-9f33-9ad1bb6e585a")
 			(effects
@@ -1201,7 +1389,7 @@
 				(justify right)
 			)
 		)
-		(pin "VOUT" input
+		(pin "VOUT" output
 			(at 130.81 96.52 270)
 			(uuid "54e083dc-240f-43a5-9b52-5d6c608ad15a")
 			(effects
@@ -1288,7 +1476,7 @@
 				(justify right)
 			)
 		)
-		(pin "VOUT" input
+		(pin "VOUT" output
 			(at 114.3 96.52 270)
 			(uuid "2c9b5637-5ec1-4fc5-84e2-a84e636b5d3f")
 			(effects

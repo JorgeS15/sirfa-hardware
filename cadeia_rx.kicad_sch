@@ -12,7 +12,345 @@
 		(comment 1 "Licenciatura em Engenharia Eletrotécnica e de Computadores")
 		(comment 2 "Jorge Santos")
 	)
-	(lib_symbols)
+	(lib_symbols
+		(symbol "Connector:Conn_Coaxial"
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "J"
+				(at 0.254 3.048 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Conn_Coaxial"
+				(at 2.921 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "coaxial connector (BNC, SMA, SMB, SMC, Cinch/RCA, LEMO, ...)"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "BNC SMA SMB SMC LEMO coaxial connector CINCH RCA MCX MMCX U.FL UMRF"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "*BNC* *SMA* *SMB* *SMC* *Cinch* *LEMO* *UMRF* *MCX* *U.FL*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Conn_Coaxial_0_1"
+				(polyline
+					(pts
+						(xy -2.54 0) (xy -0.508 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 1.778 0)
+					(mid 0.222 -1.8079)
+					(end -1.778 -0.508)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start -1.778 0.508)
+					(mid 0.2221 1.8084)
+					(end 1.778 0)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 0 0)
+					(radius 0.508)
+					(stroke
+						(width 0.2032)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -2.54) (xy 0 -1.778)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "Conn_Coaxial_1_1"
+				(pin passive line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "In"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -5.08 90)
+					(length 2.54)
+					(name "Ext"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "power:GNDREF"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#PWR"
+				(at 0 -6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "GNDREF"
+				(at 0 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Power symbol creates a global label with name \"GNDREF\" , reference supply ground"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "global power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "GNDREF_0_1"
+				(polyline
+					(pts
+						(xy -0.635 -1.905) (xy 0.635 -1.905)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.127 -2.54) (xy 0.127 -2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -1.27) (xy 0 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 -1.27) (xy -1.27 -1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "GNDREF_1_1"
+				(pin power_in line
+					(at 0 0 270)
+					(length 0)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+	)
 	(wire
 		(pts
 			(xy 128.27 92.71) (xy 128.27 95.25)
@@ -25,7 +363,7 @@
 	)
 	(wire
 		(pts
-			(xy 195.58 99.06) (xy 193.04 99.06)
+			(xy 213.36 99.06) (xy 193.04 99.06)
 		)
 		(stroke
 			(width 0)
@@ -35,7 +373,7 @@
 	)
 	(wire
 		(pts
-			(xy 195.58 101.6) (xy 195.58 99.06)
+			(xy 213.36 101.6) (xy 213.36 99.06)
 		)
 		(stroke
 			(width 0)
@@ -75,6 +413,16 @@
 	)
 	(wire
 		(pts
+			(xy 212.09 106.68) (xy 214.63 106.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2cb2d00c-6578-4c60-a25f-744a9e0d48cb")
+	)
+	(wire
+		(pts
 			(xy 68.58 104.14) (xy 69.85 104.14)
 		)
 		(stroke
@@ -85,7 +433,7 @@
 	)
 	(wire
 		(pts
-			(xy 212.09 104.14) (xy 214.63 104.14)
+			(xy 229.87 104.14) (xy 232.41 104.14)
 		)
 		(stroke
 			(width 0)
@@ -125,7 +473,7 @@
 	)
 	(wire
 		(pts
-			(xy 195.58 101.6) (xy 196.85 101.6)
+			(xy 213.36 101.6) (xy 214.63 101.6)
 		)
 		(stroke
 			(width 0)
@@ -195,7 +543,7 @@
 	)
 	(wire
 		(pts
-			(xy 224.79 95.25) (xy 224.79 97.79)
+			(xy 242.57 95.25) (xy 242.57 97.79)
 		)
 		(stroke
 			(width 0)
@@ -205,7 +553,7 @@
 	)
 	(wire
 		(pts
-			(xy 233.68 104.14) (xy 242.57 104.14)
+			(xy 251.46 104.14) (xy 255.27 104.14)
 		)
 		(stroke
 			(width 0)
@@ -254,7 +602,7 @@
 		(uuid "85d01cd4-86f1-4525-ac63-8729147cf82e")
 	)
 	(label "6V_AMP"
-		(at 224.79 95.25 90)
+		(at 242.57 95.25 90)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -292,6 +640,166 @@
 			(justify left bottom)
 		)
 		(uuid "ee3d79b4-3771-4997-a259-bb8f762dc628")
+	)
+	(symbol
+		(lib_id "Connector:Conn_Coaxial")
+		(at 207.01 106.68 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "517a8641-da92-4155-a0b3-52b6f9d5d717")
+		(property "Reference" "J5"
+			(at 203.2 105.7031 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "RX_OUT"
+			(at 203.2 108.2431 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 207.01 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 207.01 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "coaxial connector (BNC, SMA, SMB, SMC, Cinch/RCA, LEMO, ...)"
+			(at 207.01 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "05334dc9-4fd0-4edd-be68-d157c2c26fe0")
+		)
+		(pin "1"
+			(uuid "0a3a9b18-95d2-4d00-b5a8-a9de5917cf5f")
+		)
+		(instances
+			(project "SIRFA_RF"
+				(path "/d919106d-9758-4d74-9133-dc92fb12733b/5ad4870f-0167-4b81-9d08-991e153d652c"
+					(reference "J5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GNDREF")
+		(at 207.01 111.76 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "55b1b993-5fd4-48ee-b64e-6e7406c927af")
+		(property "Reference" "#PWR0127"
+			(at 207.01 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 207.01 116.84 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 207.01 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 207.01 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GNDREF\" , reference supply ground"
+			(at 207.01 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "9a3e81bc-1b4a-4e48-b6dd-236a441c7129")
+		)
+		(instances
+			(project "SIRFA_RF"
+				(path "/d919106d-9758-4d74-9133-dc92fb12733b/5ad4870f-0167-4b81-9d08-991e153d652c"
+					(reference "#PWR0127")
+					(unit 1)
+				)
+			)
+		)
 	)
 	(sheet
 		(at 93.98 95.25)
@@ -916,7 +1424,7 @@
 		)
 	)
 	(sheet
-		(at 214.63 97.79)
+		(at 232.41 97.79)
 		(size 19.05 10.16)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -932,7 +1440,7 @@
 		)
 		(uuid "9790255f-2dc7-4cfe-b685-230a65e7ea33")
 		(property "Sheetname" "AmplificadorRX"
-			(at 214.63 97.0784 0)
+			(at 232.41 97.0784 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -943,7 +1451,7 @@
 			)
 		)
 		(property "Sheetfile" "amplificador.kicad_sch"
-			(at 214.63 108.5346 0)
+			(at 232.41 108.5346 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -955,7 +1463,7 @@
 			)
 		)
 		(pin "RF_IN" input
-			(at 233.68 104.14 0)
+			(at 251.46 104.14 0)
 			(uuid "e5bea1ae-0645-4580-8290-2d162ce0a813")
 			(effects
 				(font
@@ -965,7 +1473,7 @@
 			)
 		)
 		(pin "RF_OUT" output
-			(at 214.63 104.14 180)
+			(at 232.41 104.14 180)
 			(uuid "abcb7819-46dc-4a9e-9255-e563304357ef")
 			(effects
 				(font
@@ -975,7 +1483,7 @@
 			)
 		)
 		(pin "VDD" input
-			(at 224.79 97.79 90)
+			(at 242.57 97.79 90)
 			(uuid "8bbc9cbc-61b7-4f27-9c72-e083f421e74b")
 			(effects
 				(font
@@ -993,7 +1501,7 @@
 		)
 	)
 	(sheet
-		(at 242.57 97.79)
+		(at 255.27 97.79)
 		(size 12.7 12.7)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -1009,7 +1517,7 @@
 		)
 		(uuid "d07b1708-6d4b-48a3-930a-c1ca53027562")
 		(property "Sheetname" "AntenaRX"
-			(at 242.57 97.0784 0)
+			(at 255.27 97.0784 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1020,7 +1528,8 @@
 			)
 		)
 		(property "Sheetfile" "antRX.kicad_sch"
-			(at 242.57 111.0746 0)
+			(at 255.27 111.0746 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1031,7 +1540,7 @@
 			)
 		)
 		(pin "RF_OUT" output
-			(at 242.57 104.14 180)
+			(at 255.27 104.14 180)
 			(uuid "69e47fbf-dca4-4324-b8af-11b7dce04b40")
 			(effects
 				(font
@@ -1166,7 +1675,7 @@
 		)
 	)
 	(sheet
-		(at 196.85 99.06)
+		(at 214.63 99.06)
 		(size 15.24 10.16)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -1182,7 +1691,7 @@
 		)
 		(uuid "ee1a31a5-bedf-4b8c-b058-7829e2bab500")
 		(property "Sheetname" "Divisor"
-			(at 196.85 98.3484 0)
+			(at 214.63 98.3484 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1193,7 +1702,7 @@
 			)
 		)
 		(property "Sheetfile" "divisor.kicad_sch"
-			(at 196.85 109.8046 0)
+			(at 214.63 109.8046 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1205,7 +1714,7 @@
 			)
 		)
 		(pin "COMMON" passive
-			(at 212.09 104.14 0)
+			(at 229.87 104.14 0)
 			(uuid "3fcb1bc4-5fb4-4080-b605-e28366cc5d6f")
 			(effects
 				(font
@@ -1215,7 +1724,7 @@
 			)
 		)
 		(pin "OUT1" passive
-			(at 196.85 101.6 180)
+			(at 214.63 101.6 180)
 			(uuid "c2c9d387-4a62-4bd3-ace2-3a4e58a1519a")
 			(effects
 				(font
@@ -1225,7 +1734,7 @@
 			)
 		)
 		(pin "OUT2" passive
-			(at 196.85 106.68 180)
+			(at 214.63 106.68 180)
 			(uuid "13fd1b5a-1946-4cf4-9af2-018e7009cc52")
 			(effects
 				(font

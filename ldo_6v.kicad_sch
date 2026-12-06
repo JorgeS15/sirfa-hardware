@@ -1355,7 +1355,7 @@
 		(uuid "a1c38257-b1d1-4053-b572-34a9a15d3446")
 	)
 	(hierarchical_label "VOUT"
-		(shape input)
+		(shape output)
 		(at 194.31 78.74 0)
 		(effects
 			(font
