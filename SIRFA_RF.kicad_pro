@@ -240,7 +240,7 @@
       "internal_id": "",
       "mfg": "",
       "mpn": "",
-      "sch_revision": "0.2"
+      "sch_revision": "0.3"
     },
     "layer_pairs": [],
     "layer_presets": [],
@@ -670,92 +670,20 @@
       "SIRFA_RF"
     ],
     [
-      "9f6dd8a8-613d-44a5-85f3-d8dd149acdac",
-      "Acoplador Direcional"
-    ],
-    [
-      "07add5ed-0afa-45a1-ac76-af58932d45b2",
-      "AmplificadorTX"
-    ],
-    [
-      "42464655-67fd-4f36-94cb-f211da2a238a",
-      "AntenaTX"
-    ],
-    [
-      "cd7811b3-e835-4571-bdab-2b461031ef8f",
-      "Atenuador"
-    ],
-    [
-      "650f5a2c-df3c-4982-ab94-4ea2b19b9b92",
-      "Detetor RX Acoplado"
-    ],
-    [
-      "c758c63b-b9fe-4a1f-b5d1-e4f04100be1e",
-      "Detetor RX Isolado"
-    ],
-    [
-      "9790255f-2dc7-4cfe-b685-230a65e7ea33",
-      "AmplificadorRX"
-    ],
-    [
-      "268d4fed-3131-4947-89c1-15cd442d2bb4",
-      "CPI"
+      "50308338-9b76-41e4-800d-24eeca08a1cd",
+      "Reguladores"
     ],
     [
       "d10746ca-dba7-4491-a35f-06953e58b71c",
       "LDO1_3V3"
     ],
     [
-      "c7630435-c63d-4a6d-ac17-3974554e11f4",
-      "InterruptorTX1"
-    ],
-    [
-      "d07b1708-6d4b-48a3-930a-c1ca53027562",
-      "AntenaRX"
-    ],
-    [
-      "32255f74-497c-4286-aa8a-51e64c610011",
-      "AtenuadorRX1"
-    ],
-    [
       "c9b494c2-8ff2-43ac-bc9e-698bac0a8715",
       "LDO2_3V3"
     ],
     [
-      "7a3d3205-a229-4aae-890c-18916d0ba2f5",
-      "AtenuadorRX2"
-    ],
-    [
-      "47a7de53-499f-4501-9943-54e2d713dea7",
-      "Detetor TX"
-    ],
-    [
-      "ee1a31a5-bedf-4b8c-b058-7829e2bab500",
-      "Divisor"
-    ],
-    [
       "1a35b22f-e5e0-43dd-b43f-4d0c2a0e68b5",
       "LDO3_-2V5"
-    ],
-    [
-      "300185d6-9a08-43e5-b93c-377f43705bf4",
-      "InterruptorTX2"
-    ],
-    [
-      "397223fc-699f-457b-bb23-e672804bffea",
-      "LPF_6G_TX"
-    ],
-    [
-      "483a7914-a89e-4a64-9df8-aea4a588f895",
-      "InterruptorRX1"
-    ],
-    [
-      "ede68bb5-1835-45d5-afd5-7d47df9701bc",
-      "InterruptorRX2"
-    ],
-    [
-      "06e5250b-978d-444e-be32-2724ed3f225e",
-      "LPF_6G_RX"
     ],
     [
       "82c252a7-edcb-4fe5-93a3-73ce5176a094",
@@ -770,28 +698,100 @@
       "LDO6_6V"
     ],
     [
-      "fe0115bf-1325-4d06-b710-520bab95a138",
-      "LPF_8G_TX"
-    ],
-    [
-      "507ac093-4f40-4cbd-aaa0-8476712b8187",
-      "LPF_8G_RX"
-    ],
-    [
-      "4223e6c2-1092-4c7f-a736-2e70bdffac65",
-      "Sintetizador"
+      "268d4fed-3131-4947-89c1-15cd442d2bb4",
+      "CPI"
     ],
     [
       "b6a8fbbb-1b49-4415-9369-9b4436f8291d",
       "Cadeia TX"
     ],
     [
+      "4223e6c2-1092-4c7f-a736-2e70bdffac65",
+      "Sintetizador"
+    ],
+    [
+      "cd7811b3-e835-4571-bdab-2b461031ef8f",
+      "Atenuador"
+    ],
+    [
+      "07add5ed-0afa-45a1-ac76-af58932d45b2",
+      "AmplificadorTX"
+    ],
+    [
+      "fe0115bf-1325-4d06-b710-520bab95a138",
+      "LPF_8G_TX"
+    ],
+    [
+      "c7630435-c63d-4a6d-ac17-3974554e11f4",
+      "InterruptorTX1"
+    ],
+    [
+      "397223fc-699f-457b-bb23-e672804bffea",
+      "LPF_6G_TX"
+    ],
+    [
+      "300185d6-9a08-43e5-b93c-377f43705bf4",
+      "InterruptorTX2"
+    ],
+    [
+      "9f6dd8a8-613d-44a5-85f3-d8dd149acdac",
+      "Acoplador Direcional"
+    ],
+    [
+      "650f5a2c-df3c-4982-ab94-4ea2b19b9b92",
+      "Detetor RX Acoplado"
+    ],
+    [
+      "c758c63b-b9fe-4a1f-b5d1-e4f04100be1e",
+      "Detetor RX Isolado"
+    ],
+    [
+      "42464655-67fd-4f36-94cb-f211da2a238a",
+      "AntenaTX"
+    ],
+    [
       "5ad4870f-0167-4b81-9d08-991e153d652c",
       "Cadeia RX"
     ],
     [
-      "50308338-9b76-41e4-800d-24eeca08a1cd",
-      "Reguladores"
+      "d07b1708-6d4b-48a3-930a-c1ca53027562",
+      "AntenaRX"
+    ],
+    [
+      "9790255f-2dc7-4cfe-b685-230a65e7ea33",
+      "AmplificadorRX"
+    ],
+    [
+      "ee1a31a5-bedf-4b8c-b058-7829e2bab500",
+      "Divisor"
+    ],
+    [
+      "32255f74-497c-4286-aa8a-51e64c610011",
+      "AtenuadorRX1"
+    ],
+    [
+      "7a3d3205-a229-4aae-890c-18916d0ba2f5",
+      "AtenuadorRX2"
+    ],
+    [
+      "507ac093-4f40-4cbd-aaa0-8476712b8187",
+      "LPF_8G_RX"
+    ],
+    [
+      "483a7914-a89e-4a64-9df8-aea4a588f895",
+      "InterruptorRX1"
+    ],
+    [
+      "06e5250b-978d-444e-be32-2724ed3f225e",
+      "LPF_6G_RX"
+    ],
+    [
+      "ede68bb5-1835-45d5-afd5-7d47df9701bc",
+      "InterruptorRX2"
+    ],
+    [
+      "47a7de53-499f-4501-9943-54e2d713dea7",
+      "Detetor TX"
     ]
   ],
   "text_variables": {},

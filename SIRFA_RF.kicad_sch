@@ -6,8 +6,8 @@
 	(paper "A4")
 	(title_block
 		(title "Sistema de Interrogação por RF para Autenticação")
-		(date "2026-12-04")
-		(rev "0.2")
+		(date "2026-12-06")
+		(rev "0.3")
 		(company "Universidade de Leiria e Oeste - Escola Supeior de Tecnologia e Gestão")
 		(comment 1 "Licenciatura em Engenharia Eletrotécnica e de Computadores")
 		(comment 2 "Jorge Santos")
@@ -55,7 +55,7 @@
 		(instances
 			(project "SIRFA_RF"
 				(path "/d919106d-9758-4d74-9133-dc92fb12733b"
-					(page "32")
+					(page "2")
 				)
 			)
 		)
@@ -102,7 +102,7 @@
 		(instances
 			(project "SIRFA_RF"
 				(path "/d919106d-9758-4d74-9133-dc92fb12733b"
-					(page "31")
+					(page "22")
 				)
 			)
 		)
@@ -149,7 +149,7 @@
 		(instances
 			(project "SIRFA_RF"
 				(path "/d919106d-9758-4d74-9133-dc92fb12733b"
-					(page "30")
+					(page "10")
 				)
 			)
 		)

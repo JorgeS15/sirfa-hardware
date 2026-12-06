@@ -6,8 +6,8 @@
 	(paper "A4")
 	(title_block
 		(title "Sistema de Interrogação por RF para Autenticação")
-		(date "2026-12-04")
-		(rev "0.2")
+		(date "2026-12-06")
+		(rev "0.3")
 		(company "Universidade de Leiria e Oeste - Escola Supeior de Tecnologia e Gestão")
 		(comment 1 "Licenciatura em Engenharia Eletrotécnica e de Computadores")
 		(comment 2 "Jorge Santos")
