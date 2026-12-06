@@ -7,8 +7,8 @@
 	(title_block
 		(title "Sistema de Interrogação por RF para Autenticação")
 		(date "2026-12-06")
-		(rev "0.4")
-		(company "Universidade de Leiria e Oeste - Escola Supeior de Tecnologia e Gestão")
+		(rev "0.5")
+		(company "Universidade de Leiria e Oeste - Escola Superior de Tecnologia e Gestão")
 		(comment 1 "Licenciatura em Engenharia Eletrotécnica e de Computadores")
 		(comment 2 "Jorge Santos")
 	)
@@ -332,7 +332,7 @@
 			(on_board yes)
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "U"
+			(property "Reference" "U12"
 				(at 20.32 10.16 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -352,7 +352,7 @@
 					)
 				)
 			)
-			(property "Footprint" "MSOP12_MSE_ADI"
+			(property "Footprint" "Package_SO:MSOP-12-1EP_3x4.039mm_P0.65mm_EP1.651x2.845mm"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -648,7 +648,7 @@
 						)
 					)
 				)
-				(pin output line
+				(pin power_out line
 					(at 40.64 0 180)
 					(length 7.62)
 					(name "OUT"
@@ -666,7 +666,7 @@
 						)
 					)
 				)
-				(pin output line
+				(pin power_out line
 					(at 40.64 -2.54 180)
 					(length 7.62)
 					(name "OUT"
@@ -2510,7 +2510,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "50K"
+		(property "Value" "49.9K"
 			(at 119.38 105.4099 0)
 			(show_name no)
 			(do_not_autoplace no)

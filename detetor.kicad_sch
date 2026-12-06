@@ -7,8 +7,8 @@
 	(title_block
 		(title "Sistema de Interrogação por RF para Autenticação")
 		(date "2026-12-06")
-		(rev "0.4")
-		(company "Universidade de Leiria e Oeste - Escola Supeior de Tecnologia e Gestão")
+		(rev "0.5")
+		(company "Universidade de Leiria e Oeste - Escola Superior de Tecnologia e Gestão")
 		(comment 1 "Licenciatura em Engenharia Eletrotécnica e de Computadores")
 		(comment 2 "Jorge Santos")
 	)
@@ -2396,7 +2396,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "49b952c8-c85f-4b2e-9228-23fe36e63159")
 		(property "Reference" "C111"
@@ -2410,7 +2410,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "Aberto"
+		(property "Value" "DNP"
 			(at 175.26 100.3299 0)
 			(show_name no)
 			(do_not_autoplace no)

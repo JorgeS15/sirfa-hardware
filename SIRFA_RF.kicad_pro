@@ -240,7 +240,7 @@
       "internal_id": "",
       "mfg": "",
       "mpn": "",
-      "sch_revision": "0.4"
+      "sch_revision": "0.5"
     },
     "layer_pairs": [],
     "layer_presets": [],
@@ -473,7 +473,7 @@
       "similar_labels": "warning",
       "similar_power": "warning",
       "simulation_model_issue": "ignore",
-      "single_global_label": "ignore",
+      "single_global_label": "error",
       "stacked_pin_name": "warning",
       "unannotated": "error",
       "unconnected_wire_endpoint": "warning",
@@ -661,7 +661,7 @@
         "uuid": "d919106d-9758-4d74-9133-dc92fb12733b"
       }
     ],
-    "used_designators": "U26-28,#PWR114-129,C1-3,C114-119,J5,R70-74",
+    "used_designators": "U26-28,#PWR114-131,C1-3,C114-119,#FLG1-2,J5,R70-74",
     "variants": []
   },
   "sheets": [
@@ -739,11 +739,11 @@
     ],
     [
       "650f5a2c-df3c-4982-ab94-4ea2b19b9b92",
-      "Detetor RX Acoplado"
+      "Detetor TX Acoplado"
     ],
     [
       "c758c63b-b9fe-4a1f-b5d1-e4f04100be1e",
-      "Detetor RX Isolado"
+      "Detetor TX Isolado"
     ],
     [
       "42464655-67fd-4f36-94cb-f211da2a238a",

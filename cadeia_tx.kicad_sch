@@ -7,8 +7,8 @@
 	(title_block
 		(title "Sistema de Interrogação por RF para Autenticação")
 		(date "2026-12-06")
-		(rev "0.4")
-		(company "Universidade de Leiria e Oeste - Escola Supeior de Tecnologia e Gestão")
+		(rev "0.5")
+		(company "Universidade de Leiria e Oeste - Escola Superior de Tecnologia e Gestão")
 		(comment 1 "Licenciatura em Engenharia Eletrotécnica e de Computadores")
 		(comment 2 "Jorge Santos")
 	)
@@ -1010,7 +1010,7 @@
 			(color 0 0 0 0)
 		)
 		(uuid "650f5a2c-df3c-4982-ab94-4ea2b19b9b92")
-		(property "Sheetname" "Detetor RX Acoplado"
+		(property "Sheetname" "Detetor TX Acoplado"
 			(at 224.79 97.0784 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1194,7 +1194,7 @@
 			(color 0 0 0 0)
 		)
 		(uuid "c758c63b-b9fe-4a1f-b5d1-e4f04100be1e")
-		(property "Sheetname" "Detetor RX Isolado"
+		(property "Sheetname" "Detetor TX Isolado"
 			(at 185.42 83.1084 0)
 			(show_name no)
 			(do_not_autoplace no)

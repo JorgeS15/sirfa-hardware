@@ -7,8 +7,8 @@
 	(title_block
 		(title "Sistema de Interrogação por RF para Autenticação")
 		(date "2026-12-06")
-		(rev "0.4")
-		(company "Universidade de Leiria e Oeste - Escola Supeior de Tecnologia e Gestão")
+		(rev "0.5")
+		(company "Universidade de Leiria e Oeste - Escola Superior de Tecnologia e Gestão")
 		(comment 1 "Licenciatura em Engenharia Eletrotécnica e de Computadores")
 		(comment 2 "Jorge Santos")
 	)
@@ -749,7 +749,7 @@
 				)
 			)
 			(symbol "ADF4372BCCZ_1_1"
-				(pin power_in line
+				(pin passive line
 					(at -15.24 -33.02 90)
 					(length 2.54)
 					(name "GND"
@@ -893,7 +893,7 @@
 						)
 					)
 				)
-				(pin power_in line
+				(pin passive line
 					(at -12.7 -33.02 90)
 					(length 2.54)
 					(name "GND"
@@ -947,7 +947,7 @@
 						)
 					)
 				)
-				(pin power_in line
+				(pin passive line
 					(at -10.16 -33.02 90)
 					(length 2.54)
 					(name "GND"
@@ -965,7 +965,7 @@
 						)
 					)
 				)
-				(pin power_in line
+				(pin passive line
 					(at -7.62 -33.02 90)
 					(length 2.54)
 					(name "GND"
@@ -1091,7 +1091,7 @@
 						)
 					)
 				)
-				(pin power_in line
+				(pin passive line
 					(at -5.08 -33.02 90)
 					(length 2.54)
 					(name "GND"
@@ -1163,7 +1163,7 @@
 						)
 					)
 				)
-				(pin power_in line
+				(pin passive line
 					(at -2.54 -33.02 90)
 					(length 2.54)
 					(name "GND"
@@ -1181,7 +1181,7 @@
 						)
 					)
 				)
-				(pin power_in line
+				(pin passive line
 					(at 0 -33.02 90)
 					(length 2.54)
 					(name "GND"
@@ -1235,7 +1235,7 @@
 						)
 					)
 				)
-				(pin power_in line
+				(pin passive line
 					(at 2.54 -33.02 90)
 					(length 2.54)
 					(name "GND"
@@ -1379,7 +1379,7 @@
 						)
 					)
 				)
-				(pin power_in line
+				(pin passive line
 					(at 5.08 -33.02 90)
 					(length 2.54)
 					(name "GND"
@@ -1397,7 +1397,7 @@
 						)
 					)
 				)
-				(pin power_in line
+				(pin passive line
 					(at 7.62 -33.02 90)
 					(length 2.54)
 					(name "GND"
@@ -1487,7 +1487,7 @@
 						)
 					)
 				)
-				(pin power_in line
+				(pin passive line
 					(at 10.16 -33.02 90)
 					(length 2.54)
 					(name "GND"
@@ -1595,7 +1595,7 @@
 						)
 					)
 				)
-				(pin power_in line
+				(pin passive line
 					(at 12.7 -33.02 90)
 					(length 2.54)
 					(name "GND"
@@ -1613,7 +1613,7 @@
 						)
 					)
 				)
-				(pin power_in line
+				(pin passive line
 					(at 15.24 -33.02 90)
 					(length 2.54)
 					(name "EP"
@@ -4355,7 +4355,7 @@
 				)
 			)
 		)
-		(property "Value" "91"
+		(property "Value" "200"
 			(at 53.34 143.51 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5223,7 +5223,7 @@
 				)
 			)
 		)
-		(property "Value" "200"
+		(property "Value" "0"
 			(at 53.34 120.65 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6908,7 +6908,7 @@
 				)
 			)
 		)
-		(property "Value" "0"
+		(property "Value" "91"
 			(at 66.04 120.65 90)
 			(show_name no)
 			(do_not_autoplace no)
