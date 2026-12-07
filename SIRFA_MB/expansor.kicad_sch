@@ -1,0 +1,248 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "a7dcb851-26fc-4214-80ab-edf644957fc0")
+	(paper "A4")
+	(title_block
+		(title "Sistema de Interrogação por RF para Autenticação")
+		(date "2026-12-07")
+		(rev "0.1")
+		(company "Universidade de Leiria e Oeste - Escola Superior de Tecnologia e Gestão")
+		(comment 1 "Licenciatura em Engenharia Eletrotécnica e de Computadores")
+		(comment 2 "Jorge Santos")
+	)
+	(lib_symbols)
+	(hierarchical_label "I2C_SCL"
+		(shape input)
+		(at 40.64 30.48 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "486cb0ed-0626-40d4-a063-83d825773e2a")
+	)
+	(hierarchical_label "I2C_SDA"
+		(shape bidirectional)
+		(at 40.64 33.02 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "94d8bad1-c0a5-4810-ace8-42081755daea")
+	)
+	(hierarchical_label "EXP_INT"
+		(shape output)
+		(at 40.64 35.56 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "cea4a92a-29c8-447d-be91-9649abd8b912")
+	)
+	(hierarchical_label "EXP_RST"
+		(shape input)
+		(at 40.64 38.1 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "28095070-1848-4a8e-a22c-922017691ee4")
+	)
+	(hierarchical_label "LDO1_EN"
+		(shape output)
+		(at 200.66 30.48 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "5d2a95d2-3d8a-4e65-84c6-042d021238fa")
+	)
+	(hierarchical_label "LDO2_EN"
+		(shape output)
+		(at 200.66 33.02 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "365d1f67-ed8d-4a8a-b9bb-1b956c37e1c3")
+	)
+	(hierarchical_label "LDO3_EN"
+		(shape output)
+		(at 200.66 35.56 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "3ed7438b-c9d3-4239-b8cf-b28fe617ba6b")
+	)
+	(hierarchical_label "LDO4_EN"
+		(shape output)
+		(at 200.66 38.1 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "44e58363-8af8-4a38-8fa9-e153d583dca0")
+	)
+	(hierarchical_label "LDO5_EN"
+		(shape output)
+		(at 200.66 40.64 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "51e5c7b1-4aee-4a5e-8237-5a2682ca809b")
+	)
+	(hierarchical_label "LDO6_EN"
+		(shape output)
+		(at 200.66 43.18 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "88f367ae-6270-46c7-9259-462d207c89ca")
+	)
+	(hierarchical_label "CPI_EN"
+		(shape output)
+		(at 200.66 45.72 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "9b0e3e84-4312-44b1-8571-89b184b7bd26")
+	)
+	(hierarchical_label "DET_TXC_EN"
+		(shape output)
+		(at 200.66 50.8 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "8daa5065-5808-44ab-83cc-9a8c83a1b712")
+	)
+	(hierarchical_label "DET_TXI_EN"
+		(shape output)
+		(at 200.66 53.34 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "bd72430f-409c-4696-aa3a-7336eeb5c813")
+	)
+	(hierarchical_label "DET_RX_EN"
+		(shape output)
+		(at 200.66 55.88 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "c74d50c5-4534-490b-b081-96e2c3e143dc")
+	)
+	(hierarchical_label "LDO1_PG"
+		(shape input)
+		(at 200.66 60.96 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "2d1149bd-125b-4900-96b2-5d4497b29f85")
+	)
+	(hierarchical_label "LDO2_PG"
+		(shape input)
+		(at 200.66 63.5 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "82727d9e-6ea6-4fbb-a52b-46b0fd52e84e")
+	)
+	(hierarchical_label "LDO3_PG"
+		(shape input)
+		(at 200.66 66.04 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "5b88579f-f9bd-42e6-b02a-2fcb65be3a94")
+	)
+	(hierarchical_label "LDO4_PG"
+		(shape input)
+		(at 200.66 68.58 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "cc1c0a5c-6620-4f9a-a2a5-3f9cf707b6de")
+	)
+	(hierarchical_label "LDO5_PG"
+		(shape input)
+		(at 200.66 71.12 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "f402e13b-9fe4-4a0a-a32d-2db28ffea0f1")
+	)
+	(hierarchical_label "LDO6_PG"
+		(shape input)
+		(at 200.66 73.66 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "63992a64-e1ed-41c9-9814-3bd6efd116f0")
+	)
+	(text "Expansor I/O I²C 16 bits — PCAL6416A? (por desenhar)\n\n- 7 EN dos reguladores (LDO1..6_EN, CPI_EN), 3 EN dos detetores, 6 PG dos reguladores = 16 I/O\n- Arranca com todos os pinos como entradas → pull-down externo em cada EN (7 + 3)\n- PG em coletor aberto na placa RF → pull-up de cada PG nesta placa (ou pull-ups programáveis do PCAL6416A)\n- Endereço I²C a definir; EXP_INT e EXP_RST ligados ao MCU"
+		(exclude_from_sim no)
+		(at 76.2 27.94 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "d5d0353b-8169-413c-8bd3-822f1384d68a")
+	)
+	(embedded_fonts no)
+)

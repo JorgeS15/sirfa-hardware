@@ -1,0 +1,149 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "be1e1ba1-e528-4585-8c0e-9e9c730c0161")
+	(paper "A4")
+	(title_block
+		(title "Sistema de Interrogação por RF para Autenticação")
+		(date "2026-12-07")
+		(rev "0.1")
+		(company "Universidade de Leiria e Oeste - Escola Superior de Tecnologia e Gestão")
+		(comment 1 "Licenciatura em Engenharia Eletrotécnica e de Computadores")
+		(comment 2 "Jorge Santos")
+	)
+	(lib_symbols)
+	(hierarchical_label "OSPI_CLK"
+		(shape input)
+		(at 40.64 30.48 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "310b2ee5-c4ab-4ed6-a24d-e0bf10412aa2")
+	)
+	(hierarchical_label "OSPI_NCS"
+		(shape input)
+		(at 40.64 33.02 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "e30de517-a9e2-4fa7-b3ba-f180c04e5eb2")
+	)
+	(hierarchical_label "OSPI_DQS"
+		(shape bidirectional)
+		(at 40.64 35.56 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "34b93928-98b1-4c94-96f4-71982d6f439d")
+	)
+	(hierarchical_label "OSPI_IO0"
+		(shape bidirectional)
+		(at 40.64 38.1 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "a3ceb48b-766b-4277-9592-5bca2a03768f")
+	)
+	(hierarchical_label "OSPI_IO1"
+		(shape bidirectional)
+		(at 40.64 40.64 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "67225724-c49d-4ef0-9395-097a3f9ba871")
+	)
+	(hierarchical_label "OSPI_IO2"
+		(shape bidirectional)
+		(at 40.64 43.18 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "8936a482-3a2b-414d-8760-ee486f87f8ec")
+	)
+	(hierarchical_label "OSPI_IO3"
+		(shape bidirectional)
+		(at 40.64 45.72 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "89725753-8e93-47ee-b30c-be3afccd4c79")
+	)
+	(hierarchical_label "OSPI_IO4"
+		(shape bidirectional)
+		(at 40.64 48.26 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "91cd99f6-1291-4134-8364-780aa029b321")
+	)
+	(hierarchical_label "OSPI_IO5"
+		(shape bidirectional)
+		(at 40.64 50.8 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "c1ba88eb-8825-43c4-a6d0-35609a132990")
+	)
+	(hierarchical_label "OSPI_IO6"
+		(shape bidirectional)
+		(at 40.64 53.34 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "a1aad95b-d28e-4b8e-86bd-c925d5dc3980")
+	)
+	(hierarchical_label "OSPI_IO7"
+		(shape bidirectional)
+		(at 40.64 55.88 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "17f6be4b-ec1c-4b17-b24e-c06501964350")
+	)
+	(text "Memória flash (perfis das TAGs) — MX25LM51245G? (por desenhar)\n\n- NOR 512 Mbit, Octo-SPI (OCTOSPI do STM32H7B3), SOP-16\n- Alimentação +3V3_D (2,7–3,6 V)"
+		(exclude_from_sim no)
+		(at 76.2 27.94 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "b5087130-515b-4fec-aa55-8c6283a24591")
+	)
+	(embedded_fonts no)
+)

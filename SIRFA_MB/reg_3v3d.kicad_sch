@@ -1,0 +1,28 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "4794b529-04c9-4389-b4ed-a4ea8f0ab422")
+	(paper "A4")
+	(title_block
+		(title "Sistema de Interrogação por RF para Autenticação")
+		(date "2026-12-07")
+		(rev "0.1")
+		(company "Universidade de Leiria e Oeste - Escola Superior de Tecnologia e Gestão")
+		(comment 1 "Licenciatura em Engenharia Eletrotécnica e de Computadores")
+		(comment 2 "Jorge Santos")
+	)
+	(lib_symbols)
+	(text "3,3 V digital — buck + LDO (por escolher)\n\n- VSYS → +3V3_D\n- Cargas: MCU, memória flash, ecrã, expansor I/O"
+		(exclude_from_sim no)
+		(at 40.64 27.94 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "d162681e-0b6a-4371-9c49-2f03e4657517")
+	)
+	(embedded_fonts no)
+)

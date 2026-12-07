@@ -1,0 +1,303 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "28004923-9ca2-4b78-aee0-5460849de4ca")
+	(paper "A4")
+	(title_block
+		(title "Sistema de Interrogação por RF para Autenticação")
+		(date "2026-12-07")
+		(rev "0.1")
+		(company "Universidade de Leiria e Oeste - Escola Superior de Tecnologia e Gestão")
+		(comment 1 "Licenciatura em Engenharia Eletrotécnica e de Computadores")
+		(comment 2 "Jorge Santos")
+	)
+	(lib_symbols)
+	(hierarchical_label "LCD_CLK"
+		(shape input)
+		(at 40.64 30.48 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "a0514541-5262-422a-b1d8-11a6c62359bc")
+	)
+	(hierarchical_label "LCD_HSYNC"
+		(shape input)
+		(at 40.64 33.02 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "6b1b6743-4241-4755-9940-decdc236914d")
+	)
+	(hierarchical_label "LCD_VSYNC"
+		(shape input)
+		(at 40.64 35.56 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "5d7bfea1-59fd-4960-bd2b-32ee4dbd2530")
+	)
+	(hierarchical_label "LCD_DE"
+		(shape input)
+		(at 40.64 38.1 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "93e28ba4-3ea5-44a1-addb-56866153c6fb")
+	)
+	(hierarchical_label "LCD_R3"
+		(shape input)
+		(at 40.64 40.64 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "f2bb4f7b-2f5a-4de3-8922-ce3c0beafc7e")
+	)
+	(hierarchical_label "LCD_R4"
+		(shape input)
+		(at 40.64 43.18 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "4d9604ba-8e5f-4be5-90f2-9e516794f9df")
+	)
+	(hierarchical_label "LCD_R5"
+		(shape input)
+		(at 40.64 45.72 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "34ed1d24-22d0-4d04-9871-2d72d951ba8b")
+	)
+	(hierarchical_label "LCD_R6"
+		(shape input)
+		(at 40.64 48.26 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "550c7e6f-1fcf-4d2a-a257-03633fc54bb9")
+	)
+	(hierarchical_label "LCD_R7"
+		(shape input)
+		(at 40.64 50.8 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "466954f7-14b9-47b1-8264-dc9225732a4a")
+	)
+	(hierarchical_label "LCD_G2"
+		(shape input)
+		(at 40.64 53.34 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "01ec6bcd-a057-4862-bc6e-235ed0981b3c")
+	)
+	(hierarchical_label "LCD_G3"
+		(shape input)
+		(at 40.64 55.88 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "ffd096f9-1d3d-4142-a0f0-acc0429ada7a")
+	)
+	(hierarchical_label "LCD_G4"
+		(shape input)
+		(at 40.64 58.42 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "a09864f6-d4b9-4988-9845-b37e2ff0dda4")
+	)
+	(hierarchical_label "LCD_G5"
+		(shape input)
+		(at 40.64 60.96 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "8d18dd57-53c8-485e-941f-74da8d20c73a")
+	)
+	(hierarchical_label "LCD_G6"
+		(shape input)
+		(at 40.64 63.5 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "603ef9bc-2251-4162-8196-69894c1396de")
+	)
+	(hierarchical_label "LCD_G7"
+		(shape input)
+		(at 40.64 66.04 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "9fbe13a0-3347-490c-90a0-6e8caf6f4f45")
+	)
+	(hierarchical_label "LCD_B3"
+		(shape input)
+		(at 40.64 68.58 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "5fdf5ba4-10a3-4ffe-ab07-9969144f15b9")
+	)
+	(hierarchical_label "LCD_B4"
+		(shape input)
+		(at 40.64 71.12 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "3e874588-2c1b-4ea2-82f3-048fae91adb8")
+	)
+	(hierarchical_label "LCD_B5"
+		(shape input)
+		(at 40.64 73.66 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "306d1117-123e-4a1f-a4a3-9a2e9daeac30")
+	)
+	(hierarchical_label "LCD_B6"
+		(shape input)
+		(at 40.64 76.2 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "ceb76717-bff6-405c-906d-b2279e9e5cb9")
+	)
+	(hierarchical_label "LCD_B7"
+		(shape input)
+		(at 40.64 78.74 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "56800e96-8004-4f89-a3ed-14b4e759b425")
+	)
+	(hierarchical_label "LCD_BL"
+		(shape input)
+		(at 40.64 81.28 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "97a872f9-bc5f-4f3d-8f56-6218f5825956")
+	)
+	(hierarchical_label "TP_INT"
+		(shape output)
+		(at 40.64 86.36 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "ee6f011e-7a8e-46fb-b24f-e250d07a2cd2")
+	)
+	(hierarchical_label "TP_RST"
+		(shape input)
+		(at 40.64 88.9 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "3442cff3-557d-44bd-a22f-e0a4fed990e3")
+	)
+	(hierarchical_label "I2C_SCL"
+		(shape input)
+		(at 40.64 93.98 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "b2011ab6-d0bb-481e-ae90-1557a85cef13")
+	)
+	(hierarchical_label "I2C_SDA"
+		(shape bidirectional)
+		(at 40.64 96.52 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "a506605f-0fcc-4d4d-b922-0a53643b4ad1")
+	)
+	(text "Ecrã 4,3\" touch (por escolher)\n\n- LTDC: assumido RGB565 nos bits mais significativos (R3..R7, G2..G7, B3..B7) — confirmar com o ecrã escolhido\n- Touch capacitivo por I²C (I2C_SCL/SDA partilhado com o expansor), TP_INT e TP_RST\n- Retroiluminação: LCD_BL (PWM); driver a definir com o ecrã\n- Conector FPC a definir com o ecrã"
+		(exclude_from_sim no)
+		(at 76.2 27.94 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "af409dae-d1a3-41da-a02a-24014fed2468")
+	)
+	(embedded_fonts no)
+)

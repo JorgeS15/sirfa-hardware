@@ -1,0 +1,28 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "736223a0-1fcd-4715-82b1-66051f687448")
+	(paper "A4")
+	(title_block
+		(title "Sistema de Interrogação por RF para Autenticação")
+		(date "2026-12-07")
+		(rev "0.1")
+		(company "Universidade de Leiria e Oeste - Escola Superior de Tecnologia e Gestão")
+		(comment 1 "Licenciatura em Engenharia Eletrotécnica e de Computadores")
+		(comment 2 "Jorge Santos")
+	)
+	(lib_symbols)
+	(text "Boost ≈ 6,5 V — LTC3122? (por desenhar)\n\n- VSYS → VBOOST\n- Alimenta LDO4, LDO5 e LDO6 na placa RF (J10): 200 + 246 + 180 = 626 mA\n- VIN máx. do LTC3122 = 5,5 V → confirmar que VSYS nunca passa desse valor\n- Usar em PWM forçado (não Burst) e sincronizado"
+		(exclude_from_sim no)
+		(at 40.64 27.94 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "6e9a722c-c442-47d2-8322-32e2d30c9314")
+	)
+	(embedded_fonts no)
+)
