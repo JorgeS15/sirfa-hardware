@@ -1294,7 +1294,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_Coaxial:SMA_Amphenol_132289_EdgeMount"
 			(at 215.9 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -2442,7 +2442,7 @@
 				(justify right)
 			)
 		)
-		(pin "OUT1" passive
+		(pin "OUT2" passive
 			(at 213.36 73.66 180)
 			(uuid "c2c9d387-4a62-4bd3-ace2-3a4e58a1519a")
 			(effects
@@ -2452,7 +2452,7 @@
 				(justify left)
 			)
 		)
-		(pin "OUT2" passive
+		(pin "OUT1" passive
 			(at 220.98 81.28 270)
 			(uuid "13fd1b5a-1946-4cf4-9af2-018e7009cc52")
 			(effects

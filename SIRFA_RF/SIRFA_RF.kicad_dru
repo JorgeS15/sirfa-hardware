@@ -6,14 +6,17 @@
 # Par diferencial 100 ohm: 1,61 mm / gap 1,0 mm (estimativa: ~95 ohm, a confirmar em solver 2D)
 # As regras do RF_DIFF vêm depois das do RF_50 porque as nets RF_DIFF_* também
 # encaixam no padrão *RF_* e, no KiCad, a última regra que se aplica é a que vale.
+# Largura mínima 0,2 mm: junto aos pads dos CI (QFN de 0,25 mm) e nos troços
+# eletricamente curtos (< ~3 mm, menos de lambda/8 a 8 GHz) a pista estreita
+# para a largura do pad; o troço longo usa 1,9 mm.
 
 (rule "RF_50 largura"
 	(condition "A.hasNetclass('RF_50')")
-	(constraint track_width (min 1.9mm) (opt 1.9mm) (max 1.9mm)))
+	(constraint track_width (min 0.2mm) (opt 1.9mm) (max 1.9mm)))
 
 (rule "RF_DIFF largura"
 	(condition "A.hasNetclass('RF_DIFF')")
-	(constraint track_width (min 1.61mm) (opt 1.61mm) (max 1.61mm)))
+	(constraint track_width (min 0.2mm) (opt 1.61mm) (max 1.9mm)))
 
 (rule "RF_DIFF gap"
 	(condition "A.hasNetclass('RF_DIFF')")
@@ -28,3 +31,8 @@
 (rule "pads do mesmo footprint"
 	(condition "A.Type == 'Pad' && B.Type == 'Pad' && A.memberOfFootprint('U*') && B.memberOfFootprint('U*')")
 	(constraint clearance (min 0.15mm)))
+
+# Folga entre as linhas RF e o cobre de massa do top (microstrip, não CPWG)
+(rule "RF folga a zonas"
+	(condition "A.hasNetclass('RF_50') && B.Type == 'Zone'")
+	(constraint clearance (min 0.8mm)))
