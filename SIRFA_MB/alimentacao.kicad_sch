@@ -1,0 +1,216 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "997682cd-7428-42fa-b83a-42f4abf52d01")
+	(paper "A4")
+	(title_block
+		(title "Sistema de Interrogação por RF para Autenticação")
+		(date "2026-12-07")
+		(rev "0.1")
+		(company "Universidade de Leiria e Oeste - Escola Superior de Tecnologia e Gestão")
+		(comment 1 "Licenciatura em Engenharia Eletrotécnica e de Computadores")
+		(comment 2 "Jorge Santos")
+	)
+	(lib_symbols)
+	(sheet
+		(at 30.48 50.8)
+		(size 45.72 20.32)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "bf720850-494b-4779-bbd8-2a8a3638875c")
+		(property "Sheetname" "Entrada e carregador"
+			(at 30.48 50.0884 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "entrada.kicad_sch"
+			(at 30.48 71.7046 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "SIRFA_MB"
+				(path "/d8a1e6bb-900b-467b-b9ac-6892da177175/997682cd-7428-42fa-b83a-42f4abf52d01"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 91.44 50.8)
+		(size 45.72 20.32)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "be0c013e-4954-4b82-b53f-74e6dbdd8528")
+		(property "Sheetname" "Buck 3V9"
+			(at 91.44 50.0884 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "buck_3v9.kicad_sch"
+			(at 91.44 71.7046 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "SIRFA_MB"
+				(path "/d8a1e6bb-900b-467b-b9ac-6892da177175/997682cd-7428-42fa-b83a-42f4abf52d01"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 152.4 50.8)
+		(size 45.72 20.32)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "736223a0-1fcd-4715-82b1-66051f687448")
+		(property "Sheetname" "Boost 6V5"
+			(at 152.4 50.0884 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "boost_6v5.kicad_sch"
+			(at 152.4 71.7046 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "SIRFA_MB"
+				(path "/d8a1e6bb-900b-467b-b9ac-6892da177175/997682cd-7428-42fa-b83a-42f4abf52d01"
+					(page "5")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 213.36 50.8)
+		(size 45.72 20.32)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "4794b529-04c9-4389-b4ed-a4ea8f0ab422")
+		(property "Sheetname" "3V3 digital"
+			(at 213.36 50.0884 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "reg_3v3d.kicad_sch"
+			(at 213.36 71.7046 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "SIRFA_MB"
+				(path "/d8a1e6bb-900b-467b-b9ac-6892da177175/997682cd-7428-42fa-b83a-42f4abf52d01"
+					(page "6")
+				)
+			)
+		)
+	)
+	(text "Fluxo de energia:\nUSB-C (VBUS, 5 V) e bateria (VBAT, 3,7–4,2 V) → Entrada e carregador (MAX77757, power path) → VSYS\nVSYS → Buck ≈ 3,9 V (fixo) → VBUCK → J10 (LDO1, LDO2 e LTC1983-3 na placa RF)\nVSYS → Boost ≈ 6,5 V (LTC3122?) → VBOOST → J10 (LDO4, LDO5 e LDO6 na placa RF; 626 mA)\nVSYS → Buck + LDO 3,3 V → +3V3_D (MCU, memória flash, ecrã, expansor I/O)\nAs redes de alimentação ligam-se por símbolos de alimentação (globais), não por pinos de folha."
+		(exclude_from_sim no)
+		(at 30.48 25.4 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "0a854bff-562a-4f4a-a865-b45f6c042775")
+	)
+	(embedded_fonts no)
+)

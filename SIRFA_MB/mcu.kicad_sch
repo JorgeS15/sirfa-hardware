@@ -1,0 +1,754 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "bf083f6b-8755-46d7-8fcb-0f22b2710012")
+	(paper "A4")
+	(title_block
+		(title "Sistema de Interrogação por RF para Autenticação")
+		(date "2026-12-07")
+		(rev "0.1")
+		(company "Universidade de Leiria e Oeste - Escola Superior de Tecnologia e Gestão")
+		(comment 1 "Licenciatura em Engenharia Eletrotécnica e de Computadores")
+		(comment 2 "Jorge Santos")
+	)
+	(lib_symbols)
+	(hierarchical_label "I2C_SCL"
+		(shape output)
+		(at 40.64 30.48 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "0a2fa272-b6a0-4785-8f80-20cebc11f5e9")
+	)
+	(hierarchical_label "I2C_SDA"
+		(shape bidirectional)
+		(at 40.64 33.02 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "233ad262-21d8-499e-bc7e-649e81b1b0f4")
+	)
+	(hierarchical_label "OSPI_CLK"
+		(shape output)
+		(at 40.64 38.1 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "2867b983-20b8-4e25-a13c-45d8cb8c258f")
+	)
+	(hierarchical_label "OSPI_NCS"
+		(shape output)
+		(at 40.64 40.64 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "9b2ba917-fc93-4177-97b2-35ad4283b293")
+	)
+	(hierarchical_label "OSPI_DQS"
+		(shape bidirectional)
+		(at 40.64 43.18 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "3fb862bf-a5d9-4af2-9f6a-476ada47a7c9")
+	)
+	(hierarchical_label "OSPI_IO0"
+		(shape bidirectional)
+		(at 40.64 45.72 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "4ec9fc30-4cdf-4275-a0a9-1100f4904a65")
+	)
+	(hierarchical_label "OSPI_IO1"
+		(shape bidirectional)
+		(at 40.64 48.26 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "e731e6eb-6f02-4935-a5a1-c44f6d40e342")
+	)
+	(hierarchical_label "OSPI_IO2"
+		(shape bidirectional)
+		(at 40.64 50.8 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "59b5d94a-84b3-4f71-b5fc-051114d67536")
+	)
+	(hierarchical_label "OSPI_IO3"
+		(shape bidirectional)
+		(at 40.64 53.34 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "9a154b6a-7e77-4902-b6eb-9ff8a6b62576")
+	)
+	(hierarchical_label "OSPI_IO4"
+		(shape bidirectional)
+		(at 40.64 55.88 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "9d8f2276-6eb5-47b7-a950-d4a184247781")
+	)
+	(hierarchical_label "OSPI_IO5"
+		(shape bidirectional)
+		(at 40.64 58.42 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "87966288-b88c-405f-b503-ef9fd4ca7ae7")
+	)
+	(hierarchical_label "OSPI_IO6"
+		(shape bidirectional)
+		(at 40.64 60.96 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "945841f8-3653-47ec-8f4e-ce4db0bd71f1")
+	)
+	(hierarchical_label "OSPI_IO7"
+		(shape bidirectional)
+		(at 40.64 63.5 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "6a1ace6c-858d-4c26-8864-78b767c9be34")
+	)
+	(hierarchical_label "LCD_CLK"
+		(shape output)
+		(at 40.64 68.58 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "58ba161e-3add-402d-ac72-129cbec08d09")
+	)
+	(hierarchical_label "LCD_HSYNC"
+		(shape output)
+		(at 40.64 71.12 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "cc4bb721-8d66-43ba-b3d3-29c9c9b17b85")
+	)
+	(hierarchical_label "LCD_VSYNC"
+		(shape output)
+		(at 40.64 73.66 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "59c8b8cb-b48e-4b40-bd77-a37f1814e683")
+	)
+	(hierarchical_label "LCD_DE"
+		(shape output)
+		(at 40.64 76.2 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "8686336d-3313-4f16-9452-863a21fb1db5")
+	)
+	(hierarchical_label "LCD_R3"
+		(shape output)
+		(at 40.64 78.74 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "ca86f9b3-bd0a-446d-8975-85a5b7786dc9")
+	)
+	(hierarchical_label "LCD_R4"
+		(shape output)
+		(at 40.64 81.28 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "a6655cf5-0a49-4119-9669-d346371511e2")
+	)
+	(hierarchical_label "LCD_R5"
+		(shape output)
+		(at 40.64 83.82 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "a00ad131-cd9e-41a2-a2f9-60e5e64d16d1")
+	)
+	(hierarchical_label "LCD_R6"
+		(shape output)
+		(at 40.64 86.36 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "18971ef1-61b1-4452-b796-487f6a2fcef1")
+	)
+	(hierarchical_label "LCD_R7"
+		(shape output)
+		(at 40.64 88.9 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "7228a113-2edc-46d4-8b9b-990979345e78")
+	)
+	(hierarchical_label "LCD_G2"
+		(shape output)
+		(at 40.64 91.44 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "e4426d80-defc-4d94-b609-6d1f5f5b8d76")
+	)
+	(hierarchical_label "LCD_G3"
+		(shape output)
+		(at 40.64 93.98 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "225abcb1-de80-40e3-b035-3952c56ed2d7")
+	)
+	(hierarchical_label "LCD_G4"
+		(shape output)
+		(at 40.64 96.52 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "9291631f-d8a8-4992-b926-3b21bebcee44")
+	)
+	(hierarchical_label "LCD_G5"
+		(shape output)
+		(at 40.64 99.06 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "ff644277-a56d-4a9e-8762-944b59e0351c")
+	)
+	(hierarchical_label "LCD_G6"
+		(shape output)
+		(at 40.64 101.6 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "35a95312-2598-4f0b-8d77-414167ba2785")
+	)
+	(hierarchical_label "LCD_G7"
+		(shape output)
+		(at 40.64 104.14 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "0589a0d9-5aaf-4e5e-a692-64674282ac4a")
+	)
+	(hierarchical_label "LCD_B3"
+		(shape output)
+		(at 40.64 106.68 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "17c69f40-ffa2-4d38-9a44-c971e5b4e874")
+	)
+	(hierarchical_label "LCD_B4"
+		(shape output)
+		(at 40.64 109.22 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "1cc61160-900e-4710-b56a-3b988390fc4a")
+	)
+	(hierarchical_label "LCD_B5"
+		(shape output)
+		(at 40.64 111.76 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "c8448820-cbd6-47b9-81fa-7bf870e8e9ed")
+	)
+	(hierarchical_label "LCD_B6"
+		(shape output)
+		(at 40.64 114.3 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "f68cda7a-8930-48ee-bc60-e1d66112d8fb")
+	)
+	(hierarchical_label "LCD_B7"
+		(shape output)
+		(at 40.64 116.84 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "ccdf18ac-ec97-4f0b-800d-a281047b0895")
+	)
+	(hierarchical_label "LCD_BL"
+		(shape output)
+		(at 40.64 119.38 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "2c6ea2d0-c0ae-431a-97ed-814b52c63712")
+	)
+	(hierarchical_label "TP_INT"
+		(shape input)
+		(at 40.64 124.46 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "d5804812-46ca-4d8a-89b9-804515887f3e")
+	)
+	(hierarchical_label "TP_RST"
+		(shape output)
+		(at 40.64 127 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "8663ebbf-be19-41fd-a947-ea4e82d75679")
+	)
+	(hierarchical_label "USB_DP"
+		(shape bidirectional)
+		(at 40.64 132.08 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "5fb6cc44-5abd-4a9d-9a77-074094a5ae8c")
+	)
+	(hierarchical_label "USB_DM"
+		(shape bidirectional)
+		(at 40.64 134.62 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "7ff3d33a-e683-4404-9716-01d16fc9e11d")
+	)
+	(hierarchical_label "SYN_SCLK"
+		(shape output)
+		(at 233.68 30.48 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "caf35f75-8eb9-4d41-af5f-f345127d95e1")
+	)
+	(hierarchical_label "SYN_SDIO"
+		(shape bidirectional)
+		(at 233.68 33.02 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "f724fad1-db91-49e1-a614-686830d7765b")
+	)
+	(hierarchical_label "SYN_CS"
+		(shape output)
+		(at 233.68 35.56 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "afa897c6-7d10-4b0c-a0b4-eadd20fad70e")
+	)
+	(hierarchical_label "SYN_CE"
+		(shape output)
+		(at 233.68 38.1 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "f65580da-db32-454b-af0c-da98a35e8d77")
+	)
+	(hierarchical_label "SYN_MUXOUT"
+		(shape input)
+		(at 233.68 40.64 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "fd98601e-7362-4522-b339-87462868bc82")
+	)
+	(hierarchical_label "TX_ATT1"
+		(shape output)
+		(at 233.68 45.72 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "4f17157b-c2d9-4740-81ff-feb73feba18f")
+	)
+	(hierarchical_label "TX_ATT2"
+		(shape output)
+		(at 233.68 48.26 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "41bd7921-53d1-427e-a6a0-f874dcf81bf7")
+	)
+	(hierarchical_label "TX_ATT3"
+		(shape output)
+		(at 233.68 50.8 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "34186831-6290-4c4a-8005-5f91fd16593b")
+	)
+	(hierarchical_label "TX_ATT4"
+		(shape output)
+		(at 233.68 53.34 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "88545045-c9e4-427f-9d22-16310254ceb8")
+	)
+	(hierarchical_label "TX_ATT5"
+		(shape output)
+		(at 233.68 55.88 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "2ffbe6cf-654a-4aff-966e-b6f4f407f914")
+	)
+	(hierarchical_label "TX_ATT6"
+		(shape output)
+		(at 233.68 58.42 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "fb1133f9-f55c-4bf2-a1b6-31d0fb8381c0")
+	)
+	(hierarchical_label "RX_ATT1"
+		(shape output)
+		(at 233.68 63.5 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "99194f3d-812b-4f79-aeac-47f6056a930b")
+	)
+	(hierarchical_label "RX_ATT2"
+		(shape output)
+		(at 233.68 66.04 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "5ebb7ba1-8df8-42cf-9ce1-d197ddaa1ed2")
+	)
+	(hierarchical_label "RX_ATT3"
+		(shape output)
+		(at 233.68 68.58 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "3e2e15f2-25ac-4cbd-afa4-1c71f81bdbc3")
+	)
+	(hierarchical_label "RX_ATT4"
+		(shape output)
+		(at 233.68 71.12 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "5565788a-88d2-4528-a9ad-8510c0eb8cbf")
+	)
+	(hierarchical_label "RX_ATT5"
+		(shape output)
+		(at 233.68 73.66 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "28cdf008-aae1-4ea0-91f0-8e0a88eefbed")
+	)
+	(hierarchical_label "RX_ATT6"
+		(shape output)
+		(at 233.68 76.2 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "0ef52f84-692d-4eb8-93be-a5f772011bc5")
+	)
+	(hierarchical_label "FILT_SEL"
+		(shape output)
+		(at 233.68 81.28 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "b4150f41-4beb-4abf-b05a-c78fa49effd4")
+	)
+	(hierarchical_label "DET_TXC_VOUT"
+		(shape input)
+		(at 233.68 86.36 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "0809aea6-885b-421b-8138-32533f7afdf5")
+	)
+	(hierarchical_label "DET_TXI_VOUT"
+		(shape input)
+		(at 233.68 88.9 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "590e5f89-173b-49f3-9651-f8d69e3cee88")
+	)
+	(hierarchical_label "DET_RX_VOUT"
+		(shape input)
+		(at 233.68 91.44 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "af73f737-dfcb-4fc6-9c5d-45bec7f5b985")
+	)
+	(hierarchical_label "DET_TXC_TEMP"
+		(shape input)
+		(at 233.68 93.98 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "8162a49c-67ee-41ab-9ef6-8e98393ee808")
+	)
+	(hierarchical_label "DET_TXI_TEMP"
+		(shape input)
+		(at 233.68 96.52 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "80a1a16b-692d-46ac-8871-77418204b998")
+	)
+	(hierarchical_label "DET_RX_TEMP"
+		(shape input)
+		(at 233.68 99.06 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "a78ac580-1ebb-4dcc-bea4-33d597c733de")
+	)
+	(hierarchical_label "I2C_SCL"
+		(shape output)
+		(at 233.68 104.14 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "fba31c89-9a1f-4fba-8896-a88eeb2ab193")
+	)
+	(hierarchical_label "I2C_SDA"
+		(shape bidirectional)
+		(at 233.68 106.68 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "12f07c73-1ea4-4194-9a5f-5a33916ea2d2")
+	)
+	(hierarchical_label "EXP_INT"
+		(shape input)
+		(at 233.68 109.22 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "3f652d44-1f0b-43b5-aec9-1da5d7b85474")
+	)
+	(hierarchical_label "EXP_RST"
+		(shape output)
+		(at 233.68 111.76 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "89e18d99-f3dd-46b2-8c71-562adc690615")
+	)
+	(text "MCU — STM32H7B3ZIT6Q (por desenhar)\n\n- Alimentação a partir de +3V3_D, desacoplamento, SMPS interna (versão Q) e VCAP\n- VDDA / VREF+ para o ADC de 16 bits (DET_*_VOUT e DET_*_TEMP)\n- Relógio: oscilador HSE (cristal ou TCXO, por escolher)\n- NRST, BOOT0 e conector de programação SWD\n- Octo-SPI (memória flash), LTDC + I²C (ecrã e touch), USB (computador)\n- Pinos atribuídos aos sinais quando o MCU for desenhado"
+		(exclude_from_sim no)
+		(at 76.2 27.94 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "4b88d2d1-7da4-4f9c-8350-c96bf31c2228")
+	)
+	(embedded_fonts no)
+)

@@ -1,0 +1,64 @@
+{
+  "meta": {
+    "filename": "SIRFA_MB.kicad_pro",
+    "version": 3
+  },
+  "sheets": [
+    [
+      "d8a1e6bb-900b-467b-b9ac-6892da177175",
+      "SIRFA_MB"
+    ],
+    [
+      "997682cd-7428-42fa-b83a-42f4abf52d01",
+      "Alimenta\u00e7\u00e3o"
+    ],
+    [
+      "bf720850-494b-4779-bbd8-2a8a3638875c",
+      "Entrada e carregador"
+    ],
+    [
+      "be0c013e-4954-4b82-b53f-74e6dbdd8528",
+      "Buck 3V9"
+    ],
+    [
+      "736223a0-1fcd-4715-82b1-66051f687448",
+      "Boost 6V5"
+    ],
+    [
+      "4794b529-04c9-4389-b4ed-a4ea8f0ab422",
+      "3V3 digital"
+    ],
+    [
+      "9c8319d1-bae5-429a-9006-0daab81fcd27",
+      "Controlo"
+    ],
+    [
+      "bf083f6b-8755-46d7-8fcb-0f22b2710012",
+      "MCU"
+    ],
+    [
+      "a7dcb851-26fc-4214-80ab-edf644957fc0",
+      "Expansor IO"
+    ],
+    [
+      "770efc34-4096-4802-a4cc-f5fa8244b1cc",
+      "Perif\u00e9ricos"
+    ],
+    [
+      "be1e1ba1-e528-4585-8c0e-9e9c730c0161",
+      "Mem\u00f3ria flash"
+    ],
+    [
+      "28004923-9ca2-4b78-aee0-5460849de4ca",
+      "Ecr\u00e3"
+    ],
+    [
+      "a950b365-61e1-4e6e-8e00-e773db2eae6b",
+      "USB"
+    ],
+    [
+      "cba33395-85ea-44e2-a5a7-66063256de42",
+      "Conectores"
+    ]
+  ]
+}

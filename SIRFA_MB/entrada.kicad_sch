@@ -1,0 +1,28 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "bf720850-494b-4779-bbd8-2a8a3638875c")
+	(paper "A4")
+	(title_block
+		(title "Sistema de Interrogação por RF para Autenticação")
+		(date "2026-12-07")
+		(rev "0.1")
+		(company "Universidade de Leiria e Oeste - Escola Superior de Tecnologia e Gestão")
+		(comment 1 "Licenciatura em Engenharia Eletrotécnica e de Computadores")
+		(comment 2 "Jorge Santos")
+	)
+	(lib_symbols)
+	(text "Entrada e carregador — MAX77757 (por desenhar)\n\n- Gestor de energia power path + carregador da bateria\n- Entradas: VBUS (USB-C, 5 V) e VBAT (bateria, 3,7–4,2 V); saída VSYS\n- Sinais de estado/configuração para o MCU: a definir com o datasheet"
+		(exclude_from_sim no)
+		(at 40.64 27.94 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "04e05081-44d6-4d20-aa91-09ccd66e1a59")
+	)
+	(embedded_fonts no)
+)

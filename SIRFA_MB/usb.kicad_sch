@@ -1,0 +1,50 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "a950b365-61e1-4e6e-8e00-e773db2eae6b")
+	(paper "A4")
+	(title_block
+		(title "Sistema de Interrogação por RF para Autenticação")
+		(date "2026-12-07")
+		(rev "0.1")
+		(company "Universidade de Leiria e Oeste - Escola Superior de Tecnologia e Gestão")
+		(comment 1 "Licenciatura em Engenharia Eletrotécnica e de Computadores")
+		(comment 2 "Jorge Santos")
+	)
+	(lib_symbols)
+	(hierarchical_label "USB_DP"
+		(shape bidirectional)
+		(at 40.64 30.48 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "bc5b28c0-5168-4083-bfc5-0fa85920bd83")
+	)
+	(hierarchical_label "USB_DM"
+		(shape bidirectional)
+		(at 40.64 33.02 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "ad9ac41e-d305-4d1a-a570-8c84d253a0a9")
+	)
+	(text "USB-C (carga + dados para o computador) (por desenhar)\n\n- VBUS (símbolo de alimentação) → Entrada e carregador\n- USB_DP / USB_DM → USB do STM32H7B3\n- CC1/CC2, proteção ESD nas linhas de dados"
+		(exclude_from_sim no)
+		(at 76.2 27.94 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "07f5ecf6-8212-4755-ae88-02a82c7103b9")
+	)
+	(embedded_fonts no)
+)
