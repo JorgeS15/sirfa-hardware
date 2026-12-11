@@ -7,7 +7,7 @@
 	(title_block
 		(title "System of Interrogation via RF for Autentication")
 		(date "2026-12-11")
-		(rev "0.8")
+		(rev "0.9")
 		(company "University of Leiria e Oeste - School of Technology and Management")
 		(comment 1 "BSc in Electrical and Computer Engineering")
 		(comment 2 "Jorge Santos")
@@ -770,6 +770,116 @@
 			(type default)
 		)
 		(uuid "f6041296-b796-4b2d-8d8d-2de9733d3756")
+	)
+	(label "RF_RX_ANT_LNA"
+		(at 259.08 73.66 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "1a23a461-75f0-4761-a60b-cf7fa7f40065")
+	)
+	(label "RF_RX_LPF8_SW1"
+		(at 129.54 73.66 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "2b1a0aaf-ba28-4d49-84d0-5dc7eedffe9e")
+	)
+	(label "RF_RX_SW2_DET"
+		(at 45.72 73.66 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "3d899d15-0872-4d19-b993-d42ba9ab4c8b")
+	)
+	(label "RF_RX_ATT2_LPF8"
+		(at 152.4 73.66 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "551ac9ef-6821-447d-a898-20521bbfeb6e")
+	)
+	(label "RF_RX_LNA_DIV"
+		(at 231.14 73.66 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "555997b0-6843-4ad0-8906-fa4176f6d306")
+	)
+	(label "RF_RX_DIV_J5"
+		(at 220.98 85.09 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "67a604c4-c4a7-4fe9-9062-676339fb0d00")
+	)
+	(label "RF_RX_SW1_LPF6"
+		(at 99.06 73.66 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "991d4eaf-b05a-4128-8535-f84493013feb")
+	)
+	(label "RF_RX_LPF6_SW2"
+		(at 76.2 73.66 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "a1346c9f-b9bc-4fdb-b2ae-6da26a2e0bdd")
+	)
+	(label "RF_RX_DIV_ATT1"
+		(at 208.28 73.66 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "d2bc7b70-d2bb-4001-b8cc-52686d84175a")
+	)
+	(label "RF_RX_BYPASS"
+		(at 78.74 86.36 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "d31bcaa2-e4be-466d-857d-82231361e015")
+	)
+	(label "RF_RX_ATT1_ATT2"
+		(at 180.34 73.66 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "f4e14288-d46d-47cb-b437-a6290970ea8e")
 	)
 	(global_label "3V3_CTRL"
 		(shape input)

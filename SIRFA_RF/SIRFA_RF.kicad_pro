@@ -240,7 +240,7 @@
       "internal_id": "",
       "mfg": "",
       "mpn": "",
-      "sch_revision": "0.8"
+      "sch_revision": "0.9"
     },
     "layer_pairs": [],
     "layer_presets": [],
@@ -511,6 +511,24 @@
         "via_diameter": 0.6,
         "via_drill": 0.3,
         "wire_width": 6
+      },
+      {
+        "line_style": 0,
+        "name": "RF_50",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 1,
+        "schematic_color": "rgb(0, 0, 255)",
+        "tuning_profile": "",
+        "wire_width": 8
+      },
+      {
+        "line_style": 0,
+        "name": "RF_DIFF",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 0,
+        "schematic_color": "rgb(0, 194, 0)",
+        "tuning_profile": "",
+        "wire_width": 8
       }
     ],
     "meta": {
@@ -518,7 +536,20 @@
     },
     "net_colors": null,
     "netclass_assignments": null,
-    "netclass_patterns": []
+    "netclass_patterns": [
+      {
+        "netclass": "RF_50",
+        "pattern": "*RF_*"
+      },
+      {
+        "netclass": "RF_DIFF",
+        "pattern": "*RF_DIFF_*"
+      },
+      {
+        "netclass": "Default",
+        "pattern": ""
+      }
+    ]
   },
   "pcbnew": {
     "last_paths": {

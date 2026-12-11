@@ -7,7 +7,7 @@
 	(title_block
 		(title "System of Interrogation via RF for Autentication")
 		(date "2026-12-11")
-		(rev "0.8")
+		(rev "0.9")
 		(company "University of Leiria e Oeste - School of Technology and Management")
 		(comment 1 "BSc in Electrical and Computer Engineering")
 		(comment 2 "Jorge Santos")
@@ -2713,7 +2713,7 @@
 		)
 		(uuid "69266ee4-d13a-409e-a64e-96c6298b8e2b")
 	)
-	(text "Modo inteiro FRAC = 0\nN vai de 80 a 160\n80 passos de 50MHz"
+	(text "Integer mode, FRAC = 0\nN from 40 to 80\n40 steps of 100 MHz"
 		(exclude_from_sim no)
 		(at -16.764 161.036 0)
 		(effects
@@ -2778,7 +2778,7 @@
 		)
 		(uuid "9637be9c-51bc-42cd-9e93-47677c909c11")
 	)
-	(text "I_CP = 3,5 mA."
+	(text "I_CP = 1.8 mA (EV-ADF4372SD2Z, f_PFD = 100 MHz)"
 		(exclude_from_sim no)
 		(at 19.812 131.572 0)
 		(effects
@@ -2846,7 +2846,7 @@
 		)
 		(uuid "beaf72fa-dc88-448e-b6ae-b9649e425c88")
 	)
-	(text "Oscilador de Referência - 50MHz\n"
+	(text "Reference Oscillator - 100 MHz\n"
 		(exclude_from_sim no)
 		(at 44.45 51.054 0)
 		(effects
@@ -2871,7 +2871,7 @@
 		)
 		(uuid "caa60b15-6cdb-4a5b-9882-a1e3804a9935")
 	)
-	(text "Frequência e Passo"
+	(text "Frequency and Step"
 		(exclude_from_sim no)
 		(at -53.34 135.636 0)
 		(effects
@@ -3468,6 +3468,16 @@
 	)
 	(wire
 		(pts
+			(xy 138.43 73.66) (xy 167.64 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "30142736-5579-4e82-b637-5a89215cf475")
+	)
+	(wire
+		(pts
 			(xy 214.63 91.44) (xy 219.71 91.44)
 		)
 		(stroke
@@ -3568,7 +3578,7 @@
 	)
 	(wire
 		(pts
-			(xy 162.56 66.04) (xy 138.43 66.04)
+			(xy 138.43 66.04) (xy 162.56 66.04)
 		)
 		(stroke
 			(width 0)
@@ -4105,16 +4115,6 @@
 			(type default)
 		)
 		(uuid "a5ae3d31-4c8d-4682-bc77-304b11a87481")
-	)
-	(wire
-		(pts
-			(xy 167.64 73.66) (xy 138.43 73.66)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "aa519d72-79d3-4721-9508-c4f30c5c5f17")
 	)
 	(wire
 		(pts
@@ -10393,6 +10393,66 @@
 			"QPhPOT091ev1bHl0AuH7QDyiBAKBQPi+/APBFTHpE9uzLgAAAABJRU5ErkJggg=="
 		)
 	)
+	(label "RF_DIFF_BAL_P"
+		(at 185.42 72.39 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "20dc7732-652f-4bf1-bbd8-e141f1f91ec6")
+	)
+	(label "RF_DIFF_8N"
+		(at 142.24 68.58 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "4b889b3e-90b8-4b80-b030-89d990e5467a")
+	)
+	(label "RF_DIFF_8P"
+		(at 142.24 66.04 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "9dbe63b9-c6cb-4731-873d-2242ab279462")
+	)
+	(label "RF_DIFF_BAL_N"
+		(at 185.42 77.47 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "d0991c0c-d88e-4b58-a6d3-43f9d08ccb2a")
+	)
+	(label "RF_DIFF_16P"
+		(at 140.97 81.28 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "ea76559a-6824-43cf-bb35-ea32beb277cd")
+	)
+	(label "RF_DIFF_16N"
+		(at 140.97 83.82 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "f4192be7-372c-48c5-bb03-4a8b7f40e31c")
+	)
 	(hierarchical_label "MUXOUT"
 		(shape output)
 		(at 140.97 88.9 0)
@@ -10796,7 +10856,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Inductor_SMD:L_0402_1005Metric"
 			(at 120.65 21.082 90)
 			(hide yes)
 			(show_name no)
@@ -12813,7 +12873,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "a441e5cf-c09f-4f01-8df6-c224cabf0f89")
 		(property "Reference" "R62"
 			(at 55.88 72.3899 0)
@@ -12989,7 +13049,7 @@
 				)
 			)
 		)
-		(property "Value" "CCHD-575-50-50.000"
+		(property "Value" "CCHD-575-50-100.000"
 			(at 40.64 55.88 0)
 			(show_name no)
 			(do_not_autoplace no)

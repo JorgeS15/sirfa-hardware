@@ -7,7 +7,7 @@
 	(title_block
 		(title "System of Interrogation via RF for Autentication")
 		(date "2026-12-11")
-		(rev "0.8")
+		(rev "0.9")
 		(company "University of Leiria e Oeste - School of Technology and Management")
 		(comment 1 "BSc in Electrical and Computer Engineering")
 		(comment 2 "Jorge Santos")
@@ -1907,6 +1907,16 @@
 		)
 		(uuid "fe0c7d3c-cbf0-434d-ae0a-9feecb804d8b")
 	)
+	(label "RF_DET_INT"
+		(at 114.3 96.52 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "1672a572-71bb-45aa-befb-c05ed6f36de0")
+	)
 	(hierarchical_label "ENBL"
 		(shape input)
 		(at 124.46 74.93 0)
@@ -2881,7 +2891,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric_Pad0.74x0.62mm_HandSolder"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric_Pad0.72x0.64mm_HandSolder"
 			(at 97.79 67.31 0)
 			(hide yes)
 			(show_name no)
@@ -3315,7 +3325,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric_Pad0.74x0.62mm_HandSolder"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric_Pad0.72x0.64mm_HandSolder"
 			(at 177.8 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -3576,7 +3586,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric_Pad0.74x0.62mm_HandSolder"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric_Pad0.72x0.64mm_HandSolder"
 			(at 182.88 76.2 0)
 			(hide yes)
 			(show_name no)

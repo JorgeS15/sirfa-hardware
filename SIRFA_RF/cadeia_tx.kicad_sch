@@ -7,7 +7,7 @@
 	(title_block
 		(title "System of Interrogation via RF for Autentication")
 		(date "2026-12-11")
-		(rev "0.8")
+		(rev "0.9")
 		(company "University of Leiria e Oeste - School of Technology and Management")
 		(comment 1 "BSc in Electrical and Computer Engineering")
 		(comment 2 "Jorge Santos")
@@ -676,6 +676,116 @@
 			(type default)
 		)
 		(uuid "ff9138b5-074a-4bbf-be57-2005d7ef5534")
+	)
+	(label "RF_TX_SYN_ATT"
+		(at 49.53 73.66 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "0cbce5b4-dbf4-47a9-ba2e-9ddbb38579a4")
+	)
+	(label "RF_TX_LPF8_SW1"
+		(at 128.27 73.66 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "19bd70e6-01c5-48e4-872e-e5f2a6f1f3d7")
+	)
+	(label "RF_TX_SW1_LPF6"
+		(at 158.75 73.66 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "3daf7672-b1ec-4b75-be6c-5738e950e5ac")
+	)
+	(label "RF_TX_AMP_LPF8"
+		(at 106.68 73.66 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "3e698561-dd5e-42aa-996b-4cb99d861b8e")
+	)
+	(label "RF_TX_SW2_CPL"
+		(at 213.36 73.66 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "4f7ef6a7-54dd-4bdc-8c26-c519736ae42e")
+	)
+	(label "RF_TX_CPL_DET"
+		(at 228.6 88.9 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "5df840d0-102f-4ff3-a5cc-b7ae657a9be5")
+	)
+	(label "RF_TX_CPL_ANT"
+		(at 236.22 73.66 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "923c0fc3-70a4-4283-a6cf-95041fedb90e")
+	)
+	(label "RF_TX_LPF6_SW2"
+		(at 181.61 73.66 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "a211f1da-f8b5-44a8-b605-d4f6c7aed369")
+	)
+	(label "RF_TX_ATT_AMP"
+		(at 78.74 73.66 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "b690643d-91dc-494c-a86c-5083e8ca6dc9")
+	)
+	(label "RF_TX_BYPASS"
+		(at 165.1 86.36 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "cafb6415-8a73-4079-a4bb-4698b5984efe")
+	)
+	(label "RF_TX_ISO_DET"
+		(at 195.58 88.9 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "e67101d7-69fb-4cd5-a021-3507a5d05cb0")
 	)
 	(global_label "3V3_SYN"
 		(shape input)

@@ -7,7 +7,7 @@
 	(title_block
 		(title "System of Interrogation via RF for Autentication")
 		(date "2026-12-11")
-		(rev "0.8")
+		(rev "0.9")
 		(company "University of Leiria e Oeste - School of Technology and Management")
 		(comment 1 "BSc in Electrical and Computer Engineering")
 		(comment 2 "Jorge Santos")
@@ -1519,6 +1519,26 @@
 		)
 		(uuid "fffd3d79-d457-4748-b084-d3317769fde4")
 	)
+	(label "RF_AMP_OUT_INT"
+		(at 182.88 71.12 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "8477ff76-0e08-44ea-a871-74dc10d4a6c6")
+	)
+	(label "RF_AMP_IN_INT"
+		(at 77.47 76.2 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "e277b516-0b95-41c1-a7de-9985dc0d8913")
+	)
 	(hierarchical_label "RF_IN"
 		(shape input)
 		(at 64.77 76.2 180)
@@ -1586,7 +1606,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Inductor_SMD:L_0402_1005Metric"
 			(at 86.36 69.85 0)
 			(hide yes)
 			(show_name no)
@@ -1835,7 +1855,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric_Pad0.74x0.62mm_HandSolder"
+		(property "Footprint" "Inductor_SMD:L_0402_1005Metric"
 			(at 180.34 60.96 0)
 			(hide yes)
 			(show_name no)

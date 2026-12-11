@@ -7,7 +7,7 @@
 	(title_block
 		(title "System of Interrogation via RF for Autentication")
 		(date "2026-12-11")
-		(rev "0.8")
+		(rev "0.9")
 		(company "University of Leiria e Oeste - School of Technology and Management")
 		(comment 1 "BSc in Electrical and Computer Engineering")
 		(comment 2 "Jorge Santos")
@@ -529,7 +529,7 @@
 			(embedded_fonts no)
 		)
 	)
-	(text "ESD106-B1-W0201"
+	(text "Littelfuse PGB1010402 (0402)"
 		(exclude_from_sim no)
 		(at 145.542 109.474 0)
 		(effects
@@ -539,18 +539,6 @@
 			)
 		)
 		(uuid "1440b539-5153-4c1a-98f9-5548ebb9b7c5")
-	)
-	(text "Procurar alternativas\n0402 a pedido de LM"
-		(exclude_from_sim no)
-		(at 130.048 105.664 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-				(color 255 0 0 1)
-			)
-			(justify right)
-		)
-		(uuid "b357a177-a425-4a02-b2d0-b3bb5664de1b")
 	)
 	(junction
 		(at 133.35 99.06)
@@ -879,7 +867,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "ESD101-B1-02EL"
+		(property "Value" "PGB1010402"
 			(at 135.89 106.6799 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -890,7 +878,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Diode_SMD:Infineon_SG-WLL-2-3_0.58x0.28_P0.36mm"
+		(property "Footprint" "Diode_SMD:D_0402_1005Metric"
 			(at 133.35 105.41 0)
 			(hide yes)
 			(show_name no)
