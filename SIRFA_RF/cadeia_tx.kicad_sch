@@ -5,11 +5,11 @@
 	(uuid "cbeadcab-4509-44a3-8fda-fdf3d2b851ff")
 	(paper "A4")
 	(title_block
-		(title "Sistema de Interrogação por RF para Autenticação")
-		(date "2026-12-06")
-		(rev "0.7")
-		(company "Universidade de Leiria e Oeste - Escola Superior de Tecnologia e Gestão")
-		(comment 1 "Licenciatura em Engenharia Eletrotécnica e de Computadores")
+		(title "System of Interrogation via RF for Autentication")
+		(date "2026-12-11")
+		(rev "0.8")
+		(company "University of Leiria e Oeste - School of Technology and Management")
+		(comment 1 "BSc in Electrical and Computer Engineering")
 		(comment 2 "Jorge Santos")
 	)
 	(lib_symbols
@@ -164,6 +164,28 @@
 			)
 			(embedded_fonts no)
 		)
+	)
+	(rectangle
+		(start 53.34 50.8)
+		(end 109.22 97.79)
+		(stroke
+			(width 0)
+			(type dash)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "1a8357d3-1ddb-4c8a-9747-6467544b9013")
+	)
+	(text "RF Power Control"
+		(exclude_from_sim no)
+		(at 61.722 49.784 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "cf17e687-751a-425c-93d1-a846dbad8876")
 	)
 	(wire
 		(pts

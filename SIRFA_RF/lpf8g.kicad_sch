@@ -5,11 +5,11 @@
 	(uuid "9aa4ad93-ed8f-4e41-a721-1bf446a0f5ca")
 	(paper "A4")
 	(title_block
-		(title "Sistema de Interrogação por RF para Autenticação")
-		(date "2026-12-06")
-		(rev "0.7")
-		(company "Universidade de Leiria e Oeste - Escola Superior de Tecnologia e Gestão")
-		(comment 1 "Licenciatura em Engenharia Eletrotécnica e de Computadores")
+		(title "System of Interrogation via RF for Autentication")
+		(date "2026-12-11")
+		(rev "0.8")
+		(company "University of Leiria e Oeste - School of Technology and Management")
+		(comment 1 "BSc in Electrical and Computer Engineering")
 		(comment 2 "Jorge Santos")
 	)
 	(lib_symbols
