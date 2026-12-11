@@ -546,6 +546,14 @@
         "pattern": "*RF_DIFF_*"
       },
       {
+        "netclass": "RF_DIFF",
+        "pattern": "*RFAUX8*"
+      },
+      {
+        "netclass": "RF_50",
+        "pattern": "Net-(J*-In)"
+      },
+      {
         "netclass": "Default",
         "pattern": ""
       }

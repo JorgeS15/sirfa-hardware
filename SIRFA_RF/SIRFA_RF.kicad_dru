@@ -18,3 +18,13 @@
 (rule "RF_DIFF gap"
 	(condition "A.hasNetclass('RF_DIFF')")
 	(constraint diff_pair_gap (min 1.0mm) (opt 1.0mm) (max 1.0mm)))
+
+# Conectores SMA de montagem no bordo: o pad tem de chegar ao bordo da placa
+(rule "SMA no bordo"
+	(condition "A.memberOfFootprint('J*') || B.memberOfFootprint('J*')")
+	(constraint edge_clearance (min 0mm)))
+
+# Pads dos CI (QFN de passo 0,5 mm): a folga entre pads vem do footprint (0,177 mm)
+(rule "pads do mesmo footprint"
+	(condition "A.Type == 'Pad' && B.Type == 'Pad' && A.memberOfFootprint('U*') && B.memberOfFootprint('U*')")
+	(constraint clearance (min 0.15mm)))
