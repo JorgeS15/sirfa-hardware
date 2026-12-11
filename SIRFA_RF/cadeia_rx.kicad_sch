@@ -1420,19 +1420,19 @@
 			)
 		)
 	)
-	(symbol
-		(lib_id "power:GNDREF")
-		(at 64.77 83.82 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "81dc61e5-a049-4470-8ed8-99166f6c1c56")
-		(property "Reference" "#PWR0142"
-			(at 64.77 83.82 0)
+	(global_label "3V3_CTRL"
+		(shape input)
+		(at 64.77 83.82 270)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "ace11875-9c62-4c1e-bf1b-85838cee5f83")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 64.77 90 270)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1440,60 +1440,7 @@
 				(font
 					(size 1.27 1.27)
 				)
-			)
-		)
-		(property "Value" "GND"
-			(at 64.77 88.9 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 64.77 83.82 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 64.77 83.82 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GNDREF\" , reference supply ground"
-			(at 64.77 83.82 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "24d327ba-3cbc-4726-8031-442c4d369503")
-		)
-		(instances
-			(project "SIRFA_RF"
-				(path "/d919106d-9758-4d74-9133-dc92fb12733b/5ad4870f-0167-4b81-9d08-991e153d652c"
-					(reference "#PWR0142")
-					(unit 1)
-				)
+				(justify right)
 			)
 		)
 	)
@@ -2379,7 +2326,7 @@
 			)
 		)
 		(pin "RF1" passive
-			(at 73.66 73.66 0)
+			(at 73.66 78.74 0)
 			(uuid "a410e6b0-0f2e-46bf-afcb-c50c4f871723")
 			(effects
 				(font
@@ -2389,7 +2336,7 @@
 			)
 		)
 		(pin "RF2" passive
-			(at 73.66 78.74 0)
+			(at 73.66 73.66 0)
 			(uuid "64430340-1cd5-4084-aa21-fb11ca45807c")
 			(effects
 				(font

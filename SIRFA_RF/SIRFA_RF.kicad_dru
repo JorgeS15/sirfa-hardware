@@ -1,0 +1,20 @@
+(version 1)
+
+# Regras RF da placa SIRFA_RF
+# Substrato ZYF300CA-C 0,76 mm, er = 2,94 (README.md, secção "PCB da placa RF")
+# Microstrip 50 ohm: 1,9 mm (estimativa IPC-2141: 49,7 ohm)
+# Par diferencial 100 ohm: 1,61 mm / gap 1,0 mm (estimativa: ~95 ohm, a confirmar em solver 2D)
+# As regras do RF_DIFF vêm depois das do RF_50 porque as nets RF_DIFF_* também
+# encaixam no padrão *RF_* e, no KiCad, a última regra que se aplica é a que vale.
+
+(rule "RF_50 largura"
+	(condition "A.hasNetclass('RF_50')")
+	(constraint track_width (min 1.9mm) (opt 1.9mm) (max 1.9mm)))
+
+(rule "RF_DIFF largura"
+	(condition "A.hasNetclass('RF_DIFF')")
+	(constraint track_width (min 1.61mm) (opt 1.61mm) (max 1.61mm)))
+
+(rule "RF_DIFF gap"
+	(condition "A.hasNetclass('RF_DIFF')")
+	(constraint diff_pair_gap (min 1.0mm) (opt 1.0mm) (max 1.0mm)))
