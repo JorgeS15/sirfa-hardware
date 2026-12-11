@@ -13,9 +13,31 @@
 		(comment 2 "Jorge Santos")
 	)
 	(lib_symbols)
+	(rectangle
+		(start 53.34 50.8)
+		(end 109.22 90.17)
+		(stroke
+			(width 0)
+			(type dash)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "1a8357d3-1ddb-4c8a-9747-6467544b9013")
+	)
+	(text "RF Power Control"
+		(exclude_from_sim no)
+		(at 61.722 49.784 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "cf17e687-751a-425c-93d1-a846dbad8876")
+	)
 	(wire
 		(pts
-			(xy 217.17 104.14) (xy 214.63 104.14)
+			(xy 233.68 110.49) (xy 231.14 110.49)
 		)
 		(stroke
 			(width 0)
@@ -25,13 +47,23 @@
 	)
 	(wire
 		(pts
-			(xy 223.52 81.28) (xy 223.52 88.9)
+			(xy 223.52 81.28) (xy 223.52 95.25)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "0c630988-7f39-402f-a228-746c7a02a0da")
+	)
+	(wire
+		(pts
+			(xy 245.11 95.25) (xy 228.6 95.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0cd35ee9-cd4e-4636-bd38-e756e90d2e1f")
 	)
 	(wire
 		(pts
@@ -52,6 +84,16 @@
 			(type default)
 		)
 		(uuid "179bd5b5-2519-417f-adb1-b20451a99552")
+	)
+	(wire
+		(pts
+			(xy 204.47 95.25) (xy 204.47 110.49)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2d129309-3bbb-4c56-b635-073bbf8abb04")
 	)
 	(wire
 		(pts
@@ -85,7 +127,17 @@
 	)
 	(wire
 		(pts
-			(xy 223.52 88.9) (xy 187.96 88.9)
+			(xy 228.6 95.25) (xy 228.6 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5a427fe8-ab43-4932-9df6-242c51df5eaa")
+	)
+	(wire
+		(pts
+			(xy 223.52 95.25) (xy 204.47 95.25)
 		)
 		(stroke
 			(width 0)
@@ -175,7 +227,7 @@
 	)
 	(wire
 		(pts
-			(xy 176.53 104.14) (xy 173.99 104.14)
+			(xy 193.04 110.49) (xy 190.5 110.49)
 		)
 		(stroke
 			(width 0)
@@ -235,7 +287,7 @@
 	)
 	(wire
 		(pts
-			(xy 228.6 81.28) (xy 228.6 96.52)
+			(xy 245.11 95.25) (xy 245.11 102.87)
 		)
 		(stroke
 			(width 0)
@@ -272,16 +324,6 @@
 			(type default)
 		)
 		(uuid "e0b60632-d4bf-4069-87ac-e109e2a6f533")
-	)
-	(wire
-		(pts
-			(xy 187.96 88.9) (xy 187.96 96.52)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f2bb464a-07bb-4e3a-94d9-61e1408c4685")
 	)
 	(wire
 		(pts
@@ -463,7 +505,7 @@
 	)
 	(global_label "5V_DET"
 		(shape input)
-		(at 173.99 104.14 180)
+		(at 190.5 110.49 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -473,7 +515,7 @@
 		)
 		(uuid "95caa3e8-d149-4d9f-b629-e617f341ffca")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 164.3525 104.14 0)
+			(at 180.8625 110.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -487,7 +529,7 @@
 	)
 	(global_label "5V_DET"
 		(shape input)
-		(at 214.63 104.14 180)
+		(at 231.14 110.49 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -497,7 +539,7 @@
 		)
 		(uuid "b8d91af4-ee99-4048-819b-113ab0faa092")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 204.9925 104.14 0)
+			(at 221.5025 110.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1013,7 +1055,7 @@
 		)
 	)
 	(sheet
-		(at 217.17 96.52)
+		(at 233.68 102.87)
 		(size 22.86 15.24)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -1029,7 +1071,7 @@
 		)
 		(uuid "650f5a2c-df3c-4982-ab94-4ea2b19b9b92")
 		(property "Sheetname" "Detetor TX Acoplado"
-			(at 217.17 95.8084 0)
+			(at 233.68 102.1584 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1040,7 +1082,7 @@
 			)
 		)
 		(property "Sheetfile" "detetor.kicad_sch"
-			(at 217.17 112.3446 0)
+			(at 233.68 118.6946 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1052,7 +1094,7 @@
 			)
 		)
 		(pin "ENBL" input
-			(at 233.68 111.76 270)
+			(at 250.19 118.11 270)
 			(uuid "226ee5ed-969a-40ee-add3-422ff4ade4fe")
 			(effects
 				(font
@@ -1062,7 +1104,7 @@
 			)
 		)
 		(pin "RFIN" input
-			(at 228.6 96.52 90)
+			(at 245.11 102.87 90)
 			(uuid "58415794-324e-44a1-a670-dc41b591c671")
 			(effects
 				(font
@@ -1072,7 +1114,7 @@
 			)
 		)
 		(pin "TEMP" output
-			(at 228.6 111.76 270)
+			(at 245.11 118.11 270)
 			(uuid "304ec68b-ec90-495e-96b1-8066a48fd9ae")
 			(effects
 				(font
@@ -1082,7 +1124,7 @@
 			)
 		)
 		(pin "VDD" input
-			(at 217.17 104.14 180)
+			(at 233.68 110.49 180)
 			(uuid "7764f7c1-05bb-415f-b61d-179977f0aebc")
 			(effects
 				(font
@@ -1092,7 +1134,7 @@
 			)
 		)
 		(pin "VOUT" output
-			(at 223.52 111.76 270)
+			(at 240.03 118.11 270)
 			(uuid "1ff658b7-436e-4993-918d-a7eb9c9ecf69")
 			(effects
 				(font
@@ -1197,13 +1239,12 @@
 		)
 	)
 	(sheet
-		(at 176.53 96.52)
-		(size 22.86 15.24)
+		(at 196.85 110.49)
+		(size 15.24 22.86)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(stroke
 			(width 0.1524)
 			(type solid)
@@ -1213,7 +1254,7 @@
 		)
 		(uuid "c758c63b-b9fe-4a1f-b5d1-e4f04100be1e")
 		(property "Sheetname" "Detetor TX Isolado"
-			(at 176.53 95.8084 0)
+			(at 196.85 109.7784 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1224,7 +1265,7 @@
 			)
 		)
 		(property "Sheetfile" "detetor.kicad_sch"
-			(at 176.53 112.3446 0)
+			(at 196.85 126.3146 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1236,18 +1277,8 @@
 			)
 		)
 		(pin "ENBL" input
-			(at 193.04 111.76 270)
+			(at 212.09 127 0)
 			(uuid "06a998ee-ac52-47cf-a742-b80561993fc5")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "RFIN" input
-			(at 187.96 96.52 90)
-			(uuid "afd6dbc5-7e3b-45fb-a0d6-a2a8f7904422")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1255,34 +1286,44 @@
 				(justify right)
 			)
 		)
+		(pin "RFIN" input
+			(at 196.85 121.92 180)
+			(uuid "afd6dbc5-7e3b-45fb-a0d6-a2a8f7904422")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
 		(pin "TEMP" output
-			(at 187.96 111.76 270)
+			(at 212.09 121.92 0)
 			(uuid "ed58643a-2404-45c1-ad60-0e1edfd55f5e")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
 		(pin "VDD" input
-			(at 176.53 104.14 180)
+			(at 204.47 110.49 90)
 			(uuid "6a799729-c845-419e-8704-f2831acd699d")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
 		(pin "VOUT" output
-			(at 182.88 111.76 270)
+			(at 212.09 116.84 0)
 			(uuid "0d3ec4b9-8d66-4920-95ac-70e35a5f4b5b")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
 		(instances
