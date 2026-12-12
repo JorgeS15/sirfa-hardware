@@ -4348,7 +4348,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_2x13_P2.54mm_Vertical"
 			(at 172.72 63.5 0)
 			(hide yes)
 			(show_name no)
@@ -4965,7 +4965,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_2x13_P2.54mm_Vertical"
 			(at 63.5 63.5 0)
 			(hide yes)
 			(show_name no)
@@ -5116,7 +5116,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_2x08_P2.54mm_Vertical"
 			(at 63.5 132.08 0)
 			(hide yes)
 			(show_name no)
