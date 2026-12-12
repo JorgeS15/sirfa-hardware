@@ -32,7 +32,8 @@
 	(condition "A.Type == 'Pad' && B.Type == 'Pad' && A.memberOfFootprint('U*') && B.memberOfFootprint('U*')")
 	(constraint clearance (min 0.15mm)))
 
-# Folga entre as linhas RF e o cobre de massa do top (microstrip, não CPWG)
+# Folga entre as linhas RF e o cobre de massa do top (microstrip, não CPWG).
+# Dentro do courtyard dos CI vale a folga normal, para o pour chegar aos pinos GND.
 (rule "RF folga a zonas"
-	(condition "A.hasNetclass('RF_50') && B.Type == 'Zone'")
+	(condition "A.hasNetclass('RF_50') && B.Type == 'Zone' && !A.intersectsCourtyard('U*')")
 	(constraint clearance (min 0.8mm)))
