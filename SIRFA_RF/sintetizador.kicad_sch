@@ -676,7 +676,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "SIRFA:ADF4372BCCZ"
+		(symbol "SIRFA:ADF4371BCCZ"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -692,7 +692,7 @@
 					)
 				)
 			)
-			(property "Value" "ADF4372BCCZ"
+			(property "Value" "ADF4371BCCZ"
 				(at 30.48 11.5002 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -713,7 +713,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://www.analog.com/media/en/technical-documentation/data-sheets/ADF4372.pdf"
+			(property "Datasheet" "https://www.analog.com/media/en/technical-documentation/data-sheets/ADF4371.pdf"
 				(at 0 -45.72 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -724,7 +724,7 @@
 					)
 				)
 			)
-			(property "Description" "Sintetizador PLL+VCO 4-8 GHz (RF8x), 8-16 GHz (RF16x), LGA-48+EP"
+			(property "Description" "Sintetizador PLL+VCO 4-8 GHz (RF8x), 8-16 GHz (RF16x), 16-32 GHz (RF32x), LGA-48+EP"
 				(at 0 -49.53 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -735,7 +735,7 @@
 					)
 				)
 			)
-			(symbol "ADF4372BCCZ_0_1"
+			(symbol "ADF4371BCCZ_0_1"
 				(rectangle
 					(start -22.86 22.86)
 					(end 22.86 -30.48)
@@ -748,7 +748,7 @@
 					)
 				)
 			)
-			(symbol "ADF4372BCCZ_1_1"
+			(symbol "ADF4371BCCZ_1_1"
 				(pin power_in line
 					(at -15.24 -33.02 90)
 					(length 2.54)
@@ -911,10 +911,10 @@
 						)
 					)
 				)
-				(pin no_connect line
+				(pin output line
 					(at 25.4 -20.32 180)
 					(length 2.54)
-					(name "NC"
+					(name "RF32N"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -929,10 +929,10 @@
 						)
 					)
 				)
-				(pin no_connect line
+				(pin output line
 					(at 25.4 -22.86 180)
 					(length 2.54)
-					(name "NC"
+					(name "RF32P"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -986,7 +986,7 @@
 				(pin power_in line
 					(at -2.54 25.4 270)
 					(length 2.54)
-					(name "VCC_X1"
+					(name "VCC_X4"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1004,7 +1004,7 @@
 				(pin power_in line
 					(at 17.78 25.4 270)
 					(length 2.54)
-					(name "VDD_X1"
+					(name "VDD_X4"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -3128,13 +3128,597 @@
 		(at 30.48 66.04)
 		(uuid "8a52cbe8-7268-4af5-ac69-cc26c351b096")
 	)
-	(no_connect
-		(at 138.43 96.52)
-		(uuid "b2d50b41-eea3-468a-9f07-d8045facaa05")
+	(symbol
+		(lib_id "Device:C_Small")
+		(at 171.45 113.03 270)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "ab321674-3ee4-4b8f-95f7-722bac18a101")
+		(property "Reference" "C120"
+			(at 171.45 107.95 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "1pF"
+			(at 171.45 110.236 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric_Pad0.74x0.62mm_HandSolder"
+			(at 171.45 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 171.45 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 161.29 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "fb01493d-e976-4a3c-8c8f-85c6e5281868")
+		)
+		(pin "2"
+			(uuid "2ebbad0c-9129-4126-aafb-6eea49020de2")
+		)
+		(instances
+			(project "SIRFA_RF"
+				(path "/d919106d-9758-4d74-9133-dc92fb12733b/b6a8fbbb-1b49-4415-9369-9b4436f8291d/4223e6c2-1092-4c7f-a736-2e70bdffac65"
+					(reference "C120")
+					(unit 1)
+				)
+			)
+		)
 	)
-	(no_connect
-		(at 138.43 93.98)
-		(uuid "ee377445-3aa2-41e7-9392-022c8604b7ee")
+	(symbol
+		(lib_id "Device:C_Small")
+		(at 171.45 118.11 270)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "cd9a4396-d26b-49ad-8807-bae917f8d731")
+		(property "Reference" "C121"
+			(at 171.45 121.158 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "1pF"
+			(at 171.45 123.19 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric_Pad0.74x0.62mm_HandSolder"
+			(at 171.45 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 171.45 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 161.29 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c9821bd1-8e1d-43b6-9992-3ac5f46e925f")
+		)
+		(pin "2"
+			(uuid "4e7c6cc4-4781-4f61-85d1-7561f178504e")
+		)
+		(instances
+			(project "SIRFA_RF"
+				(path "/d919106d-9758-4d74-9133-dc92fb12733b/b6a8fbbb-1b49-4415-9369-9b4436f8291d/4223e6c2-1092-4c7f-a736-2e70bdffac65"
+					(reference "C121")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:Conn_Coaxial")
+		(at 182.88 113.03 0)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "bb1c0149-665b-4a66-947a-25cab84073d6")
+		(property "Reference" "J11"
+			(at 185.42 114.3 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "RF32N"
+			(at 185.42 111.76 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Connector_Coaxial:SMA_Amphenol_132289_EdgeMount"
+			(at 182.88 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 182.88 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "coaxial connector (BNC, SMA, SMB, SMC, Cinch/RCA, LEMO, ...)"
+			(at 182.88 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "51de4414-df74-41b1-8356-24bc9929f49b")
+		)
+		(pin "1"
+			(uuid "d8dfb898-5909-43d8-9350-e156ac90f360")
+		)
+		(instances
+			(project "SIRFA_RF"
+				(path "/d919106d-9758-4d74-9133-dc92fb12733b/b6a8fbbb-1b49-4415-9369-9b4436f8291d/4223e6c2-1092-4c7f-a736-2e70bdffac65"
+					(reference "J11")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:Conn_Coaxial")
+		(at 182.88 118.11 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "94bd0fbe-c85b-43d4-a685-b90fd6d755cb")
+		(property "Reference" "J12"
+			(at 185.42 116.84 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "RF32P"
+			(at 185.42 119.38 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Connector_Coaxial:SMA_Amphenol_132289_EdgeMount"
+			(at 182.88 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 182.88 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "coaxial connector (BNC, SMA, SMB, SMC, Cinch/RCA, LEMO, ...)"
+			(at 182.88 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "6249b240-b714-4a3a-bae9-3e9bb14ee240")
+		)
+		(pin "1"
+			(uuid "1b625b42-b580-4ac5-ae3a-b50ca005776d")
+		)
+		(instances
+			(project "SIRFA_RF"
+				(path "/d919106d-9758-4d74-9133-dc92fb12733b/b6a8fbbb-1b49-4415-9369-9b4436f8291d/4223e6c2-1092-4c7f-a736-2e70bdffac65"
+					(reference "J12")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GNDREF")
+		(at 182.88 107.95 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "440406ce-4f9f-41ee-bef4-34b6164c54b4")
+		(property "Reference" "#PWR0190"
+			(at 182.88 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 182.88 103.632 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 182.88 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 182.88 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GNDREF\" , reference supply ground"
+			(at 182.88 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "0e47639f-4a41-4cb5-9869-d6eb4fab4f28")
+		)
+		(instances
+			(project "SIRFA_RF"
+				(path "/d919106d-9758-4d74-9133-dc92fb12733b/b6a8fbbb-1b49-4415-9369-9b4436f8291d/4223e6c2-1092-4c7f-a736-2e70bdffac65"
+					(reference "#PWR0190")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GNDREF")
+		(at 182.88 123.19 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "ca4268d5-a8e9-42fe-9749-a709d75cb17d")
+		(property "Reference" "#PWR0191"
+			(at 182.88 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 182.88 127.508 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 182.88 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 182.88 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GNDREF\" , reference supply ground"
+			(at 182.88 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e848c0ea-795b-472a-97be-39b900bff7cb")
+		)
+		(instances
+			(project "SIRFA_RF"
+				(path "/d919106d-9758-4d74-9133-dc92fb12733b/b6a8fbbb-1b49-4415-9369-9b4436f8291d/4223e6c2-1092-4c7f-a736-2e70bdffac65"
+					(reference "#PWR0191")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 138.43 93.98) (xy 157.48 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "618e6c81-e9a5-4e4f-950b-fe4e508415cb")
+	)
+	(wire
+		(pts
+			(xy 157.48 93.98) (xy 157.48 113.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "db22cb95-2fcf-46b2-981c-54d8423ae384")
+	)
+	(wire
+		(pts
+			(xy 157.48 113.03) (xy 168.91 113.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "388f7b26-e3ea-4fb7-b440-ef8df01514c5")
+	)
+	(wire
+		(pts
+			(xy 138.43 96.52) (xy 154.94 96.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8eae927c-b7cb-471a-9ef7-afbedc827d52")
+	)
+	(wire
+		(pts
+			(xy 154.94 96.52) (xy 154.94 118.11)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1e08bcae-e25d-422d-84b7-6a66fe00c446")
+	)
+	(wire
+		(pts
+			(xy 154.94 118.11) (xy 168.91 118.11)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9a067b9b-ca5a-471f-abb3-a48bd2b506cc")
+	)
+	(wire
+		(pts
+			(xy 173.99 113.03) (xy 177.8 113.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "eaf1d213-94f7-48dd-8383-2e97d75d778e")
+	)
+	(wire
+		(pts
+			(xy 173.99 118.11) (xy 177.8 118.11)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ff49ac44-d07e-468a-91e6-3ca4a1515641")
+	)
+	(label "RF_DIFF_32N"
+		(at 140.97 93.98 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "8ddbf8e9-ef7d-45a4-ace4-cb1e1eb7cabd")
+	)
+	(label "RF_DIFF_32P"
+		(at 140.97 96.52 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "e363348d-3c46-4701-8790-b82a20c9f7a7")
+	)
+	(text "16 GHz - 32 GHz\noutputs"
+		(exclude_from_sim no)
+		(at 190.5 115.316 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+				(bold yes)
+				(color 0 0 255 1)
+			)
+			(justify left)
+		)
+		(uuid "8298e6ed-cb2a-47e6-85ed-c10b74f4ba8d")
 	)
 	(wire
 		(pts
@@ -12607,7 +13191,7 @@
 		)
 	)
 	(symbol
-		(lib_id "SIRFA:ADF4372BCCZ")
+		(lib_id "SIRFA:ADF4371BCCZ")
 		(at 113.03 73.66 0)
 		(unit 1)
 		(body_style 1)
@@ -12628,7 +13212,7 @@
 				)
 			)
 		)
-		(property "Value" "ADF4372BCCZ"
+		(property "Value" "ADF4371BCCZ"
 			(at 143.51 62.1598 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12649,7 +13233,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.analog.com/media/en/technical-documentation/data-sheets/ADF4372.pdf"
+		(property "Datasheet" "https://www.analog.com/media/en/technical-documentation/data-sheets/ADF4371.pdf"
 			(at 113.03 119.38 0)
 			(hide yes)
 			(show_name no)
@@ -12660,7 +13244,7 @@
 				)
 			)
 		)
-		(property "Description" "Sintetizador PLL+VCO 4-8 GHz (RF8x), 8-16 GHz (RF16x), LGA-48+EP"
+		(property "Description" "Sintetizador PLL+VCO 4-8 GHz (RF8x), 8-16 GHz (RF16x), 16-32 GHz (RF32x), LGA-48+EP"
 			(at 113.03 123.19 0)
 			(hide yes)
 			(show_name no)
