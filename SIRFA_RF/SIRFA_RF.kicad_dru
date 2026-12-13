@@ -1,21 +1,19 @@
 (version 1)
 
 # Regras RF da placa SIRFA_RF
-# Substrato ZYF300CA-C 0,76 mm, er = 2,94 (README.md, secção "PCB da placa RF")
-# Microstrip 50 ohm por banda (Hammerstad-Jensen + dispersao de Kirschning-Jansen):
-#   ate 8 GHz (cadeias TX/RX, J6/J7): 1,9 mm (49,9 a 50,1 ohm)
-#   8 a 16 GHz (J1/J2): 1,95 mm (49,3 a 50,2 ohm)
-#   16 a 32 GHz (J11/J12): 2,05 mm (48,7 a 52,2 ohm)
-# Par diferencial 100 ohm: 1,61 mm / gap 1,0 mm (estimativa: ~95 ohm, a confirmar em solver 2D)
+# Substrato RO4350B 0,508 mm (branch pcb-rogers), er de projeto 3,66 e tan d 0,0037 (datasheet Rogers)
+# Microstrip 50 ohm por banda (Hammerstad-Jensen + dispersao de Kirschning-Jansen, SIRFA_RF/calc):
+#   ate 16 GHz (cadeias TX/RX, J6/J7, J1/J2): 1,08 mm (49,8 a 50,3 ohm)
+#   16 a 32 GHz (J11/J12): 1,13 mm (49,0 a 51,1 ohm)
+# Par diferencial 100 ohm: 1,61 mm / gap 1,0 mm, calculado para o PTFE de 0,76 mm; nao recalculado para o RO4350B
 # As regras do RF_DIFF vêm depois das do RF_50 porque as nets RF_DIFF_* também
 # encaixam no padrão *RF_* e, no KiCad, a última regra que se aplica é a que vale.
 # Largura mínima 0,2 mm: junto aos pads dos CI (QFN de 0,25 mm) e nos troços
-# eletricamente curtos (< ~3 mm, menos de lambda/8 a 8 GHz) a pista estreita
-# para a largura do pad; o troço longo usa 1,9 mm.
+# eletricamente curtos a pista estreita para a largura do pad.
 
 (rule "RF_50 largura"
 	(condition "A.hasNetclass('RF_50')")
-	(constraint track_width (min 0.2mm) (opt 1.9mm) (max 2.05mm)))
+	(constraint track_width (min 0.2mm) (opt 1.08mm) (max 1.13mm)))
 
 (rule "RF_DIFF largura"
 	(condition "A.hasNetclass('RF_DIFF')")
