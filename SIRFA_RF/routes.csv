@@ -1,0 +1,65 @@
+Net,Track and arc length (mm),Track widths (mm),Layers
+/Cadeia RX/AmplificadorRX/RF_AMP_IN_INT,6.7459,0.28 / 0.3 / 0.6,F.Cu
+/Cadeia RX/AmplificadorRX/RF_AMP_OUT_INT,7.8186,0.28 / 0.3 / 0.6,F.Cu
+/Cadeia RX/AtenuadorRX1/RF_ATT_IN_INT,1.6916,0.25 / 0.6,F.Cu
+/Cadeia RX/AtenuadorRX1/RF_ATT_OUT_INT,1.6916,0.25 / 0.6,F.Cu
+/Cadeia RX/AtenuadorRX2/RF_ATT_IN_INT,1.6916,0.25 / 0.6,F.Cu
+/Cadeia RX/AtenuadorRX2/RF_ATT_OUT_INT,1.6916,0.25 / 0.6,F.Cu
+/Cadeia RX/Detetor RX/RF_DET_INT,1.7301,0.28 / 0.6,F.Cu
+/Cadeia RX/P5,4.3525,0.6 / 1.12,F.Cu
+/Cadeia RX/RF_RX_ANT_LNA,10.2716,0.25 / 0.5 / 0.62 / 1.12,F.Cu
+/Cadeia RX/RF_RX_ATT1_ATT2,4.4518,0.25 / 0.62,F.Cu
+/Cadeia RX/RF_RX_ATT2_LPF8,4.7248,0.25 / 0.45 / 0.62,F.Cu
+/Cadeia RX/RF_RX_BYPASS,23.4648,0.25 / 1.12,F.Cu
+/Cadeia RX/RF_RX_DIV_ATT1,3.8825,0.24 / 0.62,F.Cu
+/Cadeia RX/RF_RX_DIV_J5,23.7339,0.5 / 0.6 / 1.12,F.Cu
+/Cadeia RX/RF_RX_LNA_DIV,2.2742,0.5 / 0.62,F.Cu
+/Cadeia RX/RF_RX_LPF6_SW2,10.3446,0.25 / 1.12,F.Cu
+/Cadeia RX/RF_RX_LPF8_SW1,2.4093,0.25 / 0.45,F.Cu
+/Cadeia RX/RF_RX_SW1_LPF6,10.1778,0.25 / 1.12,F.Cu
+/Cadeia RX/RF_RX_SW2_DET,5.9805,0.25 / 0.5 / 0.62,F.Cu
+/Cadeia TX/AmplificadorTX/RF_AMP_IN_INT,7.8159,0.28 / 0.3 / 0.6,F.Cu
+/Cadeia TX/AmplificadorTX/RF_AMP_OUT_INT,7.8186,0.28 / 0.3 / 0.6,F.Cu
+/Cadeia TX/Atenuador/RF_ATT_IN_INT,1.6916,0.25 / 0.6,F.Cu
+/Cadeia TX/Atenuador/RF_ATT_OUT_INT,1.6916,0.25 / 0.6,F.Cu
+/Cadeia TX/Detetor TX Acoplado/RF_DET_INT,1.7301,0.28 / 0.6,F.Cu
+/Cadeia TX/Detetor TX Isolado/RF_DET_INT,1.7301,0.28 / 0.6,F.Cu
+/Cadeia TX/RF_TX_AMP_LPF8,7.3819,0.45 / 0.62 / 1.12,F.Cu
+/Cadeia TX/RF_TX_ATT_AMP,11.6815,0.62 / 1.12,F.Cu
+/Cadeia TX/RF_TX_BYPASS,23.5048,0.25 / 1.12,F.Cu
+/Cadeia TX/RF_TX_CPL_ANT,1.8629,0.6 / 1.12,F.Cu
+/Cadeia TX/RF_TX_CPL_DET,14.8866,0.5 / 0.6 / 0.62 / 1.12,F.Cu
+/Cadeia TX/RF_TX_ISO_DET,11.5114,0.25 / 0.5 / 0.6 / 0.62 / 1.12,F.Cu
+/Cadeia TX/RF_TX_LPF6_SW2,10.3446,0.25 / 1.12,F.Cu
+/Cadeia TX/RF_TX_LPF8_SW1,2.4093,0.25 / 0.45,F.Cu
+/Cadeia TX/RF_TX_SW1_LPF6,10.1778,0.25 / 1.12,F.Cu
+/Cadeia TX/RF_TX_SW2_CPL,2.8767,0.25 / 0.6,F.Cu
+/Cadeia TX/RF_TX_SYN_ATT,2.279,0.356 / 0.62 / 1.12,F.Cu
+/Cadeia TX/Sintetizador/P1,2.5025,0.6 / 1.12,F.Cu
+/Cadeia TX/Sintetizador/P11,2.4275,0.6 / 1.17,F.Cu
+/Cadeia TX/Sintetizador/P12,2.4275,0.6 / 1.17,F.Cu
+/Cadeia TX/Sintetizador/P2,2.5025,0.6 / 1.12,F.Cu
+/Cadeia TX/Sintetizador/P6,9.8525,0.6 / 1.12,F.Cu
+/Cadeia TX/Sintetizador/P7,9.8525,0.6 / 1.12,F.Cu
+/Cadeia TX/Sintetizador/RF_DIFF_16N,15.3497,0.25 / 0.5 / 0.6 / 0.87 / 1.12,F.Cu
+/Cadeia TX/Sintetizador/RF_DIFF_16P,15.3497,0.25 / 0.5 / 0.6 / 0.87 / 1.12,F.Cu
+/Cadeia TX/Sintetizador/RF_DIFF_32N,33.9458,0.25 / 0.5 / 0.6 / 0.87 / 1.17,F.Cu
+/Cadeia TX/Sintetizador/RF_DIFF_32P,33.9459,0.25 / 0.5 / 0.6 / 0.87 / 1.17,F.Cu
+/Cadeia TX/Sintetizador/RF_DIFF_8N,67.8587,0.25 / 0.5 / 0.6 / 0.87 / 1.12,F.Cu
+/Cadeia TX/Sintetizador/RF_DIFF_8P,67.8587,0.25 / 0.5 / 0.6 / 0.87 / 1.12,F.Cu
+/Cadeia TX/Sintetizador/RF_DIFF_BAL_N,1.3081,0.356,F.Cu
+/Cadeia TX/Sintetizador/RF_DIFF_BAL_P,1.3081,0.356,F.Cu
+Net-(C32-Pad2),4.855,0.22,F.Cu
+Net-(C33-Pad2),1.45,0.22,F.Cu
+Net-(D3-A1),3.0525,0.6 / 1.12,F.Cu
+Net-(R11-Pad1),1.105,0.22,F.Cu
+Net-(U1-CPOUT),3.9244,0.22,F.Cu
+Net-(U1-REFN),4.6885,0.25,F.Cu
+Net-(U1-REFP),1.5841,0.25,F.Cu
+Net-(U1-RFAUX8N),1.74,0.25,F.Cu
+Net-(U1-RFAUX8P),1.74,0.25,F.Cu
+Net-(U1-VTUNE),10.339,0.22,F.Cu
+Net-(U23-INLO),2.5476,0.2 / 0.25,F.Cu
+Net-(U24-INLO),1.4728,0.2 / 0.25,F.Cu
+Net-(U5-INLO),3.8015,0.25,F.Cu
+Net-(XTAL1-OUTPUT),13.6626,0.42,F.Cu

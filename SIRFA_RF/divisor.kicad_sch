@@ -221,6 +221,7 @@
 	(symbol
 		(lib_id "SIRFA:PDR06390")
 		(at 144.78 97.79 0)
+		(mirror x)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)

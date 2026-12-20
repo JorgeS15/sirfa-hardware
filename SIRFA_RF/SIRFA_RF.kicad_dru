@@ -1,11 +1,9 @@
 (version 1)
 
 # Regras RF da placa SIRFA_RF
-# Substrato RO4350B 0,508 mm (branch pcb-rogers), er de projeto 3,66 e tan d 0,0037 (datasheet Rogers)
-# Microstrip 50 ohm por banda (Hammerstad-Jensen + dispersao de Kirschning-Jansen, SIRFA_RF/calc):
-#   ate 16 GHz (cadeias TX/RX, J6/J7, J1/J2): 1,08 mm (49,8 a 50,3 ohm)
-#   16 a 32 GHz (J11/J12): 1,13 mm (49,0 a 51,1 ohm)
-# Par diferencial 100 ohm: 1,61 mm / gap 1,0 mm, calculado para o PTFE de 0,76 mm; nao recalculado para o RO4350B
+# RO4350B 0.51 mm, Dk 3.48 (process), Df 0.0037, Cu 35 um.
+# Microstrip 1.12 mm to 16 GHz, 1.17 mm J11/J12.
+# Fanout local U1, passo 0,50 mm e pads de 0,25 mm. Sem alvo diferencial validado.
 # As regras do RF_DIFF vêm depois das do RF_50 porque as nets RF_DIFF_* também
 # encaixam no padrão *RF_* e, no KiCad, a última regra que se aplica é a que vale.
 # Largura mínima 0,2 mm: junto aos pads dos CI (QFN de 0,25 mm) e nos troços
@@ -13,15 +11,15 @@
 
 (rule "RF_50 largura"
 	(condition "A.hasNetclass('RF_50')")
-	(constraint track_width (min 0.2mm) (opt 1.08mm) (max 1.13mm)))
+	(constraint track_width (min 0.2mm) (opt 1.12mm) (max 1.17mm)))
 
 (rule "RF_DIFF largura"
 	(condition "A.hasNetclass('RF_DIFF')")
-	(constraint track_width (min 0.2mm) (opt 1.61mm) (max 1.9mm)))
+	(constraint track_width (min 0.2mm) (opt 1.12mm) (max 1.17mm)))
 
 (rule "RF_DIFF gap"
-	(condition "A.hasNetclass('RF_DIFF')")
-	(constraint diff_pair_gap (min 1.0mm) (opt 1.0mm) (max 1.0mm)))
+ (condition "A.NetName == '*/RF_DIFF_BAL_*'")
+ (constraint diff_pair_gap (min 1.0mm) (opt 1.0mm) (max 1.0mm)))
 
 # Conectores SMA de montagem no bordo: o pad tem de chegar ao bordo da placa
 (rule "SMA no bordo"
@@ -52,3 +50,29 @@
 (rule "mezaninos plano entre pinos"
 	(condition "A.Type == 'Zone' && (B.memberOfFootprint('J8') || B.memberOfFootprint('J9') || B.memberOfFootprint('J10'))")
 	(constraint clearance (min 0.2mm)))
+
+(rule "RF8 RF16 RF32 coupled pairs"
+ (condition "A.NetName == '*/RF_DIFF_*' && A.NetName != '*/RF_DIFF_BAL_*'")
+ (constraint diff_pair_gap (min 0.59mm) (opt 0.60mm)))
+
+(rule "U1 local escape"
+ (condition "A.hasNetclass('RF_DIFF') && A.intersectsCourtyard('U1') && B.intersectsCourtyard('U1')")
+ (constraint diff_pair_gap (min 0.25mm) (opt 0.25mm)))
+
+(rule "RF32"
+ (condition "A.NetName == '/Cadeia TX/Sintetizador/P11' || A.NetName == '/Cadeia TX/Sintetizador/P12'")
+ (constraint track_width (min 0.2mm) (opt 1.17mm) (max 1.17mm)))
+
+(rule "B.Cu GND only"
+ (layer "B.Cu")
+ (condition "A.NetName != 'GND'")
+ (constraint disallow track via zone))
+(rule "Filtro de malha - afastamento de sinais"
+ (layer "F.Cu")
+ (condition "(A.NetName == 'Net-(U1-CPOUT)' || A.NetName == 'Net-(U1-VTUNE)' || A.NetName == 'Net-(R11-Pad1)' || A.NetName == 'Net-(C32-Pad2)' || A.NetName == 'Net-(C33-Pad2)') && (B.NetName == 'SYN_SCLK' || B.NetName == 'SYN_MUXOUT' || B.NetName == 'SYN_CE' || B.NetName == 'SYN_*' || B.NetName == 'Net-(XTAL1-OUTPUT)' || B.NetName == 'Net-(J*-In)' || B.hasNetclass('RF_50') || B.hasNetclass('RF_DIFF')) && !A.intersectsCourtyard('U1')")
+ (constraint clearance (min 0.75mm)))
+
+
+(rule "Afastamento ao plano para os seis ramos RF"
+ (condition "A.NetName == '*/RF_DIFF_*' && A.NetName != '*/RF_DIFF_BAL_*' && B.Type == 'Zone' && !A.intersectsCourtyard('U*')")
+ (constraint clearance (min 0.8mm)))
