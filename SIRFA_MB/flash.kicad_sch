@@ -7,7 +7,7 @@
 	(title_block
 		(title "System of Interrogation via RF for Autentication")
 		(date "2026-12-22")
-		(rev "0.5")
+		(rev "0.6")
 		(company "University of Leiria e Oeste - School of Technology and Management")
 		(comment 1 "BSc in Electrical and Computer Engineering")
 		(comment 2 "Jorge Santos")
@@ -1437,7 +1437,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "0e3df960-2158-5712-9807-c37ba5780c42")
-		(property "Reference" "#PWR085"
+		(property "Reference" "#PWR086"
 			(at 140.97 113.03 0)
 			(hide yes)
 			(show_name no)
@@ -1497,7 +1497,7 @@
 		(instances
 			(project "SIRFA_MB"
 				(path "/d8a1e6bb-900b-467b-b9ac-6892da177175/770efc34-4096-4802-a4cc-f5fa8244b1cc/be1e1ba1-e528-4585-8c0e-9e9c730c0161"
-					(reference "#PWR085")
+					(reference "#PWR086")
 					(unit 1)
 				)
 			)
@@ -1514,7 +1514,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "1682c0c4-775e-5afc-9bac-b34abd412e46")
-		(property "Reference" "#PWR084"
+		(property "Reference" "#PWR085"
 			(at 195.58 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -1574,7 +1574,7 @@
 		(instances
 			(project "SIRFA_MB"
 				(path "/d8a1e6bb-900b-467b-b9ac-6892da177175/770efc34-4096-4802-a4cc-f5fa8244b1cc/be1e1ba1-e528-4585-8c0e-9e9c730c0161"
-					(reference "#PWR084")
+					(reference "#PWR085")
 					(unit 1)
 				)
 			)
@@ -1753,7 +1753,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "90974d62-ab98-5e15-b688-69aaaa35b028")
-		(property "Reference" "#PWR083"
+		(property "Reference" "#PWR084"
 			(at 182.88 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -1813,7 +1813,7 @@
 		(instances
 			(project "SIRFA_MB"
 				(path "/d8a1e6bb-900b-467b-b9ac-6892da177175/770efc34-4096-4802-a4cc-f5fa8244b1cc/be1e1ba1-e528-4585-8c0e-9e9c730c0161"
-					(reference "#PWR083")
+					(reference "#PWR084")
 					(unit 1)
 				)
 			)
@@ -1992,7 +1992,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ddbb4e5f-0bd2-529e-858d-84031183aa2c")
-		(property "Reference" "#PWR082"
+		(property "Reference" "#PWR083"
 			(at 170.18 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -2052,7 +2052,7 @@
 		(instances
 			(project "SIRFA_MB"
 				(path "/d8a1e6bb-900b-467b-b9ac-6892da177175/770efc34-4096-4802-a4cc-f5fa8244b1cc/be1e1ba1-e528-4585-8c0e-9e9c730c0161"
-					(reference "#PWR082")
+					(reference "#PWR083")
 					(unit 1)
 				)
 			)

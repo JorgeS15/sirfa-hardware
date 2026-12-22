@@ -7,7 +7,7 @@
 	(title_block
 		(title "System of Interrogation via RF for Autentication")
 		(date "2026-12-22")
-		(rev "0.5")
+		(rev "0.6")
 		(company "University of Leiria e Oeste - School of Technology and Management")
 		(comment 1 "BSc in Electrical and Computer Engineering")
 		(comment 2 "Jorge Santos")
@@ -1465,7 +1465,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "0a74155e-521a-5c28-9ea0-df296b7377b9")
-		(property "Reference" "#PWR0204"
+		(property "Reference" "#PWR0206"
 			(at 86.36 74.93 0)
 			(hide yes)
 			(show_name no)
@@ -1525,7 +1525,7 @@
 		(instances
 			(project "SIRFA_MB"
 				(path "/d8a1e6bb-900b-467b-b9ac-6892da177175/429ba5c1-b703-5ec6-ac80-df8d630b7f8f/1499a148-52a9-5815-be91-6b07d3cfa98a"
-					(reference "#PWR0204")
+					(reference "#PWR0206")
 					(unit 1)
 				)
 			)
@@ -1743,7 +1743,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "40278a4b-ba5d-5f1f-a62e-66d52b8b9bd9")
-		(property "Reference" "#PWR0203"
+		(property "Reference" "#PWR0205"
 			(at 71.12 74.93 0)
 			(hide yes)
 			(show_name no)
@@ -1803,7 +1803,7 @@
 		(instances
 			(project "SIRFA_MB"
 				(path "/d8a1e6bb-900b-467b-b9ac-6892da177175/429ba5c1-b703-5ec6-ac80-df8d630b7f8f/1499a148-52a9-5815-be91-6b07d3cfa98a"
-					(reference "#PWR0203")
+					(reference "#PWR0205")
 					(unit 1)
 				)
 			)
@@ -1901,7 +1901,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "65073d8c-4530-5d41-9484-fd00b0d2d527")
-		(property "Reference" "#PWR0206"
+		(property "Reference" "#PWR0208"
 			(at 88.9 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -1961,7 +1961,7 @@
 		(instances
 			(project "SIRFA_MB"
 				(path "/d8a1e6bb-900b-467b-b9ac-6892da177175/429ba5c1-b703-5ec6-ac80-df8d630b7f8f/1499a148-52a9-5815-be91-6b07d3cfa98a"
-					(reference "#PWR0206")
+					(reference "#PWR0208")
 					(unit 1)
 				)
 			)
@@ -2140,7 +2140,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "847f7bbe-248a-51c0-9213-bc78c326d71c")
-		(property "Reference" "#PWR0208"
+		(property "Reference" "#PWR0210"
 			(at 106.68 110.49 0)
 			(hide yes)
 			(show_name no)
@@ -2200,7 +2200,7 @@
 		(instances
 			(project "SIRFA_MB"
 				(path "/d8a1e6bb-900b-467b-b9ac-6892da177175/429ba5c1-b703-5ec6-ac80-df8d630b7f8f/1499a148-52a9-5815-be91-6b07d3cfa98a"
-					(reference "#PWR0208")
+					(reference "#PWR0210")
 					(unit 1)
 				)
 			)
@@ -2379,7 +2379,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "988fdae4-185f-59f4-8357-28ed45157c22")
-		(property "Reference" "#PWR0212"
+		(property "Reference" "#PWR0214"
 			(at 132.08 115.57 0)
 			(hide yes)
 			(show_name no)
@@ -2439,7 +2439,7 @@
 		(instances
 			(project "SIRFA_MB"
 				(path "/d8a1e6bb-900b-467b-b9ac-6892da177175/429ba5c1-b703-5ec6-ac80-df8d630b7f8f/1499a148-52a9-5815-be91-6b07d3cfa98a"
-					(reference "#PWR0212")
+					(reference "#PWR0214")
 					(unit 1)
 				)
 			)
@@ -2618,7 +2618,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ab686c7b-f290-5ea9-bdb7-b6c141931280")
-		(property "Reference" "#PWR0207"
+		(property "Reference" "#PWR0209"
 			(at 100.33 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -2678,7 +2678,7 @@
 		(instances
 			(project "SIRFA_MB"
 				(path "/d8a1e6bb-900b-467b-b9ac-6892da177175/429ba5c1-b703-5ec6-ac80-df8d630b7f8f/1499a148-52a9-5815-be91-6b07d3cfa98a"
-					(reference "#PWR0207")
+					(reference "#PWR0209")
 					(unit 1)
 				)
 			)
@@ -2695,7 +2695,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "abb1486f-589d-5fe5-bd7d-4d4ef2e0e066")
-		(property "Reference" "#PWR0205"
+		(property "Reference" "#PWR0207"
 			(at 78.74 87.63 0)
 			(hide yes)
 			(show_name no)
@@ -2755,7 +2755,7 @@
 		(instances
 			(project "SIRFA_MB"
 				(path "/d8a1e6bb-900b-467b-b9ac-6892da177175/429ba5c1-b703-5ec6-ac80-df8d630b7f8f/1499a148-52a9-5815-be91-6b07d3cfa98a"
-					(reference "#PWR0205")
+					(reference "#PWR0207")
 					(unit 1)
 				)
 			)
@@ -2772,7 +2772,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "abbb81b4-b39d-5aa9-bfc8-51cf078b0f07")
-		(property "Reference" "#PWR0211"
+		(property "Reference" "#PWR0213"
 			(at 172.72 92.71 0)
 			(hide yes)
 			(show_name no)
@@ -2832,7 +2832,7 @@
 		(instances
 			(project "SIRFA_MB"
 				(path "/d8a1e6bb-900b-467b-b9ac-6892da177175/429ba5c1-b703-5ec6-ac80-df8d630b7f8f/1499a148-52a9-5815-be91-6b07d3cfa98a"
-					(reference "#PWR0211")
+					(reference "#PWR0213")
 					(unit 1)
 				)
 			)
@@ -2930,7 +2930,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "bef612b3-7ff6-5fa0-85e3-3eb820ce886c")
-		(property "Reference" "#PWR0210"
+		(property "Reference" "#PWR0212"
 			(at 208.28 74.93 0)
 			(hide yes)
 			(show_name no)
@@ -2990,7 +2990,7 @@
 		(instances
 			(project "SIRFA_MB"
 				(path "/d8a1e6bb-900b-467b-b9ac-6892da177175/429ba5c1-b703-5ec6-ac80-df8d630b7f8f/1499a148-52a9-5815-be91-6b07d3cfa98a"
-					(reference "#PWR0210")
+					(reference "#PWR0212")
 					(unit 1)
 				)
 			)
@@ -3007,7 +3007,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f4b54606-ca5e-51a6-8368-0b337cd57841")
-		(property "Reference" "#PWR0209"
+		(property "Reference" "#PWR0211"
 			(at 193.04 74.93 0)
 			(hide yes)
 			(show_name no)
@@ -3067,7 +3067,7 @@
 		(instances
 			(project "SIRFA_MB"
 				(path "/d8a1e6bb-900b-467b-b9ac-6892da177175/429ba5c1-b703-5ec6-ac80-df8d630b7f8f/1499a148-52a9-5815-be91-6b07d3cfa98a"
-					(reference "#PWR0209")
+					(reference "#PWR0211")
 					(unit 1)
 				)
 			)

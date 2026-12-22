@@ -7,7 +7,7 @@
 	(title_block
 		(title "System of Interrogation via RF for Autentication")
 		(date "2026-12-22")
-		(rev "0.5")
+		(rev "0.6")
 		(company "University of Leiria e Oeste - School of Technology and Management")
 		(comment 1 "BSc in Electrical and Computer Engineering")
 		(comment 2 "Jorge Santos")
@@ -278,137 +278,7 @@
 			)
 			(justify left top)
 		)
-		(uuid "b2830114-63cc-59ea-bfdf-b4074468792d")
-	)
-	(wire
-		(pts
-			(xy 57.15 48.26) (xy 60.96 48.26)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1a17c9d0-0a9a-5770-b439-689b4c96cc86")
-	)
-	(wire
-		(pts
-			(xy 208.28 38.1) (xy 212.09 38.1)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2cc5e109-58f9-5fdb-b441-9e626a2071b2")
-	)
-	(wire
-		(pts
-			(xy 161.29 96.52) (xy 165.1 96.52)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "408c8f07-3ead-517e-ac9d-38712b77e9a0")
-	)
-	(wire
-		(pts
-			(xy 57.15 63.5) (xy 60.96 63.5)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4a77bb4d-2546-55ee-9f3d-29c7d6574963")
-	)
-	(wire
-		(pts
-			(xy 161.29 86.36) (xy 165.1 86.36)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5dac82fb-278d-54d0-843e-69483a74a82e")
-	)
-	(wire
-		(pts
-			(xy 27.94 116.84) (xy 38.1 116.84)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6106c0ba-1720-538b-8e99-ef9ba952e6b1")
-	)
-	(wire
-		(pts
-			(xy 208.28 30.48) (xy 212.09 30.48)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6a5150a8-0d8f-5779-95e6-3b895d3b55b7")
-	)
-	(wire
-		(pts
-			(xy 208.28 124.46) (xy 212.09 124.46)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "75feece9-cabf-5ba0-8ec3-5738f7f31c8e")
-	)
-	(wire
-		(pts
-			(xy 57.15 68.58) (xy 60.96 68.58)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7827cc77-6afd-52bb-ab17-6f23e34551bb")
-	)
-	(wire
-		(pts
-			(xy 106.68 106.68) (xy 110.49 106.68)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
 		(uuid "7bb33944-110b-5fc2-86b2-c51c3e0c4d73")
-	)
-	(wire
-		(pts
-			(xy 57.15 81.28) (xy 60.96 81.28)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7cd7d006-2d54-5544-a24e-c61664253734")
-	)
-	(wire
-		(pts
-			(xy 161.29 76.2) (xy 165.1 76.2)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "93d9b7cc-b5a9-518d-9109-522dec14e52c")
-	)
-	(wire
-		(pts
-			(xy 57.15 71.12) (xy 60.96 71.12)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9f3570b9-7aa5-5550-bd8f-6da013a5d4d4")
 	)
 	(wire
 		(pts
@@ -418,27 +288,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "ab9a155c-234d-5eea-85c7-993a29c74e54")
-	)
-	(wire
-		(pts
-			(xy 57.15 60.96) (xy 60.96 60.96)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b31608cb-ae2e-5f23-b1bf-8e793db9997e")
-	)
-	(wire
-		(pts
-			(xy 57.15 101.6) (xy 60.96 101.6)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "cb66fa38-1022-5a64-8433-df46902ca103")
+		(uuid "007f3d5a-5bf1-58be-b4c4-86ffb9cbb561")
 	)
 	(wire
 		(pts
@@ -448,57 +298,47 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "d77cf958-758f-5a5c-9e2a-5d8d97243abb")
+		(uuid "062970cb-f986-5809-b24e-983d44d3bb5d")
 	)
 	(wire
 		(pts
-			(xy 106.68 48.26) (xy 110.49 48.26)
+			(xy 106.68 104.14) (xy 110.49 104.14)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "daccdefc-144c-5544-90da-f323ea94b865")
+		(uuid "1659ce88-3faa-56eb-b5f2-f59f2a6243ef")
 	)
 	(wire
 		(pts
-			(xy 161.29 83.82) (xy 165.1 83.82)
+			(xy 161.29 86.36) (xy 165.1 86.36)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "dbd29a65-3e45-5f00-8e28-43434e9ba46a")
+		(uuid "2329d33d-c21d-5295-9fc0-ead5bb912b12")
 	)
 	(wire
 		(pts
-			(xy 161.29 38.1) (xy 165.1 38.1)
+			(xy 106.68 114.3) (xy 110.49 114.3)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "e0bf29bc-6743-5031-bac0-894d26c31b1a")
+		(uuid "24abd286-07a2-55a9-8b4a-d45ebf8c666e")
 	)
 	(wire
 		(pts
-			(xy 106.68 101.6) (xy 110.49 101.6)
+			(xy 57.15 106.68) (xy 60.96 106.68)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "e5791375-21ed-56dc-8426-a7d31086dc43")
-	)
-	(wire
-		(pts
-			(xy 161.29 48.26) (xy 165.1 48.26)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e8f1c0ec-e9f4-5540-9901-49f51210f2e3")
+		(uuid "2cc5e109-58f9-5fdb-b441-9e626a2071b2")
 	)
 	(wire
 		(pts
@@ -508,7 +348,237 @@
 			(width 0)
 			(type default)
 		)
+		(uuid "313922df-09c5-5fa2-970e-e9960d92e64d")
+	)
+	(wire
+		(pts
+			(xy 57.15 71.12) (xy 60.96 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "408c8f07-3ead-517e-ac9d-38712b77e9a0")
+	)
+	(wire
+		(pts
+			(xy 106.68 106.68) (xy 110.49 106.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4eee6489-1c6a-5195-a471-c9a3855080ef")
+	)
+	(wire
+		(pts
+			(xy 208.28 38.1) (xy 212.09 38.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "51d125c5-84e1-513a-b5ca-b2cee6a410df")
+	)
+	(wire
+		(pts
+			(xy 57.15 68.58) (xy 60.96 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5dac82fb-278d-54d0-843e-69483a74a82e")
+	)
+	(wire
+		(pts
+			(xy 57.15 101.6) (xy 60.96 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6a5150a8-0d8f-5779-95e6-3b895d3b55b7")
+	)
+	(wire
+		(pts
+			(xy 106.68 48.26) (xy 110.49 48.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "75feece9-cabf-5ba0-8ec3-5738f7f31c8e")
+	)
+	(wire
+		(pts
+			(xy 208.28 124.46) (xy 212.09 124.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "78a370d3-56f1-5bfb-b4b7-8a1f65aea5bf")
+	)
+	(wire
+		(pts
+			(xy 57.15 60.96) (xy 60.96 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "93d9b7cc-b5a9-518d-9109-522dec14e52c")
+	)
+	(wire
+		(pts
+			(xy 161.29 76.2) (xy 165.1 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "97721b06-b1c7-51c9-a224-e5ead27c79b8")
+	)
+	(wire
+		(pts
+			(xy 57.15 81.28) (xy 60.96 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ab9a155c-234d-5eea-85c7-993a29c74e54")
+	)
+	(wire
+		(pts
+			(xy 161.29 96.52) (xy 165.1 96.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c7b90587-f386-5d1d-a500-60084379f093")
+	)
+	(wire
+		(pts
+			(xy 208.28 30.48) (xy 212.09 30.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cb381502-6e71-5b75-9176-ee25ab5c3be9")
+	)
+	(wire
+		(pts
+			(xy 57.15 109.22) (xy 60.96 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d77cf958-758f-5a5c-9e2a-5d8d97243abb")
+	)
+	(wire
+		(pts
+			(xy 106.68 101.6) (xy 110.49 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "da1e36ea-b613-525c-9276-16d5e4bdb932")
+	)
+	(wire
+		(pts
+			(xy 57.15 63.5) (xy 60.96 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dbd29a65-3e45-5f00-8e28-43434e9ba46a")
+	)
+	(wire
+		(pts
+			(xy 161.29 48.26) (xy 165.1 48.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dc0150e5-f6b5-589c-abd9-53c4925fabf3")
+	)
+	(wire
+		(pts
+			(xy 57.15 48.26) (xy 60.96 48.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e0bf29bc-6743-5031-bac0-894d26c31b1a")
+	)
+	(wire
+		(pts
+			(xy 161.29 38.1) (xy 165.1 38.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e3f7177d-be6f-5f8b-a00d-35ec8534f549")
+	)
+	(wire
+		(pts
+			(xy 57.15 53.34) (xy 60.96 53.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e8f1c0ec-e9f4-5540-9901-49f51210f2e3")
+	)
+	(wire
+		(pts
+			(xy 27.94 127) (xy 38.1 127)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
 		(uuid "eeccc1d1-4a0c-5724-85b7-bda99a108d3f")
+	)
+	(wire
+		(pts
+			(xy 161.29 83.82) (xy 165.1 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f67b3c20-6516-5219-a090-4435d817bc4c")
+	)
+	(label "CC_SINK"
+		(at 110.49 104.14 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "6106c0ba-1720-538b-8e99-ef9ba952e6b1")
+	)
+	(label "CC_SINK"
+		(at 57.15 53.34 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "6360ca4a-abaa-56bb-a84c-a90c599e0846")
 	)
 	(label "VIN_CHG"
 		(at 110.49 101.6 0)
@@ -518,7 +588,7 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "41aa4f3a-f357-528d-85a2-5ff60c405216")
+		(uuid "accfceed-d5ea-5779-ab9a-90cf39d37646")
 	)
 	(label "VIN_CHG"
 		(at 57.15 48.26 180)
@@ -530,16 +600,16 @@
 		)
 		(uuid "db55b3b4-4163-51d4-bfd8-d26d26092ffb")
 	)
-	(hierarchical_label "BUCK_EN"
-		(shape input)
-		(at 161.29 38.1 180)
+	(hierarchical_label "CHG_STAT"
+		(shape output)
+		(at 57.15 71.12 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify right)
 		)
-		(uuid "0444c2e4-f262-5475-8e32-335582b8dc28")
+		(uuid "12cd6310-0fea-509a-8db1-68582fe31e78")
 	)
 	(hierarchical_label "BOOST_EN"
 		(shape input)
@@ -550,7 +620,7 @@
 			)
 			(justify right)
 		)
-		(uuid "1303cc7a-2add-5fed-bc45-ec0c2aed4ec2")
+		(uuid "7e53c9ab-2f5a-58df-9f8b-6d0a39d974ad")
 	)
 	(hierarchical_label "USB_DP_CHG"
 		(shape bidirectional)
@@ -561,40 +631,7 @@
 			)
 			(justify right)
 		)
-		(uuid "6360ca4a-abaa-56bb-a84c-a90c599e0846")
-	)
-	(hierarchical_label "USB_DM_CHG"
-		(shape bidirectional)
-		(at 57.15 63.5 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
 		(uuid "9935c583-f36c-5a95-9522-0684df59f388")
-	)
-	(hierarchical_label "CHG_STAT"
-		(shape output)
-		(at 57.15 71.12 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "a5d81003-53df-56e0-926f-f819458ffd22")
-	)
-	(hierarchical_label "BUCK_PG"
-		(shape output)
-		(at 212.09 38.1 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "abbd8aa5-580e-5fed-9594-db978889741f")
 	)
 	(hierarchical_label "CHG_INOK"
 		(shape output)
@@ -605,18 +642,7 @@
 			)
 			(justify right)
 		)
-		(uuid "ec611b73-d5ed-5fbf-b7d6-dbe464135599")
-	)
-	(hierarchical_label "BOOST_SYNC"
-		(shape input)
-		(at 161.29 86.36 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "ecfc99f2-b816-540d-a6e6-003998a82a65")
+		(uuid "a5d81003-53df-56e0-926f-f819458ffd22")
 	)
 	(hierarchical_label "JACK_DET"
 		(shape output)
@@ -627,315 +653,73 @@
 			)
 			(justify left)
 		)
+		(uuid "b31608cb-ae2e-5f23-b1bf-8e793db9997e")
+	)
+	(hierarchical_label "BUCK_PG"
+		(shape output)
+		(at 212.09 38.1 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "ce7707b7-eee0-5f98-b445-7d59e7eed0c7")
+	)
+	(hierarchical_label "BUCK_EN"
+		(shape input)
+		(at 161.29 38.1 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "ebc61b17-847f-5d03-8795-486204742612")
+	)
+	(hierarchical_label "USB_DM_CHG"
+		(shape bidirectional)
+		(at 57.15 63.5 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "ec611b73-d5ed-5fbf-b7d6-dbe464135599")
+	)
+	(hierarchical_label "ILIM_1A5"
+		(shape input)
+		(at 57.15 106.68 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
 		(uuid "fb6d528b-946b-5ed7-8a15-c24b1d2b4473")
 	)
-	(symbol
-		(lib_id "power:VBUS")
-		(at 57.15 81.28 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "12cd6310-0fea-509a-8db1-68582fe31e78")
-		(property "Reference" "#PWR0111"
-			(at 57.15 77.47 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
+	(hierarchical_label "BOOST_SYNC"
+		(shape input)
+		(at 161.29 86.36 180)
+		(effects
+			(font
+				(size 1.27 1.27)
 			)
+			(justify right)
 		)
-		(property "Value" "+3V3_D"
-			(at 57.15 76.708 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 57.15 81.28 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 57.15 81.28 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"VBUS\\"
-			(at 57.15 81.28 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "b2511422-3b90-590b-a976-1a78a190aa39")
-		)
-		(instances
-			(project "SIRFA_MB"
-				(path "/d8a1e6bb-900b-467b-b9ac-6892da177175/997682cd-7428-42fa-b83a-42f4abf52d01"
-					(reference "#PWR0111")
-					(unit 1)
-				)
-			)
-		)
+		(uuid "fc5e8f9b-1f3a-5214-b3f8-3a09488564ae")
 	)
-	(symbol
-		(lib_id "power:VBUS")
-		(at 161.29 48.26 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "27fa8534-ee4d-530b-acc9-3afe8a71ddd1")
-		(property "Reference" "#PWR0114"
-			(at 161.29 44.45 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
+	(hierarchical_label "ILIM_3A"
+		(shape input)
+		(at 57.15 109.22 180)
+		(effects
+			(font
+				(size 1.27 1.27)
 			)
+			(justify right)
 		)
-		(property "Value" "+3V3_D"
-			(at 161.29 43.688 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 161.29 48.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 161.29 48.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"VBUS\\"
-			(at 161.29 48.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "434197e1-9050-5fd0-a215-3cdb0b3c9f8d")
-		)
-		(instances
-			(project "SIRFA_MB"
-				(path "/d8a1e6bb-900b-467b-b9ac-6892da177175/997682cd-7428-42fa-b83a-42f4abf52d01"
-					(reference "#PWR0114")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:VBUS")
-		(at 57.15 101.6 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "5232860b-b0b2-5803-8718-8d2ad0444ff3")
-		(property "Reference" "#PWR0121"
-			(at 57.15 97.79 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "VBUS"
-			(at 57.15 97.028 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 57.15 101.6 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 57.15 101.6 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"VBUS\\"
-			(at 57.15 101.6 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "c2dfea7c-700f-5dd2-9b10-81b12a7b0d24")
-		)
-		(instances
-			(project "SIRFA_MB"
-				(path "/d8a1e6bb-900b-467b-b9ac-6892da177175/997682cd-7428-42fa-b83a-42f4abf52d01"
-					(reference "#PWR0121")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:PWR_FLAG")
-		(at 27.94 116.84 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "742da64f-34a0-5567-83b9-e6addc7be792")
-		(property "Reference" "#FLG04"
-			(at 27.94 113.03 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "PWR_FLAG"
-			(at 27.94 112.014 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 27.94 116.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 27.94 116.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Special symbol for telling ERC where power comes from"
-			(at 27.94 116.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "accfceed-d5ea-5779-ab9a-90cf39d37646")
-		)
-		(instances
-			(project "SIRFA_MB"
-				(path "/d8a1e6bb-900b-467b-b9ac-6892da177175/997682cd-7428-42fa-b83a-42f4abf52d01"
-					(reference "#FLG04")
-					(unit 1)
-				)
-			)
-		)
+		(uuid "fc6cb0b7-b745-56e6-abf0-c8f050df1e7f")
 	)
 	(symbol
 		(lib_id "power:VBUS")
@@ -947,7 +731,7 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "8c14c6fa-231b-55fa-af0c-a0e023a590ab")
+		(uuid "03eea463-f891-5045-a95d-a14a8b8e4f83")
 		(property "Reference" "#PWR0115"
 			(at 212.09 26.67 0)
 			(hide yes)
@@ -1003,474 +787,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "e92e7e55-2ce3-5dca-a2e3-39b54076d581")
+			(uuid "0444c2e4-f262-5475-8e32-335582b8dc28")
 		)
 		(instances
 			(project "SIRFA_MB"
 				(path "/d8a1e6bb-900b-467b-b9ac-6892da177175/997682cd-7428-42fa-b83a-42f4abf52d01"
 					(reference "#PWR0115")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:VBUS")
-		(at 161.29 96.52 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "a3c3f71d-7847-5993-a10e-54217c90e463")
-		(property "Reference" "#PWR0117"
-			(at 161.29 92.71 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+3V3_D"
-			(at 161.29 91.948 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 161.29 96.52 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 161.29 96.52 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"VBUS\\"
-			(at 161.29 96.52 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "30b0da47-5557-5ac4-8735-a22969406b7e")
-		)
-		(instances
-			(project "SIRFA_MB"
-				(path "/d8a1e6bb-900b-467b-b9ac-6892da177175/997682cd-7428-42fa-b83a-42f4abf52d01"
-					(reference "#PWR0117")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:VBUS")
-		(at 161.29 30.48 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "b114d5b1-7ee1-55e6-9eee-6c0fff2720aa")
-		(property "Reference" "#PWR0113"
-			(at 161.29 26.67 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "VSYS"
-			(at 161.29 25.908 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 161.29 30.48 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 161.29 30.48 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"VBUS\\"
-			(at 161.29 30.48 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "6b7f7c2c-45f5-5634-b753-d0627f3135f6")
-		)
-		(instances
-			(project "SIRFA_MB"
-				(path "/d8a1e6bb-900b-467b-b9ac-6892da177175/997682cd-7428-42fa-b83a-42f4abf52d01"
-					(reference "#PWR0113")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:VBUS")
-		(at 38.1 116.84 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "cba6a526-a11e-5271-9406-4c8a770c106d")
-		(property "Reference" "#PWR0122"
-			(at 38.1 113.03 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "VBUS"
-			(at 38.1 112.268 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 38.1 116.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 38.1 116.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"VBUS\\"
-			(at 38.1 116.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "fc6cb0b7-b745-56e6-abf0-c8f050df1e7f")
-		)
-		(instances
-			(project "SIRFA_MB"
-				(path "/d8a1e6bb-900b-467b-b9ac-6892da177175/997682cd-7428-42fa-b83a-42f4abf52d01"
-					(reference "#PWR0122")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:VBUS")
-		(at 161.29 76.2 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "ce7707b7-eee0-5f98-b445-7d59e7eed0c7")
-		(property "Reference" "#PWR0116"
-			(at 161.29 72.39 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "VSYS"
-			(at 161.29 71.628 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 161.29 76.2 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 161.29 76.2 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"VBUS\\"
-			(at 161.29 76.2 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "8448aff8-2f2b-5ceb-b7ab-c64203b5977f")
-		)
-		(instances
-			(project "SIRFA_MB"
-				(path "/d8a1e6bb-900b-467b-b9ac-6892da177175/997682cd-7428-42fa-b83a-42f4abf52d01"
-					(reference "#PWR0116")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:VBUS")
-		(at 110.49 48.26 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "e356944e-9d01-5f2c-babc-b3d79b1e9c9f")
-		(property "Reference" "#PWR0112"
-			(at 110.49 44.45 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "VSYS"
-			(at 110.49 43.688 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 110.49 48.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 110.49 48.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"VBUS\\"
-			(at 110.49 48.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "8523ad7c-0876-5f27-b061-e2c964439a00")
-		)
-		(instances
-			(project "SIRFA_MB"
-				(path "/d8a1e6bb-900b-467b-b9ac-6892da177175/997682cd-7428-42fa-b83a-42f4abf52d01"
-					(reference "#PWR0112")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:VBUS")
-		(at 212.09 124.46 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "eebd957e-6a01-5e13-88af-2a551621c416")
-		(property "Reference" "#PWR0120"
-			(at 212.09 120.65 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+3V3_D"
-			(at 212.09 119.888 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 212.09 124.46 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 212.09 124.46 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"VBUS\\"
-			(at 212.09 124.46 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "6a050b2d-b972-56af-a6fa-8fd68ae33a1d")
-		)
-		(instances
-			(project "SIRFA_MB"
-				(path "/d8a1e6bb-900b-467b-b9ac-6892da177175/997682cd-7428-42fa-b83a-42f4abf52d01"
-					(reference "#PWR0120")
 					(unit 1)
 				)
 			)
@@ -1486,7 +808,7 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "f38e5d52-e25d-5612-8b96-10d18b5872dc")
+		(uuid "1303cc7a-2add-5fed-bc45-ec0c2aed4ec2")
 		(property "Reference" "#PWR0118"
 			(at 212.09 72.39 0)
 			(hide yes)
@@ -1542,12 +864,859 @@
 			)
 		)
 		(pin "1"
-			(uuid "22cdc94d-e49e-5f66-b795-65aa80f445df")
+			(uuid "ecfc99f2-b816-540d-a6e6-003998a82a65")
 		)
 		(instances
 			(project "SIRFA_MB"
 				(path "/d8a1e6bb-900b-467b-b9ac-6892da177175/997682cd-7428-42fa-b83a-42f4abf52d01"
 					(reference "#PWR0118")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:VBUS")
+		(at 57.15 101.6 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "1701ffab-1765-5dbd-aa85-41b9f17714db")
+		(property "Reference" "#PWR0121"
+			(at 57.15 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "VBUS"
+			(at 57.15 97.028 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 57.15 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 57.15 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"VBUS\\"
+			(at 57.15 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "41aa4f3a-f357-528d-85a2-5ff60c405216")
+		)
+		(instances
+			(project "SIRFA_MB"
+				(path "/d8a1e6bb-900b-467b-b9ac-6892da177175/997682cd-7428-42fa-b83a-42f4abf52d01"
+					(reference "#PWR0121")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:VBUS")
+		(at 161.29 96.52 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "19a0358b-e5f8-55f6-8dc1-74f6741aeb1c")
+		(property "Reference" "#PWR0117"
+			(at 161.29 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3V3_D"
+			(at 161.29 91.948 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 161.29 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 161.29 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"VBUS\\"
+			(at 161.29 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f38e5d52-e25d-5612-8b96-10d18b5872dc")
+		)
+		(instances
+			(project "SIRFA_MB"
+				(path "/d8a1e6bb-900b-467b-b9ac-6892da177175/997682cd-7428-42fa-b83a-42f4abf52d01"
+					(reference "#PWR0117")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:VBUS")
+		(at 161.29 30.48 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "25fc4034-30d4-5226-9959-fcdbf6314287")
+		(property "Reference" "#PWR0113"
+			(at 161.29 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "VSYS"
+			(at 161.29 25.908 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 161.29 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 161.29 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"VBUS\\"
+			(at 161.29 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b51d5c20-d0dd-5319-8420-8737a775ac16")
+		)
+		(instances
+			(project "SIRFA_MB"
+				(path "/d8a1e6bb-900b-467b-b9ac-6892da177175/997682cd-7428-42fa-b83a-42f4abf52d01"
+					(reference "#PWR0113")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:VBUS")
+		(at 57.15 81.28 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "51e640b9-8536-5582-8c0e-e3b4703dd991")
+		(property "Reference" "#PWR0111"
+			(at 57.15 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3V3_D"
+			(at 57.15 76.708 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 57.15 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 57.15 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"VBUS\\"
+			(at 57.15 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e356944e-9d01-5f2c-babc-b3d79b1e9c9f")
+		)
+		(instances
+			(project "SIRFA_MB"
+				(path "/d8a1e6bb-900b-467b-b9ac-6892da177175/997682cd-7428-42fa-b83a-42f4abf52d01"
+					(reference "#PWR0111")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:VBUS")
+		(at 110.49 114.3 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "7827cc77-6afd-52bb-ab17-6f23e34551bb")
+		(property "Reference" "#PWR0122"
+			(at 110.49 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3V3_AUX"
+			(at 110.49 109.728 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 110.49 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 110.49 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"VBUS\\"
+			(at 110.49 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "9f3570b9-7aa5-5550-bd8f-6da013a5d4d4")
+		)
+		(instances
+			(project "SIRFA_MB"
+				(path "/d8a1e6bb-900b-467b-b9ac-6892da177175/997682cd-7428-42fa-b83a-42f4abf52d01"
+					(reference "#PWR0122")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:VBUS")
+		(at 38.1 127 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "7cd7d006-2d54-5544-a24e-c61664253734")
+		(property "Reference" "#PWR0123"
+			(at 38.1 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "VBUS"
+			(at 38.1 122.428 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 38.1 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 38.1 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"VBUS\\"
+			(at 38.1 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "cb66fa38-1022-5a64-8433-df46902ca103")
+		)
+		(instances
+			(project "SIRFA_MB"
+				(path "/d8a1e6bb-900b-467b-b9ac-6892da177175/997682cd-7428-42fa-b83a-42f4abf52d01"
+					(reference "#PWR0123")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:VBUS")
+		(at 161.29 48.26 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "9ec90d9a-9a54-5f28-9016-88e90ca760f0")
+		(property "Reference" "#PWR0114"
+			(at 161.29 44.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3V3_D"
+			(at 161.29 43.688 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 161.29 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 161.29 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"VBUS\\"
+			(at 161.29 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "8c14c6fa-231b-55fa-af0c-a0e023a590ab")
+		)
+		(instances
+			(project "SIRFA_MB"
+				(path "/d8a1e6bb-900b-467b-b9ac-6892da177175/997682cd-7428-42fa-b83a-42f4abf52d01"
+					(reference "#PWR0114")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:VBUS")
+		(at 161.29 76.2 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "c4146163-3b9c-5eed-a5b0-a2b18dfd951b")
+		(property "Reference" "#PWR0116"
+			(at 161.29 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "VSYS"
+			(at 161.29 71.628 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 161.29 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 161.29 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"VBUS\\"
+			(at 161.29 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "7234a439-79c4-599b-879f-2c33b5fc054f")
+		)
+		(instances
+			(project "SIRFA_MB"
+				(path "/d8a1e6bb-900b-467b-b9ac-6892da177175/997682cd-7428-42fa-b83a-42f4abf52d01"
+					(reference "#PWR0116")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 27.94 127 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "daccdefc-144c-5544-90da-f323ea94b865")
+		(property "Reference" "#FLG04"
+			(at 27.94 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 27.94 122.174 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 27.94 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 27.94 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 27.94 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e5791375-21ed-56dc-8426-a7d31086dc43")
+		)
+		(instances
+			(project "SIRFA_MB"
+				(path "/d8a1e6bb-900b-467b-b9ac-6892da177175/997682cd-7428-42fa-b83a-42f4abf52d01"
+					(reference "#FLG04")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:VBUS")
+		(at 110.49 48.26 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "e29b77f2-7e5f-595e-8ed4-0e1ba3a6614c")
+		(property "Reference" "#PWR0112"
+			(at 110.49 44.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "VSYS"
+			(at 110.49 43.688 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 110.49 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 110.49 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"VBUS\\"
+			(at 110.49 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b114d5b1-7ee1-55e6-9eee-6c0fff2720aa")
+		)
+		(instances
+			(project "SIRFA_MB"
+				(path "/d8a1e6bb-900b-467b-b9ac-6892da177175/997682cd-7428-42fa-b83a-42f4abf52d01"
+					(reference "#PWR0112")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:VBUS")
+		(at 212.09 124.46 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "ee44a1b6-0e42-5fbb-9e3e-c9428f25f351")
+		(property "Reference" "#PWR0120"
+			(at 212.09 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3V3_D"
+			(at 212.09 119.888 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 212.09 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 212.09 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"VBUS\\"
+			(at 212.09 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "5232860b-b0b2-5803-8718-8d2ad0444ff3")
+		)
+		(instances
+			(project "SIRFA_MB"
+				(path "/d8a1e6bb-900b-467b-b9ac-6892da177175/997682cd-7428-42fa-b83a-42f4abf52d01"
+					(reference "#PWR0120")
 					(unit 1)
 				)
 			)
@@ -1563,7 +1732,7 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "fc5e8f9b-1f3a-5214-b3f8-3a09488564ae")
+		(uuid "f98a3ccf-bd9e-5071-96a1-daefdb75323c")
 		(property "Reference" "#PWR0119"
 			(at 161.29 120.65 0)
 			(hide yes)
@@ -1619,7 +1788,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "5a3c72fc-f083-56df-9e11-88b3250beecb")
+			(uuid "eebd957e-6a01-5e13-88af-2a551621c416")
 		)
 		(instances
 			(project "SIRFA_MB"
@@ -1670,7 +1839,7 @@
 		)
 		(pin "VIN" input
 			(at 165.1 124.46 180)
-			(uuid "7e53c9ab-2f5a-58df-9f8b-6d0a39d974ad")
+			(uuid "5a3c72fc-f083-56df-9e11-88b3250beecb")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1680,7 +1849,7 @@
 		)
 		(pin "VOUT" output
 			(at 208.28 124.46 0)
-			(uuid "f98a3ccf-bd9e-5071-96a1-daefdb75323c")
+			(uuid "6a050b2d-b972-56af-a6fa-8fd68ae33a1d")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1736,7 +1905,7 @@
 		)
 		(pin "VIN" input
 			(at 165.1 76.2 180)
-			(uuid "ebc61b17-847f-5d03-8795-486204742612")
+			(uuid "8448aff8-2f2b-5ceb-b7ab-c64203b5977f")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1746,7 +1915,7 @@
 		)
 		(pin "EN" input
 			(at 165.1 83.82 180)
-			(uuid "c4146163-3b9c-5eed-a5b0-a2b18dfd951b")
+			(uuid "91ca5fed-d316-59a8-a503-cccf8f1b0d8f")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1756,7 +1925,7 @@
 		)
 		(pin "SYNC" input
 			(at 165.1 86.36 180)
-			(uuid "7234a439-79c4-599b-879f-2c33b5fc054f")
+			(uuid "a3c3f71d-7847-5993-a10e-54217c90e463")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1766,7 +1935,7 @@
 		)
 		(pin "VDD_3V3" input
 			(at 165.1 96.52 180)
-			(uuid "91ca5fed-d316-59a8-a503-cccf8f1b0d8f")
+			(uuid "30b0da47-5557-5ac4-8735-a22969406b7e")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1776,7 +1945,7 @@
 		)
 		(pin "VOUT" output
 			(at 208.28 76.2 0)
-			(uuid "19a0358b-e5f8-55f6-8dc1-74f6741aeb1c")
+			(uuid "22cdc94d-e49e-5f66-b795-65aa80f445df")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1832,7 +2001,7 @@
 		)
 		(pin "VIN" input
 			(at 165.1 30.48 180)
-			(uuid "e29b77f2-7e5f-595e-8ed4-0e1ba3a6614c")
+			(uuid "6b7f7c2c-45f5-5634-b753-d0627f3135f6")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1842,7 +2011,7 @@
 		)
 		(pin "EN" input
 			(at 165.1 38.1 180)
-			(uuid "25fc4034-30d4-5226-9959-fcdbf6314287")
+			(uuid "27fa8534-ee4d-530b-acc9-3afe8a71ddd1")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1852,7 +2021,7 @@
 		)
 		(pin "VDD_3V3" input
 			(at 165.1 48.26 180)
-			(uuid "b51d5c20-d0dd-5319-8420-8737a775ac16")
+			(uuid "434197e1-9050-5fd0-a215-3cdb0b3c9f8d")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1862,7 +2031,7 @@
 		)
 		(pin "VOUT" output
 			(at 208.28 30.48 0)
-			(uuid "9ec90d9a-9a54-5f28-9016-88e90ca760f0")
+			(uuid "e92e7e55-2ce3-5dca-a2e3-39b54076d581")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1872,7 +2041,7 @@
 		)
 		(pin "PG" output
 			(at 208.28 38.1 0)
-			(uuid "03eea463-f891-5045-a95d-a14a8b8e4f83")
+			(uuid "abbd8aa5-580e-5fed-9594-db978889741f")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1936,9 +2105,19 @@
 				(justify left)
 			)
 		)
+		(pin "CC_SINK" input
+			(at 60.96 53.34 180)
+			(uuid "fe838b23-d497-5df5-b33f-c8be5a733475")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
 		(pin "USB_DP_CHG" bidirectional
 			(at 60.96 60.96 180)
-			(uuid "fe838b23-d497-5df5-b33f-c8be5a733475")
+			(uuid "1ff2e69b-77c2-5931-a680-a9fe62cce408")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1948,7 +2127,7 @@
 		)
 		(pin "USB_DM_CHG" bidirectional
 			(at 60.96 63.5 180)
-			(uuid "1ff2e69b-77c2-5931-a680-a9fe62cce408")
+			(uuid "572b0342-325f-57a7-b0fb-b152af1dc023")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1958,7 +2137,7 @@
 		)
 		(pin "CHG_INOK" output
 			(at 60.96 68.58 180)
-			(uuid "572b0342-325f-57a7-b0fb-b152af1dc023")
+			(uuid "8dd6909f-322d-58ae-9b82-3ad9b517d626")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1968,7 +2147,7 @@
 		)
 		(pin "CHG_STAT" output
 			(at 60.96 71.12 180)
-			(uuid "8dd6909f-322d-58ae-9b82-3ad9b517d626")
+			(uuid "f27c09d4-c0fe-5d22-916a-058476bf1833")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1978,7 +2157,7 @@
 		)
 		(pin "VDD_3V3" input
 			(at 60.96 81.28 180)
-			(uuid "f27c09d4-c0fe-5d22-916a-058476bf1833")
+			(uuid "b2511422-3b90-590b-a976-1a78a190aa39")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1988,7 +2167,7 @@
 		)
 		(pin "VSYS" output
 			(at 106.68 48.26 0)
-			(uuid "51e640b9-8536-5582-8c0e-e3b4703dd991")
+			(uuid "8523ad7c-0876-5f27-b061-e2c964439a00")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2006,7 +2185,7 @@
 	)
 	(sheet
 		(at 60.96 96.52)
-		(size 45.72 15.24)
+		(size 45.72 22.86)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -2031,7 +2210,7 @@
 			)
 		)
 		(property "Sheetfile" "entrada_jack.kicad_sch"
-			(at 60.96 112.36 0)
+			(at 60.96 119.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2044,7 +2223,27 @@
 		)
 		(pin "VBUS" input
 			(at 60.96 101.6 180)
-			(uuid "ee44a1b6-0e42-5fbb-9e3e-c9428f25f351")
+			(uuid "c2dfea7c-700f-5dd2-9b10-81b12a7b0d24")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "ILIM_1A5" input
+			(at 60.96 106.68 180)
+			(uuid "ce77edff-4fcf-5636-933f-3540b2bf8cf9")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "ILIM_3A" input
+			(at 60.96 109.22 180)
+			(uuid "cba6a526-a11e-5271-9406-4c8a770c106d")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2054,7 +2253,17 @@
 		)
 		(pin "VIN_CHG" output
 			(at 106.68 101.6 0)
-			(uuid "1701ffab-1765-5dbd-aa85-41b9f17714db")
+			(uuid "742da64f-34a0-5567-83b9-e6addc7be792")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "CC_SINK" output
+			(at 106.68 104.14 0)
+			(uuid "b2830114-63cc-59ea-bfdf-b4074468792d")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2064,7 +2273,17 @@
 		)
 		(pin "JACK_DET" output
 			(at 106.68 106.68 0)
-			(uuid "ce77edff-4fcf-5636-933f-3540b2bf8cf9")
+			(uuid "1a17c9d0-0a9a-5770-b439-689b4c96cc86")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "V3_AUX" output
+			(at 106.68 114.3 0)
+			(uuid "4a77bb4d-2546-55ee-9f3d-29c7d6574963")
 			(effects
 				(font
 					(size 1.27 1.27)
