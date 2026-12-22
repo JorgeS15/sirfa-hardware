@@ -432,9 +432,9 @@
 		)
 		(uuid "22f1ea8d-ea0e-5054-b8c3-b1f2622af1a7")
 	)
-	(text "Low-noise regulators for the RF board (rails 3V3_SYN, 3V3_CTRL, -2V5, 5V_VCO, 5V_DET and 6V_AMP).\nLT3045 and LT3093 with their own EN and PG. Values unchanged from the RF board."
+	(text "LDO1 (3V3_SYN, 500 mA): up to 341 mA with the RF32 output of the ADF4371 off, up to 551 mA with it on.\nFirmware must keep RF32 disabled. If RF32 is needed, use two LT3045 in parallel."
 		(exclude_from_sim no)
-		(at 25.4 27.94 0)
+		(at 25.4 149.86 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -442,7 +442,7 @@
 			)
 			(justify left top)
 		)
-		(uuid "0b8bd5e6-89a5-5cef-9e10-99c9212645ec")
+		(uuid "5fc684e8-e8a7-546c-a725-2d9e608f5444")
 	)
 	(text "Layout: quiet zone, away from the buck-boosts, the boost and their inductors.\nLDO1 (3V3_SYN) and LDO4 (5V_VCO) right under J8, where the synthesizer is on the RF board.\nCPI (LTC1983) is a switching converter: at the edge of the zone, next to LDO3.\nVBUCK and VBOOST enter by one side only; solid ground plane under the zone."
 		(exclude_from_sim no)
@@ -467,6 +467,18 @@
 			(justify left top)
 		)
 		(uuid "d14a4c78-002a-54fb-a3a4-65b995231ae8")
+	)
+	(text "Low-noise regulators for the RF board (rails 3V3_SYN, 3V3_CTRL, -2V5, 5V_VCO, 5V_DET and 6V_AMP).\nLT3045 and LT3093 with their own EN and PG. Values unchanged from the RF board,\nexcept the PG divider of LDO6: 174k instead of 143k, so PG trips at 5.52 V (91 %) instead of 4.59 V (76 %)."
+		(exclude_from_sim no)
+		(at 25.4 27.94 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 0 0 255 1)
+			)
+			(justify left top)
+		)
+		(uuid "f8b9f6ad-40d1-545b-bfa0-7d410532f7d7")
 	)
 	(wire
 		(pts

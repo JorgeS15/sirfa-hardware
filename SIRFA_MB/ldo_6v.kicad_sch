@@ -1947,7 +1947,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "143k"
+		(property "Value" "174k 1%"
 			(at 179.07 90.1699 0)
 			(show_name no)
 			(do_not_autoplace no)
