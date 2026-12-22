@@ -10,7 +10,7 @@ O leitor emite um tom de cada vez entre **4 e 8 GHz** pela antena TX e mede a po
 |---|---|
 | `SIRFA_RF/` | Placa RF: sintetizador, cadeia TX, cadeia RX, reguladores de baixo ruído e conectores de mezanino |
 | `SIRFA_MB/` | Placa-mãe: alimentação, controlo (MCU), periféricos e conectores de mezanino (em desenvolvimento) |
-| `libs/` | Bibliotecas partilhadas pelas duas placas: símbolos (`SIRFA.kicad_sym`) e footprints (`SIRFA.pretty/`) |
+| `libs/` | Bibliotecas partilhadas pelas duas placas: símbolos (`SIRFA.kicad_sym`) e footprints (`SIRFA.pretty/`), e os símbolos da placa-mãe (`SIRFA_MB.kicad_sym`) |
 
 As duas placas ligam-se por conectores de mezanino. Os LDO ficam na placa RF e os conversores comutados na placa-mãe.
 
@@ -41,7 +41,7 @@ As duas placas ligam-se por conectores de mezanino. Os LDO ficam na placa RF e o
 - Esquema da placa RF com as correções da revisão de 10/12/2026 e etiquetas nas linhas RF.
 - Pendente no esquema: troca para o ADF4371, divisor resistivo em vez do PDR06390, escolha dos conectores SMA e footprints dos mezaninos.
 - PCB da placa RF por começar.
-- Esquema da placa-mãe em desenvolvimento (só a folha de conectores está preenchida).
+- Esquema da placa-mãe: primeira versão completa (rev. 0.2), por rever. Faltam footprints de alguns componentes e a escolha da bateria.
 
 ## Autor
 
