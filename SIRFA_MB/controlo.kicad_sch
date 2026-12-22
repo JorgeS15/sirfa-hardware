@@ -2237,7 +2237,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "723c1699-2b6a-58f9-812b-d893443aa250")
-		(property "Reference" "#PWR0127"
+		(property "Reference" "#PWR0118"
 			(at 72.39 19.05 0)
 			(hide yes)
 			(show_name no)
@@ -2297,7 +2297,7 @@
 		(instances
 			(project "SIRFA_MB"
 				(path "/d8a1e6bb-900b-467b-b9ac-6892da177175/9c8319d1-bae5-429a-9006-0daab81fcd27"
-					(reference "#PWR0127")
+					(reference "#PWR0118")
 					(unit 1)
 				)
 			)
@@ -2314,7 +2314,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "78eaf733-0548-5af9-989c-2fa316589a8b")
-		(property "Reference" "#PWR0128"
+		(property "Reference" "#PWR0119"
 			(at 194.31 49.53 0)
 			(hide yes)
 			(show_name no)
@@ -2374,7 +2374,7 @@
 		(instances
 			(project "SIRFA_MB"
 				(path "/d8a1e6bb-900b-467b-b9ac-6892da177175/9c8319d1-bae5-429a-9006-0daab81fcd27"
-					(reference "#PWR0128")
+					(reference "#PWR0119")
 					(unit 1)
 				)
 			)
@@ -2391,7 +2391,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c6b36a78-e9a8-51a3-8bf3-1c8090497f9b")
-		(property "Reference" "#PWR0129"
+		(property "Reference" "#PWR0120"
 			(at 194.31 128.27 0)
 			(hide yes)
 			(show_name no)
@@ -2451,7 +2451,7 @@
 		(instances
 			(project "SIRFA_MB"
 				(path "/d8a1e6bb-900b-467b-b9ac-6892da177175/9c8319d1-bae5-429a-9006-0daab81fcd27"
-					(reference "#PWR0129")
+					(reference "#PWR0120")
 					(unit 1)
 				)
 			)

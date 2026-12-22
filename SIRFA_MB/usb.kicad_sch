@@ -2539,7 +2539,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "18e50b24-925b-59bf-b361-a1dca9897efb")
-		(property "Reference" "#PWR0112"
+		(property "Reference" "#PWR0103"
 			(at 172.72 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -2599,7 +2599,7 @@
 		(instances
 			(project "SIRFA_MB"
 				(path "/d8a1e6bb-900b-467b-b9ac-6892da177175/770efc34-4096-4802-a4cc-f5fa8244b1cc/a950b365-61e1-4e6e-8e00-e773db2eae6b"
-					(reference "#PWR0112")
+					(reference "#PWR0103")
 					(unit 1)
 				)
 			)
@@ -2616,7 +2616,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "44b20339-eda5-5850-acd4-b9bc9e35a59d")
-		(property "Reference" "#PWR0109"
+		(property "Reference" "#PWR0100"
 			(at 68.58 107.95 0)
 			(hide yes)
 			(show_name no)
@@ -2676,7 +2676,7 @@
 		(instances
 			(project "SIRFA_MB"
 				(path "/d8a1e6bb-900b-467b-b9ac-6892da177175/770efc34-4096-4802-a4cc-f5fa8244b1cc/a950b365-61e1-4e6e-8e00-e773db2eae6b"
-					(reference "#PWR0109")
+					(reference "#PWR0100")
 					(unit 1)
 				)
 			)
@@ -2693,7 +2693,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "953cab59-e11a-5cad-ae0a-303dd9f6638e")
-		(property "Reference" "C83"
+		(property "Reference" "C81"
 			(at 197.739 85.344 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2757,7 +2757,7 @@
 		(instances
 			(project "SIRFA_MB"
 				(path "/d8a1e6bb-900b-467b-b9ac-6892da177175/770efc34-4096-4802-a4cc-f5fa8244b1cc/a950b365-61e1-4e6e-8e00-e773db2eae6b"
-					(reference "C83")
+					(reference "C81")
 					(unit 1)
 				)
 			)
@@ -2972,7 +2972,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b71532d8-3fec-5454-993f-e21180df64c3")
-		(property "Reference" "#PWR0111"
+		(property "Reference" "#PWR0102"
 			(at 195.58 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -3032,7 +3032,7 @@
 		(instances
 			(project "SIRFA_MB"
 				(path "/d8a1e6bb-900b-467b-b9ac-6892da177175/770efc34-4096-4802-a4cc-f5fa8244b1cc/a950b365-61e1-4e6e-8e00-e773db2eae6b"
-					(reference "#PWR0111")
+					(reference "#PWR0102")
 					(unit 1)
 				)
 			)
@@ -3049,7 +3049,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "bb40147c-0d1d-56b5-a272-54de7b0630ca")
-		(property "Reference" "#PWR0113"
+		(property "Reference" "#PWR0104"
 			(at 154.94 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -3109,7 +3109,7 @@
 		(instances
 			(project "SIRFA_MB"
 				(path "/d8a1e6bb-900b-467b-b9ac-6892da177175/770efc34-4096-4802-a4cc-f5fa8244b1cc/a950b365-61e1-4e6e-8e00-e773db2eae6b"
-					(reference "#PWR0113")
+					(reference "#PWR0104")
 					(unit 1)
 				)
 			)
@@ -3126,7 +3126,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c12ca904-6628-5478-bd23-4e0ee618ff19")
-		(property "Reference" "R44"
+		(property "Reference" "R42"
 			(at 162.179 118.364 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3190,7 +3190,7 @@
 		(instances
 			(project "SIRFA_MB"
 				(path "/d8a1e6bb-900b-467b-b9ac-6892da177175/770efc34-4096-4802-a4cc-f5fa8244b1cc/a950b365-61e1-4e6e-8e00-e773db2eae6b"
-					(reference "R44")
+					(reference "R42")
 					(unit 1)
 				)
 			)
@@ -3207,7 +3207,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d721a4d3-8255-5a1e-bed6-94935574ddf2")
-		(property "Reference" "#PWR0114"
+		(property "Reference" "#PWR0105"
 			(at 160.02 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -3267,7 +3267,7 @@
 		(instances
 			(project "SIRFA_MB"
 				(path "/d8a1e6bb-900b-467b-b9ac-6892da177175/770efc34-4096-4802-a4cc-f5fa8244b1cc/a950b365-61e1-4e6e-8e00-e773db2eae6b"
-					(reference "#PWR0114")
+					(reference "#PWR0105")
 					(unit 1)
 				)
 			)
@@ -3284,7 +3284,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ecaceedc-efd6-5a6e-835d-4216e2631613")
-		(property "Reference" "#PWR0110"
+		(property "Reference" "#PWR0101"
 			(at 127 92.71 0)
 			(hide yes)
 			(show_name no)
@@ -3344,7 +3344,7 @@
 		(instances
 			(project "SIRFA_MB"
 				(path "/d8a1e6bb-900b-467b-b9ac-6892da177175/770efc34-4096-4802-a4cc-f5fa8244b1cc/a950b365-61e1-4e6e-8e00-e773db2eae6b"
-					(reference "#PWR0110")
+					(reference "#PWR0101")
 					(unit 1)
 				)
 			)
