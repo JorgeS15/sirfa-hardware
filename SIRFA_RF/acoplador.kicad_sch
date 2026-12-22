@@ -334,6 +334,18 @@
 			(embedded_fonts no)
 		)
 	)
+	(text "Configuração 2 do datasheet: porta 2 = entrada, 1 = saída, 3 = acoplada, 4 = isolada"
+		(exclude_from_sim no)
+		(at 120.65 76.2 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 255 0 0 1)
+			)
+			(justify right)
+		)
+		(uuid "4a2525f0-349f-48eb-9e50-2693b636c4b3")
+	)
 	(wire
 		(pts
 			(xy 152.4 82.55) (xy 148.59 82.55)
@@ -421,6 +433,7 @@
 	(symbol
 		(lib_id "SIRFA:FPC06076")
 		(at 138.43 85.09 0)
+		(mirror y)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
