@@ -13,7 +13,7 @@
 		(comment 2 "Jorge Santos")
 	)
 	(lib_symbols)
-	(text "SIRFA_MB: motherboard.\nThe RF board (SIRFA_RF) plugs on top through\nthe headers J8, J9, J10, J13, J14 and J15."
+	(text "SIRFA_MB: motherboard.\nIt sits on top of the RF board (SIRFA_RF), through\nthe connectors J8, J9, J10, J13, J14 and J15."
 		(exclude_from_sim no)
 		(at 106.68 172.72 0)
 		(effects

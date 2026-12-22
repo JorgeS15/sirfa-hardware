@@ -432,6 +432,18 @@
 		)
 		(uuid "22f1ea8d-ea0e-5054-b8c3-b1f2622af1a7")
 	)
+	(text "Layout: quiet zone, away from the buck-boosts, the boost and their inductors.\nLDO1 (3V3_SYN) and LDO4 (5V_VCO) next to J8, over the synthesizer of the RF board.\nCPI (LTC1983) is a switching converter: at the edge of the zone, next to LDO3.\nVBUCK and VBOOST enter by one side only; solid ground plane under the zone."
+		(exclude_from_sim no)
+		(at 25.4 134.62 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 0 0 255 1)
+			)
+			(justify left top)
+		)
+		(uuid "0e87914d-b13e-5045-b634-7ac33b819435")
+	)
 	(text "LDO1 (3V3_SYN, 500 mA): up to 341 mA with the RF32 output of the ADF4371 off, up to 551 mA with it on.\nFirmware must keep RF32 disabled. If RF32 is needed, use two LT3045 in parallel."
 		(exclude_from_sim no)
 		(at 25.4 149.86 0)
@@ -443,18 +455,6 @@
 			(justify left top)
 		)
 		(uuid "5fc684e8-e8a7-546c-a725-2d9e608f5444")
-	)
-	(text "Layout: quiet zone, away from the buck-boosts, the boost and their inductors.\nLDO1 (3V3_SYN) and LDO4 (5V_VCO) right under J8, where the synthesizer is on the RF board.\nCPI (LTC1983) is a switching converter: at the edge of the zone, next to LDO3.\nVBUCK and VBOOST enter by one side only; solid ground plane under the zone."
-		(exclude_from_sim no)
-		(at 25.4 134.62 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-				(color 0 0 255 1)
-			)
-			(justify left top)
-		)
-		(uuid "69183ff7-945a-566d-8f98-aaf7b32e9e38")
 	)
 	(text "LOW-NOISE ZONE"
 		(exclude_from_sim no)

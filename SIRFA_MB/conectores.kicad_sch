@@ -1696,7 +1696,7 @@
 		)
 		(uuid "685cb4c6-00ff-5250-be73-6d55d963eda3")
 	)
-	(text "Pin n of each socket mates with pin n of the header with the same reference on the RF board (same net names).\nSockets on the top side of this board, pin headers under the RF board. Place them at the positions of the RF board layout."
+	(text "Pin n of each socket mates with pin n of the header with the same reference on the RF board (same net names).\nThis board sits on top of the RF board: sockets on the bottom side here, pin headers on the top side of the RF board.\nSeen from the top, each connector is at the same position on both boards. Final positions come from the RF board layout."
 		(exclude_from_sim no)
 		(at 35.56 142.24 0)
 		(effects
