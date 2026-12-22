@@ -7,7 +7,7 @@
 	(title_block
 		(title "System of Interrogation via RF for Autentication")
 		(date "2026-12-22")
-		(rev "0.3")
+		(rev "0.4")
 		(company "University of Leiria e Oeste - School of Technology and Management")
 		(comment 1 "BSc in Electrical and Computer Engineering")
 		(comment 2 "Jorge Santos")
@@ -444,7 +444,7 @@
 		)
 		(uuid "0e87914d-b13e-5045-b634-7ac33b819435")
 	)
-	(text "LDO1 (3V3_SYN, 500 mA): up to 341 mA with the RF32 output of the ADF4371 off, up to 551 mA with it on.\nFirmware must keep RF32 disabled. If RF32 is needed, use two LT3045 in parallel."
+	(text "LDO1 (3V3_SYN, LT3041, 1 A): the RF32 output (32 GHz) of the ADF4371 is used.\nLoad: up to 551 mA with RF32 on (341 mA with it off). The LT3045 is limited to 500 mA."
 		(exclude_from_sim no)
 		(at 25.4 149.86 0)
 		(effects
@@ -454,7 +454,19 @@
 			)
 			(justify left top)
 		)
-		(uuid "5fc684e8-e8a7-546c-a725-2d9e608f5444")
+		(uuid "7f356e8e-a5e1-5b5e-a87c-707e9942e545")
+	)
+	(text "Low-noise regulators for the RF board (rails 3V3_SYN, 3V3_CTRL, -2V5, 5V_VCO, 5V_DET and 6V_AMP).\nLT3045 and LT3093 with their own EN and PG. Values unchanged from the RF board, except:\nLDO1 uses the LT3041 (1 A) instead of the LT3045 (500 mA); PG divider of LDO6 with 174k instead of 143k (PG at 5.52 V, 91 %)."
+		(exclude_from_sim no)
+		(at 25.4 27.94 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 0 0 255 1)
+			)
+			(justify left top)
+		)
+		(uuid "d0be3e53-eaf8-555d-ab72-ae247d598b5d")
 	)
 	(text "LOW-NOISE ZONE"
 		(exclude_from_sim no)
@@ -467,18 +479,6 @@
 			(justify left top)
 		)
 		(uuid "d14a4c78-002a-54fb-a3a4-65b995231ae8")
-	)
-	(text "Low-noise regulators for the RF board (rails 3V3_SYN, 3V3_CTRL, -2V5, 5V_VCO, 5V_DET and 6V_AMP).\nLT3045 and LT3093 with their own EN and PG. Values unchanged from the RF board,\nexcept the PG divider of LDO6: 174k instead of 143k, so PG trips at 5.52 V (91 %) instead of 4.59 V (76 %)."
-		(exclude_from_sim no)
-		(at 25.4 27.94 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-				(color 0 0 255 1)
-			)
-			(justify left top)
-		)
-		(uuid "f8b9f6ad-40d1-545b-bfa0-7d410532f7d7")
 	)
 	(wire
 		(pts
@@ -1039,7 +1039,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "22169abe-2cfe-5422-8aa3-17afbde74b45")
-		(property "Reference" "#PWR0159"
+		(property "Reference" "#PWR0160"
 			(at 154.94 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -1099,7 +1099,7 @@
 		(instances
 			(project "SIRFA_MB"
 				(path "/d8a1e6bb-900b-467b-b9ac-6892da177175/429ba5c1-b703-5ec6-ac80-df8d630b7f8f"
-					(reference "#PWR0159")
+					(reference "#PWR0160")
 					(unit 1)
 				)
 			)
@@ -1116,7 +1116,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "5f956dc6-aa02-5a9b-9d41-94faf89c3081")
-		(property "Reference" "#PWR0155"
+		(property "Reference" "#PWR0156"
 			(at 195.58 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -1177,7 +1177,7 @@
 		(instances
 			(project "SIRFA_MB"
 				(path "/d8a1e6bb-900b-467b-b9ac-6892da177175/429ba5c1-b703-5ec6-ac80-df8d630b7f8f"
-					(reference "#PWR0155")
+					(reference "#PWR0156")
 					(unit 1)
 				)
 			)
@@ -1195,7 +1195,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "7703659b-55e8-532b-92a6-e0a576847925")
-		(property "Reference" "#PWR0154"
+		(property "Reference" "#PWR0155"
 			(at 114.3 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -1255,7 +1255,7 @@
 		(instances
 			(project "SIRFA_MB"
 				(path "/d8a1e6bb-900b-467b-b9ac-6892da177175/429ba5c1-b703-5ec6-ac80-df8d630b7f8f"
-					(reference "#PWR0154")
+					(reference "#PWR0155")
 					(unit 1)
 				)
 			)
@@ -1273,7 +1273,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "cbb8a4f2-09fa-560e-a515-167809349e54")
-		(property "Reference" "#PWR0156"
+		(property "Reference" "#PWR0157"
 			(at 175.26 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -1333,7 +1333,7 @@
 		(instances
 			(project "SIRFA_MB"
 				(path "/d8a1e6bb-900b-467b-b9ac-6892da177175/429ba5c1-b703-5ec6-ac80-df8d630b7f8f"
-					(reference "#PWR0156")
+					(reference "#PWR0157")
 					(unit 1)
 				)
 			)
@@ -1351,7 +1351,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e9a34e8d-b582-587d-a8ed-96ad59e58217")
-		(property "Reference" "#PWR0157"
+		(property "Reference" "#PWR0158"
 			(at 134.62 59.69 0)
 			(hide yes)
 			(show_name no)
@@ -1411,7 +1411,7 @@
 		(instances
 			(project "SIRFA_MB"
 				(path "/d8a1e6bb-900b-467b-b9ac-6892da177175/429ba5c1-b703-5ec6-ac80-df8d630b7f8f"
-					(reference "#PWR0157")
+					(reference "#PWR0158")
 					(unit 1)
 				)
 			)
@@ -1428,7 +1428,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "fb90cc18-2d3e-56cb-b72d-c3c54678ff24")
-		(property "Reference" "#PWR0158"
+		(property "Reference" "#PWR0159"
 			(at 93.98 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -1489,7 +1489,7 @@
 		(instances
 			(project "SIRFA_MB"
 				(path "/d8a1e6bb-900b-467b-b9ac-6892da177175/429ba5c1-b703-5ec6-ac80-df8d630b7f8f"
-					(reference "#PWR0158")
+					(reference "#PWR0159")
 					(unit 1)
 				)
 			)
@@ -1599,7 +1599,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "ldo_3v3.kicad_sch"
+		(property "Sheetfile" "ldo_3v3_syn.kicad_sch"
 			(at 81.28 112.3446 0)
 			(hide yes)
 			(show_name no)

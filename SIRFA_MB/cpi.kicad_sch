@@ -7,7 +7,7 @@
 	(title_block
 		(title "System of Interrogation via RF for Autentication")
 		(date "2026-12-22")
-		(rev "0.3")
+		(rev "0.4")
 		(company "University of Leiria e Oeste - School of Technology and Management")
 		(comment 1 "BSc in Electrical and Computer Engineering")
 		(comment 2 "Jorge Santos")
@@ -1018,7 +1018,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "30b3b27c-1a21-5a04-aed7-fb9eab2ba497")
-		(property "Reference" "#PWR0162"
+		(property "Reference" "#PWR0163"
 			(at 167.64 105.41 0)
 			(hide yes)
 			(show_name no)
@@ -1078,7 +1078,7 @@
 		(instances
 			(project "SIRFA_MB"
 				(path "/d8a1e6bb-900b-467b-b9ac-6892da177175/429ba5c1-b703-5ec6-ac80-df8d630b7f8f/0844721b-a78a-54aa-9b84-e439b3e32435"
-					(reference "#PWR0162")
+					(reference "#PWR0163")
 					(unit 1)
 				)
 			)
@@ -1096,7 +1096,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "763d0654-6915-521d-bd6c-02da9f15e975")
-		(property "Reference" "#PWR0161"
+		(property "Reference" "#PWR0162"
 			(at 123.19 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -1156,7 +1156,7 @@
 		(instances
 			(project "SIRFA_MB"
 				(path "/d8a1e6bb-900b-467b-b9ac-6892da177175/429ba5c1-b703-5ec6-ac80-df8d630b7f8f/0844721b-a78a-54aa-9b84-e439b3e32435"
-					(reference "#PWR0161")
+					(reference "#PWR0162")
 					(unit 1)
 				)
 			)
@@ -1256,7 +1256,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "9560f801-a6de-561f-8b99-99c4c1514c5f")
-		(property "Reference" "#PWR0160"
+		(property "Reference" "#PWR0161"
 			(at 100.33 106.68 0)
 			(hide yes)
 			(show_name no)
@@ -1316,7 +1316,7 @@
 		(instances
 			(project "SIRFA_MB"
 				(path "/d8a1e6bb-900b-467b-b9ac-6892da177175/429ba5c1-b703-5ec6-ac80-df8d630b7f8f/0844721b-a78a-54aa-9b84-e439b3e32435"
-					(reference "#PWR0160")
+					(reference "#PWR0161")
 					(unit 1)
 				)
 			)
@@ -1334,7 +1334,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a1ed7040-3b02-5fcd-bf07-e885354ae75f")
-		(property "Reference" "#PWR0163"
+		(property "Reference" "#PWR0164"
 			(at 135.89 107.95 0)
 			(hide yes)
 			(show_name no)
@@ -1394,7 +1394,7 @@
 		(instances
 			(project "SIRFA_MB"
 				(path "/d8a1e6bb-900b-467b-b9ac-6892da177175/429ba5c1-b703-5ec6-ac80-df8d630b7f8f/0844721b-a78a-54aa-9b84-e439b3e32435"
-					(reference "#PWR0163")
+					(reference "#PWR0164")
 					(unit 1)
 				)
 			)
