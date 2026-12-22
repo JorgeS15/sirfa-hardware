@@ -7,7 +7,7 @@
 	(title_block
 		(title "System of Interrogation via RF for Autentication")
 		(date "2026-12-22")
-		(rev "0.2")
+		(rev "0.3")
 		(company "University of Leiria e Oeste - School of Technology and Management")
 		(comment 1 "BSc in Electrical and Computer Engineering")
 		(comment 2 "Jorge Santos")
@@ -3753,7 +3753,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "SIRFA_MB:Molex_54104-4031_1x40-1MP_P0.5mm_Horizontal"
 			(at 93.98 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -4414,7 +4414,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "SIRFA_MB:Molex_52271-0679_1x06-1MP_P1.0mm_Horizontal"
 			(at 226.06 114.3 0)
 			(hide yes)
 			(show_name no)
@@ -5692,7 +5692,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Inductor_SMD:L_Coilcraft_LPS4018"
 			(at 187.96 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -5715,6 +5715,17 @@
 			)
 		)
 		(property "Description" "Inductor, small symbol"
+			(at 187.96 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "LPS4018-103MR"
 			(at 187.96 43.18 0)
 			(hide yes)
 			(show_name no)

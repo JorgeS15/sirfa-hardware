@@ -7,7 +7,7 @@
 	(title_block
 		(title "System of Interrogation via RF for Autentication")
 		(date "2026-12-22")
-		(rev "0.2")
+		(rev "0.3")
 		(company "University of Leiria e Oeste - School of Technology and Management")
 		(comment 1 "BSc in Electrical and Computer Engineering")
 		(comment 2 "Jorge Santos")
@@ -14643,7 +14643,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Inductor_SMD:L_1008_2520Metric"
 			(at 55.88 97.79 0)
 			(hide yes)
 			(show_name no)
@@ -14666,6 +14666,17 @@
 			)
 		)
 		(property "Description" "Inductor, small symbol"
+			(at 55.88 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "DFE252012F-2R2M=P2"
 			(at 55.88 97.79 0)
 			(hide yes)
 			(show_name no)
@@ -14724,7 +14735,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "SIRFA_MB:Oscillator_SMD_Abracon_ATX-H11-4Pin_3.2x2.5mm"
 			(at 78.74 125.73 0)
 			(hide yes)
 			(show_name no)
@@ -14747,6 +14758,17 @@
 			)
 		)
 		(property "Description" "CMOS TCXO"
+			(at 78.74 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "ATX-H11-F-25.000MHZ-F25-T"
 			(at 78.74 125.73 0)
 			(hide yes)
 			(show_name no)
@@ -14890,7 +14912,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Button_Switch_SMD:SW_SPST_B3U-1000P"
 			(at 43.18 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -14913,6 +14935,17 @@
 			)
 		)
 		(property "Description" "Push button switch, generic, two pins"
+			(at 43.18 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "B3U-1000P"
 			(at 43.18 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -16848,7 +16881,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Button_Switch_SMD:SW_SPST_B3U-1000P"
 			(at 43.18 160.02 0)
 			(hide yes)
 			(show_name no)
@@ -16871,6 +16904,17 @@
 			)
 		)
 		(property "Description" "Push button switch, generic, two pins"
+			(at 43.18 160.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "B3U-1000P"
 			(at 43.18 160.02 0)
 			(hide yes)
 			(show_name no)

@@ -7,13 +7,13 @@
 	(title_block
 		(title "System of Interrogation via RF for Autentication")
 		(date "2026-12-22")
-		(rev "0.2")
+		(rev "0.3")
 		(company "University of Leiria e Oeste - School of Technology and Management")
 		(comment 1 "BSc in Electrical and Computer Engineering")
 		(comment 2 "Jorge Santos")
 	)
 	(lib_symbols)
-	(text "SIRFA_MB: motherboard.\nThe RF board (SIRFA_RF) plugs on top through\nthe mezzanine connectors J8, J9 and J10."
+	(text "SIRFA_MB: motherboard.\nThe RF board (SIRFA_RF) plugs on top through\nthe headers J8, J9, J10, J13, J14 and J15."
 		(exclude_from_sim no)
 		(at 106.68 172.72 0)
 		(effects
@@ -217,7 +217,7 @@
 	)
 	(wire
 		(pts
-			(xy 200.66 111.76) (xy 203.2 111.76)
+			(xy 200.66 127) (xy 203.2 127)
 		)
 		(stroke
 			(width 0)
@@ -277,7 +277,7 @@
 	)
 	(wire
 		(pts
-			(xy 200.66 127) (xy 203.2 127)
+			(xy 200.66 142.24) (xy 203.2 142.24)
 		)
 		(stroke
 			(width 0)
@@ -747,7 +747,7 @@
 	)
 	(wire
 		(pts
-			(xy 200.66 114.3) (xy 203.2 114.3)
+			(xy 200.66 129.54) (xy 203.2 129.54)
 		)
 		(stroke
 			(width 0)
@@ -757,7 +757,7 @@
 	)
 	(wire
 		(pts
-			(xy 200.66 116.84) (xy 203.2 116.84)
+			(xy 200.66 132.08) (xy 203.2 132.08)
 		)
 		(stroke
 			(width 0)
@@ -817,7 +817,7 @@
 	)
 	(wire
 		(pts
-			(xy 200.66 137.16) (xy 203.2 137.16)
+			(xy 200.66 152.4) (xy 203.2 152.4)
 		)
 		(stroke
 			(width 0)
@@ -857,7 +857,7 @@
 	)
 	(wire
 		(pts
-			(xy 200.66 106.68) (xy 203.2 106.68)
+			(xy 200.66 121.92) (xy 203.2 121.92)
 		)
 		(stroke
 			(width 0)
@@ -937,7 +937,7 @@
 	)
 	(wire
 		(pts
-			(xy 200.66 129.54) (xy 203.2 129.54)
+			(xy 200.66 144.78) (xy 203.2 144.78)
 		)
 		(stroke
 			(width 0)
@@ -1007,7 +1007,7 @@
 	)
 	(wire
 		(pts
-			(xy 200.66 134.62) (xy 203.2 134.62)
+			(xy 200.66 149.86) (xy 203.2 149.86)
 		)
 		(stroke
 			(width 0)
@@ -1247,7 +1247,7 @@
 	)
 	(wire
 		(pts
-			(xy 200.66 109.22) (xy 203.2 109.22)
+			(xy 200.66 124.46) (xy 203.2 124.46)
 		)
 		(stroke
 			(width 0)
@@ -1537,7 +1537,7 @@
 	)
 	(wire
 		(pts
-			(xy 200.66 132.08) (xy 203.2 132.08)
+			(xy 200.66 147.32) (xy 203.2 147.32)
 		)
 		(stroke
 			(width 0)
@@ -1567,7 +1567,7 @@
 	)
 	(wire
 		(pts
-			(xy 200.66 119.38) (xy 203.2 119.38)
+			(xy 200.66 134.62) (xy 203.2 134.62)
 		)
 		(stroke
 			(width 0)
@@ -1647,7 +1647,7 @@
 	)
 	(wire
 		(pts
-			(xy 200.66 124.46) (xy 203.2 124.46)
+			(xy 200.66 139.7) (xy 203.2 139.7)
 		)
 		(stroke
 			(width 0)
@@ -1707,7 +1707,7 @@
 	)
 	(wire
 		(pts
-			(xy 200.66 104.14) (xy 203.2 104.14)
+			(xy 200.66 119.38) (xy 203.2 119.38)
 		)
 		(stroke
 			(width 0)
@@ -1966,7 +1966,7 @@
 		(uuid "17354854-0537-5847-b061-7e0a8e00aaa5")
 	)
 	(label "LDO3_EN"
-		(at 200.66 109.22 180)
+		(at 200.66 124.46 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1976,7 +1976,7 @@
 		(uuid "18073930-29f9-5b3e-a314-156b438d41d7")
 	)
 	(label "CPI_EN"
-		(at 200.66 119.38 180)
+		(at 200.66 134.62 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2226,7 +2226,7 @@
 		(uuid "3956b02d-3fdc-51b1-b661-d3b325af7737")
 	)
 	(label "LDO4_PG"
-		(at 200.66 132.08 180)
+		(at 200.66 147.32 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2426,7 +2426,7 @@
 		(uuid "59c3b2fd-bfd5-50c0-bd25-85761728684c")
 	)
 	(label "LDO1_PG"
-		(at 200.66 124.46 180)
+		(at 200.66 139.7 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2636,7 +2636,7 @@
 		(uuid "72324ca2-f185-57c1-bdd9-314619137cf3")
 	)
 	(label "LDO5_EN"
-		(at 200.66 114.3 180)
+		(at 200.66 129.54 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2666,7 +2666,7 @@
 		(uuid "76c04873-f3b9-594d-9332-087e14098562")
 	)
 	(label "LDO2_PG"
-		(at 200.66 127 180)
+		(at 200.66 142.24 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2696,7 +2696,7 @@
 		(uuid "7bf6888d-4827-5bd2-afb3-fb1de2f7daea")
 	)
 	(label "LDO1_EN"
-		(at 200.66 104.14 180)
+		(at 200.66 119.38 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2796,7 +2796,7 @@
 		(uuid "8f62f216-faae-5797-b41c-071b4b3dc0a1")
 	)
 	(label "LDO5_PG"
-		(at 200.66 134.62 180)
+		(at 200.66 149.86 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3026,7 +3026,7 @@
 		(uuid "aa232194-eea5-5a52-8acb-3cbf3f70dcd9")
 	)
 	(label "LDO2_EN"
-		(at 200.66 106.68 180)
+		(at 200.66 121.92 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3036,7 +3036,7 @@
 		(uuid "ab36213a-b694-501b-ac30-632e30d02c3a")
 	)
 	(label "LDO6_PG"
-		(at 200.66 137.16 180)
+		(at 200.66 152.4 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3246,7 +3246,7 @@
 		(uuid "bd587a71-42a9-5b1d-ac71-8ec10d3d5459")
 	)
 	(label "LDO4_EN"
-		(at 200.66 111.76 180)
+		(at 200.66 127 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3446,7 +3446,7 @@
 		(uuid "e2cf5a8f-116d-5f13-8fdd-13ce8eedebbf")
 	)
 	(label "LDO6_EN"
-		(at 200.66 116.84 180)
+		(at 200.66 132.08 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3576,7 +3576,7 @@
 		(uuid "f57a44b8-3296-543a-b11d-b849ee2e2e21")
 	)
 	(label "LDO3_PG"
-		(at 200.66 129.54 180)
+		(at 200.66 144.78 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3664,6 +3664,182 @@
 			(justify left bottom)
 		)
 		(uuid "ff2d9bd9-2dbf-5e24-9c73-e47a83a9a628")
+	)
+	(sheet
+		(at 203.2 116.84)
+		(size 43.18 40.64)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "429ba5c1-b703-5ec6-ac80-df8d630b7f8f")
+		(property "Sheetname" "Reguladores baixo ruído"
+			(at 203.2 116.14 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "reguladores.kicad_sch"
+			(at 203.2 158.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "LDO1_EN" input
+			(at 203.2 119.38 180)
+			(uuid "4fa66caf-b2c0-527a-9f04-d60e371fa64c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "LDO2_EN" input
+			(at 203.2 121.92 180)
+			(uuid "24ef7be7-1991-5054-a2bd-8344eed7a478")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "LDO3_EN" input
+			(at 203.2 124.46 180)
+			(uuid "8ecbd26f-4dfb-53c2-8591-3961cd319bbd")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "LDO4_EN" input
+			(at 203.2 127 180)
+			(uuid "72e29c27-c503-5dc1-ab68-a8c46509bff8")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "LDO5_EN" input
+			(at 203.2 129.54 180)
+			(uuid "e5c4da16-23e4-5a33-a8a1-4fcd35ec20a6")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "LDO6_EN" input
+			(at 203.2 132.08 180)
+			(uuid "176af635-5427-5441-ae63-ba46d591e3b9")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "CPI_EN" input
+			(at 203.2 134.62 180)
+			(uuid "9f1375f6-43dd-5487-9754-f83e110ebd62")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "LDO1_PG" output
+			(at 203.2 139.7 180)
+			(uuid "8daa6be7-9c6d-5843-a1ca-12d43bdb579b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "LDO2_PG" output
+			(at 203.2 142.24 180)
+			(uuid "6267c7eb-f7c0-5dce-b4d9-5e1a03b7fb94")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "LDO3_PG" output
+			(at 203.2 144.78 180)
+			(uuid "920ce705-8348-59e7-96e0-3b98fc11d8e8")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "LDO4_PG" output
+			(at 203.2 147.32 180)
+			(uuid "2e894465-5e9c-56c9-9199-552746041a27")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "LDO5_PG" output
+			(at 203.2 149.86 180)
+			(uuid "6db6a0b8-c5a7-510a-bf36-1bc03151fd58")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "LDO6_PG" output
+			(at 203.2 152.4 180)
+			(uuid "66f78a31-2e41-5d2e-8410-c7b2399f89ab")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "SIRFA_MB"
+				(path "/d8a1e6bb-900b-467b-b9ac-6892da177175"
+					(page "16")
+				)
+			)
+		)
 	)
 	(sheet
 		(at 30.48 17.78)
@@ -5225,7 +5401,7 @@
 	)
 	(sheet
 		(at 203.2 17.78)
-		(size 43.18 124.46)
+		(size 43.18 86.36)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -5250,7 +5426,7 @@
 			)
 		)
 		(property "Sheetfile" "conectores.kicad_sch"
-			(at 203.2 142.84 0)
+			(at 203.2 104.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5524,136 +5700,6 @@
 		(pin "DET_RX_EN" input
 			(at 203.2 99.06 180)
 			(uuid "2753e5d1-b429-5973-b908-b9cf341c7cb2")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "LDO1_EN" input
-			(at 203.2 104.14 180)
-			(uuid "4fa66caf-b2c0-527a-9f04-d60e371fa64c")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "LDO2_EN" input
-			(at 203.2 106.68 180)
-			(uuid "24ef7be7-1991-5054-a2bd-8344eed7a478")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "LDO3_EN" input
-			(at 203.2 109.22 180)
-			(uuid "8ecbd26f-4dfb-53c2-8591-3961cd319bbd")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "LDO4_EN" input
-			(at 203.2 111.76 180)
-			(uuid "72e29c27-c503-5dc1-ab68-a8c46509bff8")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "LDO5_EN" input
-			(at 203.2 114.3 180)
-			(uuid "e5c4da16-23e4-5a33-a8a1-4fcd35ec20a6")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "LDO6_EN" input
-			(at 203.2 116.84 180)
-			(uuid "176af635-5427-5441-ae63-ba46d591e3b9")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "CPI_EN" input
-			(at 203.2 119.38 180)
-			(uuid "9f1375f6-43dd-5487-9754-f83e110ebd62")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "LDO1_PG" output
-			(at 203.2 124.46 180)
-			(uuid "8daa6be7-9c6d-5843-a1ca-12d43bdb579b")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "LDO2_PG" output
-			(at 203.2 127 180)
-			(uuid "6267c7eb-f7c0-5dce-b4d9-5e1a03b7fb94")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "LDO3_PG" output
-			(at 203.2 129.54 180)
-			(uuid "920ce705-8348-59e7-96e0-3b98fc11d8e8")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "LDO4_PG" output
-			(at 203.2 132.08 180)
-			(uuid "2e894465-5e9c-56c9-9199-552746041a27")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "LDO5_PG" output
-			(at 203.2 134.62 180)
-			(uuid "6db6a0b8-c5a7-510a-bf36-1bc03151fd58")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "LDO6_PG" output
-			(at 203.2 137.16 180)
-			(uuid "66f78a31-2e41-5d2e-8410-c7b2399f89ab")
 			(effects
 				(font
 					(size 1.27 1.27)
