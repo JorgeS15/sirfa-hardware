@@ -1953,7 +1953,7 @@
 		)
 		(uuid "0092a89f-dbe8-547e-9969-24951cb8a4b5")
 	)
-	(text "Module 106 x 68 mm, on the top side of this board. Socket on the top side.\nBefore layout: check on the module the pin 1 corner, the header gender and the hole positions."
+	(text "Module 106 x 68 mm, on the top side of this board. Socket on the top side.\nPin 1 corner and hole positions taken from the module drawing (page 2 of the Waveshare PDF).\nThe module header has the odd row on the outside, so the socket footprint is mirrored.\nWaveshare photos show a male 2x20 header on the module; their wiki gives 4.3 mm mounting holes.\nTo check: module standoff height against the height of this socket."
 		(exclude_from_sim no)
 		(at 45.72 121.92 0)
 		(effects
@@ -2996,7 +2996,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_PinSocket_2.54mm:PinSocket_2x20_P2.54mm_Vertical"
+		(property "Footprint" "SIRFA_MB:PinSocket_2x20_P2.54mm_Vertical_Mirrored"
 			(at 172.72 76.2 0)
 			(hide yes)
 			(show_name no)

@@ -38,6 +38,12 @@ As duas placas ligam-se por seis conectores de 2,54 mm (J8, J9, J10, J13, J14 e 
   - `RF_50`: linhas de 50 Ω em microstrip, largura nominal 1,12 mm (1,17 mm nas saídas de 32 GHz). Junto aos pads dos integrados a pista estreita.
   - `RF_DIFF`: pares diferenciais de 100 Ω do sintetizador.
 
+## PCB da placa-mãe
+
+- 107 x 100 mm, 6 camadas: F.Cu componentes e sinais, In1 GND, In2 sinais, In3 alimentações, In4 sinais, B.Cu GND (virada para a placa RF).
+- Fichas fêmea J8, J9, J10, J13, J14 e J15 na face de baixo, nas mesmas posições dos headers da placa RF. Ficha do ecrã J4 na face de cima.
+- Os valores do dielétrico do stack-up ainda são os do KiCad por defeito, a substituir pelos do fabricante.
+
 ## Estado atual (dezembro de 2026)
 
 - Esquema da placa RF (rev. 0.9) com as correções da revisão de 10/12/2026 e etiquetas nas linhas RF.

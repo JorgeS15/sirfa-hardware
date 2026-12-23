@@ -38,6 +38,12 @@ The two boards connect through six 2.54 mm connectors (J8, J9, J10, J13, J14 and
   - `RF_50`: 50 Ω microstrip lines, nominal width 1.12 mm (1.17 mm on the 32 GHz outputs). The track narrows next to the IC pads.
   - `RF_DIFF`: 100 Ω differential pairs of the synthesizer.
 
+## Motherboard PCB
+
+- 107 x 100 mm, 6 layers: F.Cu parts and signals, In1 GND, In2 signals, In3 power, In4 signals, B.Cu GND (facing the RF board).
+- Sockets J8, J9, J10, J13, J14 and J15 on the bottom side, at the same positions as the headers of the RF board. Display socket J4 on the top side.
+- The stack-up dielectric values are still the KiCad defaults, to be replaced by those of the manufacturer.
+
 ## Current status (December 2026)
 
 - RF board schematic (rev. 0.9) with the corrections from the review of 10 December 2026 and labels on the RF lines.
