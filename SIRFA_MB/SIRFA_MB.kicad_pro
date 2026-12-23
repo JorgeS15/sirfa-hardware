@@ -9,52 +9,92 @@
       "SIRFA_MB"
     ],
     [
+      "429ba5c1-b703-5ec6-ac80-df8d630b7f8f",
+      "Reguladores baixo ruído"
+    ],
+    [
+      "0844721b-a78a-54aa-9b84-e439b3e32435",
+      "CPI"
+    ],
+    [
+      "1499a148-52a9-5815-be91-6b07d3cfa98a",
+      "LDO1_3V3"
+    ],
+    [
+      "6b4b0999-6f92-514a-bc27-e4c3ab6bd634",
+      "LDO3_-2V5"
+    ],
+    [
+      "78e0adeb-93b6-5276-9318-57f1ccb07d5f",
+      "LDO2_3V3"
+    ],
+    [
+      "853ddac1-69b7-58b4-b3df-9b33a25ae5ff",
+      "LDO4_5V"
+    ],
+    [
+      "b482b616-e461-531c-a6fd-dc43ba359b9e",
+      "LDO5_5V"
+    ],
+    [
+      "df085b9e-aa9a-5c8a-ad2a-acf08305273e",
+      "LDO6_6V"
+    ],
+    [
+      "770efc34-4096-4802-a4cc-f5fa8244b1cc",
+      "Periféricos"
+    ],
+    [
+      "28004923-9ca2-4b78-aee0-5460849de4ca",
+      "Ecrã"
+    ],
+    [
+      "cbc87b61-924f-555c-85ce-8985230f58cf",
+      "Entrada jack e seletor"
+    ],
+    [
+      "a950b365-61e1-4e6e-8e00-e773db2eae6b",
+      "USB"
+    ],
+    [
+      "be1e1ba1-e528-4585-8c0e-9e9c730c0161",
+      "Memória flash"
+    ],
+    [
       "997682cd-7428-42fa-b83a-42f4abf52d01",
-      "Alimenta\u00e7\u00e3o"
-    ],
-    [
-      "bf720850-494b-4779-bbd8-2a8a3638875c",
-      "Entrada e carregador"
-    ],
-    [
-      "be0c013e-4954-4b82-b53f-74e6dbdd8528",
-      "Buck 3V9"
-    ],
-    [
-      "736223a0-1fcd-4715-82b1-66051f687448",
-      "Boost 6V5"
+      "Alimentação"
     ],
     [
       "4794b529-04c9-4389-b4ed-a4ea8f0ab422",
       "3V3 digital"
     ],
     [
+      "736223a0-1fcd-4715-82b1-66051f687448",
+      "Boost 6V5"
+    ],
+    [
+      "be0c013e-4954-4b82-b53f-74e6dbdd8528",
+      "Buck-Boost 3V9"
+    ],
+    [
+      "bf720850-494b-4779-bbd8-2a8a3638875c",
+      "Entrada e carregador"
+    ],
+    [
       "9c8319d1-bae5-429a-9006-0daab81fcd27",
       "Controlo"
     ],
     [
-      "bf083f6b-8755-46d7-8fcb-0f22b2710012",
-      "MCU"
+      "5c313701-70eb-5147-a741-37f053657f71",
+      "Secure element"
     ],
     [
       "a7dcb851-26fc-4214-80ab-edf644957fc0",
       "Expansor IO"
     ],
     [
-      "770efc34-4096-4802-a4cc-f5fa8244b1cc",
-      "Perif\u00e9ricos"
-    ],
-    [
-      "be1e1ba1-e528-4585-8c0e-9e9c730c0161",
-      "Mem\u00f3ria flash"
-    ],
-    [
-      "28004923-9ca2-4b78-aee0-5460849de4ca",
-      "Ecr\u00e3"
-    ],
-    [
-      "a950b365-61e1-4e6e-8e00-e773db2eae6b",
-      "USB"
+      "bf083f6b-8755-46d7-8fcb-0f22b2710012",
+      "MCU"
     ],
     [
       "cba33395-85ea-44e2-a5a7-66063256de42",
