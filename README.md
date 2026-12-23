@@ -8,11 +8,11 @@ O leitor emite um tom de cada vez entre **4 e 8 GHz** pela antena TX e mede a po
 
 | Pasta | Conteúdo |
 |---|---|
-| `SIRFA_RF/` | Placa RF: sintetizador, cadeia TX, cadeia RX, reguladores de baixo ruído e conectores de mezanino |
-| `SIRFA_MB/` | Placa-mãe: alimentação, controlo (MCU), periféricos e conectores de mezanino (em desenvolvimento) |
-| `libs/` | Bibliotecas partilhadas pelas duas placas: símbolos (`SIRFA.kicad_sym`) e footprints (`SIRFA.pretty/`) |
+| `SIRFA_RF/` | Placa RF: sintetizador, cadeia TX, cadeia RX e conectores para a placa-mãe |
+| `SIRFA_MB/` | Placa-mãe: alimentação, reguladores de baixo ruído, controlo (MCU), periféricos e conectores para a placa RF (em desenvolvimento) |
+| `libs/` | Bibliotecas partilhadas pelas duas placas: símbolos (`SIRFA.kicad_sym`) e footprints (`SIRFA.pretty/`), e os da placa-mãe (`SIRFA_MB.kicad_sym` e `SIRFA_MB.pretty/`) |
 
-As duas placas ligam-se por conectores de mezanino. Os LDO ficam na placa RF e os conversores comutados na placa-mãe.
+As duas placas ligam-se por seis conectores de 2,54 mm (J8, J9, J10, J13, J14 e J15), um por zona da placa RF. Os LDO e os conversores comutados ficam na placa-mãe, com os LDO numa zona de baixo ruído separada.
 
 ### Placa RF (`SIRFA_RF`)
 
@@ -22,7 +22,7 @@ As duas placas ligam-se por conectores de mezanino. Os LDO ficam na placa RF e o
 
 **Cadeia RX:** antena RX → proteção ESD → amplificador PMA3-14LN+ → divisor (uma saída para o conector RX_OUT) → dois atenuadores HMC425A → filtro de 8 GHz → filtro de 6 GHz ou bypass → detetor AD8318.
 
-**Alimentações:** reguladores LT3045 (3,3 V, 5 V e 6 V), LT3093 para a tensão negativa dos switches e LTC1983 (charge pump).
+**Alimentações (na placa-mãe):** reguladores LT3045 (3,3 V, 5 V e 6 V), LT3093 para a tensão negativa dos switches e LTC1983 (charge pump).
 
 ## Requisitos
 
@@ -41,7 +41,7 @@ As duas placas ligam-se por conectores de mezanino. Os LDO ficam na placa RF e o
 - Esquema da placa RF com as correções da revisão de 10/12/2026 e etiquetas nas linhas RF.
 - Pendente no esquema: troca para o ADF4371, divisor resistivo em vez do PDR06390, escolha dos conectores SMA e footprints dos mezaninos.
 - PCB da placa RF por começar.
-- Esquema da placa-mãe em desenvolvimento (só a folha de conectores está preenchida).
+- Esquema da placa-mãe: versão completa (rev. 0.6), por rever. Alimentação por jack DC ou USB-C, para já sem bateria.
 
 ## Autor
 
