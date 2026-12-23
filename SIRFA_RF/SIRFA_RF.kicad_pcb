@@ -585,6 +585,17 @@
 			(uuid "333c55a5-a09f-4c28-8559-a88540d7feca")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/../libs/SIRFA.3dshapes/FPC06076.wrl"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "Resistor_SMD:R_0402_1005Metric_Pad0.72x0.64mm_HandSolder"
 		(layer "F.Cu")
@@ -1996,7 +2007,7 @@
 			(uuid "51748ab1-23b1-4dae-9abd-9739b618d90b")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Diode_SMD.3dshapes/D_0402_1005Metric.step"
+		(model "${KIPRJMOD}/../libs/SIRFA.3dshapes/PGB1_0402.wrl"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -3698,6 +3709,17 @@
 			(uuid "7f48977d-5807-4cc3-aa7c-7b4df87cbf23")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Package_DFN_QFN.3dshapes/QFN-12-1EP_3x3mm_P0.5mm_EP1.65x1.65mm.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "Resistor_SMD:R_0402_1005Metric_Pad0.72x0.64mm_HandSolder"
 		(layer "F.Cu")
@@ -5135,7 +5157,7 @@
 			(uuid "5d0ffef5-51a1-45c9-b3ef-3155b8867132")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Diode_SMD.3dshapes/D_0402_1005Metric.step"
+		(model "${KIPRJMOD}/../libs/SIRFA.3dshapes/PGB1_0402.wrl"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -7947,6 +7969,17 @@
 			(uuid "21c30236-4fb9-4540-ba5d-3540708a3204")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/../libs/SIRFA.3dshapes/LFCN-6000D.wrl"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "Capacitor_SMD:C_0402_1005Metric_Pad0.74x0.62mm_HandSolder"
 		(layer "F.Cu")
@@ -10225,7 +10258,7 @@
 			(uuid "4a5c71b7-5705-435c-9fbe-69d7772e167c")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Diode_SMD.3dshapes/D_0402_1005Metric.step"
+		(model "${KIPRJMOD}/../libs/SIRFA.3dshapes/PGB1_0402.wrl"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -12002,6 +12035,17 @@
 			(uuid "03601ed6-3f69-4f69-9982-d568a2f313f8")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Package_DFN_QFN.3dshapes/QFN-16-1EP_3x3mm_P0.5mm_EP1.7x1.7mm.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "SIRFA:CP_16_23_ADI"
 		(layer "F.Cu")
@@ -13291,6 +13335,17 @@
 			(uuid "ddf19321-8d0d-408c-97ff-5c528c77a6ca")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Package_DFN_QFN.3dshapes/QFN-16-1EP_4x4mm_P0.65mm_EP2.1x2.1mm.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "Resistor_SMD:R_0402_1005Metric_Pad0.72x0.64mm_HandSolder"
 		(layer "F.Cu")
@@ -13932,6 +13987,17 @@
 			(uuid "8359db1f-bdf4-470e-a366-4de4e93bf3f3")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/../libs/SIRFA.3dshapes/CCHD-575.wrl"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "Capacitor_SMD:C_0402_1005Metric_Pad0.74x0.62mm_HandSolder"
 		(layer "F.Cu")
@@ -15263,6 +15329,17 @@
 			(uuid "49d90fdf-f574-4acf-a495-6e0a682d39c9")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/../libs/SIRFA.3dshapes/LFCW-8000.wrl"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "Resistor_SMD:R_0402_1005Metric_Pad0.72x0.64mm_HandSolder"
 		(layer "F.Cu")
@@ -16160,7 +16237,7 @@
 			(uuid "17bd9d77-616c-444a-9663-8fc72265939d")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Diode_SMD.3dshapes/D_0402_1005Metric.step"
+		(model "${KIPRJMOD}/../libs/SIRFA.3dshapes/PGB1_0402.wrl"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -20313,6 +20390,17 @@
 			(uuid "851e61b8-e296-4ab8-88ea-06ce40d2b67d")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Package_DFN_QFN.3dshapes/QFN-16-1EP_3x3mm_P0.5mm_EP1.7x1.7mm.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "Diode_SMD:D_0402_1005Metric"
 		(layer "F.Cu")
@@ -20474,7 +20562,7 @@
 			(uuid "4c12b680-e9ce-4efa-8a72-633c5be1680f")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Diode_SMD.3dshapes/D_0402_1005Metric.step"
+		(model "${KIPRJMOD}/../libs/SIRFA.3dshapes/PGB1_0402.wrl"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -28393,6 +28481,17 @@
 			(uuid "da8c82ea-69bc-49b4-83b6-6cb35e8b8ca7")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Package_DFN_QFN.3dshapes/QFN-48-1EP_7x7mm_P0.5mm_EP5.15x5.15mm.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "Connector_PinHeader_2.54mm:PinHeader_2x06_P2.54mm_Vertical"
 		(layer "F.Cu")
@@ -30330,6 +30429,17 @@
 			(uuid "b7238af3-32d0-455c-9262-b0b7094e7917")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Package_DFN_QFN.3dshapes/QFN-16-1EP_3x3mm_P0.5mm_EP1.7x1.7mm.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "Resistor_SMD:R_0402_1005Metric_Pad0.72x0.64mm_HandSolder"
 		(layer "F.Cu")
@@ -33652,6 +33762,17 @@
 			(uuid "d1ce106a-cc7c-4478-8c8d-cf31d42f6ebb")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Package_DFN_QFN.3dshapes/QFN-16-1EP_3x3mm_P0.5mm_EP1.7x1.7mm.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "Resistor_SMD:R_0402_1005Metric_Pad0.72x0.64mm_HandSolder"
 		(layer "F.Cu")
@@ -35420,6 +35541,17 @@
 			(uuid "f8295aba-51d1-4fbb-847a-2c97c5319df4")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Package_DFN_QFN.3dshapes/QFN-16-1EP_3x3mm_P0.5mm_EP1.7x1.7mm.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "MountingHole:MountingHole_3.2mm_M3_Pad"
 		(layer "F.Cu")
@@ -35694,7 +35826,7 @@
 			(uuid "a9933ddf-88fd-4415-81df-81444e5755ce")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Diode_SMD.3dshapes/D_0402_1005Metric.step"
+		(model "${KIPRJMOD}/../libs/SIRFA.3dshapes/PGB1_0402.wrl"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -35866,7 +35998,7 @@
 			(uuid "1b64af42-6e9e-4476-b241-b2b723c225c2")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Diode_SMD.3dshapes/D_0402_1005Metric.step"
+		(model "${KIPRJMOD}/../libs/SIRFA.3dshapes/PGB1_0402.wrl"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -36297,7 +36429,7 @@
 			(uuid "b73241af-ca29-4cd5-9747-ecb60391d283")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Diode_SMD.3dshapes/D_0402_1005Metric.step"
+		(model "${KIPRJMOD}/../libs/SIRFA.3dshapes/PGB1_0402.wrl"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -36684,6 +36816,17 @@
 			(uuid "860edbd3-42da-441b-83b2-fc9bc99483da")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/../libs/SIRFA.3dshapes/LFCN-6000D.wrl"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "Capacitor_SMD:C_0402_1005Metric_Pad0.74x0.62mm_HandSolder"
 		(layer "F.Cu")
@@ -38666,6 +38809,17 @@
 			(uuid "078e6274-89f8-4b4d-9a41-8458de085777")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/../libs/SIRFA.3dshapes/NCR2-113.wrl"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "Diode_SMD:D_0402_1005Metric"
 		(layer "F.Cu")
@@ -38827,7 +38981,7 @@
 			(uuid "39296d53-34b9-4d0d-9329-c183fa7b7278")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Diode_SMD.3dshapes/D_0402_1005Metric.step"
+		(model "${KIPRJMOD}/../libs/SIRFA.3dshapes/PGB1_0402.wrl"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -40127,6 +40281,17 @@
 			(uuid "36e9862e-12a3-4376-b4a8-34ae6c07cfa4")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Package_DFN_QFN.3dshapes/QFN-16-1EP_4x4mm_P0.65mm_EP2.1x2.1mm.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "Connector_Coaxial:SMA_Amphenol_132289_EdgeMount"
 		(layer "F.Cu")
@@ -41608,6 +41773,17 @@
 			(uuid "869cff3c-6d75-477a-8cf0-fa30349d5b83")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/../libs/SIRFA.3dshapes/PDR06390.wrl"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "SIRFA:CP_16_23_ADI"
 		(layer "F.Cu")
@@ -42897,6 +43073,17 @@
 			(uuid "9e108f3d-855b-4be2-bf3d-ee2921df9482")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Package_DFN_QFN.3dshapes/QFN-16-1EP_4x4mm_P0.65mm_EP2.1x2.1mm.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "SIRFA:DQ1225_MNC"
 		(layer "F.Cu")
@@ -43948,6 +44135,17 @@
 			(uuid "962bfaf7-8da9-4339-9d01-9e458c64e39c")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Package_DFN_QFN.3dshapes/QFN-12-1EP_3x3mm_P0.5mm_EP1.65x1.65mm.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "Capacitor_SMD:C_0402_1005Metric_Pad0.74x0.62mm_HandSolder"
 		(layer "F.Cu")
@@ -44545,6 +44743,17 @@
 			(uuid "2d4aeca6-7061-4346-b1d3-4c41febd32ce")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/../libs/SIRFA.3dshapes/LFCW-8000.wrl"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "Capacitor_SMD:C_0402_1005Metric_Pad0.74x0.62mm_HandSolder"
 		(layer "F.Cu")
@@ -45993,6 +46202,17 @@
 			(uuid "0952ed5e-b12b-4ee4-a7d9-b30b0902c42c")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Package_DFN_QFN.3dshapes/QFN-16-1EP_3x3mm_P0.5mm_EP1.7x1.7mm.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "Capacitor_SMD:C_0402_1005Metric_Pad0.74x0.62mm_HandSolder"
 		(layer "F.Cu")
@@ -47755,6 +47975,17 @@
 			(uuid "db4dbe56-4ea1-4e72-a80d-f9757e178e8d")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Package_DFN_QFN.3dshapes/QFN-16-1EP_3x3mm_P0.5mm_EP1.7x1.7mm.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "Capacitor_SMD:C_0402_1005Metric_Pad0.74x0.62mm_HandSolder"
 		(layer "F.Cu")

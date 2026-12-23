@@ -60,4 +60,15 @@
   (pad "2" smd rect (at -2.406299 2.54) (size 1.5484 1.0684) (layers "F.Cu" "F.Paste" "F.Mask"))
   (pad "3" smd rect (at 2.406299 2.54) (size 1.5484 1.0684) (layers "F.Cu" "F.Paste" "F.Mask"))
   (pad "4" smd rect (at 2.406299 -2.54) (size 1.5484 1.0684) (layers "F.Cu" "F.Paste" "F.Mask"))
+	(model "${KIPRJMOD}/../libs/SIRFA.3dshapes/CCHD-575.wrl"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
 )

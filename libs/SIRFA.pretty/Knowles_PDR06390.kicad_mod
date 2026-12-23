@@ -94,4 +94,15 @@
 		(size 0.2413 0.508)
 		(layers "F.Cu" "F.Paste" "F.Mask")
 	)
+	(model "${KIPRJMOD}/../libs/SIRFA.3dshapes/PDR06390.wrl"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
 )

@@ -1,0 +1,5 @@
+#VRML V2.0 utf8
+# LFCN-6000D body: 3.200 x 1.600 x 0.940 mm (datasheet outline dimensions)
+Transform { translation 0 0 0.185039 children [
+ Shape { appearance Appearance { material Material { diffuseColor 0.92 0.92 0.90 specularColor 0.3 0.3 0.3 shininess 0.4 } }
+  geometry Box { size 1.259843 0.629921 0.370079 } } ] }
