@@ -43,7 +43,7 @@ As duas placas ligam-se por seis conectores de 2,54 mm (J8, J9, J10, J13, J14 e 
 - Esquema da placa RF (rev. 0.9) com as correções da revisão de 10/12/2026 e etiquetas nas linhas RF.
 - Pendente no esquema: divisor resistivo em vez do PDR06390, escolha dos conectores SMA.
 - PCB da placa RF em curso.
-- Esquema da placa-mãe: versão completa (rev. 0.6). Alimentação por jack DC ou USB-C, para já sem bateria.
+- Esquema da placa-mãe: versão completa (rev. 0.7). Alimentação por jack DC ou USB-C, para já sem bateria.
 
 ## Autor
 

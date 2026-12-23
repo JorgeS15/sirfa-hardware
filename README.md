@@ -43,7 +43,7 @@ The two boards connect through six 2.54 mm connectors (J8, J9, J10, J13, J14 and
 - RF board schematic (rev. 0.9) with the corrections from the review of 10 December 2026 and labels on the RF lines.
 - Pending in the schematic: resistive divider instead of the PDR06390, choice of the SMA connectors.
 - RF board PCB in progress.
-- Motherboard schematic: complete version (rev. 0.6). Powered from a DC jack or USB-C, without battery for now.
+- Motherboard schematic: complete version (rev. 0.7). Powered from a DC jack or USB-C, without battery for now.
 
 ## Author
 
