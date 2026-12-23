@@ -1,19 +1,19 @@
 (version 1)
 
-# Regras RF da placa SIRFA_RF
+# RF rules of the SIRFA_RF board
 # RO4350B 0.51 mm, Dk 3.48 (process), Df 0.0037, Cu 35 um.
-# Microstrip 1.12 mm to 16 GHz, 1.17 mm J11/J12.
-# Fanout local U1, passo 0,50 mm e pads de 0,25 mm. Sem alvo diferencial validado.
-# As regras do RF_DIFF vêm depois das do RF_50 porque as nets RF_DIFF_* também
-# encaixam no padrão *RF_* e, no KiCad, a última regra que se aplica é a que vale.
-# Largura mínima 0,2 mm: junto aos pads dos CI (QFN de 0,25 mm) e nos troços
-# eletricamente curtos a pista estreita para a largura do pad.
+# Microstrip 1.12 mm up to 16 GHz, 1.17 mm J11/J12.
+# Local U1 fanout, 0.50 mm pitch and 0.25 mm pads. No validated differential target.
+# The RF_DIFF rules come after the RF_50 ones because the RF_DIFF_* nets also
+# match the *RF_* pattern and, in KiCad, the last matching rule wins.
+# Minimum width 0.2 mm: next to the IC pads (0.25 mm QFN) and on electrically
+# short sections, the track narrows to the pad width.
 
-(rule "RF_50 largura"
+(rule "RF_50 width"
 	(condition "A.hasNetclass('RF_50')")
 	(constraint track_width (min 0.2mm) (opt 1.12mm) (max 1.17mm)))
 
-(rule "RF_DIFF largura"
+(rule "RF_DIFF width"
 	(condition "A.hasNetclass('RF_DIFF')")
 	(constraint track_width (min 0.2mm) (opt 1.12mm) (max 1.17mm)))
 
@@ -21,33 +21,33 @@
  (condition "A.NetName == '*/RF_DIFF_BAL_*'")
  (constraint diff_pair_gap (min 1.0mm) (opt 1.0mm) (max 1.0mm)))
 
-# Conectores SMA de montagem no bordo: o pad tem de chegar ao bordo da placa
-(rule "SMA no bordo"
+# Edge-mount SMA connectors: the pad has to reach the board edge
+(rule "SMA at the edge"
 	(condition "A.memberOfFootprint('J*') || B.memberOfFootprint('J*')")
 	(constraint edge_clearance (min 0mm)))
 
-# Pads dos CI (QFN de passo 0,5 mm): a folga entre pads vem do footprint (0,177 mm)
-(rule "pads do mesmo footprint"
+# IC pads (0.5 mm pitch QFN): the pad-to-pad clearance comes from the footprint (0.177 mm)
+(rule "pads of the same footprint"
 	(condition "A.Type == 'Pad' && B.Type == 'Pad' && A.memberOfFootprint('U*') && B.memberOfFootprint('U*')")
 	(constraint clearance (min 0.15mm)))
 
-# Folga entre as linhas RF e o cobre de massa do top (microstrip, não CPWG).
-# Dentro do courtyard dos CI vale a folga normal, para o pour chegar aos pinos GND.
-(rule "RF folga a zonas"
+# Clearance between the RF lines and the top ground copper (microstrip, not CPWG).
+# Inside the IC courtyards the normal clearance applies, so the pour reaches the GND pins.
+(rule "RF clearance to zones"
 	(condition "A.hasNetclass('RF_50') && B.Type == 'Zone' && !A.intersectsCourtyard('U*')")
 	(constraint clearance (min 0.8mm)))
 
-# Pinos GND dos conectores de mezanino com alívio térmico (para soldar à mão).
-# Há vários pinos GND em paralelo, por isso basta uma ligação ao plano em cada pino.
-(rule "mezaninos alivio termico"
+# GND pins of the mezzanine connectors with thermal relief (for hand soldering).
+# There are several GND pins in parallel, so one connection to the plane per pin is enough.
+(rule "mezzanine thermal relief"
 	(condition "A.memberOfFootprint('J8') || A.memberOfFootprint('J9') || A.memberOfFootprint('J10')")
 	(constraint min_resolved_spokes 1)
 	(constraint thermal_relief_gap (min 0.2mm))
 	(constraint thermal_spoke_width (min 0.3mm) (opt 0.4mm)))
 
-# Com 0,3 mm de folga o plano não passa entre os pinos (passo 2,54 mm, pad 1,7 mm)
-# e ficava um rasgo do tamanho do conector. Com 0,2 mm o plano passa entre todos os pinos.
-(rule "mezaninos plano entre pinos"
+# With 0.3 mm clearance the plane does not pass between the pins (2.54 mm pitch, 1.7 mm pad)
+# and leaves a slot the size of the connector. With 0.2 mm the plane passes between all pins.
+(rule "mezzanine plane between pins"
 	(condition "A.Type == 'Zone' && (B.memberOfFootprint('J8') || B.memberOfFootprint('J9') || B.memberOfFootprint('J10'))")
 	(constraint clearance (min 0.2mm)))
 
@@ -60,19 +60,19 @@
  (constraint diff_pair_gap (min 0.25mm) (opt 0.25mm)))
 
 (rule "RF32"
- (condition "A.NetName == '/Cadeia TX/Sintetizador/P11' || A.NetName == '/Cadeia TX/Sintetizador/P12'")
+ (condition "A.NetName == '/TX Chain/Synthesizer/P11' || A.NetName == '/TX Chain/Synthesizer/P12'")
  (constraint track_width (min 0.2mm) (opt 1.17mm) (max 1.17mm)))
 
 (rule "B.Cu GND only"
  (layer "B.Cu")
  (condition "A.NetName != 'GND'")
  (constraint disallow track via zone))
-(rule "Filtro de malha - afastamento de sinais"
+(rule "Loop filter - signal clearance"
  (layer "F.Cu")
  (condition "(A.NetName == 'Net-(U1-CPOUT)' || A.NetName == 'Net-(U1-VTUNE)' || A.NetName == 'Net-(R11-Pad1)' || A.NetName == 'Net-(C32-Pad2)' || A.NetName == 'Net-(C33-Pad2)') && (B.NetName == 'SYN_SCLK' || B.NetName == 'SYN_MUXOUT' || B.NetName == 'SYN_CE' || B.NetName == 'SYN_*' || B.NetName == 'Net-(XTAL1-OUTPUT)' || B.NetName == 'Net-(J*-In)' || B.hasNetclass('RF_50') || B.hasNetclass('RF_DIFF')) && !A.intersectsCourtyard('U1')")
  (constraint clearance (min 0.75mm)))
 
 
-(rule "Afastamento ao plano para os seis ramos RF"
+(rule "Plane clearance for the six RF branches"
  (condition "A.NetName == '*/RF_DIFF_*' && A.NetName != '*/RF_DIFF_BAL_*' && B.Type == 'Zone' && !A.intersectsCourtyard('U*')")
  (constraint clearance (min 0.8mm)))

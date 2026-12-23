@@ -5,7 +5,7 @@
 	(uuid "5c313701-70eb-5147-a741-37f053657f71")
 	(paper "A4")
 	(title_block
-		(title "System of Interrogation via RF for Autentication")
+		(title "System of Interrogation via RF for Authentication")
 		(date "2026-12-22")
 		(rev "0.6")
 		(company "University of Leiria e Oeste - School of Technology and Management")

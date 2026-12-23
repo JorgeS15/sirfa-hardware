@@ -22,7 +22,7 @@ def xy(z):return complex(*pcb.ToMM(z))
 widths=collections.defaultdict(collections.Counter)
 for t in b.GetTracks():
  n=t.GetNetname()
- if not ('RF_DIFF' in n or 'RFAUX8' in n or '/Sintetizador/P' in n):continue
+ if not ('RF_DIFF' in n or 'RFAUX8' in n or '/Synthesizer/P' in n):continue
  assert t.GetLayer()==pcb.F_Cu and t.GetClass()!='PCB_VIA'
  a=xy(t.GetStart());end=xy(t.GetEnd())
  length=t.GetLength()/1e6

@@ -5,7 +5,7 @@
 	(uuid "fd9a9d78-0c6b-4301-94d8-a1378429a65d")
 	(paper "A4")
 	(title_block
-		(title "System of Interrogation via RF for Autentication")
+		(title "System of Interrogation via RF for Authentication")
 		(date "2026-12-11")
 		(rev "0.9")
 		(company "University of Leiria e Oeste - School of Technology and Management")
@@ -1037,7 +1037,7 @@
 			(embedded_fonts no)
 		)
 	)
-	(text "RF_OUT leva VDD (6 V DC): DC block na entrada do bloco seguinte"
+	(text "RF_OUT carries VDD (6 V DC): DC block at the input of the next block"
 		(exclude_from_sim no)
 		(at 260.35 77.47 0)
 		(effects

@@ -5,7 +5,7 @@
 	(uuid "d3c9ec8c-5896-4fad-803b-c8ec7e0a84a2")
 	(paper "A4")
 	(title_block
-		(title "System of Interrogation via RF for Autentication")
+		(title "System of Interrogation via RF for Authentication")
 		(date "2026-12-11")
 		(rev "0.9")
 		(company "University of Leiria e Oeste - School of Technology and Management")
@@ -1938,7 +1938,7 @@
 			(color 0 0 0 0)
 		)
 		(uuid "32255f74-497c-4286-aa8a-51e64c610011")
-		(property "Sheetname" "AtenuadorRX1"
+		(property "Sheetname" "AttenuatorRX1"
 			(at 185.42 65.3284 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2075,7 +2075,7 @@
 			(color 0 0 0 0)
 		)
 		(uuid "47a7de53-499f-4501-9943-54e2d713dea7")
-		(property "Sheetname" "Detetor RX"
+		(property "Sheetname" "RX Detector"
 			(at 20.32 65.3284 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2171,7 +2171,7 @@
 			(color 0 0 0 0)
 		)
 		(uuid "483a7914-a89e-4a64-9df8-aea4a588f895")
-		(property "Sheetname" "InterruptorRX1"
+		(property "Sheetname" "SwitchRX1"
 			(at 104.14 65.3284 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2355,7 +2355,7 @@
 			(color 0 0 0 0)
 		)
 		(uuid "7a3d3205-a229-4aae-890c-18916d0ba2f5")
-		(property "Sheetname" "AtenuadorRX2"
+		(property "Sheetname" "AttenuatorRX2"
 			(at 157.48 65.3284 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2492,7 +2492,7 @@
 			(color 0 0 0 0)
 		)
 		(uuid "9790255f-2dc7-4cfe-b685-230a65e7ea33")
-		(property "Sheetname" "AmplificadorRX"
+		(property "Sheetname" "AmplifierRX"
 			(at 236.22 65.3284 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2569,7 +2569,7 @@
 			(color 0 0 0 0)
 		)
 		(uuid "d07b1708-6d4b-48a3-930a-c1ca53027562")
-		(property "Sheetname" "AntenaRX"
+		(property "Sheetname" "AntennaRX"
 			(at 264.16 65.3284 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2626,7 +2626,7 @@
 			(color 0 0 0 0)
 		)
 		(uuid "ede68bb5-1835-45d5-afd5-7d47df9701bc")
-		(property "Sheetname" "InterruptorRX2"
+		(property "Sheetname" "SwitchRX2"
 			(at 50.8 65.3284 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2743,7 +2743,7 @@
 			(color 0 0 0 0)
 		)
 		(uuid "ee1a31a5-bedf-4b8c-b058-7829e2bab500")
-		(property "Sheetname" "Divisor"
+		(property "Sheetname" "Divider"
 			(at 213.36 65.3284 0)
 			(show_name no)
 			(do_not_autoplace no)

@@ -563,11 +563,11 @@
       },
       {
         "netclass": "RF_50",
-        "pattern": "/Cadeia TX/Sintetizador/P*"
+        "pattern": "/TX Chain/Synthesizer/P*"
       },
       {
         "netclass": "RF_50",
-        "pattern": "/Cadeia RX/P5"
+        "pattern": "/RX Chain/P5"
       },
       {
         "netclass": "RF_50",
@@ -673,7 +673,7 @@
         },
         {
           "group_by": false,
-          "label": "Descrição",
+          "label": "Description",
           "name": "Description",
           "show": false
         },
@@ -754,7 +754,7 @@
     ],
     [
       "50308338-9b76-41e4-800d-24eeca08a1cd",
-      "Reguladores"
+      "Regulators"
     ],
     [
       "d10746ca-dba7-4491-a35f-06953e58b71c",
@@ -786,19 +786,19 @@
     ],
     [
       "b6a8fbbb-1b49-4415-9369-9b4436f8291d",
-      "Cadeia TX"
+      "TX Chain"
     ],
     [
       "4223e6c2-1092-4c7f-a736-2e70bdffac65",
-      "Sintetizador"
+      "Synthesizer"
     ],
     [
       "cd7811b3-e835-4571-bdab-2b461031ef8f",
-      "Atenuador"
+      "Attenuator"
     ],
     [
       "07add5ed-0afa-45a1-ac76-af58932d45b2",
-      "AmplificadorTX"
+      "AmplifierTX"
     ],
     [
       "fe0115bf-1325-4d06-b710-520bab95a138",
@@ -806,7 +806,7 @@
     ],
     [
       "c7630435-c63d-4a6d-ac17-3974554e11f4",
-      "InterruptorTX1"
+      "SwitchTX1"
     ],
     [
       "397223fc-699f-457b-bb23-e672804bffea",
@@ -814,47 +814,47 @@
     ],
     [
       "300185d6-9a08-43e5-b93c-377f43705bf4",
-      "InterruptorTX2"
+      "SwitchTX2"
     ],
     [
       "9f6dd8a8-613d-44a5-85f3-d8dd149acdac",
-      "Acoplador Direcional"
+      "Directional Coupler"
     ],
     [
       "650f5a2c-df3c-4982-ab94-4ea2b19b9b92",
-      "Detetor TX Acoplado"
+      "TX Coupled Detector"
     ],
     [
       "c758c63b-b9fe-4a1f-b5d1-e4f04100be1e",
-      "Detetor TX Isolado"
+      "TX Isolated Detector"
     ],
     [
       "42464655-67fd-4f36-94cb-f211da2a238a",
-      "AntenaTX"
+      "AntennaTX"
     ],
     [
       "5ad4870f-0167-4b81-9d08-991e153d652c",
-      "Cadeia RX"
+      "RX Chain"
     ],
     [
       "d07b1708-6d4b-48a3-930a-c1ca53027562",
-      "AntenaRX"
+      "AntennaRX"
     ],
     [
       "9790255f-2dc7-4cfe-b685-230a65e7ea33",
-      "AmplificadorRX"
+      "AmplifierRX"
     ],
     [
       "ee1a31a5-bedf-4b8c-b058-7829e2bab500",
-      "Divisor"
+      "Divider"
     ],
     [
       "32255f74-497c-4286-aa8a-51e64c610011",
-      "AtenuadorRX1"
+      "AttenuatorRX1"
     ],
     [
       "7a3d3205-a229-4aae-890c-18916d0ba2f5",
-      "AtenuadorRX2"
+      "AttenuatorRX2"
     ],
     [
       "507ac093-4f40-4cbd-aaa0-8476712b8187",
@@ -862,7 +862,7 @@
     ],
     [
       "483a7914-a89e-4a64-9df8-aea4a588f895",
-      "InterruptorRX1"
+      "SwitchRX1"
     ],
     [
       "06e5250b-978d-444e-be32-2724ed3f225e",
@@ -870,15 +870,15 @@
     ],
     [
       "ede68bb5-1835-45d5-afd5-7d47df9701bc",
-      "InterruptorRX2"
+      "SwitchRX2"
     ],
     [
       "47a7de53-499f-4501-9943-54e2d713dea7",
-      "Detetor RX"
+      "RX Detector"
     ],
     [
       "ca5ad1e5-a899-4f36-8a96-d5105009a034",
-      "Conectores"
+      "Connectors"
     ]
   ],
   "text_variables": {},

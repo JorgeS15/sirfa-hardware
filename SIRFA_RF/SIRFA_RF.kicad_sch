@@ -5,7 +5,7 @@
 	(uuid "d919106d-9758-4d74-9133-dc92fb12733b")
 	(paper "A4")
 	(title_block
-		(title "System of Interrogation via RF for Autentication")
+		(title "System of Interrogation via RF for Authentication")
 		(date "2026-12-11")
 		(rev "0.9")
 		(company "University of Leiria e Oeste - School of Technology and Management")
@@ -1129,7 +1129,7 @@
 			(color 0 0 0 0)
 		)
 		(uuid "5ad4870f-0167-4b81-9d08-991e153d652c")
-		(property "Sheetname" "Cadeia RX"
+		(property "Sheetname" "RX Chain"
 			(at 34.29 119.9384 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1276,7 +1276,7 @@
 			(color 0 0 0 0)
 		)
 		(uuid "b6a8fbbb-1b49-4415-9369-9b4436f8291d")
-		(property "Sheetname" "Cadeia TX"
+		(property "Sheetname" "TX Chain"
 			(at 34.29 51.3584 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1503,7 +1503,7 @@
 			(color 0 0 0 0)
 		)
 		(uuid "ca5ad1e5-a899-4f36-8a96-d5105009a034")
-		(property "Sheetname" "Conectores"
+		(property "Sheetname" "Connectors"
 			(at 238.76 43.7384 0)
 			(show_name no)
 			(do_not_autoplace no)

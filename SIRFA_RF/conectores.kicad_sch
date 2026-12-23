@@ -5,7 +5,7 @@
 	(uuid "72920332-5d53-4942-972a-7c17c805ba72")
 	(paper "A4")
 	(title_block
-		(title "System of Interrogation via RF for Autentication")
+		(title "System of Interrogation via RF for Authentication")
 		(date "2026-12-11")
 		(rev "0.9")
 		(company "University of Leiria e Oeste - School of Technology and Management")
@@ -2760,7 +2760,7 @@
 			)
 		)
 		)
-		(property "Value" "J_A - mezanino"
+		(property "Value" "J_A - mezzanine"
 			(at 57.15 63.5 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2848,7 +2848,7 @@
 			)
 		)
 	)
-	(text "Zona A: Sintetizador"
+	(text "Zone A: Synthesizer"
 		(exclude_from_sim no)
 		(at 45.88 34.8 0)
 		(effects
@@ -3443,7 +3443,7 @@
 			)
 		)
 		)
-		(property "Value" "J_B - mezanino"
+		(property "Value" "J_B - mezzanine"
 			(at 133.35 63.5 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3531,7 +3531,7 @@
 			)
 		)
 	)
-	(text "Zona B: Detetores TX"
+	(text "Zone B: TX detectors"
 		(exclude_from_sim no)
 		(at 122.08 34.8 0)
 		(effects
@@ -4025,7 +4025,7 @@
 			)
 		)
 		)
-		(property "Value" "J_C - mezanino"
+		(property "Value" "J_C - mezzanine"
 			(at 209.55 63.5 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4089,7 +4089,7 @@
 			)
 		)
 	)
-	(text "Zona C: Anel TX"
+	(text "Zone C: TX ring"
 		(exclude_from_sim no)
 		(at 198.28 34.8 0)
 		(effects
@@ -4288,7 +4288,7 @@
 			)
 		)
 		)
-		(property "Value" "J_D - mezanino"
+		(property "Value" "J_D - mezzanine"
 			(at 57.15 123.19 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4370,7 +4370,7 @@
 			)
 		)
 	)
-	(text "Zona D: Atenuador TX"
+	(text "Zone D: TX attenuator"
 		(exclude_from_sim no)
 		(at 45.88 94.49 0)
 		(effects
@@ -4796,7 +4796,7 @@
 			)
 		)
 		)
-		(property "Value" "J_E - mezanino"
+		(property "Value" "J_E - mezzanine"
 			(at 133.35 123.19 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4860,7 +4860,7 @@
 			)
 		)
 	)
-	(text "Zona E: Anel RX"
+	(text "Zone E: RX ring"
 		(exclude_from_sim no)
 		(at 122.08 94.49 0)
 		(effects
@@ -5059,7 +5059,7 @@
 			)
 		)
 		)
-		(property "Value" "J_G - mezanino"
+		(property "Value" "J_G - mezzanine"
 			(at 209.55 123.19 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5171,7 +5171,7 @@
 			)
 		)
 	)
-	(text "Zona G: Cadeia RX"
+	(text "Zone G: RX chain"
 		(exclude_from_sim no)
 		(at 198.28 94.49 0)
 		(effects
@@ -6884,7 +6884,7 @@
 		)
 		(uuid "2e66baa6-c2a1-431e-a17a-daa058a3b50f")
 	)
-	(text "Alimentações geradas na SIRFA_MB (LDO na placa-mãe). Pino n encaixa no pino n da MB."
+	(text "Supplies generated on the SIRFA_MB (LDOs on the motherboard). Pin n mates with pin n of the MB."
 		(exclude_from_sim no)
 		(at 40.64 160.02 0)
 		(effects

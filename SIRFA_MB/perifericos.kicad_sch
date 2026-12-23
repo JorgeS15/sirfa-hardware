@@ -5,7 +5,7 @@
 	(uuid "770efc34-4096-4802-a4cc-f5fa8244b1cc")
 	(paper "A4")
 	(title_block
-		(title "System of Interrogation via RF for Autentication")
+		(title "System of Interrogation via RF for Authentication")
 		(date "2026-12-22")
 		(rev "0.6")
 		(company "University of Leiria e Oeste - School of Technology and Management")
@@ -1569,7 +1569,7 @@
 			(color 0 0 0 0)
 		)
 		(uuid "28004923-9ca2-4b78-aee0-5460849de4ca")
-		(property "Sheetname" "Ecrã"
+		(property "Sheetname" "Display"
 			(at 76.2 70.42 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2041,7 +2041,7 @@
 			(color 0 0 0 0)
 		)
 		(uuid "be1e1ba1-e528-4585-8c0e-9e9c730c0161")
-		(property "Sheetname" "Memória flash"
+		(property "Sheetname" "Flash memory"
 			(at 76.2 22.16 0)
 			(show_name no)
 			(do_not_autoplace no)

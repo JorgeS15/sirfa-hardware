@@ -5,7 +5,7 @@
 	(uuid "70dd4fe6-e9ad-4aaa-9fce-e3db1868835e")
 	(paper "A4")
 	(title_block
-		(title "System of Interrogation via RF for Autentication")
+		(title "System of Interrogation via RF for Authentication")
 		(date "2026-12-11")
 		(rev "0.9")
 		(company "University of Leiria e Oeste - School of Technology and Management")
@@ -64,7 +64,7 @@
 					)
 				)
 			)
-			(property "Description" "Acoplador direcional 4-8 GHz, 20 dB, Knowles DLI. Pinos com a funcao da configuracao 1."
+			(property "Description" "Directional coupler 4-8 GHz, 20 dB, Knowles DLI. Pins named after configuration 1."
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -334,7 +334,7 @@
 			(embedded_fonts no)
 		)
 	)
-	(text "Configuração 2 do datasheet: porta 2 = entrada, 1 = saída, 3 = acoplada, 4 = isolada"
+	(text "Datasheet configuration 2: port 2 = input, 1 = output, 3 = coupled, 4 = isolated"
 		(exclude_from_sim no)
 		(at 120.65 76.2 0)
 		(effects
@@ -485,7 +485,7 @@
 				)
 			)
 		)
-		(property "Description" "Acoplador direcional 4-8 GHz, 20 dB, Knowles DLI. Pinos com a funcao da configuracao 1."
+		(property "Description" "Directional coupler 4-8 GHz, 20 dB, Knowles DLI. Pins named after configuration 1."
 			(at 138.43 85.09 0)
 			(hide yes)
 			(show_name no)
