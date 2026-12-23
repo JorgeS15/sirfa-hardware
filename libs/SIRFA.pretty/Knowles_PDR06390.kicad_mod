@@ -3,7 +3,7 @@
 	(generator "pcbnew")
 	(generator_version "8.0")
 	(layer "F.Cu")
-	(descr "Knowles/DLI PDR06390, divisor resistivo flip chip DC-20 GHz, 1,905 x 1,778 mm. Land pattern do datasheet (Jan 2019), Recommended PCB Layout. Altura do pad COMMON nao cotada no datasheet: assumida 20 mil (0,508 mm).")
+	(descr "Knowles/DLI PDR06390, flip chip resistive divider DC-20 GHz, 1.905 x 1.778 mm. Land pattern from the datasheet (Jan 2019), Recommended PCB Layout. COMMON pad height not dimensioned in the datasheet: assumed 20 mil (0.508 mm).")
 	(tags "power divider resistive flip chip Knowles DLI PDR06390")
 	(attr smd)
 	(property "Reference" "REF**"

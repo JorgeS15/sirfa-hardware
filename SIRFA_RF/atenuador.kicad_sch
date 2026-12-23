@@ -5,7 +5,7 @@
 	(uuid "b6c90260-b590-42ba-8dab-9f50b94c8741")
 	(paper "A4")
 	(title_block
-		(title "System of Interrogation via RF for Autentication")
+		(title "System of Interrogation via RF for Authentication")
 		(date "2026-12-11")
 		(rev "0.9")
 		(company "University of Leiria e Oeste - School of Technology and Management")
@@ -941,7 +941,7 @@
 		)
 		(uuid "064e28b3-2168-4961-9f38-961dbe4dfd6c")
 	)
-	(text "*(1) Linhas RF de 50 Ohm"
+	(text "*(1) 50 Ohm RF lines"
 		(exclude_from_sim no)
 		(at 39.37 195.58 0)
 		(effects
@@ -953,7 +953,7 @@
 		)
 		(uuid "68de9072-08d8-4ad6-9351-c6a8c509b90e")
 	)
-	(text "DC block só na entrada; o da saída está no bloco seguinte"
+	(text "DC block at the input only; the output one is in the next block"
 		(exclude_from_sim no)
 		(at 233.68 64.77 0)
 		(effects

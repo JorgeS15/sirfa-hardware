@@ -124,7 +124,7 @@
 		(layer "F.Cu")
 		(uuid "02ffeb47-3a1b-4ca1-9e54-33ac24610bc9")
 		(at 186.710592 76.075451 -90)
-		(descr "Knowles DLI FPC06076, acoplador direcional 4-8 GHz 20 dB, 4.318x2.032 mm. Pads e folgas do Recommended PCB Layout (R.012, R.025, .170 x .080 in). Vias de massa nao cotadas no datasheet.")
+		(descr "Knowles DLI FPC06076, directional coupler 4-8 GHz 20 dB, 4.318x2.032 mm. Pads and clearances from the Recommended PCB Layout (R.012, R.025, .170 x .080 in). Ground vias not dimensioned in the datasheet.")
 		(tags "directional coupler DLI Knowles FPC06076")
 		(property "Reference" "U4"
 			(at 0 -3.2 90)
@@ -160,7 +160,7 @@
 				)
 			)
 		)
-		(property "Description" "Acoplador direcional 4-8 GHz, 20 dB, Knowles DLI. Pinos com a funcao da configuracao 1."
+		(property "Description" "Directional coupler 4-8 GHz, 20 dB, Knowles DLI. Pins named after configuration 1."
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -172,7 +172,7 @@
 			)
 		)
 		(path "/b6a8fbbb-1b49-4415-9369-9b4436f8291d/9f6dd8a8-613d-44a5-85f3-d8dd149acdac/23ee6668-cee0-4126-b45e-01c6fce9c42a")
-		(sheetname "/Cadeia TX/Acoplador Direcional/")
+		(sheetname "/TX Chain/Directional Coupler/")
 		(sheetfile "acoplador.kicad_sch")
 		(units
 			(unit
@@ -250,7 +250,7 @@
 			(at 1.016 -2.159 270)
 			(size 0.6096 0.6096)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "/Cadeia TX/RF_TX_CPL_ANT")
+			(net "/TX Chain/RF_TX_CPL_ANT")
 			(pinfunction "IN_1")
 			(pintype "passive")
 			(clearance 0.32)
@@ -260,7 +260,7 @@
 			(at 1.015999 2.159 270)
 			(size 0.6096 0.6096)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "/Cadeia TX/RF_TX_SW2_CPL")
+			(net "/TX Chain/RF_TX_SW2_CPL")
 			(pinfunction "OUT_2")
 			(pintype "passive")
 			(clearance 0.32)
@@ -270,7 +270,7 @@
 			(at -1.016 2.159 270)
 			(size 0.6096 0.6096)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "/Cadeia TX/RF_TX_CPL_DET")
+			(net "/TX Chain/RF_TX_CPL_DET")
 			(pinfunction "ISO_3")
 			(pintype "passive")
 			(clearance 0.32)
@@ -280,7 +280,7 @@
 			(at -1.015999 -2.159 270)
 			(size 0.6096 0.6096)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "/Cadeia TX/RF_TX_ISO_DET")
+			(net "/TX Chain/RF_TX_ISO_DET")
 			(pinfunction "CPL_4")
 			(pintype "passive")
 			(clearance 0.32)
@@ -502,7 +502,7 @@
 		)
 		(property ki_fp_filters "R_*")
 		(path "/b6a8fbbb-1b49-4415-9369-9b4436f8291d/cd7811b3-e835-4571-bdab-2b461031ef8f/8a40da8c-ed5c-42d3-a725-554620d7cb37")
-		(sheetname "/Cadeia TX/Atenuador/")
+		(sheetname "/TX Chain/Attenuator/")
 		(sheetfile "atenuador.kicad_sch")
 		(units
 			(unit
@@ -661,7 +661,7 @@
 		)
 		(property ki_fp_filters "C_*")
 		(path "/5ad4870f-0167-4b81-9d08-991e153d652c/47a7de53-499f-4501-9943-54e2d713dea7/47970a8f-407e-4130-92c1-ba4f7c810897")
-		(sheetname "/Cadeia RX/Detetor RX/")
+		(sheetname "/RX Chain/RX Detector/")
 		(sheetfile "detetor.kicad_sch")
 		(units
 			(unit
@@ -820,7 +820,7 @@
 		)
 		(property ki_fp_filters "C_*")
 		(path "/b6a8fbbb-1b49-4415-9369-9b4436f8291d/4223e6c2-1092-4c7f-a736-2e70bdffac65/3a401eb9-89f5-4586-825d-dcc3789e1b96")
-		(sheetname "/Cadeia TX/Sintetizador/")
+		(sheetname "/TX Chain/Synthesizer/")
 		(sheetfile "sintetizador.kicad_sch")
 		(units
 			(unit
@@ -888,7 +888,7 @@
 			(size 0.735 0.62)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "/Cadeia TX/Sintetizador/P6")
+			(net "/TX Chain/Synthesizer/P6")
 			(pintype "passive")
 			(uuid "326be564-021d-4a5b-9952-ae86f0bd1cd6")
 		)
@@ -897,7 +897,7 @@
 			(size 0.735 0.62)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "/Cadeia TX/Sintetizador/RF_DIFF_8N")
+			(net "/TX Chain/Synthesizer/RF_DIFF_8N")
 			(pintype "passive")
 			(uuid "5529eef7-201b-4b22-b526-87dd8c40fe85")
 		)
@@ -979,7 +979,7 @@
 		)
 		(property ki_fp_filters "C_*")
 		(path "/b6a8fbbb-1b49-4415-9369-9b4436f8291d/cd7811b3-e835-4571-bdab-2b461031ef8f/dab859a9-c42a-4b43-9726-8650eb423fd7")
-		(sheetname "/Cadeia TX/Atenuador/")
+		(sheetname "/TX Chain/Attenuator/")
 		(sheetfile "atenuador.kicad_sch")
 		(units
 			(unit
@@ -1130,7 +1130,7 @@
 		)
 		(property ki_fp_filters "Pin* Test*")
 		(path "/b6a8fbbb-1b49-4415-9369-9b4436f8291d/c758c63b-b9fe-4a1f-b5d1-e4f04100be1e/ca39a21a-5c2a-4450-96fa-c5e0de4f853c")
-		(sheetname "/Cadeia TX/Detetor TX Isolado/")
+		(sheetname "/TX Chain/TX Isolated Detector/")
 		(sheetfile "detetor.kicad_sch")
 		(units
 			(unit
@@ -1248,7 +1248,7 @@
 		)
 		(property ki_fp_filters "R_*")
 		(path "/b6a8fbbb-1b49-4415-9369-9b4436f8291d/650f5a2c-df3c-4982-ab94-4ea2b19b9b92/adadb011-a5c5-4f91-995c-ead2fd6af206")
-		(sheetname "/Cadeia TX/Detetor TX Acoplado/")
+		(sheetname "/TX Chain/TX Coupled Detector/")
 		(sheetfile "detetor.kicad_sch")
 		(units
 			(unit
@@ -1318,7 +1318,7 @@
 			(size 0.715 0.64)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "/Cadeia TX/RF_TX_CPL_DET")
+			(net "/TX Chain/RF_TX_CPL_DET")
 			(pintype "passive")
 			(uuid "dcf32d9e-d6ac-4262-b48b-526b26b9122a")
 		)
@@ -1409,7 +1409,7 @@
 		)
 		(property ki_fp_filters "C_*")
 		(path "/b6a8fbbb-1b49-4415-9369-9b4436f8291d/4223e6c2-1092-4c7f-a736-2e70bdffac65/6ee273e8-c108-43c5-9ca8-0bc73c3da1d1")
-		(sheetname "/Cadeia TX/Sintetizador/")
+		(sheetname "/TX Chain/Synthesizer/")
 		(sheetfile "sintetizador.kicad_sch")
 		(units
 			(unit
@@ -1568,7 +1568,7 @@
 		)
 		(property ki_fp_filters "*SG?WLL?2?3*")
 		(path "/b6a8fbbb-1b49-4415-9369-9b4436f8291d/4223e6c2-1092-4c7f-a736-2e70bdffac65/75a4e91a-cfba-42b9-99ce-01f41864a1fa")
-		(sheetname "/Cadeia TX/Sintetizador/")
+		(sheetname "/TX Chain/Synthesizer/")
 		(sheetfile "sintetizador.kicad_sch")
 		(units
 			(unit
@@ -1647,7 +1647,7 @@
 			(size 0.59 0.64)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "/Cadeia TX/Sintetizador/P1")
+			(net "/TX Chain/Synthesizer/P1")
 			(pinfunction "A1_1")
 			(pintype "passive")
 			(uuid "27c6bcf7-a2ae-42a5-bc89-e8df8e38d0b0")
@@ -1740,7 +1740,7 @@
 		)
 		(property ki_fp_filters "C_*")
 		(path "/b6a8fbbb-1b49-4415-9369-9b4436f8291d/4223e6c2-1092-4c7f-a736-2e70bdffac65/36440936-52d5-49f0-8f9d-54dd98fb5b55")
-		(sheetname "/Cadeia TX/Sintetizador/")
+		(sheetname "/TX Chain/Synthesizer/")
 		(sheetfile "sintetizador.kicad_sch")
 		(units
 			(unit
@@ -1810,7 +1810,7 @@
 			(size 0.735 0.62)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "/Cadeia TX/Sintetizador/P1")
+			(net "/TX Chain/Synthesizer/P1")
 			(pintype "passive")
 			(uuid "636990ae-4239-499c-a54d-b3c9cb71a22c")
 		)
@@ -1819,7 +1819,7 @@
 			(size 0.735 0.62)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "/Cadeia TX/Sintetizador/RF_DIFF_16P")
+			(net "/TX Chain/Synthesizer/RF_DIFF_16P")
 			(pintype "passive")
 			(uuid "2a18e20e-af64-41b8-b2e1-17261d9f02c2")
 		)
@@ -1901,7 +1901,7 @@
 		)
 		(property ki_fp_filters "R_*")
 		(path "/5ad4870f-0167-4b81-9d08-991e153d652c/32255f74-497c-4286-aa8a-51e64c610011/401018bb-1403-402e-8e00-689da1a61f8e")
-		(sheetname "/Cadeia RX/AtenuadorRX1/")
+		(sheetname "/RX Chain/AttenuatorRX1/")
 		(sheetfile "atenuador.kicad_sch")
 		(units
 			(unit
@@ -2012,7 +2012,7 @@
 				)
 			)
 		)
-		(property "Value" "J_C - mezanino"
+		(property "Value" "J_C - mezzanine"
 			(at 1.27 4.92 0)
 			(layer "F.Fab")
 			(uuid "20ce8726-0fed-4d43-b0bb-c335f8739a8f")
@@ -2058,7 +2058,7 @@
 			)
 		)
 		(path "/ca5ad1e5-a899-4f36-8a96-d5105009a034/d87c77c1-222b-49bb-8eee-469c5a32106c")
-		(sheetname "/Conectores/")
+		(sheetname "/Connectors/")
 		(sheetfile "conectores.kicad_sch")
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
@@ -2328,7 +2328,7 @@
 		)
 		(property ki_fp_filters "R_*")
 		(path "/5ad4870f-0167-4b81-9d08-991e153d652c/32255f74-497c-4286-aa8a-51e64c610011/a44a332a-1de2-40bc-965b-14f2693e3522")
-		(sheetname "/Cadeia RX/AtenuadorRX1/")
+		(sheetname "/RX Chain/AttenuatorRX1/")
 		(sheetfile "atenuador.kicad_sch")
 		(units
 			(unit
@@ -2487,7 +2487,7 @@
 		)
 		(property ki_fp_filters "R_*")
 		(path "/b6a8fbbb-1b49-4415-9369-9b4436f8291d/650f5a2c-df3c-4982-ab94-4ea2b19b9b92/519a0d98-40f9-47ae-9058-aa9df59fb4c3")
-		(sheetname "/Cadeia TX/Detetor TX Acoplado/")
+		(sheetname "/TX Chain/TX Coupled Detector/")
 		(sheetfile "detetor.kicad_sch")
 		(units
 			(unit
@@ -2637,7 +2637,7 @@
 		)
 		(property ki_fp_filters "DQ1225_MNC DQ1225_MNC-M DQ1225_MNC-L")
 		(path "/5ad4870f-0167-4b81-9d08-991e153d652c/9790255f-2dc7-4cfe-b685-230a65e7ea33/d6d82530-3d2b-4d04-bf90-136b02b7c9d4")
-		(sheetname "/Cadeia RX/AmplificadorRX/")
+		(sheetname "/RX Chain/AmplifierRX/")
 		(sheetfile "amplificador.kicad_sch")
 		(units
 			(unit
@@ -3528,7 +3528,7 @@
 			(at -1.4454 0 270)
 			(size 0.1786 0.706399)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "/Cadeia RX/AmplificadorRX/RF_AMP_IN_INT")
+			(net "/RX Chain/AmplifierRX/RF_AMP_IN_INT")
 			(pinfunction "RF-IN_2")
 			(pintype "passive")
 			(uuid "709debaf-8b90-4d6a-b2c3-4763d8b91958")
@@ -3582,7 +3582,7 @@
 			(at 1.4454 0 270)
 			(size 0.1786 0.706399)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "/Cadeia RX/RF_RX_LNA_DIV")
+			(net "/RX Chain/RF_RX_LNA_DIV")
 			(pinfunction "RF-OUT/VDD_8")
 			(pintype "passive")
 			(uuid "fb0e39a8-da5d-4032-a922-39c5808a2168")
@@ -3699,7 +3699,7 @@
 		)
 		(property ki_fp_filters "R_*")
 		(path "/b6a8fbbb-1b49-4415-9369-9b4436f8291d/4223e6c2-1092-4c7f-a736-2e70bdffac65/619a87ec-26c7-488f-a261-24cdc90b1824")
-		(sheetname "/Cadeia TX/Sintetizador/")
+		(sheetname "/TX Chain/Synthesizer/")
 		(sheetfile "sintetizador.kicad_sch")
 		(units
 			(unit
@@ -3858,7 +3858,7 @@
 		)
 		(property ki_fp_filters "R_*")
 		(path "/b6a8fbbb-1b49-4415-9369-9b4436f8291d/650f5a2c-df3c-4982-ab94-4ea2b19b9b92/6a8d2bea-8ff2-4845-b281-d66da001dfa1")
-		(sheetname "/Cadeia TX/Detetor TX Acoplado/")
+		(sheetname "/TX Chain/TX Coupled Detector/")
 		(sheetfile "detetor.kicad_sch")
 		(units
 			(unit
@@ -4019,7 +4019,7 @@
 		)
 		(property ki_fp_filters "C_*")
 		(path "/5ad4870f-0167-4b81-9d08-991e153d652c/7a3d3205-a229-4aae-890c-18916d0ba2f5/5d9e9eb5-291f-4ca7-8431-05dea58540d4")
-		(sheetname "/Cadeia RX/AtenuadorRX2/")
+		(sheetname "/RX Chain/AttenuatorRX2/")
 		(sheetfile "atenuador.kicad_sch")
 		(units
 			(unit
@@ -4178,7 +4178,7 @@
 		)
 		(property ki_fp_filters "C_*")
 		(path "/b6a8fbbb-1b49-4415-9369-9b4436f8291d/fe0115bf-1325-4d06-b710-520bab95a138/cf64ff49-f0a8-4221-a8a3-c7047acf3a9d")
-		(sheetname "/Cadeia TX/LPF_8G_TX/")
+		(sheetname "/TX Chain/LPF_8G_TX/")
 		(sheetfile "lpf8g.kicad_sch")
 		(units
 			(unit
@@ -4248,7 +4248,7 @@
 			(size 0.735 0.62)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "/Cadeia TX/RF_TX_AMP_LPF8")
+			(net "/TX Chain/RF_TX_AMP_LPF8")
 			(pintype "passive")
 			(uuid "0d793d2e-b787-4f95-880c-4b33fe32d384")
 		)
@@ -4257,7 +4257,7 @@
 			(size 0.735 0.62)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "/Cadeia TX/LPF_8G_TX/RF_LPF8_IN_INT")
+			(net "/TX Chain/LPF_8G_TX/RF_LPF8_IN_INT")
 			(pintype "passive")
 			(uuid "6fa19f70-ceb5-45f7-adda-fda6e3545e43")
 		)
@@ -4339,7 +4339,7 @@
 		)
 		(property ki_fp_filters "C_*")
 		(path "/5ad4870f-0167-4b81-9d08-991e153d652c/9790255f-2dc7-4cfe-b685-230a65e7ea33/2b5ee2cc-42d7-485d-9b4e-365a8f2dc725")
-		(sheetname "/Cadeia RX/AmplificadorRX/")
+		(sheetname "/RX Chain/AmplifierRX/")
 		(sheetfile "amplificador.kicad_sch")
 		(units
 			(unit
@@ -4498,7 +4498,7 @@
 		)
 		(property ki_fp_filters "C_*")
 		(path "/b6a8fbbb-1b49-4415-9369-9b4436f8291d/4223e6c2-1092-4c7f-a736-2e70bdffac65/35577a60-ad96-420a-bba3-2fc4464236c3")
-		(sheetname "/Cadeia TX/Sintetizador/")
+		(sheetname "/TX Chain/Synthesizer/")
 		(sheetfile "sintetizador.kicad_sch")
 		(units
 			(unit
@@ -4657,7 +4657,7 @@
 		)
 		(property ki_fp_filters "C_*")
 		(path "/5ad4870f-0167-4b81-9d08-991e153d652c/9790255f-2dc7-4cfe-b685-230a65e7ea33/b7b382b9-758f-4d35-97d2-d6c1f34d4f3b")
-		(sheetname "/Cadeia RX/AmplificadorRX/")
+		(sheetname "/RX Chain/AmplifierRX/")
 		(sheetfile "amplificador.kicad_sch")
 		(units
 			(unit
@@ -4816,7 +4816,7 @@
 		)
 		(property ki_fp_filters "C_*")
 		(path "/5ad4870f-0167-4b81-9d08-991e153d652c/47a7de53-499f-4501-9943-54e2d713dea7/b5892972-8524-4048-b90c-b2beab030b93")
-		(sheetname "/Cadeia RX/Detetor RX/")
+		(sheetname "/RX Chain/RX Detector/")
 		(sheetfile "detetor.kicad_sch")
 		(units
 			(unit
@@ -4975,7 +4975,7 @@
 		)
 		(property ki_fp_filters "*SG?WLL?2?3*")
 		(path "/b6a8fbbb-1b49-4415-9369-9b4436f8291d/4223e6c2-1092-4c7f-a736-2e70bdffac65/f02e3804-2a2b-482c-946e-3be4f24ba93b")
-		(sheetname "/Cadeia TX/Sintetizador/")
+		(sheetname "/TX Chain/Synthesizer/")
 		(sheetfile "sintetizador.kicad_sch")
 		(units
 			(unit
@@ -5054,7 +5054,7 @@
 			(size 0.59 0.64)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "/Cadeia TX/Sintetizador/P7")
+			(net "/TX Chain/Synthesizer/P7")
 			(pinfunction "A1_1")
 			(pintype "passive")
 			(uuid "2a04824b-adf4-4352-9064-427971ce35f4")
@@ -5147,7 +5147,7 @@
 		)
 		(property ki_fp_filters "C_*")
 		(path "/b6a8fbbb-1b49-4415-9369-9b4436f8291d/650f5a2c-df3c-4982-ab94-4ea2b19b9b92/627b90ae-1030-4813-9580-52f7ae5b8151")
-		(sheetname "/Cadeia TX/Detetor TX Acoplado/")
+		(sheetname "/TX Chain/TX Coupled Detector/")
 		(sheetfile "detetor.kicad_sch")
 		(units
 			(unit
@@ -5308,7 +5308,7 @@
 		)
 		(property ki_fp_filters "C_*")
 		(path "/5ad4870f-0167-4b81-9d08-991e153d652c/47a7de53-499f-4501-9943-54e2d713dea7/10cd48b3-8b03-4aa2-b128-76ab7d7bc603")
-		(sheetname "/Cadeia RX/Detetor RX/")
+		(sheetname "/RX Chain/RX Detector/")
 		(sheetfile "detetor.kicad_sch")
 		(units
 			(unit
@@ -5467,7 +5467,7 @@
 		)
 		(property ki_fp_filters "C_*")
 		(path "/b6a8fbbb-1b49-4415-9369-9b4436f8291d/07add5ed-0afa-45a1-ac76-af58932d45b2/80e14e9e-e74c-46f4-ae74-48efafd9d4b4")
-		(sheetname "/Cadeia TX/AmplificadorTX/")
+		(sheetname "/TX Chain/AmplifierTX/")
 		(sheetfile "amplificador.kicad_sch")
 		(units
 			(unit
@@ -5628,7 +5628,7 @@
 		)
 		(property ki_fp_filters "C_*")
 		(path "/5ad4870f-0167-4b81-9d08-991e153d652c/47a7de53-499f-4501-9943-54e2d713dea7/49b952c8-c85f-4b2e-9228-23fe36e63159")
-		(sheetname "/Cadeia RX/Detetor RX/")
+		(sheetname "/RX Chain/RX Detector/")
 		(sheetfile "detetor.kicad_sch")
 		(units
 			(unit
@@ -5787,7 +5787,7 @@
 		)
 		(property ki_fp_filters "R_*")
 		(path "/b6a8fbbb-1b49-4415-9369-9b4436f8291d/4223e6c2-1092-4c7f-a736-2e70bdffac65/2f15cf46-25b2-43e5-bad3-a79b8db26f9b")
-		(sheetname "/Cadeia TX/Sintetizador/")
+		(sheetname "/TX Chain/Synthesizer/")
 		(sheetfile "sintetizador.kicad_sch")
 		(units
 			(unit
@@ -5946,7 +5946,7 @@
 		)
 		(property ki_fp_filters "C_*")
 		(path "/b6a8fbbb-1b49-4415-9369-9b4436f8291d/4223e6c2-1092-4c7f-a736-2e70bdffac65/17d2ec17-e868-42e0-b271-298860b0b991")
-		(sheetname "/Cadeia TX/Sintetizador/")
+		(sheetname "/TX Chain/Synthesizer/")
 		(sheetfile "sintetizador.kicad_sch")
 		(units
 			(unit
@@ -6105,7 +6105,7 @@
 		)
 		(property ki_fp_filters "R_*")
 		(path "/5ad4870f-0167-4b81-9d08-991e153d652c/47a7de53-499f-4501-9943-54e2d713dea7/adadb011-a5c5-4f91-995c-ead2fd6af206")
-		(sheetname "/Cadeia RX/Detetor RX/")
+		(sheetname "/RX Chain/RX Detector/")
 		(sheetfile "detetor.kicad_sch")
 		(units
 			(unit
@@ -6173,7 +6173,7 @@
 			(size 0.715 0.64)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "/Cadeia RX/RF_RX_SW2_DET")
+			(net "/RX Chain/RF_RX_SW2_DET")
 			(pintype "passive")
 			(uuid "675b9c94-a7a0-44b7-b67f-0cd3409c4245")
 		)
@@ -6264,7 +6264,7 @@
 		)
 		(property ki_fp_filters "C_*")
 		(path "/b6a8fbbb-1b49-4415-9369-9b4436f8291d/cd7811b3-e835-4571-bdab-2b461031ef8f/5d9e9eb5-291f-4ca7-8431-05dea58540d4")
-		(sheetname "/Cadeia TX/Atenuador/")
+		(sheetname "/TX Chain/Attenuator/")
 		(sheetfile "atenuador.kicad_sch")
 		(units
 			(unit
@@ -6375,7 +6375,7 @@
 				)
 			)
 		)
-		(property "Value" "J_D - mezanino"
+		(property "Value" "J_D - mezzanine"
 			(at 1.27 12.54 90)
 			(layer "F.Fab")
 			(uuid "ef25645b-766e-43a9-9783-bc2d344bcd78")
@@ -6421,7 +6421,7 @@
 			)
 		)
 		(path "/ca5ad1e5-a899-4f36-8a96-d5105009a034/bc0367d3-e217-4a3c-acf7-b73dea59009a")
-		(sheetname "/Conectores/")
+		(sheetname "/Connectors/")
 		(sheetfile "conectores.kicad_sch")
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
@@ -6745,7 +6745,7 @@
 		)
 		(property ki_fp_filters "C_*")
 		(path "/5ad4870f-0167-4b81-9d08-991e153d652c/ede68bb5-1835-45d5-afd5-7d47df9701bc/decaaf9c-6e14-4693-9346-80f251e39c63")
-		(sheetname "/Cadeia RX/InterruptorRX2/")
+		(sheetname "/RX Chain/SwitchRX2/")
 		(sheetfile "interruptor.kicad_sch")
 		(units
 			(unit
@@ -6857,7 +6857,7 @@
 				)
 			)
 		)
-		(property "Value" "80Ohm a 100MHz"
+		(property "Value" "80Ohm @ 100MHz"
 			(at 0 1.17 0)
 			(layer "F.Fab")
 			(uuid "fb2d8c9a-a7c7-451e-a1ac-04911e5c1165")
@@ -6904,7 +6904,7 @@
 		)
 		(property ki_fp_filters "Inductor_* L_* *Ferrite*")
 		(path "/b6a8fbbb-1b49-4415-9369-9b4436f8291d/4223e6c2-1092-4c7f-a736-2e70bdffac65/18b37bd7-83a8-41ac-bfa0-460f50436b6f")
-		(sheetname "/Cadeia TX/Sintetizador/")
+		(sheetname "/TX Chain/Synthesizer/")
 		(sheetfile "sintetizador.kicad_sch")
 		(units
 			(unit
@@ -7035,7 +7035,7 @@
 		)
 		(property ki_fp_filters "Pin* Test*")
 		(path "/b6a8fbbb-1b49-4415-9369-9b4436f8291d/650f5a2c-df3c-4982-ab94-4ea2b19b9b92/ca39a21a-5c2a-4450-96fa-c5e0de4f853c")
-		(sheetname "/Cadeia TX/Detetor TX Acoplado/")
+		(sheetname "/TX Chain/TX Coupled Detector/")
 		(sheetfile "detetor.kicad_sch")
 		(units
 			(unit
@@ -7153,7 +7153,7 @@
 		)
 		(property ki_fp_filters "C_*")
 		(path "/b6a8fbbb-1b49-4415-9369-9b4436f8291d/07add5ed-0afa-45a1-ac76-af58932d45b2/c6b8ee0c-e896-4f4b-be36-b944a53c8f38")
-		(sheetname "/Cadeia TX/AmplificadorTX/")
+		(sheetname "/TX Chain/AmplifierTX/")
 		(sheetfile "amplificador.kicad_sch")
 		(units
 			(unit
@@ -7304,7 +7304,7 @@
 			)
 		)
 		(path "/b6a8fbbb-1b49-4415-9369-9b4436f8291d/4223e6c2-1092-4c7f-a736-2e70bdffac65/f3e4ae5a-4c8f-41fe-94cc-3abf78881998")
-		(sheetname "/Cadeia TX/Sintetizador/")
+		(sheetname "/TX Chain/Synthesizer/")
 		(sheetfile "sintetizador.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
@@ -7573,7 +7573,7 @@
 			(at 0 0 90)
 			(size 1.5 5.08)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "/Cadeia TX/Sintetizador/P6")
+			(net "/TX Chain/Synthesizer/P6")
 			(uuid "4c02e255-512b-4d55-bb4a-975f6597fc40")
 		)
 		(pad "2" smd rect
@@ -7671,7 +7671,7 @@
 		)
 		(property ki_fp_filters "FV1206_MNC FV1206_MNC-M FV1206_MNC-L")
 		(path "/b6a8fbbb-1b49-4415-9369-9b4436f8291d/397223fc-699f-457b-bb23-e672804bffea/3112b035-0280-461a-8030-493b7e40b225")
-		(sheetname "/Cadeia TX/LPF_6G_TX/")
+		(sheetname "/TX Chain/LPF_6G_TX/")
 		(sheetfile "lpf6g.kicad_sch")
 		(units
 			(unit
@@ -7959,7 +7959,7 @@
 			(at -1.5212 0)
 			(size 0.858 1.6002)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "/Cadeia TX/RF_TX_SW1_LPF6")
+			(net "/TX Chain/RF_TX_SW1_LPF6")
 			(pinfunction "RF_IN_1")
 			(pintype "passive")
 			(uuid "1865f2c4-138d-40ed-82f0-61b14857bbd9")
@@ -7977,7 +7977,7 @@
 			(at 1.5212 0)
 			(size 0.858 1.6002)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "/Cadeia TX/RF_TX_LPF6_SW2")
+			(net "/TX Chain/RF_TX_LPF6_SW2")
 			(pinfunction "RF_OUT_3")
 			(pintype "passive")
 			(uuid "b3b329ea-3bbc-47f2-8627-fc6b4e430de1")
@@ -8058,7 +8058,7 @@
 		)
 		(property ki_fp_filters "C_*")
 		(path "/b6a8fbbb-1b49-4415-9369-9b4436f8291d/300185d6-9a08-43e5-b93c-377f43705bf4/89b6f964-d732-44b2-ac7a-a7039766be68")
-		(sheetname "/Cadeia TX/InterruptorTX2/")
+		(sheetname "/TX Chain/SwitchTX2/")
 		(sheetfile "interruptor.kicad_sch")
 		(units
 			(unit
@@ -8217,7 +8217,7 @@
 		)
 		(property ki_fp_filters "C_*")
 		(path "/b6a8fbbb-1b49-4415-9369-9b4436f8291d/c758c63b-b9fe-4a1f-b5d1-e4f04100be1e/a0bf7eda-f12e-44f3-bf03-8a0785f55248")
-		(sheetname "/Cadeia TX/Detetor TX Isolado/")
+		(sheetname "/TX Chain/TX Isolated Detector/")
 		(sheetfile "detetor.kicad_sch")
 		(units
 			(unit
@@ -8376,7 +8376,7 @@
 		)
 		(property ki_fp_filters "C_*")
 		(path "/5ad4870f-0167-4b81-9d08-991e153d652c/32255f74-497c-4286-aa8a-51e64c610011/897ccd10-7340-49c6-8649-a1c2c6306bba")
-		(sheetname "/Cadeia RX/AtenuadorRX1/")
+		(sheetname "/RX Chain/AttenuatorRX1/")
 		(sheetfile "atenuador.kicad_sch")
 		(units
 			(unit
@@ -8535,7 +8535,7 @@
 		)
 		(property ki_fp_filters "R_*")
 		(path "/b6a8fbbb-1b49-4415-9369-9b4436f8291d/cd7811b3-e835-4571-bdab-2b461031ef8f/1df78e1b-f80a-4171-a2f9-54c410a4b05c")
-		(sheetname "/Cadeia TX/Atenuador/")
+		(sheetname "/TX Chain/Attenuator/")
 		(sheetfile "atenuador.kicad_sch")
 		(units
 			(unit
@@ -8684,7 +8684,7 @@
 			)
 		)
 		(path "/5ad4870f-0167-4b81-9d08-991e153d652c/517a8641-da92-4155-a0b3-52b6f9d5d717")
-		(sheetname "Cadeia RX")
+		(sheetname "RX Chain")
 		(sheetfile "cadeia_rx.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
@@ -8953,7 +8953,7 @@
 			(at 0 0)
 			(size 1.5 5.08)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "/Cadeia RX/P5")
+			(net "/RX Chain/P5")
 			(uuid "1a8eb3c1-001f-43ec-b3d4-e99e005d2536")
 		)
 		(pad "2" smd rect
@@ -9061,7 +9061,7 @@
 			)
 		)
 		(path "/ca5ad1e5-a899-4f36-8a96-d5105009a034/9e566114-d8c9-4132-a460-cdc2c94e9067")
-		(sheetname "/Conectores/")
+		(sheetname "/Connectors/")
 		(sheetfile "conectores.kicad_sch")
 		(attr exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
@@ -9175,7 +9175,7 @@
 		)
 		(property ki_fp_filters "C_*")
 		(path "/b6a8fbbb-1b49-4415-9369-9b4436f8291d/4223e6c2-1092-4c7f-a736-2e70bdffac65/852316c3-e1d9-41b1-b4f7-4ba9120de5df")
-		(sheetname "/Cadeia TX/Sintetizador/")
+		(sheetname "/TX Chain/Synthesizer/")
 		(sheetfile "sintetizador.kicad_sch")
 		(units
 			(unit
@@ -9334,7 +9334,7 @@
 		)
 		(property ki_fp_filters "C_*")
 		(path "/b6a8fbbb-1b49-4415-9369-9b4436f8291d/650f5a2c-df3c-4982-ab94-4ea2b19b9b92/1d24af34-2c55-407d-9784-157f881bf803")
-		(sheetname "/Cadeia TX/Detetor TX Acoplado/")
+		(sheetname "/TX Chain/TX Coupled Detector/")
 		(sheetfile "detetor.kicad_sch")
 		(units
 			(unit
@@ -9404,7 +9404,7 @@
 			(size 0.735 0.62)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "/Cadeia TX/Detetor TX Acoplado/RF_DET_INT")
+			(net "/TX Chain/TX Coupled Detector/RF_DET_INT")
 			(pintype "passive")
 			(uuid "a3b81f57-4544-47be-a590-443772d35904")
 		)
@@ -9413,7 +9413,7 @@
 			(size 0.735 0.62)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "/Cadeia TX/RF_TX_CPL_DET")
+			(net "/TX Chain/RF_TX_CPL_DET")
 			(pintype "passive")
 			(uuid "ca49722d-f9a8-4fc8-b011-511071d5b565")
 		)
@@ -9495,7 +9495,7 @@
 		)
 		(property ki_fp_filters "C_*")
 		(path "/5ad4870f-0167-4b81-9d08-991e153d652c/507ac093-4f40-4cbd-aaa0-8476712b8187/cf64ff49-f0a8-4221-a8a3-c7047acf3a9d")
-		(sheetname "/Cadeia RX/LPF_8G_RX/")
+		(sheetname "/RX Chain/LPF_8G_RX/")
 		(sheetfile "lpf8g.kicad_sch")
 		(units
 			(unit
@@ -9563,7 +9563,7 @@
 			(size 0.735 0.62)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "/Cadeia RX/RF_RX_ATT2_LPF8")
+			(net "/RX Chain/RF_RX_ATT2_LPF8")
 			(pintype "passive")
 			(uuid "60c10688-3f78-471d-946b-b8e59ce2d0cd")
 		)
@@ -9572,7 +9572,7 @@
 			(size 0.735 0.62)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "/Cadeia RX/LPF_8G_RX/RF_LPF8_IN_INT")
+			(net "/RX Chain/LPF_8G_RX/RF_LPF8_IN_INT")
 			(pintype "passive")
 			(uuid "fe37688e-54c5-4b2f-b3ce-2218d8723e91")
 		)
@@ -9654,7 +9654,7 @@
 		)
 		(property ki_fp_filters "Choke_* *Coil* Inductor_* L_*")
 		(path "/b6a8fbbb-1b49-4415-9369-9b4436f8291d/07add5ed-0afa-45a1-ac76-af58932d45b2/0858d872-3dad-4923-aa47-df689dfe5d85")
-		(sheetname "/Cadeia TX/AmplificadorTX/")
+		(sheetname "/TX Chain/AmplifierTX/")
 		(sheetfile "amplificador.kicad_sch")
 		(units
 			(unit
@@ -9713,7 +9713,7 @@
 			(size 0.59 0.64)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "/Cadeia TX/AmplificadorTX/RF_AMP_IN_INT")
+			(net "/TX Chain/AmplifierTX/RF_AMP_IN_INT")
 			(pintype "passive")
 			(uuid "e1a54a6f-f77a-4c77-957a-8e9fc9135662")
 		)
@@ -9795,7 +9795,7 @@
 		)
 		(property ki_fp_filters "Choke_* *Coil* Inductor_* L_*")
 		(path "/b6a8fbbb-1b49-4415-9369-9b4436f8291d/07add5ed-0afa-45a1-ac76-af58932d45b2/18bcdb58-6466-4325-a154-cb53525bfc3d")
-		(sheetname "/Cadeia TX/AmplificadorTX/")
+		(sheetname "/TX Chain/AmplifierTX/")
 		(sheetfile "amplificador.kicad_sch")
 		(units
 			(unit
@@ -9854,7 +9854,7 @@
 			(size 0.59 0.64)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "/Cadeia TX/RF_TX_AMP_LPF8")
+			(net "/TX Chain/RF_TX_AMP_LPF8")
 			(pintype "passive")
 			(uuid "625b0740-a815-4c80-bf17-2902cadbe8d0")
 		)
@@ -9936,7 +9936,7 @@
 		)
 		(property ki_fp_filters "C_*")
 		(path "/5ad4870f-0167-4b81-9d08-991e153d652c/7a3d3205-a229-4aae-890c-18916d0ba2f5/115816f8-a1f1-4b2c-b8c8-4f1016077a5b")
-		(sheetname "/Cadeia RX/AtenuadorRX2/")
+		(sheetname "/RX Chain/AttenuatorRX2/")
 		(sheetfile "atenuador.kicad_sch")
 		(units
 			(unit
@@ -10004,7 +10004,7 @@
 			(size 0.735 0.62)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "/Cadeia RX/RF_RX_ATT1_ATT2")
+			(net "/RX Chain/RF_RX_ATT1_ATT2")
 			(pintype "passive")
 			(uuid "eda9f91b-f058-4807-aacc-ebda4d6026c4")
 		)
@@ -10013,7 +10013,7 @@
 			(size 0.735 0.62)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "/Cadeia RX/AtenuadorRX2/RF_ATT_IN_INT")
+			(net "/RX Chain/AttenuatorRX2/RF_ATT_IN_INT")
 			(pintype "passive")
 			(uuid "cb35b606-519b-4a2d-b03d-4fd1c2087906")
 		)
@@ -10095,7 +10095,7 @@
 		)
 		(property ki_fp_filters "*SG?WLL?2?3*")
 		(path "/b6a8fbbb-1b49-4415-9369-9b4436f8291d/4223e6c2-1092-4c7f-a736-2e70bdffac65/b842a935-6e5b-4a18-934c-af2e2c07a911")
-		(sheetname "/Cadeia TX/Sintetizador/")
+		(sheetname "/TX Chain/Synthesizer/")
 		(sheetfile "sintetizador.kicad_sch")
 		(units
 			(unit
@@ -10174,7 +10174,7 @@
 			(size 0.59 0.64)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "/Cadeia TX/Sintetizador/P6")
+			(net "/TX Chain/Synthesizer/P6")
 			(pinfunction "A1_1")
 			(pintype "passive")
 			(uuid "76265e64-fed3-4788-b2a7-ee8130d732b6")
@@ -10267,7 +10267,7 @@
 		)
 		(property ki_fp_filters "C_*")
 		(path "/b6a8fbbb-1b49-4415-9369-9b4436f8291d/4223e6c2-1092-4c7f-a736-2e70bdffac65/17bfc511-1368-49eb-96a1-3b055f8d69d9")
-		(sheetname "/Cadeia TX/Sintetizador/")
+		(sheetname "/TX Chain/Synthesizer/")
 		(sheetfile "sintetizador.kicad_sch")
 		(units
 			(unit
@@ -10426,7 +10426,7 @@
 		)
 		(property ki_fp_filters "R_*")
 		(path "/5ad4870f-0167-4b81-9d08-991e153d652c/47a7de53-499f-4501-9943-54e2d713dea7/a9af6a33-fee0-4c17-8b01-985c09117b8b")
-		(sheetname "/Cadeia RX/Detetor RX/")
+		(sheetname "/RX Chain/RX Detector/")
 		(sheetfile "detetor.kicad_sch")
 		(units
 			(unit
@@ -10585,7 +10585,7 @@
 		)
 		(property ki_fp_filters "R_*")
 		(path "/b6a8fbbb-1b49-4415-9369-9b4436f8291d/cd7811b3-e835-4571-bdab-2b461031ef8f/a44a332a-1de2-40bc-965b-14f2693e3522")
-		(sheetname "/Cadeia TX/Atenuador/")
+		(sheetname "/TX Chain/Attenuator/")
 		(sheetfile "atenuador.kicad_sch")
 		(units
 			(unit
@@ -10733,7 +10733,7 @@
 		)
 		(property ki_fp_filters "CP-16-38_ADI CP-16-38_ADI-M CP-16-38_ADI-L")
 		(path "/5ad4870f-0167-4b81-9d08-991e153d652c/ede68bb5-1835-45d5-afd5-7d47df9701bc/4b38f5c2-8d2d-42d1-afad-3d4e0b3b14c9")
-		(sheetname "/Cadeia RX/InterruptorRX2/")
+		(sheetname "/RX Chain/SwitchRX2/")
 		(sheetfile "interruptor.kicad_sch")
 		(units
 			(unit
@@ -11835,7 +11835,7 @@
 			(at -1.5216 0.250063 90)
 			(size 0.2548 0.655599)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "/Cadeia RX/RF_RX_SW2_DET")
+			(net "/RX Chain/RF_RX_SW2_DET")
 			(pinfunction "RFC_3")
 			(pintype "passive")
 			(uuid "2c6de2ff-4584-4268-ac60-5e10f5348b10")
@@ -11871,7 +11871,7 @@
 			(at 0.250063 1.5216)
 			(size 0.2548 0.655599)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "/Cadeia RX/RF_RX_LPF6_SW2")
+			(net "/RX Chain/RF_RX_LPF6_SW2")
 			(pinfunction "RF2_7")
 			(pintype "passive")
 			(uuid "682498ec-3b6e-42a4-8d19-3c9ee7f513c3")
@@ -11934,7 +11934,7 @@
 			(at 0.250063 -1.5216)
 			(size 0.2548 0.655599)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "/Cadeia RX/RF_RX_BYPASS")
+			(net "/RX Chain/RF_RX_BYPASS")
 			(pinfunction "RF1_14")
 			(pintype "passive")
 			(uuid "8d1225ae-5fc9-4283-ab30-15e41a98cdec")
@@ -12022,7 +12022,7 @@
 		)
 		(property ki_fp_filters "CP_16_23_ADI CP_16_23_ADI-M CP_16_23_ADI-L")
 		(path "/b6a8fbbb-1b49-4415-9369-9b4436f8291d/c758c63b-b9fe-4a1f-b5d1-e4f04100be1e/4ce2c19e-135e-46af-b145-a770bf452b67")
-		(sheetname "/Cadeia TX/Detetor TX Isolado/")
+		(sheetname "/TX Chain/TX Isolated Detector/")
 		(sheetfile "detetor.kicad_sch")
 		(units
 			(unit
@@ -13223,7 +13223,7 @@
 			(at 0.325001 -1.802399 180)
 			(size 0.2992 1.1048)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "/Cadeia TX/Detetor TX Isolado/RF_DET_INT")
+			(net "/TX Chain/TX Isolated Detector/RF_DET_INT")
 			(pinfunction "INHI_14")
 			(pintype "passive")
 			(uuid "3c5ae0f8-7681-4e55-a0c0-0b33dd8e401a")
@@ -13322,7 +13322,7 @@
 		)
 		(property ki_fp_filters "R_*")
 		(path "/5ad4870f-0167-4b81-9d08-991e153d652c/47a7de53-499f-4501-9943-54e2d713dea7/6894ed27-19e9-4f63-b3dc-c97d2814f713")
-		(sheetname "/Cadeia RX/Detetor RX/")
+		(sheetname "/RX Chain/RX Detector/")
 		(sheetfile "detetor.kicad_sch")
 		(units
 			(unit
@@ -13470,7 +13470,7 @@
 		)
 		(property ki_fp_filters "OSC-CCHD-575_CRX OSC-CCHD-575_CRX-M OSC-CCHD-575_CRX-L")
 		(path "/b6a8fbbb-1b49-4415-9369-9b4436f8291d/4223e6c2-1092-4c7f-a736-2e70bdffac65/ac6a69e1-5eaa-4b1f-ab93-61e95f1248f6")
-		(sheetname "/Cadeia TX/Sintetizador/")
+		(sheetname "/TX Chain/Synthesizer/")
 		(sheetfile "sintetizador.kicad_sch")
 		(units
 			(unit
@@ -13963,7 +13963,7 @@
 		)
 		(property ki_fp_filters "C_*")
 		(path "/5ad4870f-0167-4b81-9d08-991e153d652c/92b25ae0-ef42-4664-ad45-051b54477b7f")
-		(sheetname "Cadeia RX")
+		(sheetname "RX Chain")
 		(sheetfile "cadeia_rx.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
@@ -14027,7 +14027,7 @@
 			(size 0.735 0.62)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "/Cadeia RX/P5")
+			(net "/RX Chain/P5")
 			(pintype "passive")
 			(uuid "4ba94cbc-de02-432a-a957-421d5c400345")
 		)
@@ -14036,7 +14036,7 @@
 			(size 0.735 0.62)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "/Cadeia RX/RF_RX_DIV_J5")
+			(net "/RX Chain/RF_RX_DIV_J5")
 			(pintype "passive")
 			(uuid "39ef465a-505c-4f65-ae2f-45ddcc3f98dc")
 		)
@@ -14118,7 +14118,7 @@
 		)
 		(property ki_fp_filters "C_*")
 		(path "/b6a8fbbb-1b49-4415-9369-9b4436f8291d/650f5a2c-df3c-4982-ab94-4ea2b19b9b92/49b952c8-c85f-4b2e-9228-23fe36e63159")
-		(sheetname "/Cadeia TX/Detetor TX Acoplado/")
+		(sheetname "/TX Chain/TX Coupled Detector/")
 		(sheetfile "detetor.kicad_sch")
 		(units
 			(unit
@@ -14279,7 +14279,7 @@
 		)
 		(property ki_fp_filters "C_*")
 		(path "/b6a8fbbb-1b49-4415-9369-9b4436f8291d/650f5a2c-df3c-4982-ab94-4ea2b19b9b92/10cd48b3-8b03-4aa2-b128-76ab7d7bc603")
-		(sheetname "/Cadeia TX/Detetor TX Acoplado/")
+		(sheetname "/TX Chain/TX Coupled Detector/")
 		(sheetfile "detetor.kicad_sch")
 		(units
 			(unit
@@ -14390,7 +14390,7 @@
 				)
 			)
 		)
-		(property "Value" "J_B - mezanino"
+		(property "Value" "J_B - mezzanine"
 			(at 1.27 15.08 90)
 			(layer "F.Fab")
 			(uuid "f288f9c5-b13b-4e98-ba1f-feb9f4a94324")
@@ -14436,7 +14436,7 @@
 			)
 		)
 		(path "/ca5ad1e5-a899-4f36-8a96-d5105009a034/1cd54763-bfa2-4938-8905-b8430381f036")
-		(sheetname "/Conectores/")
+		(sheetname "/Connectors/")
 		(sheetfile "conectores.kicad_sch")
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
@@ -14778,7 +14778,7 @@
 		)
 		(property ki_fp_filters "R_*")
 		(path "/5ad4870f-0167-4b81-9d08-991e153d652c/9790255f-2dc7-4cfe-b685-230a65e7ea33/824a5575-9aa0-4030-9d88-82b446b2ce05")
-		(sheetname "/Cadeia RX/AmplificadorRX/")
+		(sheetname "/RX Chain/AmplifierRX/")
 		(sheetfile "amplificador.kicad_sch")
 		(units
 			(unit
@@ -14937,7 +14937,7 @@
 		)
 		(property ki_fp_filters "C_*")
 		(path "/b6a8fbbb-1b49-4415-9369-9b4436f8291d/cd7811b3-e835-4571-bdab-2b461031ef8f/897ccd10-7340-49c6-8649-a1c2c6306bba")
-		(sheetname "/Cadeia TX/Atenuador/")
+		(sheetname "/TX Chain/Attenuator/")
 		(sheetfile "atenuador.kicad_sch")
 		(units
 			(unit
@@ -15096,7 +15096,7 @@
 		)
 		(property ki_fp_filters "R_*")
 		(path "/5ad4870f-0167-4b81-9d08-991e153d652c/47a7de53-499f-4501-9943-54e2d713dea7/6a8d2bea-8ff2-4845-b281-d66da001dfa1")
-		(sheetname "/Cadeia RX/Detetor RX/")
+		(sheetname "/RX Chain/RX Detector/")
 		(sheetfile "detetor.kicad_sch")
 		(units
 			(unit
@@ -15244,7 +15244,7 @@
 		)
 		(property ki_fp_filters "JC0603C-1_MNC JC0603C-1_MNC-M JC0603C-1_MNC-L")
 		(path "/b6a8fbbb-1b49-4415-9369-9b4436f8291d/fe0115bf-1325-4d06-b710-520bab95a138/50963e98-0149-49ef-b651-a9735b2e2769")
-		(sheetname "/Cadeia TX/LPF_8G_TX/")
+		(sheetname "/TX Chain/LPF_8G_TX/")
 		(sheetfile "lpf8g.kicad_sch")
 		(units
 			(unit
@@ -15594,7 +15594,7 @@
 			(at -0.8739 0 90)
 			(size 0.2548 0.452399)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "/Cadeia TX/LPF_8G_TX/RF_LPF8_IN_INT")
+			(net "/TX Chain/LPF_8G_TX/RF_LPF8_IN_INT")
 			(pinfunction "INPUT_1")
 			(pintype "passive")
 			(uuid "19a30b2a-8bcb-41ed-9865-dad5aad2450a")
@@ -15612,7 +15612,7 @@
 			(at 0.8739 0 90)
 			(size 0.2548 0.452399)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "/Cadeia TX/RF_TX_LPF8_SW1")
+			(net "/TX Chain/RF_TX_LPF8_SW1")
 			(pinfunction "OUTPUT_3")
 			(pintype "passive")
 			(uuid "adeec36e-fe5c-43e8-9f4e-af796a8d028b")
@@ -15693,7 +15693,7 @@
 		)
 		(property ki_fp_filters "R_*")
 		(path "/5ad4870f-0167-4b81-9d08-991e153d652c/7a3d3205-a229-4aae-890c-18916d0ba2f5/a44a332a-1de2-40bc-965b-14f2693e3522")
-		(sheetname "/Cadeia RX/AtenuadorRX2/")
+		(sheetname "/RX Chain/AttenuatorRX2/")
 		(sheetfile "atenuador.kicad_sch")
 		(units
 			(unit
@@ -15852,7 +15852,7 @@
 		)
 		(property ki_fp_filters "R_*")
 		(path "/5ad4870f-0167-4b81-9d08-991e153d652c/7a3d3205-a229-4aae-890c-18916d0ba2f5/44563698-da1f-4ba0-bf7d-acc235a4d7be")
-		(sheetname "/Cadeia RX/AtenuadorRX2/")
+		(sheetname "/RX Chain/AttenuatorRX2/")
 		(sheetfile "atenuador.kicad_sch")
 		(units
 			(unit
@@ -16003,7 +16003,7 @@
 		)
 		(property ki_fp_filters "Pin* Test*")
 		(path "/5ad4870f-0167-4b81-9d08-991e153d652c/47a7de53-499f-4501-9943-54e2d713dea7/ca39a21a-5c2a-4450-96fa-c5e0de4f853c")
-		(sheetname "/Cadeia RX/Detetor RX/")
+		(sheetname "/RX Chain/RX Detector/")
 		(sheetfile "detetor.kicad_sch")
 		(units
 			(unit
@@ -16121,7 +16121,7 @@
 		)
 		(property ki_fp_filters "R_*")
 		(path "/b6a8fbbb-1b49-4415-9369-9b4436f8291d/c758c63b-b9fe-4a1f-b5d1-e4f04100be1e/4a445f9f-0b2d-459f-a7c9-fc06590a81c6")
-		(sheetname "/Cadeia TX/Detetor TX Isolado/")
+		(sheetname "/TX Chain/TX Isolated Detector/")
 		(sheetfile "detetor.kicad_sch")
 		(units
 			(unit
@@ -16280,7 +16280,7 @@
 		)
 		(property ki_fp_filters "*SG?WLL?2?3*")
 		(path "/b6a8fbbb-1b49-4415-9369-9b4436f8291d/4223e6c2-1092-4c7f-a736-2e70bdffac65/8a4902da-19ff-4e7b-aa5c-6cd1f3dfee02")
-		(sheetname "/Cadeia TX/Sintetizador/")
+		(sheetname "/TX Chain/Synthesizer/")
 		(sheetfile "sintetizador.kicad_sch")
 		(units
 			(unit
@@ -16359,7 +16359,7 @@
 			(size 0.59 0.64)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "/Cadeia TX/Sintetizador/P2")
+			(net "/TX Chain/Synthesizer/P2")
 			(pinfunction "A1_1")
 			(pintype "passive")
 			(uuid "1a7ce6ab-0799-437d-9114-bb42ab5a34d0")
@@ -16452,7 +16452,7 @@
 		)
 		(property ki_fp_filters "C_*")
 		(path "/b6a8fbbb-1b49-4415-9369-9b4436f8291d/07add5ed-0afa-45a1-ac76-af58932d45b2/b7b382b9-758f-4d35-97d2-d6c1f34d4f3b")
-		(sheetname "/Cadeia TX/AmplificadorTX/")
+		(sheetname "/TX Chain/AmplifierTX/")
 		(sheetfile "amplificador.kicad_sch")
 		(units
 			(unit
@@ -16613,7 +16613,7 @@
 		)
 		(property ki_fp_filters "C_*")
 		(path "/b6a8fbbb-1b49-4415-9369-9b4436f8291d/4223e6c2-1092-4c7f-a736-2e70bdffac65/c6dd67e5-8257-417e-b40f-74f64760606a")
-		(sheetname "/Cadeia TX/Sintetizador/")
+		(sheetname "/TX Chain/Synthesizer/")
 		(sheetfile "sintetizador.kicad_sch")
 		(units
 			(unit
@@ -16683,7 +16683,7 @@
 			(size 0.735 0.62)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "/Cadeia TX/Sintetizador/P2")
+			(net "/TX Chain/Synthesizer/P2")
 			(pintype "passive")
 			(uuid "1b981485-ed6a-4687-8405-2e8a70982e06")
 		)
@@ -16692,7 +16692,7 @@
 			(size 0.735 0.62)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "/Cadeia TX/Sintetizador/RF_DIFF_16N")
+			(net "/TX Chain/Synthesizer/RF_DIFF_16N")
 			(pintype "passive")
 			(uuid "a174103e-c2bf-4aea-95b2-d6b4edae9797")
 		)
@@ -16764,7 +16764,7 @@
 			)
 		)
 		(path "/b6a8fbbb-1b49-4415-9369-9b4436f8291d/4223e6c2-1092-4c7f-a736-2e70bdffac65/94bd0fbe-c85b-43d4-a685-b90fd6d755cb")
-		(sheetname "/Cadeia TX/Sintetizador/")
+		(sheetname "/TX Chain/Synthesizer/")
 		(sheetfile "sintetizador.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
@@ -17033,7 +17033,7 @@
 			(at 0 0 270)
 			(size 1.5 5.08)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "/Cadeia TX/Sintetizador/P12")
+			(net "/TX Chain/Synthesizer/P12")
 			(uuid "86111163-88b9-45cd-96e2-5397dd3bd647")
 		)
 		(pad "2" smd rect
@@ -17142,7 +17142,7 @@
 		)
 		(property ki_fp_filters "C_*")
 		(path "/5ad4870f-0167-4b81-9d08-991e153d652c/483a7914-a89e-4a64-9df8-aea4a588f895/89b6f964-d732-44b2-ac7a-a7039766be68")
-		(sheetname "/Cadeia RX/InterruptorRX1/")
+		(sheetname "/RX Chain/SwitchRX1/")
 		(sheetfile "interruptor.kicad_sch")
 		(units
 			(unit
@@ -17301,7 +17301,7 @@
 		)
 		(property ki_fp_filters "R_*")
 		(path "/b6a8fbbb-1b49-4415-9369-9b4436f8291d/07add5ed-0afa-45a1-ac76-af58932d45b2/824a5575-9aa0-4030-9d88-82b446b2ce05")
-		(sheetname "/Cadeia TX/AmplificadorTX/")
+		(sheetname "/TX Chain/AmplifierTX/")
 		(sheetfile "amplificador.kicad_sch")
 		(units
 			(unit
@@ -17452,7 +17452,7 @@
 			)
 		)
 		(path "/5ad4870f-0167-4b81-9d08-991e153d652c/d07b1708-6d4b-48a3-930a-c1ca53027562/0a18ad38-64b6-4eae-8a2b-71062c76547f")
-		(sheetname "/Cadeia RX/AntenaRX/")
+		(sheetname "/RX Chain/AntennaRX/")
 		(sheetfile "antRX.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
@@ -17721,7 +17721,7 @@
 			(at 0 0 90)
 			(size 1.5 5.08)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "/Cadeia RX/RF_RX_ANT_LNA")
+			(net "/RX Chain/RF_RX_ANT_LNA")
 			(uuid "6e8087f0-5ecb-4a2e-88a7-e6610cd2dbb0")
 		)
 		(pad "2" smd rect
@@ -17830,7 +17830,7 @@
 		)
 		(property ki_fp_filters "R_*")
 		(path "/5ad4870f-0167-4b81-9d08-991e153d652c/7a3d3205-a229-4aae-890c-18916d0ba2f5/1df78e1b-f80a-4171-a2f9-54c410a4b05c")
-		(sheetname "/Cadeia RX/AtenuadorRX2/")
+		(sheetname "/RX Chain/AttenuatorRX2/")
 		(sheetfile "atenuador.kicad_sch")
 		(units
 			(unit
@@ -17979,7 +17979,7 @@
 			)
 		)
 		(path "/b6a8fbbb-1b49-4415-9369-9b4436f8291d/4223e6c2-1092-4c7f-a736-2e70bdffac65/bb1c0149-665b-4a66-947a-25cab84073d6")
-		(sheetname "/Cadeia TX/Sintetizador/")
+		(sheetname "/TX Chain/Synthesizer/")
 		(sheetfile "sintetizador.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
@@ -18248,7 +18248,7 @@
 			(at 0 0 270)
 			(size 1.5 5.08)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "/Cadeia TX/Sintetizador/P11")
+			(net "/TX Chain/Synthesizer/P11")
 			(uuid "ea7f154a-84f0-4d52-88ec-70cf29cdef0e")
 		)
 		(pad "2" smd rect
@@ -18357,7 +18357,7 @@
 		)
 		(property ki_fp_filters "R_*")
 		(path "/5ad4870f-0167-4b81-9d08-991e153d652c/7a3d3205-a229-4aae-890c-18916d0ba2f5/8a40da8c-ed5c-42d3-a725-554620d7cb37")
-		(sheetname "/Cadeia RX/AtenuadorRX2/")
+		(sheetname "/RX Chain/AttenuatorRX2/")
 		(sheetfile "atenuador.kicad_sch")
 		(units
 			(unit
@@ -18516,7 +18516,7 @@
 		)
 		(property ki_fp_filters "C_*")
 		(path "/b6a8fbbb-1b49-4415-9369-9b4436f8291d/c758c63b-b9fe-4a1f-b5d1-e4f04100be1e/b5892972-8524-4048-b90c-b2beab030b93")
-		(sheetname "/Cadeia TX/Detetor TX Isolado/")
+		(sheetname "/TX Chain/TX Isolated Detector/")
 		(sheetfile "detetor.kicad_sch")
 		(units
 			(unit
@@ -18675,7 +18675,7 @@
 		)
 		(property ki_fp_filters "C_*")
 		(path "/b6a8fbbb-1b49-4415-9369-9b4436f8291d/c758c63b-b9fe-4a1f-b5d1-e4f04100be1e/10cd48b3-8b03-4aa2-b128-76ab7d7bc603")
-		(sheetname "/Cadeia TX/Detetor TX Isolado/")
+		(sheetname "/TX Chain/TX Isolated Detector/")
 		(sheetfile "detetor.kicad_sch")
 		(units
 			(unit
@@ -18834,7 +18834,7 @@
 		)
 		(property ki_fp_filters "R_*")
 		(path "/b6a8fbbb-1b49-4415-9369-9b4436f8291d/650f5a2c-df3c-4982-ab94-4ea2b19b9b92/4a445f9f-0b2d-459f-a7c9-fc06590a81c6")
-		(sheetname "/Cadeia TX/Detetor TX Acoplado/")
+		(sheetname "/TX Chain/TX Coupled Detector/")
 		(sheetfile "detetor.kicad_sch")
 		(units
 			(unit
@@ -18995,7 +18995,7 @@
 		)
 		(property ki_fp_filters "C_*")
 		(path "/5ad4870f-0167-4b81-9d08-991e153d652c/32255f74-497c-4286-aa8a-51e64c610011/dab859a9-c42a-4b43-9726-8650eb423fd7")
-		(sheetname "/Cadeia RX/AtenuadorRX1/")
+		(sheetname "/RX Chain/AttenuatorRX1/")
 		(sheetfile "atenuador.kicad_sch")
 		(units
 			(unit
@@ -19154,7 +19154,7 @@
 		)
 		(property ki_fp_filters "C_*")
 		(path "/b6a8fbbb-1b49-4415-9369-9b4436f8291d/4223e6c2-1092-4c7f-a736-2e70bdffac65/5c22570e-3a60-4b6f-81f2-8cc22d4912bc")
-		(sheetname "/Cadeia TX/Sintetizador/")
+		(sheetname "/TX Chain/Synthesizer/")
 		(sheetfile "sintetizador.kicad_sch")
 		(units
 			(unit
@@ -19224,7 +19224,7 @@
 			(size 0.735 0.62)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "/Cadeia TX/Sintetizador/P7")
+			(net "/TX Chain/Synthesizer/P7")
 			(pintype "passive")
 			(uuid "e20ef8bf-fcd6-4628-952d-dd75cf3418a1")
 		)
@@ -19233,7 +19233,7 @@
 			(size 0.735 0.62)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "/Cadeia TX/Sintetizador/RF_DIFF_8P")
+			(net "/TX Chain/Synthesizer/RF_DIFF_8P")
 			(pintype "passive")
 			(uuid "e8b87e49-e2b7-46a9-af43-2bfbf6277045")
 		)
@@ -19315,7 +19315,7 @@
 		)
 		(property ki_fp_filters "R_*")
 		(path "/b6a8fbbb-1b49-4415-9369-9b4436f8291d/4223e6c2-1092-4c7f-a736-2e70bdffac65/d028e7a0-43aa-49a6-9996-1e0fa46215ee")
-		(sheetname "/Cadeia TX/Sintetizador/")
+		(sheetname "/TX Chain/Synthesizer/")
 		(sheetfile "sintetizador.kicad_sch")
 		(units
 			(unit
@@ -19463,7 +19463,7 @@
 		)
 		(property ki_fp_filters "CP-16-38_ADI CP-16-38_ADI-M CP-16-38_ADI-L")
 		(path "/5ad4870f-0167-4b81-9d08-991e153d652c/483a7914-a89e-4a64-9df8-aea4a588f895/4b38f5c2-8d2d-42d1-afad-3d4e0b3b14c9")
-		(sheetname "/Cadeia RX/InterruptorRX1/")
+		(sheetname "/RX Chain/SwitchRX1/")
 		(sheetfile "interruptor.kicad_sch")
 		(units
 			(unit
@@ -20565,7 +20565,7 @@
 			(at -1.5216 0.250062 270)
 			(size 0.2548 0.655599)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "/Cadeia RX/RF_RX_LPF8_SW1")
+			(net "/RX Chain/RF_RX_LPF8_SW1")
 			(pinfunction "RFC_3")
 			(pintype "passive")
 			(uuid "c2e2d737-596c-429d-921b-aacc2ea7e10e")
@@ -20601,7 +20601,7 @@
 			(at 0.250062 1.5216 180)
 			(size 0.2548 0.655599)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "/Cadeia RX/RF_RX_BYPASS")
+			(net "/RX Chain/RF_RX_BYPASS")
 			(pinfunction "RF2_7")
 			(pintype "passive")
 			(uuid "ea6cc591-7ebb-4e69-be93-5245452e125a")
@@ -20664,7 +20664,7 @@
 			(at 0.250063 -1.5216 180)
 			(size 0.2548 0.655599)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "/Cadeia RX/RF_RX_SW1_LPF6")
+			(net "/RX Chain/RF_RX_SW1_LPF6")
 			(pinfunction "RF1_14")
 			(pintype "passive")
 			(uuid "f0373866-a52b-414f-95bb-0ba0aba05895")
@@ -20763,7 +20763,7 @@
 		)
 		(property ki_fp_filters "*SG?WLL?2?3*")
 		(path "/b6a8fbbb-1b49-4415-9369-9b4436f8291d/4223e6c2-1092-4c7f-a736-2e70bdffac65/c629575e-9cf7-4d16-a94a-193d26289636")
-		(sheetname "/Cadeia TX/Sintetizador/")
+		(sheetname "/TX Chain/Synthesizer/")
 		(sheetfile "sintetizador.kicad_sch")
 		(units
 			(unit
@@ -20842,7 +20842,7 @@
 			(size 0.59 0.64)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "/Cadeia TX/Sintetizador/P12")
+			(net "/TX Chain/Synthesizer/P12")
 			(pinfunction "A1_1")
 			(pintype "passive")
 			(uuid "5920d5d5-a741-4391-9f33-2102e6a82fab")
@@ -20935,7 +20935,7 @@
 		)
 		(property ki_fp_filters "C_*")
 		(path "/5ad4870f-0167-4b81-9d08-991e153d652c/9790255f-2dc7-4cfe-b685-230a65e7ea33/59c540bf-1f65-4438-a5a1-51009d93cf45")
-		(sheetname "/Cadeia RX/AmplificadorRX/")
+		(sheetname "/RX Chain/AmplifierRX/")
 		(sheetfile "amplificador.kicad_sch")
 		(units
 			(unit
@@ -21012,7 +21012,7 @@
 			(size 0.735 0.62)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "/Cadeia RX/RF_RX_LNA_DIV")
+			(net "/RX Chain/RF_RX_LNA_DIV")
 			(pintype "passive")
 			(uuid "3d7b1256-3fcb-416b-8932-af83ecb0d4b4")
 		)
@@ -21094,7 +21094,7 @@
 		)
 		(property ki_fp_filters "C_*")
 		(path "/5ad4870f-0167-4b81-9d08-991e153d652c/7a3d3205-a229-4aae-890c-18916d0ba2f5/897ccd10-7340-49c6-8649-a1c2c6306bba")
-		(sheetname "/Cadeia RX/AtenuadorRX2/")
+		(sheetname "/RX Chain/AttenuatorRX2/")
 		(sheetfile "atenuador.kicad_sch")
 		(units
 			(unit
@@ -21253,7 +21253,7 @@
 		)
 		(property ki_fp_filters "R_*")
 		(path "/5ad4870f-0167-4b81-9d08-991e153d652c/32255f74-497c-4286-aa8a-51e64c610011/8a40da8c-ed5c-42d3-a725-554620d7cb37")
-		(sheetname "/Cadeia RX/AtenuadorRX1/")
+		(sheetname "/RX Chain/AttenuatorRX1/")
 		(sheetfile "atenuador.kicad_sch")
 		(units
 			(unit
@@ -21412,7 +21412,7 @@
 		)
 		(property ki_fp_filters "C_*")
 		(path "/5ad4870f-0167-4b81-9d08-991e153d652c/ee1a31a5-bedf-4b8c-b058-7829e2bab500/2642f94a-415a-46ac-9be8-34a8fde4485a")
-		(sheetname "/Cadeia RX/Divisor/")
+		(sheetname "/RX Chain/Divider/")
 		(sheetfile "divisor.kicad_sch")
 		(units
 			(unit
@@ -21480,7 +21480,7 @@
 			(size 0.735 0.62)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "/Cadeia RX/RF_RX_LNA_DIV")
+			(net "/RX Chain/RF_RX_LNA_DIV")
 			(pintype "passive")
 			(uuid "e27f6ccb-de30-48bc-8e6b-d34e784387a8")
 		)
@@ -21489,7 +21489,7 @@
 			(size 0.735 0.62)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "/Cadeia RX/Divisor/RF_DIV_IN_INT")
+			(net "/RX Chain/Divider/RF_DIV_IN_INT")
 			(pintype "passive")
 			(uuid "514e0426-5d82-4eae-a623-378bad2a0efe")
 		)
@@ -21571,7 +21571,7 @@
 		)
 		(property ki_fp_filters "C_*")
 		(path "/b6a8fbbb-1b49-4415-9369-9b4436f8291d/42464655-67fd-4f36-94cb-f211da2a238a/554284b9-1385-4dcf-be07-c4c22a3003ef")
-		(sheetname "/Cadeia TX/AntenaTX/")
+		(sheetname "/TX Chain/AntennaTX/")
 		(sheetfile "antTX.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
@@ -21644,7 +21644,7 @@
 			(size 0.735 0.62)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "/Cadeia TX/RF_TX_CPL_ANT")
+			(net "/TX Chain/RF_TX_CPL_ANT")
 			(pintype "passive")
 			(uuid "fcc75a36-1cf5-4466-9303-7cbbfc7f8fff")
 		)
@@ -21726,7 +21726,7 @@
 		)
 		(property ki_fp_filters "C_*")
 		(path "/5ad4870f-0167-4b81-9d08-991e153d652c/7a3d3205-a229-4aae-890c-18916d0ba2f5/dab859a9-c42a-4b43-9726-8650eb423fd7")
-		(sheetname "/Cadeia RX/AtenuadorRX2/")
+		(sheetname "/RX Chain/AttenuatorRX2/")
 		(sheetfile "atenuador.kicad_sch")
 		(units
 			(unit
@@ -21885,7 +21885,7 @@
 		)
 		(property ki_fp_filters "C_*")
 		(path "/b6a8fbbb-1b49-4415-9369-9b4436f8291d/cd7811b3-e835-4571-bdab-2b461031ef8f/115816f8-a1f1-4b2c-b8c8-4f1016077a5b")
-		(sheetname "/Cadeia TX/Atenuador/")
+		(sheetname "/TX Chain/Attenuator/")
 		(sheetfile "atenuador.kicad_sch")
 		(units
 			(unit
@@ -21953,7 +21953,7 @@
 			(size 0.735 0.62)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "/Cadeia TX/RF_TX_SYN_ATT")
+			(net "/TX Chain/RF_TX_SYN_ATT")
 			(pintype "passive")
 			(uuid "7523d3ff-52b5-402c-8829-cfbf415420bd")
 		)
@@ -21962,7 +21962,7 @@
 			(size 0.735 0.62)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "/Cadeia TX/Atenuador/RF_ATT_IN_INT")
+			(net "/TX Chain/Attenuator/RF_ATT_IN_INT")
 			(pintype "passive")
 			(uuid "14284218-4447-45eb-a5f9-6b88a36baa88")
 		)
@@ -22044,7 +22044,7 @@
 		)
 		(property ki_fp_filters "C_*")
 		(path "/b6a8fbbb-1b49-4415-9369-9b4436f8291d/4223e6c2-1092-4c7f-a736-2e70bdffac65/b6614e00-376a-4d24-88f1-096862d708e1")
-		(sheetname "/Cadeia TX/Sintetizador/")
+		(sheetname "/TX Chain/Synthesizer/")
 		(sheetfile "sintetizador.kicad_sch")
 		(units
 			(unit
@@ -22203,7 +22203,7 @@
 		)
 		(property ki_fp_filters "R_*")
 		(path "/b6a8fbbb-1b49-4415-9369-9b4436f8291d/cd7811b3-e835-4571-bdab-2b461031ef8f/e8df0722-d08e-494c-b883-2a8312b18021")
-		(sheetname "/Cadeia TX/Atenuador/")
+		(sheetname "/TX Chain/Attenuator/")
 		(sheetfile "atenuador.kicad_sch")
 		(units
 			(unit
@@ -22362,7 +22362,7 @@
 		)
 		(property ki_fp_filters "C_*")
 		(path "/5ad4870f-0167-4b81-9d08-991e153d652c/32255f74-497c-4286-aa8a-51e64c610011/5d9e9eb5-291f-4ca7-8431-05dea58540d4")
-		(sheetname "/Cadeia RX/AtenuadorRX1/")
+		(sheetname "/RX Chain/AttenuatorRX1/")
 		(sheetfile "atenuador.kicad_sch")
 		(units
 			(unit
@@ -22511,7 +22511,7 @@
 			)
 		)
 		(path "/b6a8fbbb-1b49-4415-9369-9b4436f8291d/42464655-67fd-4f36-94cb-f211da2a238a/ef0a626c-537d-4059-9a28-7cb4b26fc32c")
-		(sheetname "/Cadeia TX/AntenaTX/")
+		(sheetname "/TX Chain/AntennaTX/")
 		(sheetfile "antTX.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
@@ -22889,7 +22889,7 @@
 		)
 		(property ki_fp_filters "C_*")
 		(path "/5ad4870f-0167-4b81-9d08-991e153d652c/9790255f-2dc7-4cfe-b685-230a65e7ea33/c0939117-b870-4b3d-9d1c-ff2f9a929f78")
-		(sheetname "/Cadeia RX/AmplificadorRX/")
+		(sheetname "/RX Chain/AmplifierRX/")
 		(sheetfile "amplificador.kicad_sch")
 		(units
 			(unit
@@ -22966,7 +22966,7 @@
 			(size 0.735 0.62)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "/Cadeia RX/AmplificadorRX/RF_AMP_IN_INT")
+			(net "/RX Chain/AmplifierRX/RF_AMP_IN_INT")
 			(pintype "passive")
 			(uuid "b15c6b62-f59d-4f57-9f61-8b85f2a8603e")
 		)
@@ -23048,7 +23048,7 @@
 		)
 		(property ki_fp_filters "C_*")
 		(path "/b6a8fbbb-1b49-4415-9369-9b4436f8291d/650f5a2c-df3c-4982-ab94-4ea2b19b9b92/b5892972-8524-4048-b90c-b2beab030b93")
-		(sheetname "/Cadeia TX/Detetor TX Acoplado/")
+		(sheetname "/TX Chain/TX Coupled Detector/")
 		(sheetfile "detetor.kicad_sch")
 		(units
 			(unit
@@ -23209,7 +23209,7 @@
 		)
 		(property ki_fp_filters "C_*")
 		(path "/b6a8fbbb-1b49-4415-9369-9b4436f8291d/c7630435-c63d-4a6d-ac17-3974554e11f4/89b6f964-d732-44b2-ac7a-a7039766be68")
-		(sheetname "/Cadeia TX/InterruptorTX1/")
+		(sheetname "/TX Chain/SwitchTX1/")
 		(sheetfile "interruptor.kicad_sch")
 		(units
 			(unit
@@ -23368,7 +23368,7 @@
 		)
 		(property ki_fp_filters "C_*")
 		(path "/b6a8fbbb-1b49-4415-9369-9b4436f8291d/300185d6-9a08-43e5-b93c-377f43705bf4/decaaf9c-6e14-4693-9346-80f251e39c63")
-		(sheetname "/Cadeia TX/InterruptorTX2/")
+		(sheetname "/TX Chain/SwitchTX2/")
 		(sheetfile "interruptor.kicad_sch")
 		(units
 			(unit
@@ -23527,7 +23527,7 @@
 		)
 		(property ki_fp_filters "C_*")
 		(path "/b6a8fbbb-1b49-4415-9369-9b4436f8291d/c758c63b-b9fe-4a1f-b5d1-e4f04100be1e/1d24af34-2c55-407d-9784-157f881bf803")
-		(sheetname "/Cadeia TX/Detetor TX Isolado/")
+		(sheetname "/TX Chain/TX Isolated Detector/")
 		(sheetfile "detetor.kicad_sch")
 		(units
 			(unit
@@ -23595,7 +23595,7 @@
 			(size 0.735 0.62)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "/Cadeia TX/Detetor TX Isolado/RF_DET_INT")
+			(net "/TX Chain/TX Isolated Detector/RF_DET_INT")
 			(pintype "passive")
 			(uuid "9df9424c-c1a2-426d-9472-b0677eadc028")
 		)
@@ -23604,7 +23604,7 @@
 			(size 0.735 0.62)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "/Cadeia TX/RF_TX_ISO_DET")
+			(net "/TX Chain/RF_TX_ISO_DET")
 			(pintype "passive")
 			(uuid "a3e0a968-fd54-432f-8e23-c64e643db13a")
 		)
@@ -23686,7 +23686,7 @@
 		)
 		(property ki_fp_filters "Choke_* *Coil* Inductor_* L_*")
 		(path "/5ad4870f-0167-4b81-9d08-991e153d652c/9790255f-2dc7-4cfe-b685-230a65e7ea33/0858d872-3dad-4923-aa47-df689dfe5d85")
-		(sheetname "/Cadeia RX/AmplificadorRX/")
+		(sheetname "/RX Chain/AmplifierRX/")
 		(sheetfile "amplificador.kicad_sch")
 		(units
 			(unit
@@ -23743,7 +23743,7 @@
 			(size 0.59 0.64)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "/Cadeia RX/AmplificadorRX/RF_AMP_IN_INT")
+			(net "/RX Chain/AmplifierRX/RF_AMP_IN_INT")
 			(pintype "passive")
 			(uuid "48ce3a43-c65a-4fd7-8b0f-08350f1b3958")
 		)
@@ -23817,7 +23817,7 @@
 		)
 		(property ki_fp_filters "Pin* Test*")
 		(path "/b6a8fbbb-1b49-4415-9369-9b4436f8291d/c758c63b-b9fe-4a1f-b5d1-e4f04100be1e/e1613ec8-520f-4b76-9999-7ef32e76b9f8")
-		(sheetname "/Cadeia TX/Detetor TX Isolado/")
+		(sheetname "/TX Chain/TX Isolated Detector/")
 		(sheetfile "detetor.kicad_sch")
 		(units
 			(unit
@@ -23935,7 +23935,7 @@
 		)
 		(property ki_fp_filters "C_*")
 		(path "/b6a8fbbb-1b49-4415-9369-9b4436f8291d/4223e6c2-1092-4c7f-a736-2e70bdffac65/f2dbf830-1dd2-476f-9c26-bd986cab3ede")
-		(sheetname "/Cadeia TX/Sintetizador/")
+		(sheetname "/TX Chain/Synthesizer/")
 		(sheetfile "sintetizador.kicad_sch")
 		(units
 			(unit
@@ -24046,7 +24046,7 @@
 				)
 			)
 		)
-		(property "Value" "J_G - mezanino"
+		(property "Value" "J_G - mezzanine"
 			(at 1.27 25.24 90)
 			(layer "F.Fab")
 			(uuid "f6208505-8017-4e67-ae4b-c6d9c1d781b0")
@@ -24092,7 +24092,7 @@
 			)
 		)
 		(path "/ca5ad1e5-a899-4f36-8a96-d5105009a034/e9668bff-0cf4-4d1c-84fd-57a9b0883c0d")
-		(sheetname "/Conectores/")
+		(sheetname "/Connectors/")
 		(sheetfile "conectores.kicad_sch")
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
@@ -24506,7 +24506,7 @@
 		)
 		(property ki_fp_filters "R_*")
 		(path "/b6a8fbbb-1b49-4415-9369-9b4436f8291d/c758c63b-b9fe-4a1f-b5d1-e4f04100be1e/adadb011-a5c5-4f91-995c-ead2fd6af206")
-		(sheetname "/Cadeia TX/Detetor TX Isolado/")
+		(sheetname "/TX Chain/TX Isolated Detector/")
 		(sheetfile "detetor.kicad_sch")
 		(units
 			(unit
@@ -24574,7 +24574,7 @@
 			(size 0.715 0.64)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "/Cadeia TX/RF_TX_ISO_DET")
+			(net "/TX Chain/RF_TX_ISO_DET")
 			(pintype "passive")
 			(uuid "2e53d250-a5db-41ea-b510-b55812ae70fb")
 		)
@@ -24665,7 +24665,7 @@
 		)
 		(property ki_fp_filters "R_*")
 		(path "/5ad4870f-0167-4b81-9d08-991e153d652c/47a7de53-499f-4501-9943-54e2d713dea7/519a0d98-40f9-47ae-9058-aa9df59fb4c3")
-		(sheetname "/Cadeia RX/Detetor RX/")
+		(sheetname "/RX Chain/RX Detector/")
 		(sheetfile "detetor.kicad_sch")
 		(units
 			(unit
@@ -24824,7 +24824,7 @@
 		)
 		(property ki_fp_filters "C_*")
 		(path "/b6a8fbbb-1b49-4415-9369-9b4436f8291d/4223e6c2-1092-4c7f-a736-2e70bdffac65/de98569b-dd97-42ef-a358-83291264904f")
-		(sheetname "/Cadeia TX/Sintetizador/")
+		(sheetname "/TX Chain/Synthesizer/")
 		(sheetfile "sintetizador.kicad_sch")
 		(units
 			(unit
@@ -24983,7 +24983,7 @@
 		)
 		(property ki_fp_filters "C_*")
 		(path "/b6a8fbbb-1b49-4415-9369-9b4436f8291d/c7630435-c63d-4a6d-ac17-3974554e11f4/decaaf9c-6e14-4693-9346-80f251e39c63")
-		(sheetname "/Cadeia TX/InterruptorTX1/")
+		(sheetname "/TX Chain/SwitchTX1/")
 		(sheetfile "interruptor.kicad_sch")
 		(units
 			(unit
@@ -25142,7 +25142,7 @@
 		)
 		(property ki_fp_filters "C_*")
 		(path "/5ad4870f-0167-4b81-9d08-991e153d652c/9790255f-2dc7-4cfe-b685-230a65e7ea33/c6b8ee0c-e896-4f4b-be36-b944a53c8f38")
-		(sheetname "/Cadeia RX/AmplificadorRX/")
+		(sheetname "/RX Chain/AmplifierRX/")
 		(sheetfile "amplificador.kicad_sch")
 		(units
 			(unit
@@ -25301,7 +25301,7 @@
 		)
 		(property ki_fp_filters "R_*")
 		(path "/b6a8fbbb-1b49-4415-9369-9b4436f8291d/c758c63b-b9fe-4a1f-b5d1-e4f04100be1e/a9af6a33-fee0-4c17-8b01-985c09117b8b")
-		(sheetname "/Cadeia TX/Detetor TX Isolado/")
+		(sheetname "/TX Chain/TX Isolated Detector/")
 		(sheetfile "detetor.kicad_sch")
 		(units
 			(unit
@@ -25460,7 +25460,7 @@
 		)
 		(property ki_fp_filters "R_*")
 		(path "/b6a8fbbb-1b49-4415-9369-9b4436f8291d/4223e6c2-1092-4c7f-a736-2e70bdffac65/a441e5cf-c09f-4f01-8df6-c224cabf0f89")
-		(sheetname "/Cadeia TX/Sintetizador/")
+		(sheetname "/TX Chain/Synthesizer/")
 		(sheetfile "sintetizador.kicad_sch")
 		(units
 			(unit
@@ -25609,7 +25609,7 @@
 			)
 		)
 		(path "/b6a8fbbb-1b49-4415-9369-9b4436f8291d/4223e6c2-1092-4c7f-a736-2e70bdffac65/d58b788d-cf01-4032-b083-87acd6e02dd6")
-		(sheetname "/Cadeia TX/Sintetizador/")
+		(sheetname "/TX Chain/Synthesizer/")
 		(sheetfile "sintetizador.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
@@ -25878,7 +25878,7 @@
 			(at 0 0 180)
 			(size 1.5 5.08)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "/Cadeia TX/Sintetizador/P1")
+			(net "/TX Chain/Synthesizer/P1")
 			(uuid "f236018a-346c-4837-b54a-7b5ad5077aec")
 		)
 		(pad "2" smd rect
@@ -25987,7 +25987,7 @@
 		)
 		(property ki_fp_filters "C_*")
 		(path "/b6a8fbbb-1b49-4415-9369-9b4436f8291d/4223e6c2-1092-4c7f-a736-2e70bdffac65/badecb1b-e7aa-4307-a352-5865119e39ef")
-		(sheetname "/Cadeia TX/Sintetizador/")
+		(sheetname "/TX Chain/Synthesizer/")
 		(sheetfile "sintetizador.kicad_sch")
 		(units
 			(unit
@@ -26055,7 +26055,7 @@
 			(size 0.735 0.62)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "/Cadeia TX/Sintetizador/RF_DIFF_BAL_N")
+			(net "/TX Chain/Synthesizer/RF_DIFF_BAL_N")
 			(pintype "passive")
 			(uuid "4bda414f-b287-456d-82de-4370af4a33cf")
 		)
@@ -26146,7 +26146,7 @@
 		)
 		(property ki_fp_filters "C_*")
 		(path "/b6a8fbbb-1b49-4415-9369-9b4436f8291d/07add5ed-0afa-45a1-ac76-af58932d45b2/2b5ee2cc-42d7-485d-9b4e-365a8f2dc725")
-		(sheetname "/Cadeia TX/AmplificadorTX/")
+		(sheetname "/TX Chain/AmplifierTX/")
 		(sheetfile "amplificador.kicad_sch")
 		(units
 			(unit
@@ -26283,7 +26283,7 @@
 				)
 			)
 		)
-		(property "Description" "Sintetizador PLL+VCO 4-8 GHz (RF8x), 8-16 GHz (RF16x), 16-32 GHz (RF32x), LGA-48+EP"
+		(property "Description" "PLL+VCO synthesizer 4-8 GHz (RF8x), 8-16 GHz (RF16x), 16-32 GHz (RF32x), LGA-48+EP"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -26295,7 +26295,7 @@
 			)
 		)
 		(path "/b6a8fbbb-1b49-4415-9369-9b4436f8291d/4223e6c2-1092-4c7f-a736-2e70bdffac65/9b194d0e-655a-41d0-97d8-98280fcd785c")
-		(sheetname "/Cadeia TX/Sintetizador/")
+		(sheetname "/TX Chain/Synthesizer/")
 		(sheetfile "sintetizador.kicad_sch")
 		(units
 			(unit
@@ -28658,7 +28658,7 @@
 			(at -3.2258 1.749999 180)
 			(size 0.254 0.4572)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "/Cadeia TX/Sintetizador/RF_DIFF_32N")
+			(net "/TX Chain/Synthesizer/RF_DIFF_32N")
 			(pinfunction "RF32N")
 			(pintype "output")
 			(uuid "0ef0ba45-1e68-4bd3-b818-b8be167bd427")
@@ -28667,7 +28667,7 @@
 			(at -3.2258 2.250001 180)
 			(size 0.254 0.4572)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "/Cadeia TX/Sintetizador/RF_DIFF_32P")
+			(net "/TX Chain/Synthesizer/RF_DIFF_32P")
 			(pinfunction "RF32P")
 			(pintype "output")
 			(uuid "3d4870fa-21af-4c96-a774-f89f2fc5c913")
@@ -28730,7 +28730,7 @@
 			(at -0.25 3.2258 90)
 			(size 0.254 0.4572)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "/Cadeia TX/Sintetizador/RF_DIFF_8P")
+			(net "/TX Chain/Synthesizer/RF_DIFF_8P")
 			(pinfunction "RF8P_18")
 			(pintype "output")
 			(uuid "2f220fa8-e838-436b-86ac-e7fc6dec09b5")
@@ -28739,7 +28739,7 @@
 			(at 0.25 3.2258 90)
 			(size 0.254 0.4572)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "/Cadeia TX/Sintetizador/RF_DIFF_8N")
+			(net "/TX Chain/Synthesizer/RF_DIFF_8N")
 			(pinfunction "RF8N_19")
 			(pintype "output")
 			(uuid "7705b183-168c-41a8-97d9-2fa1a7f27b59")
@@ -28802,7 +28802,7 @@
 			(at 3.2258 2.250001 180)
 			(size 0.254 0.4572)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "/Cadeia TX/Sintetizador/RF_DIFF_16P")
+			(net "/TX Chain/Synthesizer/RF_DIFF_16P")
 			(pinfunction "RF16P_26")
 			(pintype "output")
 			(uuid "86a3ca86-aec0-4c56-a934-5a9a48cfad9f")
@@ -28811,7 +28811,7 @@
 			(at 3.2258 1.749999 180)
 			(size 0.254 0.4572)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "/Cadeia TX/Sintetizador/RF_DIFF_16N")
+			(net "/TX Chain/Synthesizer/RF_DIFF_16N")
 			(pinfunction "RF16N_27")
 			(pintype "output")
 			(uuid "de61b99c-cfbf-42c8-8a8d-0cafd429aebb")
@@ -29033,7 +29033,7 @@
 				)
 			)
 		)
-		(property "Value" "J_A - mezanino"
+		(property "Value" "J_A - mezzanine"
 			(at 1.27 15.08 0)
 			(layer "F.Fab")
 			(uuid "c895d24e-01fe-46de-83c2-a2638ba8b8a9")
@@ -29079,7 +29079,7 @@
 			)
 		)
 		(path "/ca5ad1e5-a899-4f36-8a96-d5105009a034/8a4a4511-4fe7-499b-b192-e1722828f5c7")
-		(sheetname "/Conectores/")
+		(sheetname "/Connectors/")
 		(sheetfile "conectores.kicad_sch")
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
@@ -29421,7 +29421,7 @@
 		)
 		(property ki_fp_filters "C_*")
 		(path "/5ad4870f-0167-4b81-9d08-991e153d652c/47a7de53-499f-4501-9943-54e2d713dea7/627b90ae-1030-4813-9580-52f7ae5b8151")
-		(sheetname "/Cadeia RX/Detetor RX/")
+		(sheetname "/RX Chain/RX Detector/")
 		(sheetfile "detetor.kicad_sch")
 		(units
 			(unit
@@ -29569,7 +29569,7 @@
 		)
 		(property ki_fp_filters "CP_16_50_ADI CP_16_50_ADI-M CP_16_50_ADI-L")
 		(path "/5ad4870f-0167-4b81-9d08-991e153d652c/7a3d3205-a229-4aae-890c-18916d0ba2f5/29f305cf-0983-4a57-816d-8f2337597334")
-		(sheetname "/Cadeia RX/AtenuadorRX2/")
+		(sheetname "/RX Chain/AttenuatorRX2/")
 		(sheetfile "atenuador.kicad_sch")
 		(units
 			(unit
@@ -30662,7 +30662,7 @@
 			(at -1.424998 -0.25 270)
 			(size 0.25 0.849999)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "/Cadeia RX/AtenuadorRX2/RF_ATT_IN_INT")
+			(net "/RX Chain/AttenuatorRX2/RF_ATT_IN_INT")
 			(pinfunction "RFIN_2")
 			(pintype "passive")
 			(uuid "8b3d1623-043a-40d5-9b3a-700d962d369b")
@@ -30743,7 +30743,7 @@
 			(at 1.424998 -0.249999 270)
 			(size 0.25 0.849999)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "/Cadeia RX/RF_RX_ATT2_LPF8")
+			(net "/RX Chain/RF_RX_ATT2_LPF8")
 			(pinfunction "RFOUT_11")
 			(pintype "passive")
 			(uuid "33dd572c-d761-4651-8e36-89329f7ca4b2")
@@ -30869,7 +30869,7 @@
 		)
 		(property ki_fp_filters "C_*")
 		(path "/b6a8fbbb-1b49-4415-9369-9b4436f8291d/4223e6c2-1092-4c7f-a736-2e70bdffac65/b88be5bd-12f7-4573-a62d-0e167cc98f6e")
-		(sheetname "/Cadeia TX/Sintetizador/")
+		(sheetname "/TX Chain/Synthesizer/")
 		(sheetfile "sintetizador.kicad_sch")
 		(units
 			(unit
@@ -31028,7 +31028,7 @@
 		)
 		(property ki_fp_filters "R_*")
 		(path "/5ad4870f-0167-4b81-9d08-991e153d652c/7a3d3205-a229-4aae-890c-18916d0ba2f5/e8df0722-d08e-494c-b883-2a8312b18021")
-		(sheetname "/Cadeia RX/AtenuadorRX2/")
+		(sheetname "/RX Chain/AttenuatorRX2/")
 		(sheetfile "atenuador.kicad_sch")
 		(units
 			(unit
@@ -31179,7 +31179,7 @@
 		)
 		(property ki_fp_filters "Pin* Test*")
 		(path "/b6a8fbbb-1b49-4415-9369-9b4436f8291d/650f5a2c-df3c-4982-ab94-4ea2b19b9b92/e1613ec8-520f-4b76-9999-7ef32e76b9f8")
-		(sheetname "/Cadeia TX/Detetor TX Acoplado/")
+		(sheetname "/TX Chain/TX Coupled Detector/")
 		(sheetfile "detetor.kicad_sch")
 		(units
 			(unit
@@ -31297,7 +31297,7 @@
 		)
 		(property ki_fp_filters "R_*")
 		(path "/5ad4870f-0167-4b81-9d08-991e153d652c/7a3d3205-a229-4aae-890c-18916d0ba2f5/401018bb-1403-402e-8e00-689da1a61f8e")
-		(sheetname "/Cadeia RX/AtenuadorRX2/")
+		(sheetname "/RX Chain/AttenuatorRX2/")
 		(sheetfile "atenuador.kicad_sch")
 		(units
 			(unit
@@ -31456,7 +31456,7 @@
 		)
 		(property ki_fp_filters "C_*")
 		(path "/5ad4870f-0167-4b81-9d08-991e153d652c/32255f74-497c-4286-aa8a-51e64c610011/115816f8-a1f1-4b2c-b8c8-4f1016077a5b")
-		(sheetname "/Cadeia RX/AtenuadorRX1/")
+		(sheetname "/RX Chain/AttenuatorRX1/")
 		(sheetfile "atenuador.kicad_sch")
 		(units
 			(unit
@@ -31524,7 +31524,7 @@
 			(size 0.735 0.62)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "/Cadeia RX/RF_RX_DIV_ATT1")
+			(net "/RX Chain/RF_RX_DIV_ATT1")
 			(pintype "passive")
 			(uuid "68b81e0e-8c17-4279-804c-dead3af305fe")
 		)
@@ -31533,7 +31533,7 @@
 			(size 0.735 0.62)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "/Cadeia RX/AtenuadorRX1/RF_ATT_IN_INT")
+			(net "/RX Chain/AttenuatorRX1/RF_ATT_IN_INT")
 			(pintype "passive")
 			(uuid "9b0d964a-fffe-4787-9ab8-db6e54f56073")
 		)
@@ -31615,7 +31615,7 @@
 		)
 		(property ki_fp_filters "C_*")
 		(path "/b6a8fbbb-1b49-4415-9369-9b4436f8291d/4223e6c2-1092-4c7f-a736-2e70bdffac65/7958c496-d7f6-450a-b436-eff3d8e373da")
-		(sheetname "/Cadeia TX/Sintetizador/")
+		(sheetname "/TX Chain/Synthesizer/")
 		(sheetfile "sintetizador.kicad_sch")
 		(units
 			(unit
@@ -31773,7 +31773,7 @@
 			)
 		)
 		(path "/ca5ad1e5-a899-4f36-8a96-d5105009a034/6d7c8f0e-10b9-4070-b549-dc9a893f41fc")
-		(sheetname "/Conectores/")
+		(sheetname "/Connectors/")
 		(sheetfile "conectores.kicad_sch")
 		(attr exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
@@ -31887,7 +31887,7 @@
 		)
 		(property ki_fp_filters "C_*")
 		(path "/5ad4870f-0167-4b81-9d08-991e153d652c/9790255f-2dc7-4cfe-b685-230a65e7ea33/80e14e9e-e74c-46f4-ae74-48efafd9d4b4")
-		(sheetname "/Cadeia RX/AmplificadorRX/")
+		(sheetname "/RX Chain/AmplifierRX/")
 		(sheetfile "amplificador.kicad_sch")
 		(units
 			(unit
@@ -32046,7 +32046,7 @@
 		)
 		(property ki_fp_filters "R_*")
 		(path "/b6a8fbbb-1b49-4415-9369-9b4436f8291d/c758c63b-b9fe-4a1f-b5d1-e4f04100be1e/519a0d98-40f9-47ae-9058-aa9df59fb4c3")
-		(sheetname "/Cadeia TX/Detetor TX Isolado/")
+		(sheetname "/TX Chain/TX Isolated Detector/")
 		(sheetfile "detetor.kicad_sch")
 		(units
 			(unit
@@ -32205,7 +32205,7 @@
 		)
 		(property ki_fp_filters "C_*")
 		(path "/b6a8fbbb-1b49-4415-9369-9b4436f8291d/07add5ed-0afa-45a1-ac76-af58932d45b2/77d64345-bddd-46c3-aed6-5789478016aa")
-		(sheetname "/Cadeia TX/AmplificadorTX/")
+		(sheetname "/TX Chain/AmplifierTX/")
 		(sheetfile "amplificador.kicad_sch")
 		(units
 			(unit
@@ -32275,7 +32275,7 @@
 			(size 0.735 0.62)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "/Cadeia TX/RF_TX_ATT_AMP")
+			(net "/TX Chain/RF_TX_ATT_AMP")
 			(pintype "passive")
 			(uuid "124e76bb-37e6-4da4-8c99-a0983eb28ddc")
 		)
@@ -32284,7 +32284,7 @@
 			(size 0.735 0.62)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "/Cadeia TX/AmplificadorTX/RF_AMP_IN_INT")
+			(net "/TX Chain/AmplifierTX/RF_AMP_IN_INT")
 			(pintype "passive")
 			(uuid "57ecffbe-7a4a-4a8c-9c7c-9f8ed10d9be9")
 		)
@@ -32318,7 +32318,7 @@
 				)
 			)
 		)
-		(property "Value" "J_E - mezanino"
+		(property "Value" "J_E - mezzanine"
 			(at 1.27 4.92 0)
 			(layer "F.Fab")
 			(uuid "fd62a51f-423c-4293-b54f-00b2a36859af")
@@ -32364,7 +32364,7 @@
 			)
 		)
 		(path "/ca5ad1e5-a899-4f36-8a96-d5105009a034/11a827dc-fd23-452f-bb25-e3a10fc4a67e")
-		(sheetname "/Conectores/")
+		(sheetname "/Connectors/")
 		(sheetfile "conectores.kicad_sch")
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
@@ -32623,7 +32623,7 @@
 		)
 		(property ki_fp_filters "CP_16_50_ADI CP_16_50_ADI-M CP_16_50_ADI-L")
 		(path "/5ad4870f-0167-4b81-9d08-991e153d652c/32255f74-497c-4286-aa8a-51e64c610011/29f305cf-0983-4a57-816d-8f2337597334")
-		(sheetname "/Cadeia RX/AtenuadorRX1/")
+		(sheetname "/RX Chain/AttenuatorRX1/")
 		(sheetfile "atenuador.kicad_sch")
 		(units
 			(unit
@@ -33716,7 +33716,7 @@
 			(at -1.424998 -0.25 270)
 			(size 0.25 0.849999)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "/Cadeia RX/AtenuadorRX1/RF_ATT_IN_INT")
+			(net "/RX Chain/AttenuatorRX1/RF_ATT_IN_INT")
 			(pinfunction "RFIN_2")
 			(pintype "passive")
 			(uuid "42862d6b-9ed7-422e-86a5-35240637b451")
@@ -33797,7 +33797,7 @@
 			(at 1.424998 -0.249999 270)
 			(size 0.25 0.849999)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "/Cadeia RX/RF_RX_ATT1_ATT2")
+			(net "/RX Chain/RF_RX_ATT1_ATT2")
 			(pinfunction "RFOUT_11")
 			(pintype "passive")
 			(uuid "6fcf41ab-97b2-4dbd-8f0c-e5ba05fc8ec2")
@@ -33923,7 +33923,7 @@
 		)
 		(property ki_fp_filters "R_*")
 		(path "/5ad4870f-0167-4b81-9d08-991e153d652c/32255f74-497c-4286-aa8a-51e64c610011/44563698-da1f-4ba0-bf7d-acc235a4d7be")
-		(sheetname "/Cadeia RX/AtenuadorRX1/")
+		(sheetname "/RX Chain/AttenuatorRX1/")
 		(sheetfile "atenuador.kicad_sch")
 		(units
 			(unit
@@ -34082,7 +34082,7 @@
 		)
 		(property ki_fp_filters "C_*")
 		(path "/b6a8fbbb-1b49-4415-9369-9b4436f8291d/07add5ed-0afa-45a1-ac76-af58932d45b2/59c540bf-1f65-4438-a5a1-51009d93cf45")
-		(sheetname "/Cadeia TX/AmplificadorTX/")
+		(sheetname "/TX Chain/AmplifierTX/")
 		(sheetfile "amplificador.kicad_sch")
 		(units
 			(unit
@@ -34161,7 +34161,7 @@
 			(size 0.735 0.62)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "/Cadeia TX/RF_TX_AMP_LPF8")
+			(net "/TX Chain/RF_TX_AMP_LPF8")
 			(pintype "passive")
 			(uuid "e4064131-17b8-4871-9d90-0e86ecece777")
 		)
@@ -34243,7 +34243,7 @@
 		)
 		(property ki_fp_filters "C_*")
 		(path "/5ad4870f-0167-4b81-9d08-991e153d652c/47a7de53-499f-4501-9943-54e2d713dea7/1d24af34-2c55-407d-9784-157f881bf803")
-		(sheetname "/Cadeia RX/Detetor RX/")
+		(sheetname "/RX Chain/RX Detector/")
 		(sheetfile "detetor.kicad_sch")
 		(units
 			(unit
@@ -34311,7 +34311,7 @@
 			(size 0.735 0.62)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "/Cadeia RX/Detetor RX/RF_DET_INT")
+			(net "/RX Chain/RX Detector/RF_DET_INT")
 			(pintype "passive")
 			(uuid "9ee2d2cc-760f-4a38-9f9a-b9a5eccea0a8")
 		)
@@ -34320,7 +34320,7 @@
 			(size 0.735 0.62)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "/Cadeia RX/RF_RX_SW2_DET")
+			(net "/RX Chain/RF_RX_SW2_DET")
 			(pintype "passive")
 			(uuid "4dfc7ef7-2927-4748-b79a-13107eb2f7dd")
 		)
@@ -34391,7 +34391,7 @@
 		)
 		(property ki_fp_filters "CP-16-38_ADI CP-16-38_ADI-M CP-16-38_ADI-L")
 		(path "/b6a8fbbb-1b49-4415-9369-9b4436f8291d/c7630435-c63d-4a6d-ac17-3974554e11f4/4b38f5c2-8d2d-42d1-afad-3d4e0b3b14c9")
-		(sheetname "/Cadeia TX/InterruptorTX1/")
+		(sheetname "/TX Chain/SwitchTX1/")
 		(sheetfile "interruptor.kicad_sch")
 		(units
 			(unit
@@ -35493,7 +35493,7 @@
 			(at -1.5216 0.250063 90)
 			(size 0.2548 0.655599)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "/Cadeia TX/RF_TX_LPF8_SW1")
+			(net "/TX Chain/RF_TX_LPF8_SW1")
 			(pinfunction "RFC_3")
 			(pintype "passive")
 			(uuid "371b66d0-63e0-4410-b00e-8104265a2436")
@@ -35529,7 +35529,7 @@
 			(at 0.250063 1.5216)
 			(size 0.2548 0.655599)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "/Cadeia TX/RF_TX_BYPASS")
+			(net "/TX Chain/RF_TX_BYPASS")
 			(pinfunction "RF2_7")
 			(pintype "passive")
 			(uuid "65e2044b-19bd-4ec5-80c3-494533664e85")
@@ -35592,7 +35592,7 @@
 			(at 0.250063 -1.5216)
 			(size 0.2548 0.655599)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "/Cadeia TX/RF_TX_SW1_LPF6")
+			(net "/TX Chain/RF_TX_SW1_LPF6")
 			(pinfunction "RF1_14")
 			(pintype "passive")
 			(uuid "829c98c3-d741-4c2d-9b6b-fc3b5c4c3bb0")
@@ -35690,7 +35690,7 @@
 			)
 		)
 		(path "/ca5ad1e5-a899-4f36-8a96-d5105009a034/aff99a19-72db-416e-8f0c-5c7779f969f9")
-		(sheetname "/Conectores/")
+		(sheetname "/Connectors/")
 		(sheetfile "conectores.kicad_sch")
 		(attr exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
@@ -35804,7 +35804,7 @@
 		)
 		(property ki_fp_filters "*SG?WLL?2?3*")
 		(path "/b6a8fbbb-1b49-4415-9369-9b4436f8291d/42464655-67fd-4f36-94cb-f211da2a238a/000b8a37-e732-4efc-8c57-90080c5c7954")
-		(sheetname "/Cadeia TX/AntenaTX/")
+		(sheetname "/TX Chain/AntennaTX/")
 		(sheetfile "antTX.kicad_sch")
 		(units
 			(unit
@@ -35976,7 +35976,7 @@
 		)
 		(property ki_fp_filters "*SG?WLL?2?3*")
 		(path "/b6a8fbbb-1b49-4415-9369-9b4436f8291d/4223e6c2-1092-4c7f-a736-2e70bdffac65/e7a8382c-1d33-4715-b6e2-fc2736ee282a")
-		(sheetname "/Cadeia TX/Sintetizador/")
+		(sheetname "/TX Chain/Synthesizer/")
 		(sheetfile "sintetizador.kicad_sch")
 		(units
 			(unit
@@ -36055,7 +36055,7 @@
 			(size 0.59 0.64)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "/Cadeia TX/Sintetizador/P11")
+			(net "/TX Chain/Synthesizer/P11")
 			(pinfunction "A1_1")
 			(pintype "passive")
 			(uuid "650dd98b-a37f-450e-9e30-992a71ba639c")
@@ -36148,7 +36148,7 @@
 		)
 		(property ki_fp_filters "R_*")
 		(path "/b6a8fbbb-1b49-4415-9369-9b4436f8291d/c758c63b-b9fe-4a1f-b5d1-e4f04100be1e/91ea2786-fcd2-43aa-9889-f2caf5ea6b1b")
-		(sheetname "/Cadeia TX/Detetor TX Isolado/")
+		(sheetname "/TX Chain/TX Isolated Detector/")
 		(sheetfile "detetor.kicad_sch")
 		(units
 			(unit
@@ -36307,7 +36307,7 @@
 		)
 		(property ki_fp_filters "R_*")
 		(path "/5ad4870f-0167-4b81-9d08-991e153d652c/47a7de53-499f-4501-9943-54e2d713dea7/4a445f9f-0b2d-459f-a7c9-fc06590a81c6")
-		(sheetname "/Cadeia RX/Detetor RX/")
+		(sheetname "/RX Chain/RX Detector/")
 		(sheetfile "detetor.kicad_sch")
 		(units
 			(unit
@@ -36466,7 +36466,7 @@
 		)
 		(property ki_fp_filters "*SG?WLL?2?3*")
 		(path "/5ad4870f-0167-4b81-9d08-991e153d652c/59f0c8d1-4f58-47ea-a4c4-07e8c574789e")
-		(sheetname "Cadeia RX")
+		(sheetname "RX Chain")
 		(sheetfile "cadeia_rx.kicad_sch")
 		(units
 			(unit
@@ -36545,7 +36545,7 @@
 			(size 0.59 0.64)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "/Cadeia RX/P5")
+			(net "/RX Chain/P5")
 			(pinfunction "A1_1")
 			(pintype "passive")
 			(uuid "6d786e9a-ef1e-4f2a-b28f-81587d8dca2d")
@@ -36627,7 +36627,7 @@
 		)
 		(property ki_fp_filters "FV1206_MNC FV1206_MNC-M FV1206_MNC-L")
 		(path "/5ad4870f-0167-4b81-9d08-991e153d652c/06e5250b-978d-444e-be32-2724ed3f225e/3112b035-0280-461a-8030-493b7e40b225")
-		(sheetname "/Cadeia RX/LPF_6G_RX/")
+		(sheetname "/RX Chain/LPF_6G_RX/")
 		(sheetfile "lpf6g.kicad_sch")
 		(units
 			(unit
@@ -36915,7 +36915,7 @@
 			(at -1.5212 0 180)
 			(size 0.858 1.6002)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "/Cadeia RX/RF_RX_SW1_LPF6")
+			(net "/RX Chain/RF_RX_SW1_LPF6")
 			(pinfunction "RF_IN_1")
 			(pintype "passive")
 			(uuid "f6caf6d0-ba60-4350-bdaf-4a565fbf8107")
@@ -36933,7 +36933,7 @@
 			(at 1.5212 0 180)
 			(size 0.858 1.6002)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "/Cadeia RX/RF_RX_LPF6_SW2")
+			(net "/RX Chain/RF_RX_LPF6_SW2")
 			(pinfunction "RF_OUT_3")
 			(pintype "passive")
 			(uuid "1c0d0049-8278-4378-859a-fb985522e5e7")
@@ -37014,7 +37014,7 @@
 		)
 		(property ki_fp_filters "C_*")
 		(path "/b6a8fbbb-1b49-4415-9369-9b4436f8291d/c758c63b-b9fe-4a1f-b5d1-e4f04100be1e/627b90ae-1030-4813-9580-52f7ae5b8151")
-		(sheetname "/Cadeia TX/Detetor TX Isolado/")
+		(sheetname "/TX Chain/TX Isolated Detector/")
 		(sheetfile "detetor.kicad_sch")
 		(units
 			(unit
@@ -37173,7 +37173,7 @@
 		)
 		(property ki_fp_filters "R_*")
 		(path "/b6a8fbbb-1b49-4415-9369-9b4436f8291d/4223e6c2-1092-4c7f-a736-2e70bdffac65/d2310dcd-859a-4551-9a4c-10d7d6ee08b7")
-		(sheetname "/Cadeia TX/Sintetizador/")
+		(sheetname "/TX Chain/Synthesizer/")
 		(sheetfile "sintetizador.kicad_sch")
 		(units
 			(unit
@@ -37332,7 +37332,7 @@
 		)
 		(property ki_fp_filters "C_*")
 		(path "/b6a8fbbb-1b49-4415-9369-9b4436f8291d/650f5a2c-df3c-4982-ab94-4ea2b19b9b92/47970a8f-407e-4130-92c1-ba4f7c810897")
-		(sheetname "/Cadeia TX/Detetor TX Acoplado/")
+		(sheetname "/TX Chain/TX Coupled Detector/")
 		(sheetfile "detetor.kicad_sch")
 		(units
 			(unit
@@ -37491,7 +37491,7 @@
 		)
 		(property ki_fp_filters "R_*")
 		(path "/b6a8fbbb-1b49-4415-9369-9b4436f8291d/c758c63b-b9fe-4a1f-b5d1-e4f04100be1e/6894ed27-19e9-4f63-b3dc-c97d2814f713")
-		(sheetname "/Cadeia TX/Detetor TX Isolado/")
+		(sheetname "/TX Chain/TX Isolated Detector/")
 		(sheetfile "detetor.kicad_sch")
 		(units
 			(unit
@@ -37650,7 +37650,7 @@
 		)
 		(property ki_fp_filters "C_*")
 		(path "/b6a8fbbb-1b49-4415-9369-9b4436f8291d/c758c63b-b9fe-4a1f-b5d1-e4f04100be1e/47970a8f-407e-4130-92c1-ba4f7c810897")
-		(sheetname "/Cadeia TX/Detetor TX Isolado/")
+		(sheetname "/TX Chain/TX Isolated Detector/")
 		(sheetfile "detetor.kicad_sch")
 		(units
 			(unit
@@ -37809,7 +37809,7 @@
 		)
 		(property ki_fp_filters "C_*")
 		(path "/b6a8fbbb-1b49-4415-9369-9b4436f8291d/650f5a2c-df3c-4982-ab94-4ea2b19b9b92/a0bf7eda-f12e-44f3-bf03-8a0785f55248")
-		(sheetname "/Cadeia TX/Detetor TX Acoplado/")
+		(sheetname "/TX Chain/TX Coupled Detector/")
 		(sheetfile "detetor.kicad_sch")
 		(units
 			(unit
@@ -37962,7 +37962,7 @@
 		)
 		(property ki_fp_filters "Pin* Test*")
 		(path "/5ad4870f-0167-4b81-9d08-991e153d652c/47a7de53-499f-4501-9943-54e2d713dea7/e1613ec8-520f-4b76-9999-7ef32e76b9f8")
-		(sheetname "/Cadeia RX/Detetor RX/")
+		(sheetname "/RX Chain/RX Detector/")
 		(sheetfile "detetor.kicad_sch")
 		(units
 			(unit
@@ -38080,7 +38080,7 @@
 		)
 		(property ki_fp_filters "C_*")
 		(path "/5ad4870f-0167-4b81-9d08-991e153d652c/483a7914-a89e-4a64-9df8-aea4a588f895/decaaf9c-6e14-4693-9346-80f251e39c63")
-		(sheetname "/Cadeia RX/InterruptorRX1/")
+		(sheetname "/RX Chain/SwitchRX1/")
 		(sheetfile "interruptor.kicad_sch")
 		(units
 			(unit
@@ -38239,7 +38239,7 @@
 		)
 		(property ki_fp_filters "C_*")
 		(path "/5ad4870f-0167-4b81-9d08-991e153d652c/9790255f-2dc7-4cfe-b685-230a65e7ea33/77d64345-bddd-46c3-aed6-5789478016aa")
-		(sheetname "/Cadeia RX/AmplificadorRX/")
+		(sheetname "/RX Chain/AmplifierRX/")
 		(sheetfile "amplificador.kicad_sch")
 		(units
 			(unit
@@ -38307,7 +38307,7 @@
 			(size 0.735 0.62)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "/Cadeia RX/RF_RX_ANT_LNA")
+			(net "/RX Chain/RF_RX_ANT_LNA")
 			(pintype "passive")
 			(uuid "1a2d1604-e231-4ec7-93a1-04add9e62249")
 		)
@@ -38316,7 +38316,7 @@
 			(size 0.735 0.62)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "/Cadeia RX/AmplificadorRX/RF_AMP_IN_INT")
+			(net "/RX Chain/AmplifierRX/RF_AMP_IN_INT")
 			(pintype "passive")
 			(uuid "e968cfda-471b-47f6-a005-2eceadcd0d1a")
 		)
@@ -38398,7 +38398,7 @@
 		)
 		(property ki_fp_filters "C_*")
 		(path "/5ad4870f-0167-4b81-9d08-991e153d652c/ede68bb5-1835-45d5-afd5-7d47df9701bc/89b6f964-d732-44b2-ac7a-a7039766be68")
-		(sheetname "/Cadeia RX/InterruptorRX2/")
+		(sheetname "/RX Chain/SwitchRX2/")
 		(sheetfile "interruptor.kicad_sch")
 		(units
 			(unit
@@ -38557,7 +38557,7 @@
 		)
 		(property ki_fp_filters "R_*")
 		(path "/5ad4870f-0167-4b81-9d08-991e153d652c/47a7de53-499f-4501-9943-54e2d713dea7/91ea2786-fcd2-43aa-9889-f2caf5ea6b1b")
-		(sheetname "/Cadeia RX/Detetor RX/")
+		(sheetname "/RX Chain/RX Detector/")
 		(sheetfile "detetor.kicad_sch")
 		(units
 			(unit
@@ -38716,7 +38716,7 @@
 		)
 		(property ki_fp_filters "R_*")
 		(path "/5ad4870f-0167-4b81-9d08-991e153d652c/32255f74-497c-4286-aa8a-51e64c610011/1df78e1b-f80a-4171-a2f9-54c410a4b05c")
-		(sheetname "/Cadeia RX/AtenuadorRX1/")
+		(sheetname "/RX Chain/AttenuatorRX1/")
 		(sheetfile "atenuador.kicad_sch")
 		(units
 			(unit
@@ -38864,7 +38864,7 @@
 		)
 		(property ki_fp_filters "NF1846-1_MNC")
 		(path "/b6a8fbbb-1b49-4415-9369-9b4436f8291d/4223e6c2-1092-4c7f-a736-2e70bdffac65/c23d1e17-ead1-49be-8f4c-74c923b22b2e")
-		(sheetname "/Cadeia TX/Sintetizador/")
+		(sheetname "/TX Chain/Synthesizer/")
 		(sheetfile "sintetizador.kicad_sch")
 		(units
 			(unit
@@ -39106,7 +39106,7 @@
 			(at -0.9144 0 180)
 			(size 0.7112 0.3556)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "/Cadeia TX/RF_TX_SYN_ATT")
+			(net "/TX Chain/RF_TX_SYN_ATT")
 			(pinfunction "UNBAL_2")
 			(pintype "passive")
 			(uuid "928875bb-85b9-46aa-a446-bc41f3c43b84")
@@ -39124,7 +39124,7 @@
 			(at 0.914399 0.7112 180)
 			(size 0.7112 0.3556)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "/Cadeia TX/Sintetizador/RF_DIFF_BAL_N")
+			(net "/TX Chain/Synthesizer/RF_DIFF_BAL_N")
 			(pinfunction "BAL_P_4")
 			(pintype "passive")
 			(uuid "bc0d9e98-4ada-449c-8573-90c4177711ab")
@@ -39142,7 +39142,7 @@
 			(at 0.9144 -0.711199 180)
 			(size 0.7112 0.3556)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "/Cadeia TX/Sintetizador/RF_DIFF_BAL_P")
+			(net "/TX Chain/Synthesizer/RF_DIFF_BAL_P")
 			(pinfunction "BAL_N_6")
 			(pintype "passive")
 			(uuid "078e6274-89f8-4b4d-9a41-8458de085777")
@@ -39214,7 +39214,7 @@
 		)
 		(property ki_fp_filters "*SG?WLL?2?3*")
 		(path "/5ad4870f-0167-4b81-9d08-991e153d652c/d07b1708-6d4b-48a3-930a-c1ca53027562/ceeba8e4-ada9-4813-9d70-83f9cc4a70f4")
-		(sheetname "/Cadeia RX/AntenaRX/")
+		(sheetname "/RX Chain/AntennaRX/")
 		(sheetfile "antRX.kicad_sch")
 		(units
 			(unit
@@ -39293,7 +39293,7 @@
 			(size 0.59 0.64)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "/Cadeia RX/RF_RX_ANT_LNA")
+			(net "/RX Chain/RF_RX_ANT_LNA")
 			(pinfunction "A1_1")
 			(pintype "passive")
 			(uuid "dc9fec0c-6cb4-485e-968b-a1f1e8feaf30")
@@ -39375,7 +39375,7 @@
 		)
 		(property ki_fp_filters "CP_16_23_ADI CP_16_23_ADI-M CP_16_23_ADI-L")
 		(path "/b6a8fbbb-1b49-4415-9369-9b4436f8291d/650f5a2c-df3c-4982-ab94-4ea2b19b9b92/4ce2c19e-135e-46af-b145-a770bf452b67")
-		(sheetname "/Cadeia TX/Detetor TX Acoplado/")
+		(sheetname "/TX Chain/TX Coupled Detector/")
 		(sheetfile "detetor.kicad_sch")
 		(units
 			(unit
@@ -40576,7 +40576,7 @@
 			(at 0.325001 -1.802399 180)
 			(size 0.2992 1.1048)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "/Cadeia TX/Detetor TX Acoplado/RF_DET_INT")
+			(net "/TX Chain/TX Coupled Detector/RF_DET_INT")
 			(pinfunction "INHI_14")
 			(pintype "passive")
 			(uuid "253aa44d-be09-41db-af77-c8d4f07426ca")
@@ -40665,7 +40665,7 @@
 			)
 		)
 		(path "/b6a8fbbb-1b49-4415-9369-9b4436f8291d/4223e6c2-1092-4c7f-a736-2e70bdffac65/a838d9ea-fd0b-4f05-acf0-dace5fe25804")
-		(sheetname "/Cadeia TX/Sintetizador/")
+		(sheetname "/TX Chain/Synthesizer/")
 		(sheetfile "sintetizador.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
@@ -40934,7 +40934,7 @@
 			(at 0 0 90)
 			(size 1.5 5.08)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "/Cadeia TX/Sintetizador/P7")
+			(net "/TX Chain/Synthesizer/P7")
 			(uuid "7e57c918-0588-440e-84d2-f1136cf8ba73")
 		)
 		(pad "2" smd rect
@@ -41043,7 +41043,7 @@
 		)
 		(property ki_fp_filters "C_*")
 		(path "/b6a8fbbb-1b49-4415-9369-9b4436f8291d/4223e6c2-1092-4c7f-a736-2e70bdffac65/97df7c6f-27f1-409e-97ac-ea2b60540d28")
-		(sheetname "/Cadeia TX/Sintetizador/")
+		(sheetname "/TX Chain/Synthesizer/")
 		(sheetfile "sintetizador.kicad_sch")
 		(units
 			(unit
@@ -41202,7 +41202,7 @@
 		)
 		(property ki_fp_filters "R_*")
 		(path "/b6a8fbbb-1b49-4415-9369-9b4436f8291d/c758c63b-b9fe-4a1f-b5d1-e4f04100be1e/6a8d2bea-8ff2-4845-b281-d66da001dfa1")
-		(sheetname "/Cadeia TX/Detetor TX Isolado/")
+		(sheetname "/TX Chain/TX Isolated Detector/")
 		(sheetfile "detetor.kicad_sch")
 		(units
 			(unit
@@ -41361,7 +41361,7 @@
 		)
 		(property ki_fp_filters "R_*")
 		(path "/b6a8fbbb-1b49-4415-9369-9b4436f8291d/650f5a2c-df3c-4982-ab94-4ea2b19b9b92/6894ed27-19e9-4f63-b3dc-c97d2814f713")
-		(sheetname "/Cadeia TX/Detetor TX Acoplado/")
+		(sheetname "/TX Chain/TX Coupled Detector/")
 		(sheetfile "detetor.kicad_sch")
 		(units
 			(unit
@@ -41522,7 +41522,7 @@
 		)
 		(property ki_fp_filters "R_*")
 		(path "/b6a8fbbb-1b49-4415-9369-9b4436f8291d/650f5a2c-df3c-4982-ab94-4ea2b19b9b92/91ea2786-fcd2-43aa-9889-f2caf5ea6b1b")
-		(sheetname "/Cadeia TX/Detetor TX Acoplado/")
+		(sheetname "/TX Chain/TX Coupled Detector/")
 		(sheetfile "detetor.kicad_sch")
 		(units
 			(unit
@@ -41622,7 +41622,7 @@
 		(layer "F.Cu")
 		(uuid "ed423bd3-4d8a-4b32-9d7e-435891b642ee")
 		(at 174.960801 133.5 90)
-		(descr "Knowles/DLI PDR06390, divisor resistivo flip chip DC-20 GHz, 1,905 x 1,778 mm. Land pattern do datasheet (Jan 2019), Recommended PCB Layout. Altura do pad COMMON nao cotada no datasheet: assumida 20 mil (0,508 mm).")
+		(descr "Knowles/DLI PDR06390, flip chip resistive divider DC-20 GHz, 1.905 x 1.778 mm. Land pattern from the datasheet (Jan 2019), Recommended PCB Layout. COMMON pad height not dimensioned in the datasheet: assumed 20 mil (0.508 mm).")
 		(tags "power divider resistive flip chip Knowles DLI PDR06390")
 		(property "Reference" "U17"
 			(at 0 -1.7 90)
@@ -41659,7 +41659,7 @@
 				)
 			)
 		)
-		(property "Description" "Divisor resistivo de 2 vias, DC-20 GHz, 50 ohm, flip chip (Knowles/DLI)"
+		(property "Description" "2-way resistive divider, DC-20 GHz, 50 ohm, flip chip (Knowles/DLI)"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -41672,7 +41672,7 @@
 			)
 		)
 		(path "/5ad4870f-0167-4b81-9d08-991e153d652c/ee1a31a5-bedf-4b8c-b058-7829e2bab500/638866e2-0e56-4c0f-b803-5976eca5dc7f")
-		(sheetname "/Cadeia RX/Divisor/")
+		(sheetname "/RX Chain/Divider/")
 		(sheetfile "divisor.kicad_sch")
 		(units
 			(unit
@@ -41761,7 +41761,7 @@
 			(at 0 0.60579 90)
 			(size 0.508 0.508)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "/Cadeia RX/Divisor/RF_DIV_IN_INT")
+			(net "/RX Chain/Divider/RF_DIV_IN_INT")
 			(pinfunction "COMMON_1")
 			(pintype "passive")
 			(uuid "3bd2c917-669c-460a-a656-f613195d2fad")
@@ -41770,7 +41770,7 @@
 			(at -0.76835 -0.60579 90)
 			(size 0.2413 0.508)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "/Cadeia RX/RF_RX_DIV_J5")
+			(net "/RX Chain/RF_RX_DIV_J5")
 			(pinfunction "OUT1_2")
 			(pintype "passive")
 			(uuid "6a2eb286-1d9a-4e92-9775-27b71360f7f7")
@@ -41779,7 +41779,7 @@
 			(at 0.76835 -0.60579 90)
 			(size 0.2413 0.508)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "/Cadeia RX/RF_RX_DIV_ATT1")
+			(net "/RX Chain/RF_RX_DIV_ATT1")
 			(pinfunction "OUT2_3")
 			(pintype "passive")
 			(uuid "869cff3c-6d75-477a-8cf0-fa30349d5b83")
@@ -41840,7 +41840,7 @@
 		)
 		(property ki_fp_filters "CP_16_23_ADI CP_16_23_ADI-M CP_16_23_ADI-L")
 		(path "/5ad4870f-0167-4b81-9d08-991e153d652c/47a7de53-499f-4501-9943-54e2d713dea7/4ce2c19e-135e-46af-b145-a770bf452b67")
-		(sheetname "/Cadeia RX/Detetor RX/")
+		(sheetname "/RX Chain/RX Detector/")
 		(sheetfile "detetor.kicad_sch")
 		(units
 			(unit
@@ -43041,7 +43041,7 @@
 			(at 0.325001 -1.802399 270)
 			(size 0.2992 1.1048)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "/Cadeia RX/Detetor RX/RF_DET_INT")
+			(net "/RX Chain/RX Detector/RF_DET_INT")
 			(pinfunction "INHI_14")
 			(pintype "passive")
 			(uuid "8b62973d-831b-42ad-97bc-6c6d6eebca52")
@@ -43129,7 +43129,7 @@
 		)
 		(property ki_fp_filters "DQ1225_MNC DQ1225_MNC-M DQ1225_MNC-L")
 		(path "/b6a8fbbb-1b49-4415-9369-9b4436f8291d/07add5ed-0afa-45a1-ac76-af58932d45b2/d6d82530-3d2b-4d04-bf90-136b02b7c9d4")
-		(sheetname "/Cadeia TX/AmplificadorTX/")
+		(sheetname "/TX Chain/AmplifierTX/")
 		(sheetfile "amplificador.kicad_sch")
 		(units
 			(unit
@@ -44020,7 +44020,7 @@
 			(at -1.4454 0 70)
 			(size 0.1786 0.706399)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "/Cadeia TX/AmplificadorTX/RF_AMP_IN_INT")
+			(net "/TX Chain/AmplifierTX/RF_AMP_IN_INT")
 			(pinfunction "RF-IN_2")
 			(pintype "passive")
 			(uuid "199a395a-e0a0-4915-8a02-847d7a3c438d")
@@ -44074,7 +44074,7 @@
 			(at 1.4454 0 70)
 			(size 0.1786 0.706399)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "/Cadeia TX/RF_TX_AMP_LPF8")
+			(net "/TX Chain/RF_TX_AMP_LPF8")
 			(pinfunction "RF-OUT/VDD_8")
 			(pintype "passive")
 			(uuid "0e7623c4-6c20-4007-853b-ee28115974b0")
@@ -44191,7 +44191,7 @@
 		)
 		(property ki_fp_filters "C_*")
 		(path "/b6a8fbbb-1b49-4415-9369-9b4436f8291d/c758c63b-b9fe-4a1f-b5d1-e4f04100be1e/49b952c8-c85f-4b2e-9228-23fe36e63159")
-		(sheetname "/Cadeia TX/Detetor TX Isolado/")
+		(sheetname "/TX Chain/TX Isolated Detector/")
 		(sheetfile "detetor.kicad_sch")
 		(units
 			(unit
@@ -44339,7 +44339,7 @@
 		)
 		(property ki_fp_filters "JC0603C-1_MNC JC0603C-1_MNC-M JC0603C-1_MNC-L")
 		(path "/5ad4870f-0167-4b81-9d08-991e153d652c/507ac093-4f40-4cbd-aaa0-8476712b8187/50963e98-0149-49ef-b651-a9735b2e2769")
-		(sheetname "/Cadeia RX/LPF_8G_RX/")
+		(sheetname "/RX Chain/LPF_8G_RX/")
 		(sheetfile "lpf8g.kicad_sch")
 		(units
 			(unit
@@ -44689,7 +44689,7 @@
 			(at -0.8739 0 270)
 			(size 0.2548 0.452399)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "/Cadeia RX/LPF_8G_RX/RF_LPF8_IN_INT")
+			(net "/RX Chain/LPF_8G_RX/RF_LPF8_IN_INT")
 			(pinfunction "INPUT_1")
 			(pintype "passive")
 			(uuid "9655ea5d-6481-4c2a-bf31-cee3f4de1d76")
@@ -44707,7 +44707,7 @@
 			(at 0.8739 0 270)
 			(size 0.2548 0.452399)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "/Cadeia RX/RF_RX_LPF8_SW1")
+			(net "/RX Chain/RF_RX_LPF8_SW1")
 			(pinfunction "OUTPUT_3")
 			(pintype "passive")
 			(uuid "b99f5484-dfa0-4707-ac0d-6e6fb3c3017a")
@@ -44788,7 +44788,7 @@
 		)
 		(property ki_fp_filters "C_*")
 		(path "/5ad4870f-0167-4b81-9d08-991e153d652c/47a7de53-499f-4501-9943-54e2d713dea7/a0bf7eda-f12e-44f3-bf03-8a0785f55248")
-		(sheetname "/Cadeia RX/Detetor RX/")
+		(sheetname "/RX Chain/RX Detector/")
 		(sheetfile "detetor.kicad_sch")
 		(units
 			(unit
@@ -44936,7 +44936,7 @@
 		)
 		(property ki_fp_filters "CP_16_50_ADI CP_16_50_ADI-M CP_16_50_ADI-L")
 		(path "/b6a8fbbb-1b49-4415-9369-9b4436f8291d/cd7811b3-e835-4571-bdab-2b461031ef8f/29f305cf-0983-4a57-816d-8f2337597334")
-		(sheetname "/Cadeia TX/Atenuador/")
+		(sheetname "/TX Chain/Attenuator/")
 		(sheetfile "atenuador.kicad_sch")
 		(units
 			(unit
@@ -46029,7 +46029,7 @@
 			(at -1.424998 -0.25 90)
 			(size 0.25 0.849999)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "/Cadeia TX/Atenuador/RF_ATT_IN_INT")
+			(net "/TX Chain/Attenuator/RF_ATT_IN_INT")
 			(pinfunction "RFIN_2")
 			(pintype "passive")
 			(uuid "a62c7cf5-af3b-4ae5-912e-4050f52dee3c")
@@ -46110,7 +46110,7 @@
 			(at 1.424998 -0.25 90)
 			(size 0.25 0.849999)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "/Cadeia TX/RF_TX_ATT_AMP")
+			(net "/TX Chain/RF_TX_ATT_AMP")
 			(pinfunction "RFOUT_11")
 			(pintype "passive")
 			(uuid "53b203c9-feb8-4491-a8d9-9804e95d0c1c")
@@ -46236,7 +46236,7 @@
 		)
 		(property ki_fp_filters "C_*")
 		(path "/b6a8fbbb-1b49-4415-9369-9b4436f8291d/4223e6c2-1092-4c7f-a736-2e70bdffac65/cd9a4396-d26b-49ad-8807-bae917f8d731")
-		(sheetname "/Cadeia TX/Sintetizador/")
+		(sheetname "/TX Chain/Synthesizer/")
 		(sheetfile "sintetizador.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
@@ -46300,7 +46300,7 @@
 			(size 0.735 0.62)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "/Cadeia TX/Sintetizador/P12")
+			(net "/TX Chain/Synthesizer/P12")
 			(pintype "passive")
 			(uuid "654badcc-f70c-402d-82b3-2f765988a1d2")
 		)
@@ -46309,7 +46309,7 @@
 			(size 0.735 0.62)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "/Cadeia TX/Sintetizador/RF_DIFF_32P")
+			(net "/TX Chain/Synthesizer/RF_DIFF_32P")
 			(pintype "passive")
 			(uuid "78ab69c4-46d2-4f47-af03-15ef0ba25c3d")
 		)
@@ -46391,7 +46391,7 @@
 		)
 		(property ki_fp_filters "R_*")
 		(path "/5ad4870f-0167-4b81-9d08-991e153d652c/32255f74-497c-4286-aa8a-51e64c610011/e8df0722-d08e-494c-b883-2a8312b18021")
-		(sheetname "/Cadeia RX/AtenuadorRX1/")
+		(sheetname "/RX Chain/AttenuatorRX1/")
 		(sheetfile "atenuador.kicad_sch")
 		(units
 			(unit
@@ -46550,7 +46550,7 @@
 		)
 		(property ki_fp_filters "R_*")
 		(path "/b6a8fbbb-1b49-4415-9369-9b4436f8291d/cd7811b3-e835-4571-bdab-2b461031ef8f/44563698-da1f-4ba0-bf7d-acc235a4d7be")
-		(sheetname "/Cadeia TX/Atenuador/")
+		(sheetname "/TX Chain/Attenuator/")
 		(sheetfile "atenuador.kicad_sch")
 		(units
 			(unit
@@ -46698,7 +46698,7 @@
 		)
 		(property ki_fp_filters "CP-16-38_ADI CP-16-38_ADI-M CP-16-38_ADI-L")
 		(path "/b6a8fbbb-1b49-4415-9369-9b4436f8291d/300185d6-9a08-43e5-b93c-377f43705bf4/4b38f5c2-8d2d-42d1-afad-3d4e0b3b14c9")
-		(sheetname "/Cadeia TX/InterruptorTX2/")
+		(sheetname "/TX Chain/SwitchTX2/")
 		(sheetfile "interruptor.kicad_sch")
 		(units
 			(unit
@@ -47800,7 +47800,7 @@
 			(at -1.5216 0.250062 270)
 			(size 0.2548 0.655599)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "/Cadeia TX/RF_TX_SW2_CPL")
+			(net "/TX Chain/RF_TX_SW2_CPL")
 			(pinfunction "RFC_3")
 			(pintype "passive")
 			(uuid "51bbea54-0d00-4e13-881d-4e7e9f173d8f")
@@ -47836,7 +47836,7 @@
 			(at 0.250062 1.5216 180)
 			(size 0.2548 0.655599)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "/Cadeia TX/RF_TX_LPF6_SW2")
+			(net "/TX Chain/RF_TX_LPF6_SW2")
 			(pinfunction "RF2_7")
 			(pintype "passive")
 			(uuid "24cdf7fc-e8fd-4776-b3d3-b6e25f2fc267")
@@ -47899,7 +47899,7 @@
 			(at 0.250063 -1.5216 180)
 			(size 0.2548 0.655599)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "/Cadeia TX/RF_TX_BYPASS")
+			(net "/TX Chain/RF_TX_BYPASS")
 			(pinfunction "RF1_14")
 			(pintype "passive")
 			(uuid "864ac7cb-0735-42c4-98f5-de07cd14e9bc")
@@ -47998,7 +47998,7 @@
 		)
 		(property ki_fp_filters "R_*")
 		(path "/b6a8fbbb-1b49-4415-9369-9b4436f8291d/650f5a2c-df3c-4982-ab94-4ea2b19b9b92/a9af6a33-fee0-4c17-8b01-985c09117b8b")
-		(sheetname "/Cadeia TX/Detetor TX Acoplado/")
+		(sheetname "/TX Chain/TX Coupled Detector/")
 		(sheetfile "detetor.kicad_sch")
 		(units
 			(unit
@@ -48159,7 +48159,7 @@
 		)
 		(property ki_fp_filters "Choke_* *Coil* Inductor_* L_*")
 		(path "/5ad4870f-0167-4b81-9d08-991e153d652c/9790255f-2dc7-4cfe-b685-230a65e7ea33/18bcdb58-6466-4325-a154-cb53525bfc3d")
-		(sheetname "/Cadeia RX/AmplificadorRX/")
+		(sheetname "/RX Chain/AmplifierRX/")
 		(sheetfile "amplificador.kicad_sch")
 		(units
 			(unit
@@ -48216,7 +48216,7 @@
 			(size 0.59 0.64)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "/Cadeia RX/RF_RX_LNA_DIV")
+			(net "/RX Chain/RF_RX_LNA_DIV")
 			(pintype "passive")
 			(uuid "cc74804c-2896-4c8c-abb2-01d114209f1e")
 		)
@@ -48298,7 +48298,7 @@
 		)
 		(property ki_fp_filters "C_*")
 		(path "/b6a8fbbb-1b49-4415-9369-9b4436f8291d/07add5ed-0afa-45a1-ac76-af58932d45b2/c0939117-b870-4b3d-9d1c-ff2f9a929f78")
-		(sheetname "/Cadeia TX/AmplificadorTX/")
+		(sheetname "/TX Chain/AmplifierTX/")
 		(sheetfile "amplificador.kicad_sch")
 		(units
 			(unit
@@ -48377,7 +48377,7 @@
 			(size 0.735 0.62)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "/Cadeia TX/AmplificadorTX/RF_AMP_IN_INT")
+			(net "/TX Chain/AmplifierTX/RF_AMP_IN_INT")
 			(pintype "passive")
 			(uuid "17cf3849-dc5b-4a7f-a55c-009c74b172d7")
 		)
@@ -48449,7 +48449,7 @@
 			)
 		)
 		(path "/b6a8fbbb-1b49-4415-9369-9b4436f8291d/4223e6c2-1092-4c7f-a736-2e70bdffac65/e024356a-8b2b-484c-9009-c84eebd7c2a1")
-		(sheetname "/Cadeia TX/Sintetizador/")
+		(sheetname "/TX Chain/Synthesizer/")
 		(sheetfile "sintetizador.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
@@ -48718,7 +48718,7 @@
 			(at 0 0 180)
 			(size 1.5 5.08)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "/Cadeia TX/Sintetizador/P2")
+			(net "/TX Chain/Synthesizer/P2")
 			(uuid "5d949e02-c784-4061-8619-ec8bfdf591b2")
 		)
 		(pad "2" smd rect
@@ -48827,7 +48827,7 @@
 		)
 		(property ki_fp_filters "R_*")
 		(path "/b6a8fbbb-1b49-4415-9369-9b4436f8291d/cd7811b3-e835-4571-bdab-2b461031ef8f/401018bb-1403-402e-8e00-689da1a61f8e")
-		(sheetname "/Cadeia TX/Atenuador/")
+		(sheetname "/TX Chain/Attenuator/")
 		(sheetfile "atenuador.kicad_sch")
 		(units
 			(unit
@@ -48986,7 +48986,7 @@
 		)
 		(property ki_fp_filters "C_*")
 		(path "/b6a8fbbb-1b49-4415-9369-9b4436f8291d/4223e6c2-1092-4c7f-a736-2e70bdffac65/ab321674-3ee4-4b8f-95f7-722bac18a101")
-		(sheetname "/Cadeia TX/Sintetizador/")
+		(sheetname "/TX Chain/Synthesizer/")
 		(sheetfile "sintetizador.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
@@ -49050,7 +49050,7 @@
 			(size 0.735 0.62)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "/Cadeia TX/Sintetizador/P11")
+			(net "/TX Chain/Synthesizer/P11")
 			(pintype "passive")
 			(uuid "11ebd0e1-1a90-498b-a428-9315dd509eed")
 		)
@@ -49059,7 +49059,7 @@
 			(size 0.735 0.62)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "/Cadeia TX/Sintetizador/RF_DIFF_32N")
+			(net "/TX Chain/Synthesizer/RF_DIFF_32N")
 			(pintype "passive")
 			(uuid "380a9a8c-eba3-466c-9e69-b33f4bdbf6b5")
 		)
@@ -49141,7 +49141,7 @@
 		)
 		(property ki_fp_filters "C_*")
 		(path "/b6a8fbbb-1b49-4415-9369-9b4436f8291d/4223e6c2-1092-4c7f-a736-2e70bdffac65/ef90dd03-935b-48f4-b8e8-be9741adc78a")
-		(sheetname "/Cadeia TX/Sintetizador/")
+		(sheetname "/TX Chain/Synthesizer/")
 		(sheetfile "sintetizador.kicad_sch")
 		(units
 			(unit
@@ -49209,7 +49209,7 @@
 			(size 0.735 0.62)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "/Cadeia TX/Sintetizador/RF_DIFF_BAL_P")
+			(net "/TX Chain/Synthesizer/RF_DIFF_BAL_P")
 			(pintype "passive")
 			(uuid "d10962c5-a08e-4288-8703-19848f3682b5")
 		)
@@ -49245,7 +49245,7 @@
 		)
 		(fill yes)
 		(layer "F.Cu")
-		(net "/Cadeia TX/Sintetizador/P11")
+		(net "/TX Chain/Synthesizer/P11")
 		(uuid "638f53c6-878c-4077-9c5b-796d5493c03f")
 	)
 	(gr_poly
@@ -49258,7 +49258,7 @@
 		)
 		(fill yes)
 		(layer "F.Cu")
-		(net "/Cadeia TX/Sintetizador/P12")
+		(net "/TX Chain/Synthesizer/P12")
 		(uuid "b410e360-1b6c-4c53-983c-bb5706c39064")
 	)
 	(gr_poly
@@ -49271,7 +49271,7 @@
 		)
 		(fill yes)
 		(layer "F.Cu")
-		(net "/Cadeia TX/Sintetizador/P11")
+		(net "/TX Chain/Synthesizer/P11")
 		(uuid "ef530510-d000-4491-b624-e20fede57aa8")
 	)
 	(gr_poly
@@ -49284,7 +49284,7 @@
 		)
 		(fill yes)
 		(layer "F.Cu")
-		(net "/Cadeia TX/Sintetizador/P12")
+		(net "/TX Chain/Synthesizer/P12")
 		(uuid "d4bb1071-d116-4396-9765-bb859b922494")
 	)
 	(gr_poly
@@ -49297,7 +49297,7 @@
 		)
 		(fill yes)
 		(layer "F.Cu")
-		(net "/Cadeia TX/Sintetizador/RF_DIFF_32N")
+		(net "/TX Chain/Synthesizer/RF_DIFF_32N")
 		(uuid "d8f59191-f833-4885-b614-13157c189703")
 	)
 	(gr_poly
@@ -49310,7 +49310,7 @@
 		)
 		(fill yes)
 		(layer "F.Cu")
-		(net "/Cadeia TX/Sintetizador/RF_DIFF_32P")
+		(net "/TX Chain/Synthesizer/RF_DIFF_32P")
 		(uuid "3cde351c-6320-4203-a2d6-ec6a789f51a2")
 	)
 	(gr_poly
@@ -49323,7 +49323,7 @@
 		)
 		(fill yes)
 		(layer "F.Cu")
-		(net "/Cadeia TX/Sintetizador/P2")
+		(net "/TX Chain/Synthesizer/P2")
 		(uuid "ac775b14-ea78-4f8f-8d65-c4adfbdb0999")
 	)
 	(gr_poly
@@ -49336,7 +49336,7 @@
 		)
 		(fill yes)
 		(layer "F.Cu")
-		(net "/Cadeia TX/Sintetizador/P2")
+		(net "/TX Chain/Synthesizer/P2")
 		(uuid "82dc964b-2448-418c-84ab-aef680c8dcdc")
 	)
 	(gr_poly
@@ -49349,7 +49349,7 @@
 		)
 		(fill yes)
 		(layer "F.Cu")
-		(net "/Cadeia TX/Sintetizador/RF_DIFF_16N")
+		(net "/TX Chain/Synthesizer/RF_DIFF_16N")
 		(uuid "40c23d09-f2a9-4c0d-b0b2-9e331bbf5436")
 	)
 	(gr_poly
@@ -49362,7 +49362,7 @@
 		)
 		(fill yes)
 		(layer "F.Cu")
-		(net "/Cadeia TX/Sintetizador/RF_DIFF_BAL_N")
+		(net "/TX Chain/Synthesizer/RF_DIFF_BAL_N")
 		(uuid "c0702fb7-3e51-4871-b095-f2402a38a363")
 	)
 	(gr_poly
@@ -49375,7 +49375,7 @@
 		)
 		(fill yes)
 		(layer "F.Cu")
-		(net "/Cadeia TX/Sintetizador/RF_DIFF_BAL_P")
+		(net "/TX Chain/Synthesizer/RF_DIFF_BAL_P")
 		(uuid "ebfab8f2-8693-4e51-858f-b9b9ecd4b9e5")
 	)
 	(gr_poly
@@ -49388,7 +49388,7 @@
 		)
 		(fill yes)
 		(layer "F.Cu")
-		(net "/Cadeia TX/Sintetizador/P1")
+		(net "/TX Chain/Synthesizer/P1")
 		(uuid "61b569ab-bb4c-4c83-bbf9-29b6a770939f")
 	)
 	(gr_poly
@@ -49401,7 +49401,7 @@
 		)
 		(fill yes)
 		(layer "F.Cu")
-		(net "/Cadeia TX/Sintetizador/P1")
+		(net "/TX Chain/Synthesizer/P1")
 		(uuid "97fb2446-2287-41c4-9cc4-b35c95b52985")
 	)
 	(gr_poly
@@ -49414,7 +49414,7 @@
 		)
 		(fill yes)
 		(layer "F.Cu")
-		(net "/Cadeia TX/Sintetizador/RF_DIFF_16P")
+		(net "/TX Chain/Synthesizer/RF_DIFF_16P")
 		(uuid "9766d2ad-8fa5-40a7-8c06-d94fe289aefb")
 	)
 	(gr_poly
@@ -49427,7 +49427,7 @@
 		)
 		(fill yes)
 		(layer "F.Cu")
-		(net "/Cadeia TX/RF_TX_SYN_ATT")
+		(net "/TX Chain/RF_TX_SYN_ATT")
 		(uuid "194bdb67-002c-4121-abf8-e3d7a341d81e")
 	)
 	(gr_poly
@@ -49440,7 +49440,7 @@
 		)
 		(fill yes)
 		(layer "F.Cu")
-		(net "/Cadeia TX/RF_TX_SYN_ATT")
+		(net "/TX Chain/RF_TX_SYN_ATT")
 		(uuid "b31d04b6-53b2-4244-b3ff-35806696b6c1")
 	)
 	(gr_poly
@@ -49453,7 +49453,7 @@
 		)
 		(fill yes)
 		(layer "F.Cu")
-		(net "/Cadeia TX/RF_TX_ATT_AMP")
+		(net "/TX Chain/RF_TX_ATT_AMP")
 		(uuid "f1eae0fd-604b-4a90-bf16-2bb36ec54b95")
 	)
 	(gr_poly
@@ -49466,7 +49466,7 @@
 		)
 		(fill yes)
 		(layer "F.Cu")
-		(net "/Cadeia TX/RF_TX_ATT_AMP")
+		(net "/TX Chain/RF_TX_ATT_AMP")
 		(uuid "43e81d9c-cc30-443e-b40f-f605a9304a6e")
 	)
 	(gr_poly
@@ -49479,7 +49479,7 @@
 		)
 		(fill yes)
 		(layer "F.Cu")
-		(net "/Cadeia TX/LPF_8G_TX/RF_LPF8_IN_INT")
+		(net "/TX Chain/LPF_8G_TX/RF_LPF8_IN_INT")
 		(uuid "5be8d465-cb2b-4e14-9eae-5f6b22dce329")
 	)
 	(gr_poly
@@ -49492,7 +49492,7 @@
 		)
 		(fill yes)
 		(layer "F.Cu")
-		(net "/Cadeia TX/LPF_8G_TX/RF_LPF8_IN_INT")
+		(net "/TX Chain/LPF_8G_TX/RF_LPF8_IN_INT")
 		(uuid "653da137-5e0c-4501-ab8b-185065039f2f")
 	)
 	(gr_poly
@@ -49505,7 +49505,7 @@
 		)
 		(fill yes)
 		(layer "F.Cu")
-		(net "/Cadeia RX/RF_RX_ATT1_ATT2")
+		(net "/RX Chain/RF_RX_ATT1_ATT2")
 		(uuid "9ec34f20-d6e6-40e5-8a0e-d36b1be08ac7")
 	)
 	(gr_poly
@@ -49518,7 +49518,7 @@
 		)
 		(fill yes)
 		(layer "F.Cu")
-		(net "/Cadeia RX/RF_RX_DIV_J5")
+		(net "/RX Chain/RF_RX_DIV_J5")
 		(uuid "486e4297-8264-4814-b404-058e601ad57b")
 	)
 	(gr_poly
@@ -49531,7 +49531,7 @@
 		)
 		(fill yes)
 		(layer "F.Cu")
-		(net "/Cadeia RX/P5")
+		(net "/RX Chain/P5")
 		(uuid "11402c46-374a-4472-a845-3eee480ab6d5")
 	)
 	(gr_poly
@@ -49544,7 +49544,7 @@
 		)
 		(fill yes)
 		(layer "F.Cu")
-		(net "/Cadeia RX/P5")
+		(net "/RX Chain/P5")
 		(uuid "12ccfe16-6e13-4484-a8d4-51435181a044")
 	)
 	(gr_poly
@@ -49557,7 +49557,7 @@
 		)
 		(fill yes)
 		(layer "F.Cu")
-		(net "/Cadeia RX/RF_RX_DIV_J5")
+		(net "/RX Chain/RF_RX_DIV_J5")
 		(uuid "09c70f75-ceb0-4dcd-87cf-8894fa5a96a5")
 	)
 	(gr_poly
@@ -49570,7 +49570,7 @@
 		)
 		(fill yes)
 		(layer "F.Cu")
-		(net "/Cadeia TX/RF_TX_CPL_DET")
+		(net "/TX Chain/RF_TX_CPL_DET")
 		(uuid "708dc297-b075-41dc-847c-5021039f7ace")
 	)
 	(gr_poly
@@ -49583,7 +49583,7 @@
 		)
 		(fill yes)
 		(layer "F.Cu")
-		(net "/Cadeia TX/RF_TX_SW2_CPL")
+		(net "/TX Chain/RF_TX_SW2_CPL")
 		(uuid "5e9b7c84-9b5d-463d-8b70-2885a75b7dd6")
 	)
 	(gr_poly
@@ -49596,7 +49596,7 @@
 		)
 		(fill yes)
 		(layer "F.Cu")
-		(net "/Cadeia TX/Sintetizador/RF_DIFF_8N")
+		(net "/TX Chain/Synthesizer/RF_DIFF_8N")
 		(uuid "a7a62d93-3e22-46a5-9cfd-d7c3eee07b1e")
 	)
 	(gr_poly
@@ -49609,7 +49609,7 @@
 		)
 		(fill yes)
 		(layer "F.Cu")
-		(net "/Cadeia TX/Sintetizador/RF_DIFF_8P")
+		(net "/TX Chain/Synthesizer/RF_DIFF_8P")
 		(uuid "7c2000a1-e4d7-4fc7-bd91-40595ead1ab4")
 	)
 	(gr_poly
@@ -49622,7 +49622,7 @@
 		)
 		(fill yes)
 		(layer "F.Cu")
-		(net "/Cadeia TX/RF_TX_CPL_DET")
+		(net "/TX Chain/RF_TX_CPL_DET")
 		(uuid "37157f84-fcfc-4d81-ab0b-852280dcf020")
 	)
 	(gr_poly
@@ -49635,7 +49635,7 @@
 		)
 		(fill yes)
 		(layer "F.Cu")
-		(net "/Cadeia TX/Sintetizador/P6")
+		(net "/TX Chain/Synthesizer/P6")
 		(uuid "cb057c72-5333-43c4-9c2f-bb4d9f1d06f0")
 	)
 	(gr_poly
@@ -49648,7 +49648,7 @@
 		)
 		(fill yes)
 		(layer "F.Cu")
-		(net "/Cadeia TX/Sintetizador/P7")
+		(net "/TX Chain/Synthesizer/P7")
 		(uuid "508f3577-d992-449b-a290-b127d8abc63c")
 	)
 	(gr_poly
@@ -49661,7 +49661,7 @@
 		)
 		(fill yes)
 		(layer "F.Cu")
-		(net "/Cadeia TX/RF_TX_CPL_ANT")
+		(net "/TX Chain/RF_TX_CPL_ANT")
 		(uuid "44bb483f-e6e0-45da-aff1-6d07d225be0b")
 	)
 	(gr_poly
@@ -49674,7 +49674,7 @@
 		)
 		(fill yes)
 		(layer "F.Cu")
-		(net "/Cadeia TX/RF_TX_ISO_DET")
+		(net "/TX Chain/RF_TX_ISO_DET")
 		(uuid "fba34169-63e7-423d-b9a9-899365551c2b")
 	)
 	(gr_poly
@@ -49687,7 +49687,7 @@
 		)
 		(fill yes)
 		(layer "F.Cu")
-		(net "/Cadeia TX/RF_TX_CPL_ANT")
+		(net "/TX Chain/RF_TX_CPL_ANT")
 		(uuid "74353164-78ae-4dc8-b049-ee2e8919c516")
 	)
 	(gr_poly
@@ -49713,7 +49713,7 @@
 		)
 		(fill yes)
 		(layer "F.Cu")
-		(net "/Cadeia TX/RF_TX_ISO_DET")
+		(net "/TX Chain/RF_TX_ISO_DET")
 		(uuid "d4c368f2-a69d-49b3-95a0-4d372e334a44")
 	)
 	(gr_poly
@@ -49726,7 +49726,7 @@
 		)
 		(fill yes)
 		(layer "F.Cu")
-		(net "/Cadeia TX/Sintetizador/P6")
+		(net "/TX Chain/Synthesizer/P6")
 		(uuid "edb23e16-ef75-4317-8d44-56fba6881928")
 	)
 	(gr_poly
@@ -49739,7 +49739,7 @@
 		)
 		(fill yes)
 		(layer "F.Cu")
-		(net "/Cadeia TX/Sintetizador/P7")
+		(net "/TX Chain/Synthesizer/P7")
 		(uuid "7e5076c2-ed57-49d0-a2f1-62efdf3bb9b6")
 	)
 	(gr_poly
@@ -49767,7 +49767,7 @@
 		)
 		(fill yes)
 		(layer "F.Cu")
-		(net "/Cadeia RX/RF_RX_LPF6_SW2")
+		(net "/RX Chain/RF_RX_LPF6_SW2")
 		(uuid "d0e1f372-0c7e-421f-b303-520bd3d6f3a7")
 	)
 	(gr_poly
@@ -49782,7 +49782,7 @@
 		)
 		(fill yes)
 		(layer "F.Cu")
-		(net "/Cadeia RX/RF_RX_BYPASS")
+		(net "/RX Chain/RF_RX_BYPASS")
 		(uuid "1b859e61-b0d9-46d5-8b8a-a8da4a8d6d25")
 	)
 	(gr_poly
@@ -49797,7 +49797,7 @@
 		)
 		(fill yes)
 		(layer "F.Cu")
-		(net "/Cadeia RX/RF_RX_LPF6_SW2")
+		(net "/RX Chain/RF_RX_LPF6_SW2")
 		(uuid "da035401-55fd-48ab-8e76-5d0f8eae80ff")
 	)
 	(gr_poly
@@ -49812,7 +49812,7 @@
 		)
 		(fill yes)
 		(layer "F.Cu")
-		(net "/Cadeia RX/RF_RX_SW1_LPF6")
+		(net "/RX Chain/RF_RX_SW1_LPF6")
 		(uuid "c66d6fbd-262b-4abd-80c4-9165c17ecaea")
 	)
 	(gr_poly
@@ -49827,7 +49827,7 @@
 		)
 		(fill yes)
 		(layer "F.Cu")
-		(net "/Cadeia RX/RF_RX_BYPASS")
+		(net "/RX Chain/RF_RX_BYPASS")
 		(uuid "ccf26eed-e607-485d-abd9-656c46bf1b08")
 	)
 	(gr_poly
@@ -49842,7 +49842,7 @@
 		)
 		(fill yes)
 		(layer "F.Cu")
-		(net "/Cadeia RX/RF_RX_SW1_LPF6")
+		(net "/RX Chain/RF_RX_SW1_LPF6")
 		(uuid "a0f437e6-a7ac-4358-9b6c-f72a245e0d98")
 	)
 	(gr_poly
@@ -49857,7 +49857,7 @@
 		)
 		(fill yes)
 		(layer "F.Cu")
-		(net "/Cadeia TX/RF_TX_BYPASS")
+		(net "/TX Chain/RF_TX_BYPASS")
 		(uuid "8b436cd4-da60-4648-93de-e59259fd30be")
 	)
 	(gr_poly
@@ -49872,7 +49872,7 @@
 		)
 		(fill yes)
 		(layer "F.Cu")
-		(net "/Cadeia TX/RF_TX_SW1_LPF6")
+		(net "/TX Chain/RF_TX_SW1_LPF6")
 		(uuid "51db31d1-e943-4b02-abb9-4a28ac123729")
 	)
 	(gr_poly
@@ -49887,7 +49887,7 @@
 		)
 		(fill yes)
 		(layer "F.Cu")
-		(net "/Cadeia TX/RF_TX_SW1_LPF6")
+		(net "/TX Chain/RF_TX_SW1_LPF6")
 		(uuid "3fb263d9-d3b7-49a1-87cb-ef8ddd52c5a2")
 	)
 	(gr_poly
@@ -49902,7 +49902,7 @@
 		)
 		(fill yes)
 		(layer "F.Cu")
-		(net "/Cadeia TX/RF_TX_LPF6_SW2")
+		(net "/TX Chain/RF_TX_LPF6_SW2")
 		(uuid "08d98fb4-6d38-49f8-9910-0c04296d8120")
 	)
 	(gr_poly
@@ -49917,7 +49917,7 @@
 		)
 		(fill yes)
 		(layer "F.Cu")
-		(net "/Cadeia TX/RF_TX_BYPASS")
+		(net "/TX Chain/RF_TX_BYPASS")
 		(uuid "346bcc92-a8fe-4d62-a4e8-6c41365541c8")
 	)
 	(gr_poly
@@ -49932,7 +49932,7 @@
 		)
 		(fill yes)
 		(layer "F.Cu")
-		(net "/Cadeia TX/RF_TX_LPF6_SW2")
+		(net "/TX Chain/RF_TX_LPF6_SW2")
 		(uuid "c80f5ee8-f496-4f27-8bdb-006e6821b281")
 	)
 	(gr_poly
@@ -49947,7 +49947,7 @@
 		)
 		(fill yes)
 		(layer "F.Cu")
-		(net "/Cadeia RX/RF_RX_ANT_LNA")
+		(net "/RX Chain/RF_RX_ANT_LNA")
 		(uuid "d877da5f-8341-4b9b-9e62-321f43047a52")
 	)
 	(gr_poly
@@ -49962,7 +49962,7 @@
 		)
 		(fill yes)
 		(layer "F.Cu")
-		(net "/Cadeia RX/RF_RX_ANT_LNA")
+		(net "/RX Chain/RF_RX_ANT_LNA")
 		(uuid "d4c21005-b785-4ab8-833f-0a5c202f6fcc")
 	)
 	(gr_poly
@@ -49979,7 +49979,7 @@
 		)
 		(fill yes)
 		(layer "F.Cu")
-		(net "/Cadeia RX/RF_RX_SW2_DET")
+		(net "/RX Chain/RF_RX_SW2_DET")
 		(uuid "adac2fb6-1f75-4b6f-8376-4100edd8988b")
 	)
 	(gr_poly
@@ -49995,7 +49995,7 @@
 		)
 		(fill yes)
 		(layer "F.Cu")
-		(net "/Cadeia RX/RF_RX_LPF6_SW2")
+		(net "/RX Chain/RF_RX_LPF6_SW2")
 		(uuid "24c63bd3-1de1-46c5-a756-188779406568")
 	)
 	(gr_poly
@@ -50011,7 +50011,7 @@
 		)
 		(fill yes)
 		(layer "F.Cu")
-		(net "/Cadeia RX/RF_RX_SW1_LPF6")
+		(net "/RX Chain/RF_RX_SW1_LPF6")
 		(uuid "7807764a-c286-413b-b892-35856a96d88a")
 	)
 	(gr_poly
@@ -50028,7 +50028,7 @@
 		)
 		(fill yes)
 		(layer "F.Cu")
-		(net "/Cadeia TX/RF_TX_SW1_LPF6")
+		(net "/TX Chain/RF_TX_SW1_LPF6")
 		(uuid "40aeadc2-5175-4287-87d3-1bbfbd1029b6")
 	)
 	(gr_poly
@@ -50045,7 +50045,7 @@
 		)
 		(fill yes)
 		(layer "F.Cu")
-		(net "/Cadeia TX/RF_TX_LPF6_SW2")
+		(net "/TX Chain/RF_TX_LPF6_SW2")
 		(uuid "e6b6f8f9-7fe5-4821-977f-01551f2a77fa")
 	)
 	(gr_poly
@@ -50062,7 +50062,7 @@
 		)
 		(fill yes)
 		(layer "F.Cu")
-		(net "/Cadeia RX/RF_RX_LPF8_SW1")
+		(net "/RX Chain/RF_RX_LPF8_SW1")
 		(uuid "801558bd-f3ee-4442-ac30-276479c9e840")
 	)
 	(gr_poly
@@ -50079,7 +50079,7 @@
 		)
 		(fill yes)
 		(layer "F.Cu")
-		(net "/Cadeia RX/RF_RX_LPF8_SW1")
+		(net "/RX Chain/RF_RX_LPF8_SW1")
 		(uuid "003c2878-d094-4bad-8251-c67c32cc74a2")
 	)
 	(gr_poly
@@ -50096,7 +50096,7 @@
 		)
 		(fill yes)
 		(layer "F.Cu")
-		(net "/Cadeia TX/AmplificadorTX/RF_AMP_IN_INT")
+		(net "/TX Chain/AmplifierTX/RF_AMP_IN_INT")
 		(uuid "2483b9d4-ab5c-41b4-8dba-63a92609c7e0")
 	)
 	(gr_poly
@@ -50113,7 +50113,7 @@
 		)
 		(fill yes)
 		(layer "F.Cu")
-		(net "/Cadeia TX/RF_TX_AMP_LPF8")
+		(net "/TX Chain/RF_TX_AMP_LPF8")
 		(uuid "5f0d683f-667c-465c-9176-714bb09fbd76")
 	)
 	(gr_poly
@@ -50130,7 +50130,7 @@
 		)
 		(fill yes)
 		(layer "F.Cu")
-		(net "/Cadeia TX/RF_TX_LPF8_SW1")
+		(net "/TX Chain/RF_TX_LPF8_SW1")
 		(uuid "67862103-9d42-4a93-a61d-0026b0c02de3")
 	)
 	(gr_poly
@@ -50147,7 +50147,7 @@
 		)
 		(fill yes)
 		(layer "F.Cu")
-		(net "/Cadeia TX/RF_TX_LPF8_SW1")
+		(net "/TX Chain/RF_TX_LPF8_SW1")
 		(uuid "e40ae9cb-cfd2-499a-8d28-9a6b260d0020")
 	)
 	(gr_poly
@@ -50164,7 +50164,7 @@
 		)
 		(fill yes)
 		(layer "F.Cu")
-		(net "/Cadeia RX/RF_RX_LNA_DIV")
+		(net "/RX Chain/RF_RX_LNA_DIV")
 		(uuid "92ead3c2-09e3-4e2e-86c5-2d6633d69b3e")
 	)
 	(gr_poly
@@ -50181,7 +50181,7 @@
 		)
 		(fill yes)
 		(layer "F.Cu")
-		(net "/Cadeia RX/AmplificadorRX/RF_AMP_IN_INT")
+		(net "/RX Chain/AmplifierRX/RF_AMP_IN_INT")
 		(uuid "b49cebba-d96e-49a8-a921-cfc020854295")
 	)
 	(gr_poly
@@ -50198,7 +50198,7 @@
 		)
 		(fill yes)
 		(layer "F.Cu")
-		(net "/Cadeia TX/Atenuador/RF_ATT_IN_INT")
+		(net "/TX Chain/Attenuator/RF_ATT_IN_INT")
 		(uuid "9803022c-1287-4ad6-b65b-55b7ad0d57ba")
 	)
 	(gr_poly
@@ -50216,7 +50216,7 @@
 		)
 		(fill yes)
 		(layer "F.Cu")
-		(net "/Cadeia RX/RF_RX_ATT2_LPF8")
+		(net "/RX Chain/RF_RX_ATT2_LPF8")
 		(uuid "461fcdc6-4a71-400d-94df-bfc97290c8fb")
 	)
 	(gr_poly
@@ -50233,7 +50233,7 @@
 		)
 		(fill yes)
 		(layer "F.Cu")
-		(net "/Cadeia RX/AtenuadorRX2/RF_ATT_IN_INT")
+		(net "/RX Chain/AttenuatorRX2/RF_ATT_IN_INT")
 		(uuid "081bdfc8-e2fb-43f3-bde2-29aa61e6223a")
 	)
 	(gr_poly
@@ -50251,7 +50251,7 @@
 		)
 		(fill yes)
 		(layer "F.Cu")
-		(net "/Cadeia RX/AtenuadorRX1/RF_ATT_IN_INT")
+		(net "/RX Chain/AttenuatorRX1/RF_ATT_IN_INT")
 		(uuid "0cb078ec-0fc9-429d-9d6e-2ff4858bdde1")
 	)
 	(gr_poly
@@ -50269,7 +50269,7 @@
 		)
 		(fill yes)
 		(layer "F.Cu")
-		(net "/Cadeia RX/Detetor RX/RF_DET_INT")
+		(net "/RX Chain/RX Detector/RF_DET_INT")
 		(uuid "317dde97-3d65-4532-b41e-264fb570074a")
 	)
 	(gr_poly
@@ -50287,7 +50287,7 @@
 		)
 		(fill yes)
 		(layer "F.Cu")
-		(net "/Cadeia RX/RF_RX_SW2_DET")
+		(net "/RX Chain/RF_RX_SW2_DET")
 		(uuid "a5f512de-18b3-48ab-a121-376e6d22ce97")
 	)
 	(gr_poly
@@ -50305,7 +50305,7 @@
 		)
 		(fill yes)
 		(layer "F.Cu")
-		(net "/Cadeia RX/LPF_8G_RX/RF_LPF8_IN_INT")
+		(net "/RX Chain/LPF_8G_RX/RF_LPF8_IN_INT")
 		(uuid "81d202f2-0ccc-482e-bdf4-49d0b18b0a83")
 	)
 	(gr_poly
@@ -50323,7 +50323,7 @@
 		)
 		(fill yes)
 		(layer "F.Cu")
-		(net "/Cadeia RX/Divisor/RF_DIV_IN_INT")
+		(net "/RX Chain/Divider/RF_DIV_IN_INT")
 		(uuid "943608fe-048b-4a60-99c4-defcfcc48316")
 	)
 	(gr_poly
@@ -50341,7 +50341,7 @@
 		)
 		(fill yes)
 		(layer "F.Cu")
-		(net "/Cadeia TX/Detetor TX Acoplado/RF_DET_INT")
+		(net "/TX Chain/TX Coupled Detector/RF_DET_INT")
 		(uuid "340bf96c-a4d4-4f6f-907f-8f863990c227")
 	)
 	(gr_poly
@@ -50359,7 +50359,7 @@
 		)
 		(fill yes)
 		(layer "F.Cu")
-		(net "/Cadeia TX/Detetor TX Isolado/RF_DET_INT")
+		(net "/TX Chain/TX Isolated Detector/RF_DET_INT")
 		(uuid "6fa96d20-21c5-4b51-9cb1-9cc9ff628018")
 	)
 	(gr_poly
@@ -50377,7 +50377,7 @@
 		)
 		(fill yes)
 		(layer "F.Cu")
-		(net "/Cadeia RX/RF_RX_ANT_LNA")
+		(net "/RX Chain/RF_RX_ANT_LNA")
 		(uuid "76808656-4fe1-4b6d-8480-93b559b9b48d")
 	)
 	(gr_poly
@@ -50396,7 +50396,7 @@
 		)
 		(fill yes)
 		(layer "F.Cu")
-		(net "/Cadeia RX/RF_RX_SW2_DET")
+		(net "/RX Chain/RF_RX_SW2_DET")
 		(uuid "6588872f-adf5-477c-b69f-fd90a3f84444")
 	)
 	(gr_poly
@@ -50415,7 +50415,7 @@
 		)
 		(fill yes)
 		(layer "F.Cu")
-		(net "/Cadeia RX/RF_RX_DIV_ATT1")
+		(net "/RX Chain/RF_RX_DIV_ATT1")
 		(uuid "1f5122ce-907d-4ada-b2f7-2213724858ec")
 	)
 	(gr_poly
@@ -50436,7 +50436,7 @@
 		)
 		(fill yes)
 		(layer "F.Cu")
-		(net "/Cadeia RX/LPF_8G_RX/RF_LPF8_IN_INT")
+		(net "/RX Chain/LPF_8G_RX/RF_LPF8_IN_INT")
 		(uuid "43019c37-fca0-4749-90db-c11ada91ea9e")
 	)
 	(gr_poly
@@ -50457,7 +50457,7 @@
 		)
 		(fill yes)
 		(layer "F.Cu")
-		(net "/Cadeia RX/RF_RX_ATT1_ATT2")
+		(net "/RX Chain/RF_RX_ATT1_ATT2")
 		(uuid "89f6f1a9-2b90-4847-aec7-c41c078f4014")
 	)
 	(gr_poly
@@ -50479,7 +50479,7 @@
 		)
 		(fill yes)
 		(layer "F.Cu")
-		(net "/Cadeia RX/LPF_8G_RX/RF_LPF8_IN_INT")
+		(net "/RX Chain/LPF_8G_RX/RF_LPF8_IN_INT")
 		(uuid "60c044bf-0365-425b-bf84-1dbb88412158")
 	)
 	(gr_poly
@@ -50503,7 +50503,7 @@
 		)
 		(fill yes)
 		(layer "F.Cu")
-		(net "/Cadeia RX/RF_RX_ANT_LNA")
+		(net "/RX Chain/RF_RX_ANT_LNA")
 		(uuid "62a94268-23de-469e-9fb2-20d77cd25ccd")
 	)
 	(gr_poly
@@ -50528,7 +50528,7 @@
 		)
 		(fill yes)
 		(layer "F.Cu")
-		(net "/Cadeia TX/Sintetizador/RF_DIFF_32N")
+		(net "/TX Chain/Synthesizer/RF_DIFF_32N")
 		(uuid "6a12982e-0408-4088-b498-ad05fcc3cc90")
 	)
 	(gr_poly
@@ -50553,7 +50553,7 @@
 		)
 		(fill yes)
 		(layer "F.Cu")
-		(net "/Cadeia TX/Sintetizador/RF_DIFF_32N")
+		(net "/TX Chain/Synthesizer/RF_DIFF_32N")
 		(uuid "060dae10-d341-4d55-a10a-b669e722d5d5")
 	)
 	(gr_poly
@@ -50578,7 +50578,7 @@
 		)
 		(fill yes)
 		(layer "F.Cu")
-		(net "/Cadeia TX/Sintetizador/RF_DIFF_32N")
+		(net "/TX Chain/Synthesizer/RF_DIFF_32N")
 		(uuid "6865daa0-5916-4a68-8209-8bbd40544e6e")
 	)
 	(gr_poly
@@ -50603,7 +50603,7 @@
 		)
 		(fill yes)
 		(layer "F.Cu")
-		(net "/Cadeia TX/Sintetizador/RF_DIFF_16N")
+		(net "/TX Chain/Synthesizer/RF_DIFF_16N")
 		(uuid "37372f8b-8446-4a3e-95be-31fd89ec6188")
 	)
 	(gr_poly
@@ -50628,7 +50628,7 @@
 		)
 		(fill yes)
 		(layer "F.Cu")
-		(net "/Cadeia TX/Sintetizador/RF_DIFF_32P")
+		(net "/TX Chain/Synthesizer/RF_DIFF_32P")
 		(uuid "8aaad8da-4e5a-4837-baae-28609eb8f4ef")
 	)
 	(gr_poly
@@ -50653,7 +50653,7 @@
 		)
 		(fill yes)
 		(layer "F.Cu")
-		(net "/Cadeia TX/Sintetizador/RF_DIFF_16N")
+		(net "/TX Chain/Synthesizer/RF_DIFF_16N")
 		(uuid "5d0500d3-8e09-4c33-b465-9583db3d587f")
 	)
 	(gr_poly
@@ -50678,7 +50678,7 @@
 		)
 		(fill yes)
 		(layer "F.Cu")
-		(net "/Cadeia TX/Sintetizador/RF_DIFF_16N")
+		(net "/TX Chain/Synthesizer/RF_DIFF_16N")
 		(uuid "ff886a88-28bf-4990-8e22-b3cad6cb0000")
 	)
 	(gr_poly
@@ -50703,7 +50703,7 @@
 		)
 		(fill yes)
 		(layer "F.Cu")
-		(net "/Cadeia TX/Sintetizador/RF_DIFF_32P")
+		(net "/TX Chain/Synthesizer/RF_DIFF_32P")
 		(uuid "5325b017-301c-467f-ba4e-1abe8eeaa71c")
 	)
 	(gr_poly
@@ -50728,7 +50728,7 @@
 		)
 		(fill yes)
 		(layer "F.Cu")
-		(net "/Cadeia TX/Sintetizador/RF_DIFF_32P")
+		(net "/TX Chain/Synthesizer/RF_DIFF_32P")
 		(uuid "ff91ae17-3857-47dc-9ab8-8816fd5a0031")
 	)
 	(gr_poly
@@ -50753,7 +50753,7 @@
 		)
 		(fill yes)
 		(layer "F.Cu")
-		(net "/Cadeia TX/Sintetizador/RF_DIFF_16P")
+		(net "/TX Chain/Synthesizer/RF_DIFF_16P")
 		(uuid "a15fe020-55fd-48a2-a023-44ac42f0e973")
 	)
 	(gr_poly
@@ -50778,7 +50778,7 @@
 		)
 		(fill yes)
 		(layer "F.Cu")
-		(net "/Cadeia TX/Sintetizador/RF_DIFF_16P")
+		(net "/TX Chain/Synthesizer/RF_DIFF_16P")
 		(uuid "108c5c53-2ee9-44af-9b67-d3265f12d62c")
 	)
 	(gr_poly
@@ -50803,7 +50803,7 @@
 		)
 		(fill yes)
 		(layer "F.Cu")
-		(net "/Cadeia TX/Sintetizador/RF_DIFF_16P")
+		(net "/TX Chain/Synthesizer/RF_DIFF_16P")
 		(uuid "dca9a6ad-3711-4caf-8c36-c05082a9a998")
 	)
 	(gr_poly
@@ -50878,7 +50878,7 @@
 		)
 		(fill yes)
 		(layer "F.Cu")
-		(net "/Cadeia TX/Sintetizador/RF_DIFF_8P")
+		(net "/TX Chain/Synthesizer/RF_DIFF_8P")
 		(uuid "c6fedd0e-8de9-4b1d-b339-e7e66918f111")
 	)
 	(gr_poly
@@ -50903,7 +50903,7 @@
 		)
 		(fill yes)
 		(layer "F.Cu")
-		(net "/Cadeia TX/Sintetizador/RF_DIFF_8N")
+		(net "/TX Chain/Synthesizer/RF_DIFF_8N")
 		(uuid "b5b2636c-6595-4251-92fd-707f63174561")
 	)
 	(gr_poly
@@ -50928,7 +50928,7 @@
 		)
 		(fill yes)
 		(layer "F.Cu")
-		(net "/Cadeia TX/Sintetizador/RF_DIFF_8P")
+		(net "/TX Chain/Synthesizer/RF_DIFF_8P")
 		(uuid "7c697fa5-77a1-4d92-9128-d13458f81b57")
 	)
 	(gr_poly
@@ -50953,7 +50953,7 @@
 		)
 		(fill yes)
 		(layer "F.Cu")
-		(net "/Cadeia TX/Sintetizador/RF_DIFF_8N")
+		(net "/TX Chain/Synthesizer/RF_DIFF_8N")
 		(uuid "f1e7f030-5048-4b7e-a3f8-de1be9316e7a")
 	)
 	(gr_poly
@@ -50978,7 +50978,7 @@
 		)
 		(fill yes)
 		(layer "F.Cu")
-		(net "/Cadeia TX/Sintetizador/RF_DIFF_8N")
+		(net "/TX Chain/Synthesizer/RF_DIFF_8N")
 		(uuid "452ca36e-bf13-4728-a1cb-4286dbd35b25")
 	)
 	(gr_poly
@@ -51003,7 +51003,7 @@
 		)
 		(fill yes)
 		(layer "F.Cu")
-		(net "/Cadeia TX/Sintetizador/RF_DIFF_8P")
+		(net "/TX Chain/Synthesizer/RF_DIFF_8P")
 		(uuid "22171b67-8e4e-4c99-9ffd-e0ad00859b3e")
 	)
 	(gr_poly
@@ -51032,7 +51032,7 @@
 		)
 		(fill yes)
 		(layer "F.Cu")
-		(net "/Cadeia RX/RF_RX_BYPASS")
+		(net "/RX Chain/RF_RX_BYPASS")
 		(uuid "c82ec58a-b4f4-4261-ba75-2f2f67aca444")
 	)
 	(gr_poly
@@ -51061,7 +51061,7 @@
 		)
 		(fill yes)
 		(layer "F.Cu")
-		(net "/Cadeia TX/RF_TX_BYPASS")
+		(net "/TX Chain/RF_TX_BYPASS")
 		(uuid "779d93c0-e977-42c7-87d8-997557824bec")
 	)
 	(gr_poly
@@ -51091,7 +51091,7 @@
 		)
 		(fill yes)
 		(layer "F.Cu")
-		(net "/Cadeia RX/RF_RX_LPF6_SW2")
+		(net "/RX Chain/RF_RX_LPF6_SW2")
 		(uuid "b4234f24-efe5-41cd-8e73-5cef0795fb8a")
 	)
 	(gr_poly
@@ -51121,7 +51121,7 @@
 		)
 		(fill yes)
 		(layer "F.Cu")
-		(net "/Cadeia RX/RF_RX_BYPASS")
+		(net "/RX Chain/RF_RX_BYPASS")
 		(uuid "cb9ebfac-b391-4d07-9580-b9aa9636f5e8")
 	)
 	(gr_poly
@@ -51151,7 +51151,7 @@
 		)
 		(fill yes)
 		(layer "F.Cu")
-		(net "/Cadeia RX/RF_RX_SW1_LPF6")
+		(net "/RX Chain/RF_RX_SW1_LPF6")
 		(uuid "5609e7d1-e4f6-40a5-9222-c14ca5ff9b13")
 	)
 	(gr_poly
@@ -51181,7 +51181,7 @@
 		)
 		(fill yes)
 		(layer "F.Cu")
-		(net "/Cadeia TX/RF_TX_BYPASS")
+		(net "/TX Chain/RF_TX_BYPASS")
 		(uuid "85f1e75f-2ef5-4af1-a59e-745413873c62")
 	)
 	(gr_poly
@@ -51211,7 +51211,7 @@
 		)
 		(fill yes)
 		(layer "F.Cu")
-		(net "/Cadeia TX/RF_TX_SW1_LPF6")
+		(net "/TX Chain/RF_TX_SW1_LPF6")
 		(uuid "7a2434b0-8aaa-4232-9028-70dfc0808578")
 	)
 	(gr_poly
@@ -51241,7 +51241,7 @@
 		)
 		(fill yes)
 		(layer "F.Cu")
-		(net "/Cadeia TX/RF_TX_LPF6_SW2")
+		(net "/TX Chain/RF_TX_LPF6_SW2")
 		(uuid "928fa370-78b3-4fdc-bd8d-41de4381aae2")
 	)
 	(gr_poly
@@ -53257,7 +53257,7 @@
 		(width 0.6)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/Cadeia TX/RF_TX_CPL_ANT")
+		(net "/TX Chain/RF_TX_CPL_ANT")
 		(uuid "4b464f07-8071-4834-886f-0488fd8d18b1")
 	)
 	(segment
@@ -53266,7 +53266,7 @@
 		(width 1.12)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/Cadeia TX/RF_TX_CPL_ANT")
+		(net "/TX Chain/RF_TX_CPL_ANT")
 		(uuid "91e3f974-5cd4-45f0-9674-320098c0d105")
 	)
 	(segment
@@ -53275,7 +53275,7 @@
 		(width 0.6)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/Cadeia TX/RF_TX_CPL_ANT")
+		(net "/TX Chain/RF_TX_CPL_ANT")
 		(uuid "ef356666-57b9-4519-bb10-9d2570f7146e")
 	)
 	(segment
@@ -53284,7 +53284,7 @@
 		(width 0.25)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/Cadeia TX/RF_TX_SW2_CPL")
+		(net "/TX Chain/RF_TX_SW2_CPL")
 		(uuid "53393c3f-948d-4c4d-982d-e8d1121f8645")
 	)
 	(segment
@@ -53293,7 +53293,7 @@
 		(width 0.6)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/Cadeia TX/RF_TX_SW2_CPL")
+		(net "/TX Chain/RF_TX_SW2_CPL")
 		(uuid "f366f8af-0c85-41ea-aab5-d8b8d48b31e3")
 	)
 	(segment
@@ -53302,7 +53302,7 @@
 		(width 0.25)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/Cadeia TX/RF_TX_SW2_CPL")
+		(net "/TX Chain/RF_TX_SW2_CPL")
 		(uuid "fb3be1a0-fda9-44db-9655-d7c8e28e5369")
 	)
 	(segment
@@ -53311,7 +53311,7 @@
 		(width 1.12)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/Cadeia TX/RF_TX_CPL_DET")
+		(net "/TX Chain/RF_TX_CPL_DET")
 		(uuid "179741b8-b64b-45bf-9234-e6765793957b")
 	)
 	(segment
@@ -53320,7 +53320,7 @@
 		(width 0.5)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/Cadeia TX/RF_TX_CPL_DET")
+		(net "/TX Chain/RF_TX_CPL_DET")
 		(uuid "35219878-60cc-4e00-8a1c-d31321ce45b9")
 	)
 	(segment
@@ -53329,7 +53329,7 @@
 		(width 1.12)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/Cadeia TX/RF_TX_CPL_DET")
+		(net "/TX Chain/RF_TX_CPL_DET")
 		(uuid "69ceef58-0c7c-47d2-9b7f-e6d9801822a4")
 	)
 	(segment
@@ -53338,7 +53338,7 @@
 		(width 0.62)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/Cadeia TX/RF_TX_CPL_DET")
+		(net "/TX Chain/RF_TX_CPL_DET")
 		(uuid "6e3f9644-5b7c-451d-865b-035d8867d8e3")
 	)
 	(segment
@@ -53347,7 +53347,7 @@
 		(width 1.12)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/Cadeia TX/RF_TX_CPL_DET")
+		(net "/TX Chain/RF_TX_CPL_DET")
 		(uuid "85f28f5a-7b66-495f-8ad7-81a5885ccea9")
 	)
 	(segment
@@ -53356,7 +53356,7 @@
 		(width 0.6)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/Cadeia TX/RF_TX_CPL_DET")
+		(net "/TX Chain/RF_TX_CPL_DET")
 		(uuid "90d59888-118d-4ba0-9323-6d1b948811d6")
 	)
 	(segment
@@ -53365,7 +53365,7 @@
 		(width 0.62)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/Cadeia TX/RF_TX_CPL_DET")
+		(net "/TX Chain/RF_TX_CPL_DET")
 		(uuid "91448aaf-e7d0-4f5a-ad0e-aeaf28427656")
 	)
 	(segment
@@ -53374,7 +53374,7 @@
 		(width 0.6)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/Cadeia TX/RF_TX_CPL_DET")
+		(net "/TX Chain/RF_TX_CPL_DET")
 		(uuid "9d4e403b-48b1-4c42-97f4-55d0603fdca5")
 	)
 	(arc
@@ -53384,7 +53384,7 @@
 		(width 1.12)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/Cadeia TX/RF_TX_CPL_DET")
+		(net "/TX Chain/RF_TX_CPL_DET")
 		(uuid "26277cb0-d5dc-4dd2-8a3f-e495f39c7717")
 	)
 	(arc
@@ -53394,7 +53394,7 @@
 		(width 1.12)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/Cadeia TX/RF_TX_CPL_DET")
+		(net "/TX Chain/RF_TX_CPL_DET")
 		(uuid "a9627dd5-4e0a-4aa8-9e86-0117dadab1c5")
 	)
 	(segment
@@ -53403,7 +53403,7 @@
 		(width 1.12)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/Cadeia TX/RF_TX_ISO_DET")
+		(net "/TX Chain/RF_TX_ISO_DET")
 		(uuid "1261c938-eb07-4b54-bde2-706e19740fc8")
 	)
 	(segment
@@ -53412,7 +53412,7 @@
 		(width 0.6)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/Cadeia TX/RF_TX_ISO_DET")
+		(net "/TX Chain/RF_TX_ISO_DET")
 		(uuid "15af45a6-2486-4571-a1c6-21b9e210b1ea")
 	)
 	(segment
@@ -53421,7 +53421,7 @@
 		(width 0.6)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/Cadeia TX/RF_TX_ISO_DET")
+		(net "/TX Chain/RF_TX_ISO_DET")
 		(uuid "1700a8fc-df43-41af-b437-a74a0b082e60")
 	)
 	(segment
@@ -53430,7 +53430,7 @@
 		(width 0.5)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/Cadeia TX/RF_TX_ISO_DET")
+		(net "/TX Chain/RF_TX_ISO_DET")
 		(uuid "21c0cdfa-f009-43c2-b850-a098fd06f380")
 	)
 	(segment
@@ -53439,7 +53439,7 @@
 		(width 0.62)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/Cadeia TX/RF_TX_ISO_DET")
+		(net "/TX Chain/RF_TX_ISO_DET")
 		(uuid "313706e5-9af5-4f53-8dd8-bee2ecc113d3")
 	)
 	(segment
@@ -53448,7 +53448,7 @@
 		(width 0.62)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/Cadeia TX/RF_TX_ISO_DET")
+		(net "/TX Chain/RF_TX_ISO_DET")
 		(uuid "48761451-da03-4b09-90d6-733fad575b86")
 	)
 	(segment
@@ -53457,7 +53457,7 @@
 		(width 1.12)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/Cadeia TX/RF_TX_ISO_DET")
+		(net "/TX Chain/RF_TX_ISO_DET")
 		(uuid "cf24c819-8c5f-46d5-aa89-19fa66c6324e")
 	)
 	(segment
@@ -53466,7 +53466,7 @@
 		(width 1.12)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/Cadeia TX/RF_TX_ISO_DET")
+		(net "/TX Chain/RF_TX_ISO_DET")
 		(uuid "e0067190-2ed6-4388-a5f1-4aa39423473e")
 	)
 	(arc
@@ -53476,7 +53476,7 @@
 		(width 1.12)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/Cadeia TX/RF_TX_ISO_DET")
+		(net "/TX Chain/RF_TX_ISO_DET")
 		(uuid "b6e7d009-b96d-4679-9149-f21c9abf2e4a")
 	)
 	(arc
@@ -53486,7 +53486,7 @@
 		(width 1.12)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/Cadeia TX/RF_TX_ISO_DET")
+		(net "/TX Chain/RF_TX_ISO_DET")
 		(uuid "d7ced196-15e0-4810-a3d0-b5cecf067731")
 	)
 	(segment
@@ -65631,7 +65631,7 @@
 		(width 0.6)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/Cadeia TX/Sintetizador/P6")
+		(net "/TX Chain/Synthesizer/P6")
 		(uuid "45da49f4-2ea9-4e5a-a119-3ddc95cea3f0")
 	)
 	(segment
@@ -65640,7 +65640,7 @@
 		(width 1.12)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/Cadeia TX/Sintetizador/P6")
+		(net "/TX Chain/Synthesizer/P6")
 		(uuid "5de14f8b-c9b8-4544-8d96-a7edcb31ff1d")
 	)
 	(segment
@@ -65649,7 +65649,7 @@
 		(width 1.12)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/Cadeia TX/Sintetizador/P6")
+		(net "/TX Chain/Synthesizer/P6")
 		(uuid "79b4d54c-8fc5-484b-86a8-9690b9393f93")
 	)
 	(segment
@@ -65658,7 +65658,7 @@
 		(width 1.12)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/Cadeia TX/Sintetizador/P6")
+		(net "/TX Chain/Synthesizer/P6")
 		(uuid "ad941f37-aa6f-429e-a19a-b98ddff34695")
 	)
 	(segment
@@ -65667,7 +65667,7 @@
 		(width 0.6)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/Cadeia TX/Sintetizador/RF_DIFF_8N")
+		(net "/TX Chain/Synthesizer/RF_DIFF_8N")
 		(uuid "38375083-c2c4-4298-8d4c-8318be48e789")
 	)
 	(segment
@@ -65676,7 +65676,7 @@
 		(width 0.87)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/Cadeia TX/Sintetizador/RF_DIFF_8N")
+		(net "/TX Chain/Synthesizer/RF_DIFF_8N")
 		(uuid "67bacca8-ada7-4ddb-b482-553db5fef743")
 	)
 	(segment
@@ -65685,7 +65685,7 @@
 		(width 0.87)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/Cadeia TX/Sintetizador/RF_DIFF_8N")
+		(net "/TX Chain/Synthesizer/RF_DIFF_8N")
 		(uuid "816e9697-ed86-4704-aa6d-63d24b02b0ea")
 	)
 	(segment
@@ -65694,7 +65694,7 @@
 		(width 1.12)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/Cadeia TX/Sintetizador/RF_DIFF_8N")
+		(net "/TX Chain/Synthesizer/RF_DIFF_8N")
 		(uuid "9c30b147-5326-4029-af9e-ef6eaedccde5")
 	)
 	(segment
@@ -65703,7 +65703,7 @@
 		(width 0.25)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/Cadeia TX/Sintetizador/RF_DIFF_8N")
+		(net "/TX Chain/Synthesizer/RF_DIFF_8N")
 		(uuid "b25c7eb3-9584-493f-80b1-9abf33306641")
 	)
 	(segment
@@ -65712,7 +65712,7 @@
 		(width 1.12)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/Cadeia TX/Sintetizador/RF_DIFF_8N")
+		(net "/TX Chain/Synthesizer/RF_DIFF_8N")
 		(uuid "b9679891-259a-4008-89d1-98707b45d42d")
 	)
 	(arc
@@ -65722,7 +65722,7 @@
 		(width 1.12)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/Cadeia TX/Sintetizador/RF_DIFF_8N")
+		(net "/TX Chain/Synthesizer/RF_DIFF_8N")
 		(uuid "06edca2a-9c79-47ea-aa04-3668279f3f48")
 	)
 	(arc
@@ -65732,7 +65732,7 @@
 		(width 0.25)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/Cadeia TX/Sintetizador/RF_DIFF_8N")
+		(net "/TX Chain/Synthesizer/RF_DIFF_8N")
 		(uuid "281e078f-60c6-451e-b379-21834f7e84ae")
 	)
 	(arc
@@ -65742,7 +65742,7 @@
 		(width 0.87)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/Cadeia TX/Sintetizador/RF_DIFF_8N")
+		(net "/TX Chain/Synthesizer/RF_DIFF_8N")
 		(uuid "8eb6933d-40ed-4ae7-a261-c536f0f5a402")
 	)
 	(arc
@@ -65752,7 +65752,7 @@
 		(width 0.25)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/Cadeia TX/Sintetizador/RF_DIFF_8N")
+		(net "/TX Chain/Synthesizer/RF_DIFF_8N")
 		(uuid "b60dd2f5-11a0-4535-8e8e-6899ef2a0818")
 	)
 	(arc
@@ -65762,7 +65762,7 @@
 		(width 0.87)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/Cadeia TX/Sintetizador/RF_DIFF_8N")
+		(net "/TX Chain/Synthesizer/RF_DIFF_8N")
 		(uuid "e1f54328-8779-45d7-a331-bd43ea18ae73")
 	)
 	(arc
@@ -65772,7 +65772,7 @@
 		(width 0.5)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/Cadeia TX/Sintetizador/RF_DIFF_8N")
+		(net "/TX Chain/Synthesizer/RF_DIFF_8N")
 		(uuid "ec1eb549-8097-4e85-8d9d-5e90a7ee9b98")
 	)
 	(segment
@@ -65845,7 +65845,7 @@
 		(width 0.6)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/Cadeia TX/Sintetizador/P1")
+		(net "/TX Chain/Synthesizer/P1")
 		(uuid "152eb4c6-020c-446b-891f-2c9b06aceb70")
 	)
 	(segment
@@ -65854,7 +65854,7 @@
 		(width 1.12)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/Cadeia TX/Sintetizador/P1")
+		(net "/TX Chain/Synthesizer/P1")
 		(uuid "1d0bd6ef-30f2-4030-ba57-fbea94e4ea8e")
 	)
 	(segment
@@ -65863,7 +65863,7 @@
 		(width 1.12)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/Cadeia TX/Sintetizador/P1")
+		(net "/TX Chain/Synthesizer/P1")
 		(uuid "6d9bcac2-2e77-42b1-8380-7162aafc5a05")
 	)
 	(segment
@@ -65872,7 +65872,7 @@
 		(width 1.12)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/Cadeia TX/Sintetizador/P1")
+		(net "/TX Chain/Synthesizer/P1")
 		(uuid "ede4743c-acf5-4f71-ba64-12fc6c8a7783")
 	)
 	(segment
@@ -65881,7 +65881,7 @@
 		(width 1.12)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/Cadeia TX/Sintetizador/RF_DIFF_16P")
+		(net "/TX Chain/Synthesizer/RF_DIFF_16P")
 		(uuid "6cae9018-a2f5-4d7d-bf04-0c956c33a86e")
 	)
 	(segment
@@ -65890,7 +65890,7 @@
 		(width 0.25)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/Cadeia TX/Sintetizador/RF_DIFF_16P")
+		(net "/TX Chain/Synthesizer/RF_DIFF_16P")
 		(uuid "c71c73d1-2704-4167-8ac8-92cf04f00af4")
 	)
 	(segment
@@ -65899,7 +65899,7 @@
 		(width 0.87)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/Cadeia TX/Sintetizador/RF_DIFF_16P")
+		(net "/TX Chain/Synthesizer/RF_DIFF_16P")
 		(uuid "ca366a8d-8334-4d3d-92a3-a26cb9cdf38f")
 	)
 	(segment
@@ -65908,7 +65908,7 @@
 		(width 0.6)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/Cadeia TX/Sintetizador/RF_DIFF_16P")
+		(net "/TX Chain/Synthesizer/RF_DIFF_16P")
 		(uuid "cd161768-151c-4cc4-921f-20fc8f2f1816")
 	)
 	(arc
@@ -65918,7 +65918,7 @@
 		(width 0.5)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/Cadeia TX/Sintetizador/RF_DIFF_16P")
+		(net "/TX Chain/Synthesizer/RF_DIFF_16P")
 		(uuid "119935fc-6b51-48e4-89fc-4b610bc18176")
 	)
 	(arc
@@ -65928,7 +65928,7 @@
 		(width 0.87)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/Cadeia TX/Sintetizador/RF_DIFF_16P")
+		(net "/TX Chain/Synthesizer/RF_DIFF_16P")
 		(uuid "b92a34b5-75b5-4aaa-b197-ffee9b9093eb")
 	)
 	(arc
@@ -65938,7 +65938,7 @@
 		(width 0.25)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/Cadeia TX/Sintetizador/RF_DIFF_16P")
+		(net "/TX Chain/Synthesizer/RF_DIFF_16P")
 		(uuid "dbc96e24-0175-4d73-8082-c90f53204e56")
 	)
 	(arc
@@ -65948,7 +65948,7 @@
 		(width 1.12)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/Cadeia TX/Sintetizador/RF_DIFF_16P")
+		(net "/TX Chain/Synthesizer/RF_DIFF_16P")
 		(uuid "f80de0da-6330-4812-aafb-9349ed42c270")
 	)
 	(segment
@@ -65957,7 +65957,7 @@
 		(width 0.28)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/Cadeia RX/AmplificadorRX/RF_AMP_IN_INT")
+		(net "/RX Chain/AmplifierRX/RF_AMP_IN_INT")
 		(uuid "4bc3248f-c1ba-4da1-ad59-989a40b12a5b")
 	)
 	(segment
@@ -65966,7 +65966,7 @@
 		(width 0.3)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/Cadeia RX/AmplificadorRX/RF_AMP_IN_INT")
+		(net "/RX Chain/AmplifierRX/RF_AMP_IN_INT")
 		(uuid "50263dd5-beb0-4147-86a7-47429af84826")
 	)
 	(segment
@@ -65975,7 +65975,7 @@
 		(width 0.3)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/Cadeia RX/AmplificadorRX/RF_AMP_IN_INT")
+		(net "/RX Chain/AmplifierRX/RF_AMP_IN_INT")
 		(uuid "5eea3dbf-173b-4311-9e4a-aa58977d7d7c")
 	)
 	(segment
@@ -65984,7 +65984,7 @@
 		(width 0.6)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/Cadeia RX/AmplificadorRX/RF_AMP_IN_INT")
+		(net "/RX Chain/AmplifierRX/RF_AMP_IN_INT")
 		(uuid "b4283344-f841-4d6a-b02d-b090e3f63216")
 	)
 	(segment
@@ -65993,7 +65993,7 @@
 		(width 0.3)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/Cadeia RX/AmplificadorRX/RF_AMP_IN_INT")
+		(net "/RX Chain/AmplifierRX/RF_AMP_IN_INT")
 		(uuid "f215ee14-3fd8-4c20-8300-99e1acf3d309")
 	)
 	(segment
@@ -66002,7 +66002,7 @@
 		(width 0.3)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/Cadeia RX/RF_RX_LNA_DIV")
+		(net "/RX Chain/RF_RX_LNA_DIV")
 		(uuid "2d2ca5a1-4701-4f13-95fa-075eaf20caad")
 	)
 	(segment
@@ -66011,7 +66011,7 @@
 		(width 0.28)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/Cadeia RX/RF_RX_LNA_DIV")
+		(net "/RX Chain/RF_RX_LNA_DIV")
 		(uuid "3eb45afa-2888-439a-937c-2afd0623a75c")
 	)
 	(segment
@@ -66020,7 +66020,7 @@
 		(width 0.3)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/Cadeia RX/RF_RX_LNA_DIV")
+		(net "/RX Chain/RF_RX_LNA_DIV")
 		(uuid "b132a1fc-df97-477f-be95-8544f150529f")
 	)
 	(segment
@@ -66029,7 +66029,7 @@
 		(width 0.6)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/Cadeia RX/RF_RX_LNA_DIV")
+		(net "/RX Chain/RF_RX_LNA_DIV")
 		(uuid "be81b215-cc37-4d97-a76d-53ceca26673a")
 	)
 	(segment
@@ -66070,7 +66070,7 @@
 		(width 0.28)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/Cadeia TX/RF_TX_AMP_LPF8")
+		(net "/TX Chain/RF_TX_AMP_LPF8")
 		(uuid "989c3b16-0668-4d3a-b589-b4ebbae54a7b")
 	)
 	(segment
@@ -66079,7 +66079,7 @@
 		(width 0.6)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/Cadeia TX/RF_TX_AMP_LPF8")
+		(net "/TX Chain/RF_TX_AMP_LPF8")
 		(uuid "ea79a668-bfc1-4bf7-be41-c455a7c3efb9")
 	)
 	(segment
@@ -66088,7 +66088,7 @@
 		(width 0.3)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/Cadeia TX/RF_TX_AMP_LPF8")
+		(net "/TX Chain/RF_TX_AMP_LPF8")
 		(uuid "eb535eea-dc58-4c16-b310-6938d02fed06")
 	)
 	(segment
@@ -66097,7 +66097,7 @@
 		(width 0.3)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/Cadeia TX/RF_TX_AMP_LPF8")
+		(net "/TX Chain/RF_TX_AMP_LPF8")
 		(uuid "f28ce187-a318-4644-add6-0bb1b22f44a9")
 	)
 	(segment
@@ -66106,7 +66106,7 @@
 		(width 0.45)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/Cadeia TX/LPF_8G_TX/RF_LPF8_IN_INT")
+		(net "/TX Chain/LPF_8G_TX/RF_LPF8_IN_INT")
 		(uuid "03660d77-4e5c-4517-853a-0e9692cc3f8e")
 	)
 	(segment
@@ -66115,7 +66115,7 @@
 		(width 0.45)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/Cadeia TX/LPF_8G_TX/RF_LPF8_IN_INT")
+		(net "/TX Chain/LPF_8G_TX/RF_LPF8_IN_INT")
 		(uuid "2157ed3e-4dfd-40e6-82ca-f302295c7a02")
 	)
 	(segment
@@ -66124,7 +66124,7 @@
 		(width 0.62)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/Cadeia TX/LPF_8G_TX/RF_LPF8_IN_INT")
+		(net "/TX Chain/LPF_8G_TX/RF_LPF8_IN_INT")
 		(uuid "371f4d72-faf4-430b-92cf-2455477aa31a")
 	)
 	(segment
@@ -66133,7 +66133,7 @@
 		(width 1.12)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/Cadeia TX/LPF_8G_TX/RF_LPF8_IN_INT")
+		(net "/TX Chain/LPF_8G_TX/RF_LPF8_IN_INT")
 		(uuid "533e3f59-baea-495f-94f6-0756b8a94a45")
 	)
 	(segment
@@ -66142,7 +66142,7 @@
 		(width 1.12)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/Cadeia TX/LPF_8G_TX/RF_LPF8_IN_INT")
+		(net "/TX Chain/LPF_8G_TX/RF_LPF8_IN_INT")
 		(uuid "d7a30d98-62e9-4b4f-8c00-02729f36c862")
 	)
 	(segment
@@ -66151,7 +66151,7 @@
 		(width 0.62)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/Cadeia TX/LPF_8G_TX/RF_LPF8_IN_INT")
+		(net "/TX Chain/LPF_8G_TX/RF_LPF8_IN_INT")
 		(uuid "f2aadb84-3013-408e-85ea-f4d9cc466eeb")
 	)
 	(arc
@@ -66161,7 +66161,7 @@
 		(width 1.12)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/Cadeia TX/LPF_8G_TX/RF_LPF8_IN_INT")
+		(net "/TX Chain/LPF_8G_TX/RF_LPF8_IN_INT")
 		(uuid "28ec5c12-7700-4a26-85e3-abb657c02e0c")
 	)
 	(segment
@@ -66213,7 +66213,7 @@
 		(width 1.12)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/Cadeia TX/Sintetizador/P7")
+		(net "/TX Chain/Synthesizer/P7")
 		(uuid "2c669414-4724-4234-a010-46af22ec313a")
 	)
 	(segment
@@ -66222,7 +66222,7 @@
 		(width 1.12)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/Cadeia TX/Sintetizador/P7")
+		(net "/TX Chain/Synthesizer/P7")
 		(uuid "2f1f455f-d777-4d81-b092-d7c166bd333b")
 	)
 	(segment
@@ -66231,7 +66231,7 @@
 		(width 1.12)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/Cadeia TX/Sintetizador/P7")
+		(net "/TX Chain/Synthesizer/P7")
 		(uuid "b04f4f08-8cd8-49b5-901a-23c6487eef15")
 	)
 	(segment
@@ -66240,7 +66240,7 @@
 		(width 0.6)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/Cadeia TX/Sintetizador/P7")
+		(net "/TX Chain/Synthesizer/P7")
 		(uuid "eb44db1d-193c-405b-acd1-9fda6d442557")
 	)
 	(segment
@@ -66303,7 +66303,7 @@
 		(width 0.5)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/Cadeia RX/RF_RX_SW2_DET")
+		(net "/RX Chain/RF_RX_SW2_DET")
 		(uuid "011b1ff6-5618-4312-8c66-51a395ce7e3e")
 	)
 	(segment
@@ -66312,7 +66312,7 @@
 		(width 0.25)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/Cadeia RX/RF_RX_SW2_DET")
+		(net "/RX Chain/RF_RX_SW2_DET")
 		(uuid "0cc06ebe-93cc-4c97-a252-54089b1d78c3")
 	)
 	(segment
@@ -66321,7 +66321,7 @@
 		(width 0.62)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/Cadeia RX/RF_RX_SW2_DET")
+		(net "/RX Chain/RF_RX_SW2_DET")
 		(uuid "d4f10488-35c6-40f6-b3e8-8ba806e20ed3")
 	)
 	(segment
@@ -66330,7 +66330,7 @@
 		(width 0.25)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/Cadeia RX/RF_RX_SW2_DET")
+		(net "/RX Chain/RF_RX_SW2_DET")
 		(uuid "e318f5bb-86c7-415b-819c-68971dd3971c")
 	)
 	(segment
@@ -66339,7 +66339,7 @@
 		(width 0.25)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/Cadeia TX/RF_TX_SW1_LPF6")
+		(net "/TX Chain/RF_TX_SW1_LPF6")
 		(uuid "27a64f52-f6ee-47a8-bdac-57a17d26196b")
 	)
 	(segment
@@ -66348,7 +66348,7 @@
 		(width 1.12)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/Cadeia TX/RF_TX_SW1_LPF6")
+		(net "/TX Chain/RF_TX_SW1_LPF6")
 		(uuid "97f0935a-bb0f-4491-b52f-b22a716df5eb")
 	)
 	(arc
@@ -66358,7 +66358,7 @@
 		(width 1.12)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/Cadeia TX/RF_TX_SW1_LPF6")
+		(net "/TX Chain/RF_TX_SW1_LPF6")
 		(uuid "03ea64a2-305f-4083-b0a1-866c1f98146c")
 	)
 	(arc
@@ -66368,7 +66368,7 @@
 		(width 0.25)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/Cadeia TX/RF_TX_SW1_LPF6")
+		(net "/TX Chain/RF_TX_SW1_LPF6")
 		(uuid "1fb0e71b-e06c-46f9-b2d9-80e52ad5567c")
 	)
 	(arc
@@ -66378,7 +66378,7 @@
 		(width 0.25)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/Cadeia TX/RF_TX_SW1_LPF6")
+		(net "/TX Chain/RF_TX_SW1_LPF6")
 		(uuid "5c337807-291c-4c56-b8db-1e8fcc75621c")
 	)
 	(arc
@@ -66388,7 +66388,7 @@
 		(width 1.12)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/Cadeia TX/RF_TX_SW1_LPF6")
+		(net "/TX Chain/RF_TX_SW1_LPF6")
 		(uuid "5fb108ad-a42b-46e8-a265-fe033616d3aa")
 	)
 	(arc
@@ -66398,7 +66398,7 @@
 		(width 0.25)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/Cadeia TX/RF_TX_SW1_LPF6")
+		(net "/TX Chain/RF_TX_SW1_LPF6")
 		(uuid "c2ca7bb1-577f-4f56-abcd-c9834627c25c")
 	)
 	(segment
@@ -66407,7 +66407,7 @@
 		(width 1.12)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/Cadeia TX/RF_TX_LPF6_SW2")
+		(net "/TX Chain/RF_TX_LPF6_SW2")
 		(uuid "d1591184-610c-4b0f-948d-301e50470965")
 	)
 	(segment
@@ -66416,7 +66416,7 @@
 		(width 0.25)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/Cadeia TX/RF_TX_LPF6_SW2")
+		(net "/TX Chain/RF_TX_LPF6_SW2")
 		(uuid "e9d0c742-3448-462d-83f5-2f80e13bec98")
 	)
 	(arc
@@ -66426,7 +66426,7 @@
 		(width 0.25)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/Cadeia TX/RF_TX_LPF6_SW2")
+		(net "/TX Chain/RF_TX_LPF6_SW2")
 		(uuid "5a23213d-11f5-48d0-81d0-baff95b34c02")
 	)
 	(arc
@@ -66436,7 +66436,7 @@
 		(width 0.25)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/Cadeia TX/RF_TX_LPF6_SW2")
+		(net "/TX Chain/RF_TX_LPF6_SW2")
 		(uuid "670b74df-a48a-4b41-baa0-78513335b4ed")
 	)
 	(arc
@@ -66446,7 +66446,7 @@
 		(width 1.12)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/Cadeia TX/RF_TX_LPF6_SW2")
+		(net "/TX Chain/RF_TX_LPF6_SW2")
 		(uuid "c751f288-8a2d-40b1-8a62-5630b49195c9")
 	)
 	(arc
@@ -66456,7 +66456,7 @@
 		(width 0.25)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/Cadeia TX/RF_TX_LPF6_SW2")
+		(net "/TX Chain/RF_TX_LPF6_SW2")
 		(uuid "d2131c8d-b658-4632-b630-f29beeed5260")
 	)
 	(arc
@@ -66466,7 +66466,7 @@
 		(width 1.12)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/Cadeia TX/RF_TX_LPF6_SW2")
+		(net "/TX Chain/RF_TX_LPF6_SW2")
 		(uuid "f36b9a11-4013-4aa2-af66-179c04656585")
 	)
 	(segment
@@ -66475,7 +66475,7 @@
 		(width 1.12)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/Cadeia RX/P5")
+		(net "/RX Chain/P5")
 		(uuid "3ee71c9d-3f83-4d19-bfff-0d5bfe851f74")
 	)
 	(segment
@@ -66484,7 +66484,7 @@
 		(width 0.6)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/Cadeia RX/P5")
+		(net "/RX Chain/P5")
 		(uuid "98886e67-1a4f-4c7b-a86b-909294f0fbda")
 	)
 	(segment
@@ -66493,7 +66493,7 @@
 		(width 1.12)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/Cadeia RX/P5")
+		(net "/RX Chain/P5")
 		(uuid "d035370b-80d6-4ab6-9f18-e53f15319366")
 	)
 	(segment
@@ -66502,7 +66502,7 @@
 		(width 0.6)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/Cadeia TX/Detetor TX Acoplado/RF_DET_INT")
+		(net "/TX Chain/TX Coupled Detector/RF_DET_INT")
 		(uuid "046b8a01-c716-450a-a092-1df2b8b771f5")
 	)
 	(segment
@@ -66511,7 +66511,7 @@
 		(width 0.28)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/Cadeia TX/Detetor TX Acoplado/RF_DET_INT")
+		(net "/TX Chain/TX Coupled Detector/RF_DET_INT")
 		(uuid "f6d586e4-e3d4-4223-b4e0-7a3d9b886dbe")
 	)
 	(segment
@@ -66520,7 +66520,7 @@
 		(width 0.25)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/Cadeia RX/RF_RX_ATT2_LPF8")
+		(net "/RX Chain/RF_RX_ATT2_LPF8")
 		(uuid "1383e406-44d4-4ee7-82bf-308470daa33c")
 	)
 	(segment
@@ -66529,7 +66529,7 @@
 		(width 0.6)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/Cadeia RX/RF_RX_ATT2_LPF8")
+		(net "/RX Chain/RF_RX_ATT2_LPF8")
 		(uuid "a1efdfa9-1452-4140-b8e3-717edd0a7993")
 	)
 	(segment
@@ -66538,7 +66538,7 @@
 		(width 0.25)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/Cadeia RX/LPF_8G_RX/RF_LPF8_IN_INT")
+		(net "/RX Chain/LPF_8G_RX/RF_LPF8_IN_INT")
 		(uuid "5ac8f2ce-444c-4789-ae9c-feecb68fa391")
 	)
 	(segment
@@ -66547,7 +66547,7 @@
 		(width 0.62)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/Cadeia RX/LPF_8G_RX/RF_LPF8_IN_INT")
+		(net "/RX Chain/LPF_8G_RX/RF_LPF8_IN_INT")
 		(uuid "d3241324-8948-4504-8df9-2642013ef153")
 	)
 	(segment
@@ -66556,7 +66556,7 @@
 		(width 0.45)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/Cadeia RX/LPF_8G_RX/RF_LPF8_IN_INT")
+		(net "/RX Chain/LPF_8G_RX/RF_LPF8_IN_INT")
 		(uuid "f7d987d0-7b3b-454e-9850-efce005c34f6")
 	)
 	(segment
@@ -66565,7 +66565,7 @@
 		(width 0.3)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/Cadeia TX/AmplificadorTX/RF_AMP_IN_INT")
+		(net "/TX Chain/AmplifierTX/RF_AMP_IN_INT")
 		(uuid "2d3c0f93-95a7-4adf-a703-e8340924a294")
 	)
 	(segment
@@ -66574,7 +66574,7 @@
 		(width 0.3)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/Cadeia TX/AmplificadorTX/RF_AMP_IN_INT")
+		(net "/TX Chain/AmplifierTX/RF_AMP_IN_INT")
 		(uuid "a51f676a-0b07-41c6-9aaa-061d967c6fd2")
 	)
 	(segment
@@ -66583,7 +66583,7 @@
 		(width 0.6)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/Cadeia TX/AmplificadorTX/RF_AMP_IN_INT")
+		(net "/TX Chain/AmplifierTX/RF_AMP_IN_INT")
 		(uuid "ca5faf08-99df-4360-a85d-ae3091059708")
 	)
 	(segment
@@ -66592,7 +66592,7 @@
 		(width 0.28)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/Cadeia TX/AmplificadorTX/RF_AMP_IN_INT")
+		(net "/TX Chain/AmplifierTX/RF_AMP_IN_INT")
 		(uuid "ecd5cafd-3191-404a-86dc-ba0b5de3bda8")
 	)
 	(segment
@@ -66601,7 +66601,7 @@
 		(width 0.25)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/Cadeia RX/RF_RX_ATT1_ATT2")
+		(net "/RX Chain/RF_RX_ATT1_ATT2")
 		(uuid "4227ca98-aac4-4200-972b-061a53e779ef")
 	)
 	(segment
@@ -66610,7 +66610,7 @@
 		(width 1.12)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/Cadeia RX/RF_RX_ATT1_ATT2")
+		(net "/RX Chain/RF_RX_ATT1_ATT2")
 		(uuid "70eb08e1-649a-4cb0-9585-5634d683f523")
 	)
 	(segment
@@ -66619,7 +66619,7 @@
 		(width 0.62)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/Cadeia RX/RF_RX_ATT1_ATT2")
+		(net "/RX Chain/RF_RX_ATT1_ATT2")
 		(uuid "db8996a2-6cca-4727-85b5-2e88669f2ed4")
 	)
 	(segment
@@ -66628,7 +66628,7 @@
 		(width 0.6)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/Cadeia RX/AtenuadorRX2/RF_ATT_IN_INT")
+		(net "/RX Chain/AttenuatorRX2/RF_ATT_IN_INT")
 		(uuid "81637421-7fa1-4935-8d05-229b982b9346")
 	)
 	(segment
@@ -66637,7 +66637,7 @@
 		(width 0.25)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/Cadeia RX/AtenuadorRX2/RF_ATT_IN_INT")
+		(net "/RX Chain/AttenuatorRX2/RF_ATT_IN_INT")
 		(uuid "ec66e79b-4b69-443d-afda-afc7c51b0c33")
 	)
 	(segment
@@ -66654,7 +66654,7 @@
 		(width 0.25)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/Cadeia RX/RF_RX_LPF6_SW2")
+		(net "/RX Chain/RF_RX_LPF6_SW2")
 		(uuid "8b8df8d3-50df-472d-9db9-51729bbbc372")
 	)
 	(segment
@@ -66663,7 +66663,7 @@
 		(width 1.12)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/Cadeia RX/RF_RX_LPF6_SW2")
+		(net "/RX Chain/RF_RX_LPF6_SW2")
 		(uuid "c6080ddf-dc51-4ad5-a373-38288d6b2efe")
 	)
 	(arc
@@ -66673,7 +66673,7 @@
 		(width 1.12)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/Cadeia RX/RF_RX_LPF6_SW2")
+		(net "/RX Chain/RF_RX_LPF6_SW2")
 		(uuid "3e6f885f-a2a3-4e21-a8d9-10d5cb767871")
 	)
 	(arc
@@ -66683,7 +66683,7 @@
 		(width 1.12)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/Cadeia RX/RF_RX_LPF6_SW2")
+		(net "/RX Chain/RF_RX_LPF6_SW2")
 		(uuid "4be943aa-78b2-43e5-92e3-a5a9b5a59e8c")
 	)
 	(arc
@@ -66693,7 +66693,7 @@
 		(width 0.25)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/Cadeia RX/RF_RX_LPF6_SW2")
+		(net "/RX Chain/RF_RX_LPF6_SW2")
 		(uuid "89485710-e6ed-4966-b2b6-93e99a59c161")
 	)
 	(arc
@@ -66703,7 +66703,7 @@
 		(width 0.25)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/Cadeia RX/RF_RX_LPF6_SW2")
+		(net "/RX Chain/RF_RX_LPF6_SW2")
 		(uuid "cfb0aeb4-c577-42cb-86e1-f63edea7778b")
 	)
 	(arc
@@ -66713,7 +66713,7 @@
 		(width 0.25)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/Cadeia RX/RF_RX_LPF6_SW2")
+		(net "/RX Chain/RF_RX_LPF6_SW2")
 		(uuid "efd52679-9888-4a1a-ab9c-f4c6a55bc8e9")
 	)
 	(segment
@@ -66722,7 +66722,7 @@
 		(width 0.25)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/Cadeia RX/RF_RX_BYPASS")
+		(net "/RX Chain/RF_RX_BYPASS")
 		(uuid "288026ce-9244-4592-9412-15471e2b6ccf")
 	)
 	(segment
@@ -66731,7 +66731,7 @@
 		(width 0.25)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/Cadeia RX/RF_RX_BYPASS")
+		(net "/RX Chain/RF_RX_BYPASS")
 		(uuid "a844297e-66d5-4463-a263-8438257b4a60")
 	)
 	(segment
@@ -66740,7 +66740,7 @@
 		(width 1.12)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/Cadeia RX/RF_RX_BYPASS")
+		(net "/RX Chain/RF_RX_BYPASS")
 		(uuid "e9df3955-a61a-4b77-82ee-5e62f26df44d")
 	)
 	(arc
@@ -66750,7 +66750,7 @@
 		(width 0.25)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/Cadeia RX/RF_RX_BYPASS")
+		(net "/RX Chain/RF_RX_BYPASS")
 		(uuid "18556537-a85c-49ba-9b4f-e3f8583cf975")
 	)
 	(arc
@@ -66760,7 +66760,7 @@
 		(width 0.25)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/Cadeia RX/RF_RX_BYPASS")
+		(net "/RX Chain/RF_RX_BYPASS")
 		(uuid "2a0ea7b5-a9ea-42a9-ab50-f94af100e457")
 	)
 	(arc
@@ -66770,7 +66770,7 @@
 		(width 0.25)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/Cadeia RX/RF_RX_BYPASS")
+		(net "/RX Chain/RF_RX_BYPASS")
 		(uuid "7e993039-2d2a-4ce9-8775-9338a8ed7a0e")
 	)
 	(arc
@@ -66780,7 +66780,7 @@
 		(width 1.12)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/Cadeia RX/RF_RX_BYPASS")
+		(net "/RX Chain/RF_RX_BYPASS")
 		(uuid "888c4046-aec4-4dfe-bcae-525053b50795")
 	)
 	(arc
@@ -66790,7 +66790,7 @@
 		(width 0.25)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/Cadeia RX/RF_RX_BYPASS")
+		(net "/RX Chain/RF_RX_BYPASS")
 		(uuid "c45619bc-4671-42b5-9351-d47fa59dcafb")
 	)
 	(arc
@@ -66800,7 +66800,7 @@
 		(width 1.12)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/Cadeia RX/RF_RX_BYPASS")
+		(net "/RX Chain/RF_RX_BYPASS")
 		(uuid "e6e2bf50-49c1-4381-8f86-31638b97fa48")
 	)
 	(segment
@@ -66809,7 +66809,7 @@
 		(width 0.6)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/Cadeia TX/Detetor TX Isolado/RF_DET_INT")
+		(net "/TX Chain/TX Isolated Detector/RF_DET_INT")
 		(uuid "67367183-46ff-48fd-aa27-032218d74f84")
 	)
 	(segment
@@ -66818,7 +66818,7 @@
 		(width 0.28)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/Cadeia TX/Detetor TX Isolado/RF_DET_INT")
+		(net "/TX Chain/TX Isolated Detector/RF_DET_INT")
 		(uuid "c0566d8f-3139-408e-95e3-7dcfbf611955")
 	)
 	(segment
@@ -66881,7 +66881,7 @@
 		(width 0.5)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/Cadeia RX/RF_RX_DIV_J5")
+		(net "/RX Chain/RF_RX_DIV_J5")
 		(uuid "33214861-4507-43ed-a135-4ddb27ed33d1")
 	)
 	(segment
@@ -66890,7 +66890,7 @@
 		(width 1.12)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/Cadeia RX/RF_RX_DIV_J5")
+		(net "/RX Chain/RF_RX_DIV_J5")
 		(uuid "612339dd-4bdb-45b8-9492-ac0440ecaabb")
 	)
 	(segment
@@ -66899,7 +66899,7 @@
 		(width 0.6)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/Cadeia RX/RF_RX_DIV_J5")
+		(net "/RX Chain/RF_RX_DIV_J5")
 		(uuid "7955dfbb-ee87-4d33-9042-e91d604195d7")
 	)
 	(segment
@@ -66908,7 +66908,7 @@
 		(width 0.25)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/Cadeia TX/RF_TX_LPF8_SW1")
+		(net "/TX Chain/RF_TX_LPF8_SW1")
 		(uuid "5bb43568-e4a0-444a-81cf-a09b59f2b7eb")
 	)
 	(segment
@@ -66917,7 +66917,7 @@
 		(width 0.45)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/Cadeia TX/RF_TX_LPF8_SW1")
+		(net "/TX Chain/RF_TX_LPF8_SW1")
 		(uuid "ae851dc6-cc30-4845-a7d4-74941a997eb6")
 	)
 	(segment
@@ -66926,7 +66926,7 @@
 		(width 0.25)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/Cadeia TX/RF_TX_LPF8_SW1")
+		(net "/TX Chain/RF_TX_LPF8_SW1")
 		(uuid "de0f3526-7122-4963-a5db-1df22c2caa57")
 	)
 	(segment
@@ -66935,7 +66935,7 @@
 		(width 0.6)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/Cadeia TX/Sintetizador/P2")
+		(net "/TX Chain/Synthesizer/P2")
 		(uuid "491e4b09-329d-4d0f-b424-529679a74c6a")
 	)
 	(segment
@@ -66944,7 +66944,7 @@
 		(width 1.12)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/Cadeia TX/Sintetizador/P2")
+		(net "/TX Chain/Synthesizer/P2")
 		(uuid "a2fecf83-bb29-48ba-8e12-93a0856d90d1")
 	)
 	(segment
@@ -66953,7 +66953,7 @@
 		(width 1.12)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/Cadeia TX/Sintetizador/P2")
+		(net "/TX Chain/Synthesizer/P2")
 		(uuid "b42ed44a-fc41-41b8-92c0-578a72da9cfd")
 	)
 	(segment
@@ -66962,7 +66962,7 @@
 		(width 1.12)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/Cadeia TX/Sintetizador/P2")
+		(net "/TX Chain/Synthesizer/P2")
 		(uuid "c59e35df-0d9a-4e48-b6f6-121ab7e1fa16")
 	)
 	(segment
@@ -66971,7 +66971,7 @@
 		(width 0.6)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/Cadeia TX/Sintetizador/RF_DIFF_16N")
+		(net "/TX Chain/Synthesizer/RF_DIFF_16N")
 		(uuid "14852497-59d5-42f3-998f-d19141f22b7c")
 	)
 	(segment
@@ -66980,7 +66980,7 @@
 		(width 1.12)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/Cadeia TX/Sintetizador/RF_DIFF_16N")
+		(net "/TX Chain/Synthesizer/RF_DIFF_16N")
 		(uuid "630a49df-1363-476b-815c-7d730d990497")
 	)
 	(segment
@@ -66989,7 +66989,7 @@
 		(width 0.87)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/Cadeia TX/Sintetizador/RF_DIFF_16N")
+		(net "/TX Chain/Synthesizer/RF_DIFF_16N")
 		(uuid "bcbd99e4-6524-45bd-9b6a-5dd60a2bc5fc")
 	)
 	(segment
@@ -66998,7 +66998,7 @@
 		(width 0.25)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/Cadeia TX/Sintetizador/RF_DIFF_16N")
+		(net "/TX Chain/Synthesizer/RF_DIFF_16N")
 		(uuid "c6e72819-fe54-42b0-96ad-b5be6fbe1a1c")
 	)
 	(arc
@@ -67008,7 +67008,7 @@
 		(width 1.12)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/Cadeia TX/Sintetizador/RF_DIFF_16N")
+		(net "/TX Chain/Synthesizer/RF_DIFF_16N")
 		(uuid "332c6ce7-71d6-422a-8168-bd22ad5c723f")
 	)
 	(arc
@@ -67018,7 +67018,7 @@
 		(width 0.5)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/Cadeia TX/Sintetizador/RF_DIFF_16N")
+		(net "/TX Chain/Synthesizer/RF_DIFF_16N")
 		(uuid "79c9b1a8-47e6-4356-9340-923460ea3cb5")
 	)
 	(arc
@@ -67028,7 +67028,7 @@
 		(width 0.87)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/Cadeia TX/Sintetizador/RF_DIFF_16N")
+		(net "/TX Chain/Synthesizer/RF_DIFF_16N")
 		(uuid "7f68e9c9-186b-4ac4-9f50-c07e6f86c99d")
 	)
 	(arc
@@ -67038,7 +67038,7 @@
 		(width 0.25)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/Cadeia TX/Sintetizador/RF_DIFF_16N")
+		(net "/TX Chain/Synthesizer/RF_DIFF_16N")
 		(uuid "a68d5263-8c69-4ef5-9448-8ff6a02024bc")
 	)
 	(segment
@@ -67047,7 +67047,7 @@
 		(width 1.17)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/Cadeia TX/Sintetizador/P12")
+		(net "/TX Chain/Synthesizer/P12")
 		(uuid "31d99078-d8b4-4bb2-b5c2-db3477c96f01")
 	)
 	(segment
@@ -67056,7 +67056,7 @@
 		(width 1.17)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/Cadeia TX/Sintetizador/P12")
+		(net "/TX Chain/Synthesizer/P12")
 		(uuid "8aaf8d85-467d-4583-bc67-04c276abde61")
 	)
 	(segment
@@ -67065,7 +67065,7 @@
 		(width 1.17)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/Cadeia TX/Sintetizador/P12")
+		(net "/TX Chain/Synthesizer/P12")
 		(uuid "979bbdb0-1cc6-49b5-85d1-f696a67f49da")
 	)
 	(segment
@@ -67074,7 +67074,7 @@
 		(width 0.6)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/Cadeia TX/Sintetizador/P12")
+		(net "/TX Chain/Synthesizer/P12")
 		(uuid "c4a2a5e9-8428-4b89-8fd0-9eb506c4544f")
 	)
 	(segment
@@ -67083,7 +67083,7 @@
 		(width 0.62)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/Cadeia RX/RF_RX_ANT_LNA")
+		(net "/RX Chain/RF_RX_ANT_LNA")
 		(uuid "1a34c060-31a6-445d-873f-8ca2e5a20898")
 	)
 	(segment
@@ -67092,7 +67092,7 @@
 		(width 1.12)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/Cadeia RX/RF_RX_ANT_LNA")
+		(net "/RX Chain/RF_RX_ANT_LNA")
 		(uuid "5264c390-276a-42cf-b3d4-b05797a4bb3b")
 	)
 	(segment
@@ -67101,7 +67101,7 @@
 		(width 0.25)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/Cadeia RX/RF_RX_ANT_LNA")
+		(net "/RX Chain/RF_RX_ANT_LNA")
 		(uuid "59974717-ca75-4937-ae34-6450629929f2")
 	)
 	(segment
@@ -67110,7 +67110,7 @@
 		(width 1.12)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/Cadeia RX/RF_RX_ANT_LNA")
+		(net "/RX Chain/RF_RX_ANT_LNA")
 		(uuid "eefef762-6986-44e1-ac6f-eb5a7f2bdf69")
 	)
 	(segment
@@ -67119,7 +67119,7 @@
 		(width 0.25)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/Cadeia RX/RF_RX_ANT_LNA")
+		(net "/RX Chain/RF_RX_ANT_LNA")
 		(uuid "f09c3a49-ad89-466a-83fa-860f72ba1dfb")
 	)
 	(segment
@@ -67128,7 +67128,7 @@
 		(width 0.5)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/Cadeia RX/RF_RX_ANT_LNA")
+		(net "/RX Chain/RF_RX_ANT_LNA")
 		(uuid "fa94b8a3-85ca-4994-8be0-55afbc7d8156")
 	)
 	(segment
@@ -67137,7 +67137,7 @@
 		(width 0.6)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/Cadeia TX/Sintetizador/P11")
+		(net "/TX Chain/Synthesizer/P11")
 		(uuid "14c8e840-dc0d-4ae5-9883-bb3466b67dbb")
 	)
 	(segment
@@ -67146,7 +67146,7 @@
 		(width 1.17)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/Cadeia TX/Sintetizador/P11")
+		(net "/TX Chain/Synthesizer/P11")
 		(uuid "54fd7202-0bf3-4118-97bd-b96f910efa7d")
 	)
 	(segment
@@ -67155,7 +67155,7 @@
 		(width 1.17)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/Cadeia TX/Sintetizador/P11")
+		(net "/TX Chain/Synthesizer/P11")
 		(uuid "5a5ed2ff-a8ff-4ed5-a23a-b937ab4f127a")
 	)
 	(segment
@@ -67164,7 +67164,7 @@
 		(width 1.17)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/Cadeia TX/Sintetizador/P11")
+		(net "/TX Chain/Synthesizer/P11")
 		(uuid "8027de2d-b7d6-4513-b09a-a192001b60b8")
 	)
 	(segment
@@ -67173,7 +67173,7 @@
 		(width 0.25)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/Cadeia TX/Sintetizador/RF_DIFF_8P")
+		(net "/TX Chain/Synthesizer/RF_DIFF_8P")
 		(uuid "5bca186d-60bd-45b8-b85c-c8cdaed0d554")
 	)
 	(segment
@@ -67182,7 +67182,7 @@
 		(width 1.12)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/Cadeia TX/Sintetizador/RF_DIFF_8P")
+		(net "/TX Chain/Synthesizer/RF_DIFF_8P")
 		(uuid "86657ac7-2bad-46f3-a543-67e341412848")
 	)
 	(segment
@@ -67191,7 +67191,7 @@
 		(width 1.12)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/Cadeia TX/Sintetizador/RF_DIFF_8P")
+		(net "/TX Chain/Synthesizer/RF_DIFF_8P")
 		(uuid "b8f62915-41f5-4956-99e2-6536aa5b144f")
 	)
 	(segment
@@ -67200,7 +67200,7 @@
 		(width 0.87)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/Cadeia TX/Sintetizador/RF_DIFF_8P")
+		(net "/TX Chain/Synthesizer/RF_DIFF_8P")
 		(uuid "bc266a25-db92-4359-b2e4-d015186985d7")
 	)
 	(segment
@@ -67209,7 +67209,7 @@
 		(width 0.87)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/Cadeia TX/Sintetizador/RF_DIFF_8P")
+		(net "/TX Chain/Synthesizer/RF_DIFF_8P")
 		(uuid "c0820ce0-6b92-4c6d-a48d-2adba3a3854e")
 	)
 	(segment
@@ -67218,7 +67218,7 @@
 		(width 0.6)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/Cadeia TX/Sintetizador/RF_DIFF_8P")
+		(net "/TX Chain/Synthesizer/RF_DIFF_8P")
 		(uuid "d4d780ec-312b-42f8-a39a-6e3f2378a3a2")
 	)
 	(arc
@@ -67228,7 +67228,7 @@
 		(width 1.12)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/Cadeia TX/Sintetizador/RF_DIFF_8P")
+		(net "/TX Chain/Synthesizer/RF_DIFF_8P")
 		(uuid "12959f96-c1dc-4b84-bca5-a530a6ee4156")
 	)
 	(arc
@@ -67238,7 +67238,7 @@
 		(width 0.5)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/Cadeia TX/Sintetizador/RF_DIFF_8P")
+		(net "/TX Chain/Synthesizer/RF_DIFF_8P")
 		(uuid "4309091a-f76d-4467-a222-a0c39cd2d93a")
 	)
 	(arc
@@ -67248,7 +67248,7 @@
 		(width 0.25)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/Cadeia TX/Sintetizador/RF_DIFF_8P")
+		(net "/TX Chain/Synthesizer/RF_DIFF_8P")
 		(uuid "82b15f3d-c2d0-4301-a6f2-367cfd8132c9")
 	)
 	(arc
@@ -67258,7 +67258,7 @@
 		(width 0.25)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/Cadeia TX/Sintetizador/RF_DIFF_8P")
+		(net "/TX Chain/Synthesizer/RF_DIFF_8P")
 		(uuid "c0533ac7-11f3-4876-8d63-5b9ae268cf54")
 	)
 	(arc
@@ -67268,7 +67268,7 @@
 		(width 0.87)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/Cadeia TX/Sintetizador/RF_DIFF_8P")
+		(net "/TX Chain/Synthesizer/RF_DIFF_8P")
 		(uuid "d8e3a61c-c020-4609-9c34-ec146db52397")
 	)
 	(arc
@@ -67278,7 +67278,7 @@
 		(width 0.87)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/Cadeia TX/Sintetizador/RF_DIFF_8P")
+		(net "/TX Chain/Synthesizer/RF_DIFF_8P")
 		(uuid "e22d20d1-50a2-4251-a0ea-c3df6162b8b5")
 	)
 	(segment
@@ -67311,7 +67311,7 @@
 		(width 0.45)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/Cadeia RX/RF_RX_LPF8_SW1")
+		(net "/RX Chain/RF_RX_LPF8_SW1")
 		(uuid "0de57138-7371-4079-a95c-6bacac850806")
 	)
 	(segment
@@ -67320,7 +67320,7 @@
 		(width 0.25)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/Cadeia RX/RF_RX_LPF8_SW1")
+		(net "/RX Chain/RF_RX_LPF8_SW1")
 		(uuid "4bd198ba-482d-404c-8fbb-be41d74bab08")
 	)
 	(segment
@@ -67329,7 +67329,7 @@
 		(width 0.25)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/Cadeia RX/RF_RX_LPF8_SW1")
+		(net "/RX Chain/RF_RX_LPF8_SW1")
 		(uuid "c352c34a-c592-4c94-b4e4-9c9b99020fb1")
 	)
 	(segment
@@ -67338,7 +67338,7 @@
 		(width 1.12)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/Cadeia RX/RF_RX_SW1_LPF6")
+		(net "/RX Chain/RF_RX_SW1_LPF6")
 		(uuid "a52b47c9-4077-4a48-8c20-8a390e862fce")
 	)
 	(segment
@@ -67347,7 +67347,7 @@
 		(width 0.25)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/Cadeia RX/RF_RX_SW1_LPF6")
+		(net "/RX Chain/RF_RX_SW1_LPF6")
 		(uuid "f2c5c71a-0705-4863-8a25-33854fd91108")
 	)
 	(arc
@@ -67357,7 +67357,7 @@
 		(width 1.12)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/Cadeia RX/RF_RX_SW1_LPF6")
+		(net "/RX Chain/RF_RX_SW1_LPF6")
 		(uuid "1c76ae78-cb71-4a5e-b27f-0c27dcab11c8")
 	)
 	(arc
@@ -67367,7 +67367,7 @@
 		(width 1.12)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/Cadeia RX/RF_RX_SW1_LPF6")
+		(net "/RX Chain/RF_RX_SW1_LPF6")
 		(uuid "a068d41d-0061-4470-9833-89d5f2b57051")
 	)
 	(arc
@@ -67377,7 +67377,7 @@
 		(width 0.25)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/Cadeia RX/RF_RX_SW1_LPF6")
+		(net "/RX Chain/RF_RX_SW1_LPF6")
 		(uuid "cffab0d6-5e8a-40b3-8bcc-455594e65b20")
 	)
 	(arc
@@ -67387,7 +67387,7 @@
 		(width 0.25)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/Cadeia RX/RF_RX_SW1_LPF6")
+		(net "/RX Chain/RF_RX_SW1_LPF6")
 		(uuid "e32056d8-babe-498b-be49-8ff229a6d47a")
 	)
 	(arc
@@ -67397,7 +67397,7 @@
 		(width 0.25)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/Cadeia RX/RF_RX_SW1_LPF6")
+		(net "/RX Chain/RF_RX_SW1_LPF6")
 		(uuid "e47f5712-549e-431a-a15b-61d72cc0243d")
 	)
 	(segment
@@ -67406,7 +67406,7 @@
 		(width 0.5)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/Cadeia RX/Divisor/RF_DIV_IN_INT")
+		(net "/RX Chain/Divider/RF_DIV_IN_INT")
 		(uuid "b2ee9fc2-a5b6-430b-adc4-38495f851d75")
 	)
 	(segment
@@ -67415,7 +67415,7 @@
 		(width 0.62)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/Cadeia RX/Divisor/RF_DIV_IN_INT")
+		(net "/RX Chain/Divider/RF_DIV_IN_INT")
 		(uuid "e29d40ef-6a33-41f3-ad89-e505e5ba8661")
 	)
 	(segment
@@ -67451,7 +67451,7 @@
 		(width 1.12)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/Cadeia TX/RF_TX_SYN_ATT")
+		(net "/TX Chain/RF_TX_SYN_ATT")
 		(uuid "0856a079-8234-4cbe-8e24-c41f9461c3c0")
 	)
 	(segment
@@ -67460,7 +67460,7 @@
 		(width 0.356)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/Cadeia TX/RF_TX_SYN_ATT")
+		(net "/TX Chain/RF_TX_SYN_ATT")
 		(uuid "2ed794e3-4520-47b7-85f2-6ba1b6aa0dad")
 	)
 	(segment
@@ -67469,7 +67469,7 @@
 		(width 0.62)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/Cadeia TX/RF_TX_SYN_ATT")
+		(net "/TX Chain/RF_TX_SYN_ATT")
 		(uuid "4f068b98-ac07-4d1c-a06e-6e4c26ed3f47")
 	)
 	(segment
@@ -67478,7 +67478,7 @@
 		(width 0.25)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/Cadeia TX/Atenuador/RF_ATT_IN_INT")
+		(net "/TX Chain/Attenuator/RF_ATT_IN_INT")
 		(uuid "519cc03b-4c9a-4a71-b2e1-cadf7f0743a8")
 	)
 	(segment
@@ -67487,7 +67487,7 @@
 		(width 0.6)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/Cadeia TX/Atenuador/RF_ATT_IN_INT")
+		(net "/TX Chain/Attenuator/RF_ATT_IN_INT")
 		(uuid "ebf6f67d-9b06-413b-b148-87b8ce2e52ea")
 	)
 	(segment
@@ -67496,7 +67496,7 @@
 		(width 0.356)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/Cadeia TX/Sintetizador/RF_DIFF_BAL_N")
+		(net "/TX Chain/Synthesizer/RF_DIFF_BAL_N")
 		(uuid "d235e955-6412-4a76-b553-3ee30b50a740")
 	)
 	(segment
@@ -67543,7 +67543,7 @@
 		(width 0.25)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/Cadeia TX/Sintetizador/RF_DIFF_32N")
+		(net "/TX Chain/Synthesizer/RF_DIFF_32N")
 		(uuid "031c63ba-2d49-463a-b80e-5e844a4dbcb0")
 	)
 	(segment
@@ -67552,7 +67552,7 @@
 		(width 0.6)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/Cadeia TX/Sintetizador/RF_DIFF_32N")
+		(net "/TX Chain/Synthesizer/RF_DIFF_32N")
 		(uuid "05ab6883-0c29-4b80-893f-86995a0009ac")
 	)
 	(segment
@@ -67561,7 +67561,7 @@
 		(width 0.87)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/Cadeia TX/Sintetizador/RF_DIFF_32N")
+		(net "/TX Chain/Synthesizer/RF_DIFF_32N")
 		(uuid "0b071a8d-f085-46d3-aa39-5e40687cbb36")
 	)
 	(segment
@@ -67570,7 +67570,7 @@
 		(width 1.17)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/Cadeia TX/Sintetizador/RF_DIFF_32N")
+		(net "/TX Chain/Synthesizer/RF_DIFF_32N")
 		(uuid "60c63f41-ec98-461f-9b51-d8618e15f483")
 	)
 	(arc
@@ -67580,7 +67580,7 @@
 		(width 0.87)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/Cadeia TX/Sintetizador/RF_DIFF_32N")
+		(net "/TX Chain/Synthesizer/RF_DIFF_32N")
 		(uuid "21c06345-2820-484c-8c12-9d58130dca59")
 	)
 	(arc
@@ -67590,7 +67590,7 @@
 		(width 0.5)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/Cadeia TX/Sintetizador/RF_DIFF_32N")
+		(net "/TX Chain/Synthesizer/RF_DIFF_32N")
 		(uuid "2f6858a0-9359-4cfe-a1ed-6cd9f295fb2e")
 	)
 	(arc
@@ -67600,7 +67600,7 @@
 		(width 1.17)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/Cadeia TX/Sintetizador/RF_DIFF_32N")
+		(net "/TX Chain/Synthesizer/RF_DIFF_32N")
 		(uuid "36126c3d-1e3c-4ca6-a98e-0819667b4e1f")
 	)
 	(arc
@@ -67610,7 +67610,7 @@
 		(width 1.17)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/Cadeia TX/Sintetizador/RF_DIFF_32N")
+		(net "/TX Chain/Synthesizer/RF_DIFF_32N")
 		(uuid "4e216aeb-232d-4648-ba1a-19d4c9770a92")
 	)
 	(arc
@@ -67620,7 +67620,7 @@
 		(width 0.87)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/Cadeia TX/Sintetizador/RF_DIFF_32N")
+		(net "/TX Chain/Synthesizer/RF_DIFF_32N")
 		(uuid "c57d92b6-4b46-406f-a0cb-294e0b247c88")
 	)
 	(arc
@@ -67630,7 +67630,7 @@
 		(width 0.87)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/Cadeia TX/Sintetizador/RF_DIFF_32N")
+		(net "/TX Chain/Synthesizer/RF_DIFF_32N")
 		(uuid "ca06f1c1-042a-4831-a12a-10725444f45c")
 	)
 	(arc
@@ -67640,7 +67640,7 @@
 		(width 0.25)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/Cadeia TX/Sintetizador/RF_DIFF_32N")
+		(net "/TX Chain/Synthesizer/RF_DIFF_32N")
 		(uuid "e01ee8fb-a5e5-4fe5-8432-3cceb43db5b8")
 	)
 	(segment
@@ -67649,7 +67649,7 @@
 		(width 1.17)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/Cadeia TX/Sintetizador/RF_DIFF_32P")
+		(net "/TX Chain/Synthesizer/RF_DIFF_32P")
 		(uuid "0131f365-bcec-4d0d-9f8e-958bc0006760")
 	)
 	(segment
@@ -67658,7 +67658,7 @@
 		(width 0.87)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/Cadeia TX/Sintetizador/RF_DIFF_32P")
+		(net "/TX Chain/Synthesizer/RF_DIFF_32P")
 		(uuid "1737999e-c8fa-494f-b9e1-396e6d76b124")
 	)
 	(segment
@@ -67667,7 +67667,7 @@
 		(width 0.6)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/Cadeia TX/Sintetizador/RF_DIFF_32P")
+		(net "/TX Chain/Synthesizer/RF_DIFF_32P")
 		(uuid "345d4af5-3fbf-4715-a90d-255124a1bb30")
 	)
 	(segment
@@ -67676,7 +67676,7 @@
 		(width 1.17)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/Cadeia TX/Sintetizador/RF_DIFF_32P")
+		(net "/TX Chain/Synthesizer/RF_DIFF_32P")
 		(uuid "ad12d8b3-54b5-4d1a-bd2c-11bd0bc03cba")
 	)
 	(segment
@@ -67685,7 +67685,7 @@
 		(width 0.25)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/Cadeia TX/Sintetizador/RF_DIFF_32P")
+		(net "/TX Chain/Synthesizer/RF_DIFF_32P")
 		(uuid "ee9ca268-e260-446f-b6f5-35b0f7fb5e97")
 	)
 	(arc
@@ -67695,7 +67695,7 @@
 		(width 0.87)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/Cadeia TX/Sintetizador/RF_DIFF_32P")
+		(net "/TX Chain/Synthesizer/RF_DIFF_32P")
 		(uuid "0b6fb372-4e96-4aa3-b716-820bc41e2648")
 	)
 	(arc
@@ -67705,7 +67705,7 @@
 		(width 0.87)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/Cadeia TX/Sintetizador/RF_DIFF_32P")
+		(net "/TX Chain/Synthesizer/RF_DIFF_32P")
 		(uuid "1c688da4-895b-45f0-bce0-967031464ee8")
 	)
 	(arc
@@ -67715,7 +67715,7 @@
 		(width 0.25)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/Cadeia TX/Sintetizador/RF_DIFF_32P")
+		(net "/TX Chain/Synthesizer/RF_DIFF_32P")
 		(uuid "26c18c58-0045-461c-a3e8-dbc4055a0d66")
 	)
 	(arc
@@ -67725,7 +67725,7 @@
 		(width 1.17)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/Cadeia TX/Sintetizador/RF_DIFF_32P")
+		(net "/TX Chain/Synthesizer/RF_DIFF_32P")
 		(uuid "a41e4fd6-0bb6-4d96-8a89-d0da3aa5d9b8")
 	)
 	(arc
@@ -67735,7 +67735,7 @@
 		(width 0.87)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/Cadeia TX/Sintetizador/RF_DIFF_32P")
+		(net "/TX Chain/Synthesizer/RF_DIFF_32P")
 		(uuid "b7a9a518-9a2d-49f5-8b89-cf78c56e33d1")
 	)
 	(arc
@@ -67745,7 +67745,7 @@
 		(width 0.5)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/Cadeia TX/Sintetizador/RF_DIFF_32P")
+		(net "/TX Chain/Synthesizer/RF_DIFF_32P")
 		(uuid "bc2cb344-3506-4caf-b92b-c03bfae08770")
 	)
 	(segment
@@ -67837,7 +67837,7 @@
 		(width 0.24)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/Cadeia RX/RF_RX_DIV_ATT1")
+		(net "/RX Chain/RF_RX_DIV_ATT1")
 		(uuid "1357624b-3b76-44d0-9e00-eb95a770895a")
 	)
 	(segment
@@ -67846,7 +67846,7 @@
 		(width 0.24)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/Cadeia RX/RF_RX_DIV_ATT1")
+		(net "/RX Chain/RF_RX_DIV_ATT1")
 		(uuid "61bf3b46-06cc-430f-ab69-95c7f524b6e2")
 	)
 	(segment
@@ -67855,7 +67855,7 @@
 		(width 0.62)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/Cadeia RX/RF_RX_DIV_ATT1")
+		(net "/RX Chain/RF_RX_DIV_ATT1")
 		(uuid "ce3156af-5fa9-44cc-b98b-b362893b6604")
 	)
 	(segment
@@ -67864,7 +67864,7 @@
 		(width 0.62)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/Cadeia RX/RF_RX_DIV_ATT1")
+		(net "/RX Chain/RF_RX_DIV_ATT1")
 		(uuid "d67d4909-078f-4732-8649-24cd10d1d650")
 	)
 	(arc
@@ -67874,7 +67874,7 @@
 		(width 0.62)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/Cadeia RX/RF_RX_DIV_ATT1")
+		(net "/RX Chain/RF_RX_DIV_ATT1")
 		(uuid "244d0dec-0463-4cb7-93fe-8969221fd990")
 	)
 	(arc
@@ -67884,7 +67884,7 @@
 		(width 0.24)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/Cadeia RX/RF_RX_DIV_ATT1")
+		(net "/RX Chain/RF_RX_DIV_ATT1")
 		(uuid "71ec8333-a558-44f3-b71a-8c2fb510fbf3")
 	)
 	(segment
@@ -67893,7 +67893,7 @@
 		(width 0.6)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/Cadeia RX/AtenuadorRX1/RF_ATT_IN_INT")
+		(net "/RX Chain/AttenuatorRX1/RF_ATT_IN_INT")
 		(uuid "5aacd58c-5c57-4731-b424-ab9728af0efa")
 	)
 	(segment
@@ -67902,7 +67902,7 @@
 		(width 0.25)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/Cadeia RX/AtenuadorRX1/RF_ATT_IN_INT")
+		(net "/RX Chain/AttenuatorRX1/RF_ATT_IN_INT")
 		(uuid "ea9dfd51-6738-4831-87d9-89d22d34e613")
 	)
 	(segment
@@ -67911,7 +67911,7 @@
 		(width 1.12)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/Cadeia TX/RF_TX_ATT_AMP")
+		(net "/TX Chain/RF_TX_ATT_AMP")
 		(uuid "4b70681a-d0c1-4c2f-9def-7685044079c0")
 	)
 	(segment
@@ -67920,7 +67920,7 @@
 		(width 0.25)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/Cadeia TX/RF_TX_ATT_AMP")
+		(net "/TX Chain/RF_TX_ATT_AMP")
 		(uuid "69221768-1e02-4647-bf58-7e447185e88d")
 	)
 	(segment
@@ -67929,7 +67929,7 @@
 		(width 1.12)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/Cadeia TX/RF_TX_ATT_AMP")
+		(net "/TX Chain/RF_TX_ATT_AMP")
 		(uuid "7358b6b0-cbc1-4b74-a024-0d20f39fd61d")
 	)
 	(segment
@@ -67938,7 +67938,7 @@
 		(width 0.62)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/Cadeia TX/RF_TX_ATT_AMP")
+		(net "/TX Chain/RF_TX_ATT_AMP")
 		(uuid "a4ed4da3-b6d9-4aa9-bd0f-991b251eadd0")
 	)
 	(segment
@@ -67947,7 +67947,7 @@
 		(width 0.62)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/Cadeia TX/RF_TX_ATT_AMP")
+		(net "/TX Chain/RF_TX_ATT_AMP")
 		(uuid "b46af9b4-3547-4c76-a3be-2e2a1ef2c769")
 	)
 	(arc
@@ -67957,7 +67957,7 @@
 		(width 1.12)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/Cadeia TX/RF_TX_ATT_AMP")
+		(net "/TX Chain/RF_TX_ATT_AMP")
 		(uuid "8ff77e84-648b-45e2-baca-da98677b4f9f")
 	)
 	(segment
@@ -67966,7 +67966,7 @@
 		(width 0.28)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/Cadeia RX/Detetor RX/RF_DET_INT")
+		(net "/RX Chain/RX Detector/RF_DET_INT")
 		(uuid "10148f1b-a84d-435e-9f25-f56a4ddd7f54")
 	)
 	(segment
@@ -67975,7 +67975,7 @@
 		(width 0.6)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/Cadeia RX/Detetor RX/RF_DET_INT")
+		(net "/RX Chain/RX Detector/RF_DET_INT")
 		(uuid "7ddc6de0-07fb-4bdb-8096-d2c130785421")
 	)
 	(segment
@@ -67984,7 +67984,7 @@
 		(width 0.25)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/Cadeia TX/RF_TX_BYPASS")
+		(net "/TX Chain/RF_TX_BYPASS")
 		(uuid "17aa269a-e8db-47d2-ab29-f3a2b4f163cb")
 	)
 	(segment
@@ -67993,7 +67993,7 @@
 		(width 1.12)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/Cadeia TX/RF_TX_BYPASS")
+		(net "/TX Chain/RF_TX_BYPASS")
 		(uuid "6f4ac61c-338b-4a4b-90bc-876f0d9e4a08")
 	)
 	(segment
@@ -68002,7 +68002,7 @@
 		(width 0.25)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/Cadeia TX/RF_TX_BYPASS")
+		(net "/TX Chain/RF_TX_BYPASS")
 		(uuid "7588c562-2315-4c67-9ff4-25528d2ee346")
 	)
 	(arc
@@ -68012,7 +68012,7 @@
 		(width 0.25)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/Cadeia TX/RF_TX_BYPASS")
+		(net "/TX Chain/RF_TX_BYPASS")
 		(uuid "0c2bf66e-fd8b-4ada-b959-a0631196daf6")
 	)
 	(arc
@@ -68022,7 +68022,7 @@
 		(width 0.25)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/Cadeia TX/RF_TX_BYPASS")
+		(net "/TX Chain/RF_TX_BYPASS")
 		(uuid "52ffe7bd-a513-4774-af6e-f25d54f76d45")
 	)
 	(arc
@@ -68032,7 +68032,7 @@
 		(width 1.12)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/Cadeia TX/RF_TX_BYPASS")
+		(net "/TX Chain/RF_TX_BYPASS")
 		(uuid "57e5989d-ae7b-42a5-8ddf-eff721cf3cc6")
 	)
 	(arc
@@ -68042,7 +68042,7 @@
 		(width 0.25)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/Cadeia TX/RF_TX_BYPASS")
+		(net "/TX Chain/RF_TX_BYPASS")
 		(uuid "66fda1bb-6252-4d2a-b866-a0bb1152c428")
 	)
 	(arc
@@ -68052,7 +68052,7 @@
 		(width 1.12)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/Cadeia TX/RF_TX_BYPASS")
+		(net "/TX Chain/RF_TX_BYPASS")
 		(uuid "8cbe81a4-9659-4634-89ef-508c7d7f0d5b")
 	)
 	(arc
@@ -68062,7 +68062,7 @@
 		(width 0.25)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/Cadeia TX/RF_TX_BYPASS")
+		(net "/TX Chain/RF_TX_BYPASS")
 		(uuid "f583b4f0-03eb-4f26-98e9-98fbd11116ee")
 	)
 	(segment
@@ -68071,7 +68071,7 @@
 		(width 0.356)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/Cadeia TX/Sintetizador/RF_DIFF_BAL_P")
+		(net "/TX Chain/Synthesizer/RF_DIFF_BAL_P")
 		(uuid "3c10335d-7688-4f78-945d-6e0d6455a4b9")
 	)
 	(zone

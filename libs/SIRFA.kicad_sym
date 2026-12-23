@@ -504,7 +504,7 @@
 					)
 				)
 			)
-			(property "Description" "Sintetizador PLL+VCO 4-8 GHz (RF8x), 8-16 GHz (RF16x), 16-32 GHz (RF32x), LGA-48+EP"
+			(property "Description" "PLL+VCO synthesizer 4-8 GHz (RF8x), 8-16 GHz (RF16x), 16-32 GHz (RF32x), LGA-48+EP"
 				(at 0 -49.53 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1462,7 +1462,7 @@
 					)
 				)
 			)
-			(property "Description" "Sintetizador PLL+VCO 4-8 GHz (RF8x), 8-16 GHz (RF16x), LGA-48+EP"
+			(property "Description" "PLL+VCO synthesizer 4-8 GHz (RF8x), 8-16 GHz (RF16x), LGA-48+EP"
 				(at 0 -49.53 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -3097,7 +3097,7 @@
 					)
 				)
 			)
-			(property "Description" "Acoplador direcional 4-8 GHz, 20 dB, Knowles DLI. Pinos com a funcao da configuracao 1."
+			(property "Description" "Directional coupler 4-8 GHz, 20 dB, Knowles DLI. Pins named after configuration 1."
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -5177,7 +5177,7 @@
 					)
 				)
 			)
-			(property "Description" "Divisor resistivo de 2 vias, DC-20 GHz, 50 ohm, flip chip (Knowles/DLI)"
+			(property "Description" "2-way resistive divider, DC-20 GHz, 50 ohm, flip chip (Knowles/DLI)"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)

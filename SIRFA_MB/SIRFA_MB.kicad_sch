@@ -5,7 +5,7 @@
 	(uuid "d8a1e6bb-900b-467b-b9ac-6892da177175")
 	(paper "A4")
 	(title_block
-		(title "System of Interrogation via RF for Autentication")
+		(title "System of Interrogation via RF for Authentication")
 		(date "2026-12-22")
 		(rev "0.6")
 		(company "University of Leiria e Oeste - School of Technology and Management")
@@ -3820,7 +3820,7 @@
 			(color 0 0 0 0)
 		)
 		(uuid "429ba5c1-b703-5ec6-ac80-df8d630b7f8f")
-		(property "Sheetname" "Reguladores baixo ruído"
+		(property "Sheetname" "Low-noise regulators"
 			(at 203.2 116.14 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3996,7 +3996,7 @@
 			(color 0 0 0 0)
 		)
 		(uuid "770efc34-4096-4802-a4cc-f5fa8244b1cc")
-		(property "Sheetname" "Periféricos"
+		(property "Sheetname" "Peripherals"
 			(at 30.48 17.08 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4502,7 +4502,7 @@
 			(color 0 0 0 0)
 		)
 		(uuid "997682cd-7428-42fa-b83a-42f4abf52d01")
-		(property "Sheetname" "Alimentação"
+		(property "Sheetname" "Power supply"
 			(at 30.48 159.32 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4658,7 +4658,7 @@
 			(color 0 0 0 0)
 		)
 		(uuid "9c8319d1-bae5-429a-9006-0daab81fcd27")
-		(property "Sheetname" "Controlo"
+		(property "Sheetname" "Control"
 			(at 119.38 17.08 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5624,7 +5624,7 @@
 			(color 0 0 0 0)
 		)
 		(uuid "cba33395-85ea-44e2-a5a7-66063256de42")
-		(property "Sheetname" "Conectores"
+		(property "Sheetname" "Connectors"
 			(at 203.2 17.08 0)
 			(show_name no)
 			(do_not_autoplace no)

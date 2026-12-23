@@ -1,5 +1,5 @@
 (footprint "FPC06076" (version 20240108) (generator "manual") (layer "F.Cu")
-  (descr "Knowles DLI FPC06076, acoplador direcional 4-8 GHz 20 dB, 4.318x2.032 mm. Pads e folgas do Recommended PCB Layout (R.012, R.025, .170 x .080 in). Vias de massa nao cotadas no datasheet.")
+  (descr "Knowles DLI FPC06076, directional coupler 4-8 GHz 20 dB, 4.318x2.032 mm. Pads and clearances from the Recommended PCB Layout (R.012, R.025, .170 x .080 in). Ground vias not dimensioned in the datasheet.")
   (tags "directional coupler DLI Knowles FPC06076")
   (attr smd)
   (fp_text reference "REF**" (at 0 -3.2) (layer "F.SilkS") (effects (font (size 0.8 0.8) (thickness 0.12))))

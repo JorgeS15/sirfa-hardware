@@ -5,7 +5,7 @@
 	(uuid "cbeadcab-4509-44a3-8fda-fdf3d2b851ff")
 	(paper "A4")
 	(title_block
-		(title "System of Interrogation via RF for Autentication")
+		(title "System of Interrogation via RF for Authentication")
 		(date "2026-12-11")
 		(rev "0.9")
 		(company "University of Leiria e Oeste - School of Technology and Management")
@@ -1377,7 +1377,7 @@
 			(color 0 0 0 0)
 		)
 		(uuid "07add5ed-0afa-45a1-ac76-af58932d45b2")
-		(property "Sheetname" "AmplificadorTX"
+		(property "Sheetname" "AmplifierTX"
 			(at 83.82 65.3284 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1454,7 +1454,7 @@
 			(color 0 0 0 0)
 		)
 		(uuid "300185d6-9a08-43e5-b93c-377f43705bf4")
-		(property "Sheetname" "InterruptorTX2"
+		(property "Sheetname" "SwitchTX2"
 			(at 187.96 65.3284 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1638,7 +1638,7 @@
 			(color 0 0 0 0)
 		)
 		(uuid "4223e6c2-1092-4c7f-a736-2e70bdffac65")
-		(property "Sheetname" "Sintetizador"
+		(property "Sheetname" "Synthesizer"
 			(at 20.32 65.3284 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1775,7 +1775,7 @@
 			(color 0 0 0 0)
 		)
 		(uuid "42464655-67fd-4f36-94cb-f211da2a238a")
-		(property "Sheetname" "AntenaTX"
+		(property "Sheetname" "AntennaTX"
 			(at 241.3 65.3284 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1832,7 +1832,7 @@
 			(color 0 0 0 0)
 		)
 		(uuid "650f5a2c-df3c-4982-ab94-4ea2b19b9b92")
-		(property "Sheetname" "Detetor TX Acoplado"
+		(property "Sheetname" "TX Coupled Detector"
 			(at 217.17 95.8084 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1929,7 +1929,7 @@
 			(color 0 0 0 0)
 		)
 		(uuid "9f6dd8a8-613d-44a5-85f3-d8dd149acdac")
-		(property "Sheetname" "Acoplador Direcional"
+		(property "Sheetname" "Directional Coupler"
 			(at 218.44 65.3284 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2016,7 +2016,7 @@
 			(color 0 0 0 0)
 		)
 		(uuid "c758c63b-b9fe-4a1f-b5d1-e4f04100be1e")
-		(property "Sheetname" "Detetor TX Isolado"
+		(property "Sheetname" "TX Isolated Detector"
 			(at 176.53 95.8084 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2113,7 +2113,7 @@
 			(color 0 0 0 0)
 		)
 		(uuid "c7630435-c63d-4a6d-ac17-3974554e11f4")
-		(property "Sheetname" "InterruptorTX1"
+		(property "Sheetname" "SwitchTX1"
 			(at 134.62 65.3284 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2230,7 +2230,7 @@
 			(color 0 0 0 0)
 		)
 		(uuid "cd7811b3-e835-4571-bdab-2b461031ef8f")
-		(property "Sheetname" "Atenuador"
+		(property "Sheetname" "Attenuator"
 			(at 55.88 65.3284 0)
 			(show_name no)
 			(do_not_autoplace no)

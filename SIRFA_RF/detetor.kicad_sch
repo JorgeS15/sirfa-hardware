@@ -5,7 +5,7 @@
 	(uuid "6a6d39ad-0eda-496a-a013-9d7bc6335fd9")
 	(paper "A4")
 	(title_block
-		(title "System of Interrogation via RF for Autentication")
+		(title "System of Interrogation via RF for Authentication")
 		(date "2026-12-11")
 		(rev "0.9")
 		(company "University of Leiria e Oeste - School of Technology and Management")
@@ -1167,7 +1167,7 @@
 			(embedded_fonts no)
 		)
 	)
-	(text "Linha RF de 50 Ohm"
+	(text "50 Ohm RF line"
 		(exclude_from_sim no)
 		(at 104.14 95.25 0)
 		(effects
@@ -1179,7 +1179,7 @@
 		)
 		(uuid "1ea9402e-0246-4810-94d3-da99e0a75060")
 	)
-	(text "Modo\nMedição"
+	(text "Measurement\nMode"
 		(exclude_from_sim no)
 		(at 158.75 90.17 0)
 		(effects
@@ -1203,7 +1203,7 @@
 		)
 		(uuid "7da69744-c40c-4243-b102-d8f3d78b6fda")
 	)
-	(text "Compensação\nTemperatura"
+	(text "Temperature\nCompensation"
 		(exclude_from_sim no)
 		(at 167.64 67.564 0)
 		(effects

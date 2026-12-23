@@ -1,49 +1,50 @@
-# SIRFA: hardware do leitor
+# SIRFA: reader hardware
 
-**SIRFA** (*Sistema de Interrogação por Radiofrequência para Autenticação*) é um leitor portátil de autenticação.
+[Versão portuguesa](README_pt.md)
 
-O leitor emite um tom de cada vez entre **4 e 8 GHz** pela antena TX e mede a potência recebida na antena RX com um detetor de potência. Este repositório contém os esquemas e a PCB do leitor, desenhados em KiCad.
+**SIRFA** (*System of Interrogation via RF for Authentication*) is a portable authentication reader.
 
-## Estrutura
+The reader sends one tone at a time between **4 and 8 GHz** through the TX antenna and measures the power received at the RX antenna with a power detector. This repository holds the schematics and the PCB of the reader, designed in KiCad.
 
-| Pasta | Conteúdo |
+## Structure
+
+| Folder | Contents |
 |---|---|
-| `SIRFA_RF/` | Placa RF: sintetizador, cadeia TX, cadeia RX e conectores para a placa-mãe |
-| `SIRFA_MB/` | Placa-mãe: alimentação, reguladores de baixo ruído, controlo (MCU), periféricos e conectores para a placa RF (em desenvolvimento) |
-| `libs/` | Bibliotecas partilhadas pelas duas placas: símbolos (`SIRFA.kicad_sym`) e footprints (`SIRFA.pretty/`), e os da placa-mãe (`SIRFA_MB.kicad_sym` e `SIRFA_MB.pretty/`) |
+| `SIRFA_RF/` | RF board: synthesizer, TX chain, RX chain and connectors to the motherboard |
+| `SIRFA_MB/` | Motherboard: power supply, low-noise regulators, control (MCU), peripherals and connectors to the RF board (in development) |
+| `libs/` | Libraries shared by the two boards: symbols (`SIRFA.kicad_sym`) and footprints (`SIRFA.pretty/`), and those of the motherboard (`SIRFA_MB.kicad_sym` and `SIRFA_MB.pretty/`) |
 
-As duas placas ligam-se por seis conectores de 2,54 mm (J8, J9, J10, J13, J14 e J15), um por zona da placa RF. Os LDO e os conversores comutados ficam na placa-mãe, com os LDO numa zona de baixo ruído separada.
+The two boards connect through six 2.54 mm connectors (J8, J9, J10, J13, J14 and J15), one per zone of the RF board. The LDOs and the switching converters are on the motherboard, with the LDOs in a separate low-noise zone.
 
-### Placa RF (`SIRFA_RF`)
+### RF board (`SIRFA_RF`)
 
-**Geração de sinal:** oscilador de referência Crystek CCHD-575 (100 MHz) e sintetizador Analog Devices ADF4371 (VCO de 4 a 8 GHz, com saídas até 32 GHz), com balun Mini-Circuits NCR2-113+ na saída auxiliar. As saídas RF8, RF16 e RF32 têm conectores próprios.
+**Signal generation:** Crystek CCHD-575 reference oscillator (100 MHz) and Analog Devices ADF4371 synthesizer (4 to 8 GHz VCO, with outputs up to 32 GHz), with a Mini-Circuits NCR2-113+ balun on the auxiliary output. The RF8, RF16 and RF32 outputs have their own connectors.
 
-**Cadeia TX:** atenuador HMC425A → amplificador PMA3-14LN+ → filtro passa-baixo LFCW-8000+ (8 GHz) → filtro passa-baixo LFCN-6000D+ (6 GHz) ou bypass, escolhido por dois switches ADRF5019 → acoplador direcional FPC06076 → proteção ESD → antena TX. As portas acoplada e isolada do acoplador têm cada uma um detetor AD8318.
+**TX chain:** HMC425A attenuator → PMA3-14LN+ amplifier → LFCW-8000+ low-pass filter (8 GHz) → LFCN-6000D+ low-pass filter (6 GHz) or bypass, selected by two ADRF5019 switches → FPC06076 directional coupler → ESD protection → TX antenna. The coupled and isolated ports of the coupler each have an AD8318 detector.
 
-**Cadeia RX:** antena RX → proteção ESD → amplificador PMA3-14LN+ → divisor (uma saída para o conector RX_OUT) → dois atenuadores HMC425A → filtro de 8 GHz → filtro de 6 GHz ou bypass → detetor AD8318.
+**RX chain:** RX antenna → ESD protection → PMA3-14LN+ amplifier → divider (one output to the RX_OUT connector) → two HMC425A attenuators → 8 GHz filter → 6 GHz filter or bypass → AD8318 detector.
 
-**Alimentações (na placa-mãe):** reguladores LT3045 (3,3 V, 5 V e 6 V), LT3093 para a tensão negativa dos switches e LTC1983 (charge pump).
+**Supplies (on the motherboard):** LT3041 (3.3 V for the synthesizer) and LT3045 (3.3 V for control, 5 V and 6 V) regulators, LT3093 for the negative voltage of the switches and LTC1983 (charge pump).
 
-## Requisitos
+## Requirements
 
-- **KiCad 10** (formato de ficheiro 20260306). Versões anteriores não abrem estes ficheiros.
-- As bibliotecas são carregadas a partir de `libs/` através das tabelas `sym-lib-table` e `fp-lib-table` de cada projeto, por isso não é preciso instalar nada à parte.
+- **KiCad 10** (file format 20260306). Earlier versions do not open these files.
+- The libraries are loaded from `libs/` through the `sym-lib-table` and `fp-lib-table` files of each project, so nothing has to be installed separately.
 
-## PCB da placa RF
+## RF board PCB
 
-- Substrato **ZYF300CA-C** (PTFE): εr = 2,94 a 10 GHz, tan δ ≈ 0,0016, dielétrico de 0,76 mm.
-- Net classes no projeto:
-  - `RF_50`: linhas de 50 Ω em microstrip, largura 1,9 mm.
-  - `RF_DIFF`: pares diferenciais de 100 Ω do sintetizador.
+- **Rogers RO4350B** substrate: εr = 3.48, tan δ = 0.0037, 0.51 mm dielectric, 35 µm copper (values from the project stack-up).
+- Net classes in the project:
+  - `RF_50`: 50 Ω microstrip lines, nominal width 1.12 mm (1.17 mm on the 32 GHz outputs). The track narrows next to the IC pads.
+  - `RF_DIFF`: 100 Ω differential pairs of the synthesizer.
 
-## Estado atual (v0.8, dezembro de 2026)
+## Current status (December 2026)
 
-- Esquema da placa RF com as correções da revisão de 10/12/2026 e etiquetas nas linhas RF.
-- Pendente no esquema: divisor resistivo em vez do PDR06390, escolha dos conectores SMA.
-- PCB da placa RF em curso.
-- Esquema da placa-mãe: versão completa (rev. 0.6). Alimentação por jack DC ou USB-C, para já sem bateria.
+- RF board schematic (rev. 0.9) with the corrections from the review of 10 December 2026 and labels on the RF lines.
+- Pending in the schematic: resistive divider instead of the PDR06390, choice of the SMA connectors.
+- RF board PCB in progress.
+- Motherboard schematic: complete version (rev. 0.6). Powered from a DC jack or USB-C, without battery for now.
 
-## Autor
+## Author
 
-Jorge Santos, Licenciatura em Engenharia Eletrotécnica e de Computadores, Escola Superior de Tecnologia e Gestão, Universidade de Leiria e Oeste. UC de Projeto, 2026/2027.
-
+Jorge Santos, BSc in Electrical and Computer Engineering, School of Technology and Management, University of Leiria e Oeste. Project course (UC de Projeto), 2026/2027.

@@ -10,7 +10,7 @@
     ],
     [
       "429ba5c1-b703-5ec6-ac80-df8d630b7f8f",
-      "Reguladores baixo ruído"
+      "Low-noise regulators"
     ],
     [
       "0844721b-a78a-54aa-9b84-e439b3e32435",
@@ -42,15 +42,15 @@
     ],
     [
       "770efc34-4096-4802-a4cc-f5fa8244b1cc",
-      "Periféricos"
+      "Peripherals"
     ],
     [
       "28004923-9ca2-4b78-aee0-5460849de4ca",
-      "Ecrã"
+      "Display"
     ],
     [
       "cbc87b61-924f-555c-85ce-8985230f58cf",
-      "Entrada jack e seletor"
+      "Jack input and selector"
     ],
     [
       "a950b365-61e1-4e6e-8e00-e773db2eae6b",
@@ -58,11 +58,11 @@
     ],
     [
       "be1e1ba1-e528-4585-8c0e-9e9c730c0161",
-      "Memória flash"
+      "Flash memory"
     ],
     [
       "997682cd-7428-42fa-b83a-42f4abf52d01",
-      "Alimentação"
+      "Power supply"
     ],
     [
       "4794b529-04c9-4389-b4ed-a4ea8f0ab422",
@@ -78,11 +78,11 @@
     ],
     [
       "bf720850-494b-4779-bbd8-2a8a3638875c",
-      "Entrada e carregador"
+      "Input and charger"
     ],
     [
       "9c8319d1-bae5-429a-9006-0daab81fcd27",
-      "Controlo"
+      "Control"
     ],
     [
       "5c313701-70eb-5147-a741-37f053657f71",
@@ -90,7 +90,7 @@
     ],
     [
       "a7dcb851-26fc-4214-80ab-edf644957fc0",
-      "Expansor IO"
+      "IO expander"
     ],
     [
       "bf083f6b-8755-46d7-8fcb-0f22b2710012",
@@ -98,7 +98,7 @@
     ],
     [
       "cba33395-85ea-44e2-a5a7-66063256de42",
-      "Conectores"
+      "Connectors"
     ]
   ]
 }

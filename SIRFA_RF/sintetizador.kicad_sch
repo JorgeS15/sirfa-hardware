@@ -5,7 +5,7 @@
 	(uuid "6c56758d-cce6-478f-9d63-b71c64f04a80")
 	(paper "A4")
 	(title_block
-		(title "System of Interrogation via RF for Autentication")
+		(title "System of Interrogation via RF for Authentication")
 		(date "2026-12-11")
 		(rev "0.9")
 		(company "University of Leiria e Oeste - School of Technology and Management")
@@ -902,7 +902,7 @@
 					)
 				)
 			)
-			(property "Description" "Sintetizador PLL+VCO 4-8 GHz (RF8x), 8-16 GHz (RF16x), 16-32 GHz (RF32x), LGA-48+EP"
+			(property "Description" "PLL+VCO synthesizer 4-8 GHz (RF8x), 8-16 GHz (RF16x), 16-32 GHz (RF32x), LGA-48+EP"
 				(at 0 -49.53 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2865,7 +2865,7 @@
 		)
 		(uuid "630930b6-321d-41fe-ba58-bf5920040b3b")
 	)
-	(text "Próximos \nde VTUNE"
+	(text "Close \nto VTUNE"
 		(exclude_from_sim no)
 		(at 62.23 125.222 0)
 		(effects
@@ -2917,7 +2917,7 @@
 		)
 		(uuid "8aeb162d-9c5e-426b-8366-111d32e1af77")
 	)
-	(text "Próximo\nde CPOUT"
+	(text "Close\nto CPOUT"
 		(exclude_from_sim no)
 		(at 66.294 91.44 0)
 		(effects
@@ -11648,7 +11648,7 @@
 				)
 			)
 		)
-		(property "Value" "80Ohm a 100MHz"
+		(property "Value" "80Ohm @ 100MHz"
 			(at 120.6881 19.05 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13422,7 +13422,7 @@
 				)
 			)
 		)
-		(property "Description" "Sintetizador PLL+VCO 4-8 GHz (RF8x), 8-16 GHz (RF16x), 16-32 GHz (RF32x), LGA-48+EP"
+		(property "Description" "PLL+VCO synthesizer 4-8 GHz (RF8x), 8-16 GHz (RF16x), 16-32 GHz (RF32x), LGA-48+EP"
 			(at 113.03 123.19 0)
 			(hide yes)
 			(show_name no)

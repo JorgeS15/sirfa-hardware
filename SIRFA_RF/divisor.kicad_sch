@@ -5,7 +5,7 @@
 	(uuid "b8baa4ff-3751-498c-81f2-f5b2d3df493a")
 	(paper "A4")
 	(title_block
-		(title "System of Interrogation via RF for Autentication")
+		(title "System of Interrogation via RF for Authentication")
 		(date "2026-12-11")
 		(rev "0.9")
 		(company "University of Leiria e Oeste - School of Technology and Management")
@@ -217,7 +217,7 @@
 					)
 				)
 			)
-			(property "Description" "Divisor resistivo de 2 vias, DC-20 GHz, 50 ohm, flip chip (Knowles/DLI)"
+			(property "Description" "2-way resistive divider, DC-20 GHz, 50 ohm, flip chip (Knowles/DLI)"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -530,7 +530,7 @@
 				)
 			)
 		)
-		(property "Description" "Divisor resistivo de 2 vias, DC-20 GHz, 50 ohm, flip chip (Knowles/DLI)"
+		(property "Description" "2-way resistive divider, DC-20 GHz, 50 ohm, flip chip (Knowles/DLI)"
 			(at 144.78 97.79 0)
 			(hide yes)
 			(show_name no)
