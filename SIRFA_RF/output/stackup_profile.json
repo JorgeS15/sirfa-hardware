@@ -1,0 +1,42 @@
+[
+  {
+    "name": "F.Mask",
+    "type": "solder_mask",
+    "thickness_mm": 0.01,
+    "material": "Solder mask",
+    "epsilon_r": null,
+    "loss_tangent": null
+  },
+  {
+    "name": "F.Cu",
+    "type": "signal",
+    "thickness_mm": 0.035,
+    "material": "Copper",
+    "epsilon_r": null,
+    "loss_tangent": null
+  },
+  {
+    "name": "dielectric 1",
+    "type": "core",
+    "thickness_mm": 0.76,
+    "material": "ZYF300CA-C",
+    "epsilon_r": 2.94,
+    "loss_tangent": 0.0016
+  },
+  {
+    "name": "B.Cu",
+    "type": "signal",
+    "thickness_mm": 0.035,
+    "material": "Copper",
+    "epsilon_r": null,
+    "loss_tangent": null
+  },
+  {
+    "name": "B.Mask",
+    "type": "solder_mask",
+    "thickness_mm": 0.01,
+    "material": "Solder mask",
+    "epsilon_r": null,
+    "loss_tangent": null
+  }
+]

@@ -16,7 +16,7 @@ As duas placas ligam-se por seis conectores de 2,54 mm (J8, J9, J10, J13, J14 e 
 
 ### Placa RF (`SIRFA_RF`)
 
-**Geração de sinal:** oscilador de referência Crystek CCHD-575 (100 MHz) e sintetizador Analog Devices ADF4372 (VCO de 4 a 8 GHz), com balun Mini-Circuits NCR2-113+ na saída auxiliar. A placa vai passar para o ADF4371, que é compatível pino a pino.
+**Geração de sinal:** oscilador de referência Crystek CCHD-575 (100 MHz) e sintetizador Analog Devices ADF4371 (VCO de 4 a 8 GHz, com saídas até 32 GHz), com balun Mini-Circuits NCR2-113+ na saída auxiliar. As saídas RF8, RF16 e RF32 têm conectores próprios.
 
 **Cadeia TX:** atenuador HMC425A → amplificador PMA3-14LN+ → filtro passa-baixo LFCW-8000+ (8 GHz) → filtro passa-baixo LFCN-6000D+ (6 GHz) ou bypass, escolhido por dois switches ADRF5019 → acoplador direcional FPC06076 → proteção ESD → antena TX. As portas acoplada e isolada do acoplador têm cada uma um detetor AD8318.
 
@@ -39,9 +39,9 @@ As duas placas ligam-se por seis conectores de 2,54 mm (J8, J9, J10, J13, J14 e 
 ## Estado atual (v0.8, dezembro de 2026)
 
 - Esquema da placa RF com as correções da revisão de 10/12/2026 e etiquetas nas linhas RF.
-- Pendente no esquema: troca para o ADF4371, divisor resistivo em vez do PDR06390, escolha dos conectores SMA e footprints dos mezaninos.
-- PCB da placa RF por começar.
-- Esquema da placa-mãe: versão completa (rev. 0.6), por rever. Alimentação por jack DC ou USB-C, para já sem bateria.
+- Pendente no esquema: divisor resistivo em vez do PDR06390, escolha dos conectores SMA.
+- PCB da placa RF em curso.
+- Esquema da placa-mãe: versão completa (rev. 0.6). Alimentação por jack DC ou USB-C, para já sem bateria.
 
 ## Autor
 

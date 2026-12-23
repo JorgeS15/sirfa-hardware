@@ -1037,6 +1037,18 @@
 			(embedded_fonts no)
 		)
 	)
+	(text "RF_OUT leva VDD (6 V DC): DC block na entrada do bloco seguinte"
+		(exclude_from_sim no)
+		(at 260.35 77.47 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 255 0 0 1)
+			)
+			(justify right)
+		)
+		(uuid "076798f3-a2f7-4183-bc23-766055db46ec")
+	)
 	(junction
 		(at 86.36 57.15)
 		(diameter 0)
@@ -1281,16 +1293,6 @@
 	)
 	(wire
 		(pts
-			(xy 200.66 71.12) (xy 194.31 71.12)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5e918e6a-4d04-4865-aff4-2701c15bf491")
-	)
-	(wire
-		(pts
 			(xy 105.41 57.15) (xy 105.41 59.69)
 		)
 		(stroke
@@ -1361,7 +1363,7 @@
 	)
 	(wire
 		(pts
-			(xy 189.23 71.12) (xy 180.34 71.12)
+			(xy 180.34 71.12) (xy 200.66 71.12)
 		)
 		(stroke
 			(width 0)
@@ -1518,16 +1520,6 @@
 			(type default)
 		)
 		(uuid "fffd3d79-d457-4748-b084-d3317769fde4")
-	)
-	(label "RF_AMP_OUT_INT"
-		(at 182.88 71.12 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "8477ff76-0e08-44ea-a871-74dc10d4a6c6")
 	)
 	(label "RF_AMP_IN_INT"
 		(at 77.47 76.2 0)
@@ -1986,91 +1978,6 @@
 				)
 				(path "/d919106d-9758-4d74-9133-dc92fb12733b/b6a8fbbb-1b49-4415-9369-9b4436f8291d/07add5ed-0afa-45a1-ac76-af58932d45b2"
 					(reference "C47")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C_Small")
-		(at 191.77 71.12 90)
-		(mirror x)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "4f56841d-0b2f-46ca-92f6-d8ec383d028c")
-		(property "Reference" "C35"
-			(at 191.77 64.77 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "100pF"
-			(at 191.77 67.31 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric_Pad0.74x0.62mm_HandSolder"
-			(at 191.77 71.12 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 191.77 71.12 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 201.93 71.12 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "62b1e5df-483d-4628-8cf4-2ee1ca3c3978")
-		)
-		(pin "2"
-			(uuid "b83081e9-8e66-4e33-a78a-4d3ac83e9d69")
-		)
-		(instances
-			(project "SIRFA_RF"
-				(path "/d919106d-9758-4d74-9133-dc92fb12733b/5ad4870f-0167-4b81-9d08-991e153d652c/9790255f-2dc7-4cfe-b685-230a65e7ea33"
-					(reference "C79")
-					(unit 1)
-				)
-				(path "/d919106d-9758-4d74-9133-dc92fb12733b/b6a8fbbb-1b49-4415-9369-9b4436f8291d/07add5ed-0afa-45a1-ac76-af58932d45b2"
-					(reference "C35")
 					(unit 1)
 				)
 			)

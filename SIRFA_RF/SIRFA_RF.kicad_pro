@@ -203,7 +203,15 @@
           "td_width_to_size_filter_ratio": 0.9
         }
       ],
-      "track_widths": [],
+      "track_widths": [
+        0,
+        0.2,
+        0.25,
+        0.4,
+        0.62,
+        1.12,
+        1.17
+      ],
       "tuning_pattern_settings": {
         "diff_pair_defaults": {
           "corner_radius_percentage": 80,
@@ -544,6 +552,26 @@
       {
         "netclass": "RF_DIFF",
         "pattern": "*RF_DIFF_*"
+      },
+      {
+        "netclass": "RF_DIFF",
+        "pattern": "*RFAUX8*"
+      },
+      {
+        "netclass": "RF_50",
+        "pattern": "Net-(J*-In)"
+      },
+      {
+        "netclass": "RF_50",
+        "pattern": "/Cadeia TX/Sintetizador/P*"
+      },
+      {
+        "netclass": "RF_50",
+        "pattern": "/Cadeia RX/P5"
+      },
+      {
+        "netclass": "RF_50",
+        "pattern": "Net-(D3-A1)"
       },
       {
         "netclass": "Default",

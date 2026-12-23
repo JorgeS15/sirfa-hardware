@@ -953,6 +953,18 @@
 		)
 		(uuid "68de9072-08d8-4ad6-9351-c6a8c509b90e")
 	)
+	(text "DC block só na entrada; o da saída está no bloco seguinte"
+		(exclude_from_sim no)
+		(at 233.68 64.77 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 255 0 0 1)
+			)
+			(justify right)
+		)
+		(uuid "20d18a86-e5f5-47d6-9a86-9c46c8621063")
+	)
 	(text "*(1)"
 		(exclude_from_sim no)
 		(at 105.41 72.39 0)
@@ -1087,7 +1099,7 @@
 	)
 	(wire
 		(pts
-			(xy 171.45 71.12) (xy 166.37 71.12)
+			(xy 166.37 71.12) (xy 185.42 71.12)
 		)
 		(stroke
 			(width 0)
@@ -1207,16 +1219,6 @@
 	)
 	(wire
 		(pts
-			(xy 185.42 71.12) (xy 176.53 71.12)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e2f9f9cb-b56b-4a67-9bfa-d67c29b06f16")
-	)
-	(wire
-		(pts
 			(xy 226.06 76.2) (xy 222.25 76.2)
 		)
 		(stroke
@@ -1294,16 +1296,6 @@
 			(type default)
 		)
 		(uuid "ff4dedaa-ac1c-42f6-902f-1521d8768199")
-	)
-	(label "RF_ATT_OUT_INT"
-		(at 167.64 71.12 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "8ba48be8-0436-48ff-a7f5-10acc56ea9dc")
 	)
 	(label "RF_ATT_IN_INT"
 		(at 114.3 73.66 0)
@@ -2342,95 +2334,6 @@
 				)
 				(path "/d919106d-9758-4d74-9133-dc92fb12733b/b6a8fbbb-1b49-4415-9369-9b4436f8291d/cd7811b3-e835-4571-bdab-2b461031ef8f"
 					(reference "R20")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C_Small")
-		(at 173.99 71.12 90)
-		(mirror x)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "c5537bcb-bef9-4200-9c68-848096a6d17d")
-		(property "Reference" "C36"
-			(at 173.99 64.77 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "100pF"
-			(at 173.99 67.31 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric_Pad0.74x0.62mm_HandSolder"
-			(at 173.99 71.12 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 173.99 71.12 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 184.15 71.12 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "844e289a-8a68-45fa-b739-2a7edd5f9e7f")
-		)
-		(pin "2"
-			(uuid "fdb90a11-1a8a-4cc4-959a-237a469e961a")
-		)
-		(instances
-			(project "SIRFA_RF"
-				(path "/d919106d-9758-4d74-9133-dc92fb12733b/5ad4870f-0167-4b81-9d08-991e153d652c/32255f74-497c-4286-aa8a-51e64c610011"
-					(reference "C83")
-					(unit 1)
-				)
-				(path "/d919106d-9758-4d74-9133-dc92fb12733b/5ad4870f-0167-4b81-9d08-991e153d652c/7a3d3205-a229-4aae-890c-18916d0ba2f5"
-					(reference "C88")
-					(unit 1)
-				)
-				(path "/d919106d-9758-4d74-9133-dc92fb12733b/b6a8fbbb-1b49-4415-9369-9b4436f8291d/cd7811b3-e835-4571-bdab-2b461031ef8f"
-					(reference "C36")
 					(unit 1)
 				)
 			)

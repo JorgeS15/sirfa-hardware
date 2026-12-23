@@ -1337,19 +1337,19 @@
 			)
 		)
 	)
-	(symbol
-		(lib_id "power:GNDREF")
-		(at 201.93 83.82 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "e4e4ffc4-a212-46ed-965a-0939a8b0838c")
-		(property "Reference" "#PWR0140"
-			(at 201.93 83.82 0)
+	(global_label "3V3_CTRL"
+		(shape input)
+		(at 201.93 83.82 270)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "b9dbdbaa-1b01-410b-bf25-4e68dc19e10b")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 201.93 90 270)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1357,60 +1357,7 @@
 				(font
 					(size 1.27 1.27)
 				)
-			)
-		)
-		(property "Value" "GND"
-			(at 201.93 88.9 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 201.93 83.82 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 201.93 83.82 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GNDREF\" , reference supply ground"
-			(at 201.93 83.82 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "98d146e2-6d4a-483e-9c24-42d31ba1f25b")
-		)
-		(instances
-			(project "SIRFA_RF"
-				(path "/d919106d-9758-4d74-9133-dc92fb12733b/b6a8fbbb-1b49-4415-9369-9b4436f8291d"
-					(reference "#PWR0140")
-					(unit 1)
-				)
+				(justify right)
 			)
 		)
 	)
@@ -1541,7 +1488,7 @@
 			)
 		)
 		(pin "RF1" passive
-			(at 187.96 73.66 180)
+			(at 187.96 78.74 180)
 			(uuid "f39b3288-7fed-4a83-b92d-e9d9a6629ca9")
 			(effects
 				(font
@@ -1551,7 +1498,7 @@
 			)
 		)
 		(pin "RF2" passive
-			(at 187.96 78.74 180)
+			(at 187.96 73.66 180)
 			(uuid "fc2407ff-4cd3-4464-ad1f-d0b7ed32f167")
 			(effects
 				(font
