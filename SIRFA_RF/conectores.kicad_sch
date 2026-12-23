@@ -2282,7 +2282,7 @@
 	)
 	(symbol
 		(lib_id "Mechanical:MountingHole_Pad")
-		(at 162.56 124.46 0)
+		(at 162.56 142.24 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2292,7 +2292,7 @@
 		(dnp no)
 		(uuid "6d7c8f0e-10b9-4070-b549-dc9a893f41fc")
 		(property "Reference" "H1"
-			(at 162.56 118.11 0)
+			(at 162.56 135.89 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2302,7 +2302,7 @@
 			)
 		)
 		(property "Value" "M3"
-			(at 162.56 120.015 0)
+			(at 162.56 137.795 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2312,7 +2312,7 @@
 			)
 		)
 		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3_Pad"
-			(at 162.56 124.46 0)
+			(at 162.56 142.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2323,7 +2323,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 162.56 124.46 0)
+			(at 162.56 142.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2334,7 +2334,7 @@
 			)
 		)
 		(property "Description" "Mounting Hole with connection"
-			(at 162.56 124.46 0)
+			(at 162.56 142.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2358,7 +2358,7 @@
 	)
 	(symbol
 		(lib_id "power:GNDREF")
-		(at 162.56 127 0)
+		(at 162.56 144.78 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2368,7 +2368,7 @@
 		(dnp no)
 		(uuid "c9ab9602-75a0-4535-8091-9653f063c19d")
 		(property "Reference" "#PWR0182"
-			(at 162.56 130.81 0)
+			(at 162.56 148.59 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2379,7 +2379,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 162.56 132.08 0)
+			(at 162.56 149.86 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2389,7 +2389,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 162.56 127 0)
+			(at 162.56 144.78 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2400,7 +2400,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 162.56 127 0)
+			(at 162.56 144.78 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2411,7 +2411,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GNDREF\" , reference supply ground"
-			(at 162.56 127 0)
+			(at 162.56 144.78 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2435,7 +2435,7 @@
 	)
 	(symbol
 		(lib_id "Mechanical:MountingHole_Pad")
-		(at 193.04 124.46 0)
+		(at 193.04 142.24 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2445,7 +2445,7 @@
 		(dnp no)
 		(uuid "9e566114-d8c9-4132-a460-cdc2c94e9067")
 		(property "Reference" "H3"
-			(at 193.04 118.11 0)
+			(at 193.04 135.89 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2455,7 +2455,7 @@
 			)
 		)
 		(property "Value" "M3"
-			(at 193.04 120.015 0)
+			(at 193.04 137.795 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2465,7 +2465,7 @@
 			)
 		)
 		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3_Pad"
-			(at 193.04 124.46 0)
+			(at 193.04 142.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2476,7 +2476,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 193.04 124.46 0)
+			(at 193.04 142.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2487,7 +2487,7 @@
 			)
 		)
 		(property "Description" "Mounting Hole with connection"
-			(at 193.04 124.46 0)
+			(at 193.04 142.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2511,7 +2511,7 @@
 	)
 	(symbol
 		(lib_id "power:GNDREF")
-		(at 193.04 127 0)
+		(at 193.04 144.78 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2521,7 +2521,7 @@
 		(dnp no)
 		(uuid "31357be2-077e-4a85-a20e-dedbc17d1cea")
 		(property "Reference" "#PWR0184"
-			(at 193.04 130.81 0)
+			(at 193.04 148.59 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2532,7 +2532,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 193.04 132.08 0)
+			(at 193.04 149.86 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2542,7 +2542,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 193.04 127 0)
+			(at 193.04 144.78 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2553,7 +2553,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 193.04 127 0)
+			(at 193.04 144.78 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2564,7 +2564,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GNDREF\" , reference supply ground"
-			(at 193.04 127 0)
+			(at 193.04 144.78 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2588,7 +2588,7 @@
 	)
 	(symbol
 		(lib_id "Mechanical:MountingHole_Pad")
-		(at 208.28 124.46 0)
+		(at 208.28 142.24 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2598,7 +2598,7 @@
 		(dnp no)
 		(uuid "aff99a19-72db-416e-8f0c-5c7779f969f9")
 		(property "Reference" "H4"
-			(at 208.28 118.11 0)
+			(at 208.28 135.89 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2608,7 +2608,7 @@
 			)
 		)
 		(property "Value" "M3"
-			(at 208.28 120.015 0)
+			(at 208.28 137.795 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2618,7 +2618,7 @@
 			)
 		)
 		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3_Pad"
-			(at 208.28 124.46 0)
+			(at 208.28 142.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2629,7 +2629,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 208.28 124.46 0)
+			(at 208.28 142.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2640,7 +2640,7 @@
 			)
 		)
 		(property "Description" "Mounting Hole with connection"
-			(at 208.28 124.46 0)
+			(at 208.28 142.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2664,7 +2664,7 @@
 	)
 	(symbol
 		(lib_id "power:GNDREF")
-		(at 208.28 127 0)
+		(at 208.28 144.78 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2674,7 +2674,7 @@
 		(dnp no)
 		(uuid "ce3db410-5e7f-4b1a-8537-3eed3922ae53")
 		(property "Reference" "#PWR0185"
-			(at 208.28 130.81 0)
+			(at 208.28 148.59 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2685,7 +2685,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 208.28 132.08 0)
+			(at 208.28 149.86 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2695,7 +2695,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 208.28 127 0)
+			(at 208.28 144.78 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2706,7 +2706,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 208.28 127 0)
+			(at 208.28 144.78 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2717,7 +2717,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GNDREF\" , reference supply ground"
-			(at 208.28 127 0)
+			(at 208.28 144.78 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
