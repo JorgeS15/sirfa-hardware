@@ -14,7 +14,7 @@ The reader sends one tone at a time between **4 and 8 GHz** through the TX anten
 | `SIRFA_MB/` | Motherboard: power supply, low-noise regulators, control (MCU), peripherals and connectors to the RF board (in development) |
 | `libs/` | Libraries shared by the two boards: symbols (`SIRFA.kicad_sym`) and footprints (`SIRFA.pretty/`), and those of the motherboard (`SIRFA_MB.kicad_sym` and `SIRFA_MB.pretty/`) |
 
-The two boards connect through six 2.54 mm connectors (J8, J9, J10, J13, J14 and J15), one per zone of the RF board. The LDOs and the switching converters are on the motherboard, with the LDOs in a separate low-noise zone.
+The two boards connect through nine 2.54 mm connectors: J8, J9, J10, J13, J14, J15 and J18 carry supplies and signals, J16 and J17 are GND supports. The LDOs and the switching converters are on the motherboard, with the LDOs in a separate low-noise zone.
 
 ### RF board (`SIRFA_RF`)
 
@@ -37,6 +37,12 @@ The two boards connect through six 2.54 mm connectors (J8, J9, J10, J13, J14 and
 - Net classes in the project:
   - `RF_50`: 50 Ω microstrip lines, nominal width 1.12 mm (1.17 mm on the 32 GHz outputs). The track narrows next to the IC pads.
   - `RF_DIFF`: 100 Ω differential pairs of the synthesizer.
+
+## Motherboard PCB
+
+- 100 x 100 mm, same outline as the RF board, 6 layers: F.Cu parts and signals, In1 GND, In2 signals, In3 power, In4 signals, B.Cu GND (facing the RF board).
+- Sockets J8, J9, J10 and J13 to J18 on the bottom side (J10 and J14 are SMD), at the same positions as the headers of the RF board. Display socket J4 on the top side; the display is fixed at H6 and H8 and its left side needs support from the case.
+- The stack-up dielectric values are still the KiCad defaults, to be replaced by those of the manufacturer.
 
 ## Current status (December 2026)
 

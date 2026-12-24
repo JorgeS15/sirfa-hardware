@@ -14,7 +14,7 @@ O leitor emite um tom de cada vez entre **4 e 8 GHz** pela antena TX e mede a po
 | `SIRFA_MB/` | Placa-mãe: alimentação, reguladores de baixo ruído, controlo (MCU), periféricos e conectores para a placa RF (em desenvolvimento) |
 | `libs/` | Bibliotecas partilhadas pelas duas placas: símbolos (`SIRFA.kicad_sym`) e footprints (`SIRFA.pretty/`), e os da placa-mãe (`SIRFA_MB.kicad_sym` e `SIRFA_MB.pretty/`) |
 
-As duas placas ligam-se por seis conectores de 2,54 mm (J8, J9, J10, J13, J14 e J15), um por zona da placa RF. Os LDO e os conversores comutados ficam na placa-mãe, com os LDO numa zona de baixo ruído separada.
+As duas placas ligam-se por nove conectores de 2,54 mm: J8, J9, J10, J13, J14, J15 e J18 levam alimentações e sinais, J16 e J17 são apoios a GND. Os LDO e os conversores comutados ficam na placa-mãe, com os LDO numa zona de baixo ruído separada.
 
 ### Placa RF (`SIRFA_RF`)
 
@@ -37,6 +37,12 @@ As duas placas ligam-se por seis conectores de 2,54 mm (J8, J9, J10, J13, J14 e 
 - Net classes no projeto:
   - `RF_50`: linhas de 50 Ω em microstrip, largura nominal 1,12 mm (1,17 mm nas saídas de 32 GHz). Junto aos pads dos integrados a pista estreita.
   - `RF_DIFF`: pares diferenciais de 100 Ω do sintetizador.
+
+## PCB da placa-mãe
+
+- 100 x 100 mm, com o contorno da placa RF, 6 camadas: F.Cu componentes e sinais, In1 GND, In2 sinais, In3 alimentações, In4 sinais, B.Cu GND (virada para a placa RF).
+- Fichas fêmea J8, J9, J10 e J13 a J18 na face de baixo (J10 e J14 são SMD), nas mesmas posições dos headers da placa RF. Ficha do ecrã J4 na face de cima; o ecrã prende em H6 e H8 e o lado esquerdo precisa de apoio na caixa.
+- Os valores do dielétrico do stack-up ainda são os do KiCad por defeito, a substituir pelos do fabricante.
 
 ## Estado atual (dezembro de 2026)
 
