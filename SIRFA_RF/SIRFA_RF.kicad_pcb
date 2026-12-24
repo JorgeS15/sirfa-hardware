@@ -21566,13 +21566,13 @@
 	(footprint "SIRFA:Amphenol_TMB-E9F2-1L1-01_EdgeLaunch"
 		(layer "F.Cu")
 		(uuid "88535004-90ec-432e-b38c-1ac802734156")
-		(at 100 106.5)
-		(descr "Amphenol CDI TMB-E9F2-1L1-01, 2.92 mm jack, solderless narrow-body edge launch, DC-40 GHz. Outline, 2x 2.18 mm NPTH (4.06 apart, 3.18 from edge), 6.35x6.53 mm keep-out and 0.82 mm ground-slot width from drawing TMB-E9F2-1L1-01 sheet 2 (option 1, 0.457 mm substrate). Signal width 0.58 mm calculated for RO4350B 0.508 mm (er 3.66) to give the same CPWG impedance as the drawing (about 55 ohm); ground vias 0.3/0.6 mm at 0.63-0.78 mm pitch instead of the drawing 0.20 mm at 0.46 mm, skipped near the screw holes. Origin at the board edge on the line axis; board towards +X.")
+		(at 100 94.5)
+		(descr "Amphenol CDI TMB-E9F2-1L1-01, 2.92 mm jack, solderless narrow-body edge launch, DC-40 GHz. Outline, 2x 2.18 mm NPTH (4.06 apart, 3.18 from edge) and 6.35x6.53 mm keep-out from drawing TMB-E9F2-1L1-01 (rev - and rev D agree). Launch: 0.135 mm CPWG gap and 0.58 mm signal width derived from rev - sheet 2 option 1 (0.457 mm substrate, 0.55/0.82 mm), widened to the same calculated impedance on RO4350B 0.508 mm (er 3.66). Rev D only gives references for 0.203 mm CPW and 0.127 mm stripline. NOTE: rev D PCB slot is 1.57 mm; clamping a thinner board is not stated by the drawing. Ground vias 0.3/0.6 mm, skipped near the screw holes. Origin at the board edge on the line axis; board towards +X.")
 		(tags "2.92mm K connector edge launch end launch solderless 40GHz Amphenol CDI")
-		(property "Reference" "J12"
+		(property "Reference" "J11"
 			(at -5 -4.2 0)
 			(layer "F.SilkS")
-			(uuid "0af99825-9c28-4e38-9d23-fb13f3942e4a")
+			(uuid "94776863-d5d6-4a90-9650-b4ada94974b4")
 			(effects
 				(font
 					(size 0.8 0.8)
@@ -21580,10 +21580,10 @@
 				)
 			)
 		)
-		(property "Value" "RF32P"
+		(property "Value" "RF32N"
 			(at -5 4.2 0)
 			(layer "F.Fab")
-			(uuid "75a420f9-4033-42d6-8674-23b18eabf007")
+			(uuid "a82ad347-a81b-4c3b-b031-c8f8a70bde3b")
 			(effects
 				(font
 					(size 0.8 0.8)
@@ -21595,7 +21595,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "9cf58c62-5158-4ae0-a2f6-f2d11c7dace7")
+			(uuid "4f6b03b9-22a0-48f5-828b-f9d93b8779f0")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -21606,14 +21606,14 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "2387cfe2-3ac3-48a0-9af0-f9c4d02302dc")
+			(uuid "c52b2168-bb65-4170-8403-a58c38af6e3e")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(path "/b6a8fbbb-1b49-4415-9369-9b4436f8291d/4223e6c2-1092-4c7f-a736-2e70bdffac65/94bd0fbe-c85b-43d4-a685-b90fd6d755cb")
+		(path "/b6a8fbbb-1b49-4415-9369-9b4436f8291d/4223e6c2-1092-4c7f-a736-2e70bdffac65/bb1c0149-665b-4a66-947a-25cab84073d6")
 		(sheetname "/TX Chain/Synthesizer/")
 		(sheetfile "sintetizador.kicad_sch")
 		(attr smd)
@@ -21710,7 +21710,7 @@
 			(at 0.55 0)
 			(size 0.9 0.58)
 			(layers "F.Cu" "F.Mask")
-			(net "/TX Chain/Synthesizer/P12")
+			(net "/TX Chain/Synthesizer/P11")
 			(uuid "49b4aef3-0499-4c1c-98fd-53b30d53e1d2")
 		)
 		(pad "2" thru_hole circle
@@ -21894,13 +21894,13 @@
 	(footprint "SIRFA:Amphenol_TMB-E9F2-1L1-01_EdgeLaunch"
 		(layer "F.Cu")
 		(uuid "88535004-90ec-432e-b38c-1ac802734156")
-		(at 100 94.5)
-		(descr "Amphenol CDI TMB-E9F2-1L1-01, 2.92 mm jack, solderless narrow-body edge launch, DC-40 GHz. Outline, 2x 2.18 mm NPTH (4.06 apart, 3.18 from edge), 6.35x6.53 mm keep-out and 0.82 mm ground-slot width from drawing TMB-E9F2-1L1-01 sheet 2 (option 1, 0.457 mm substrate). Signal width 0.58 mm calculated for RO4350B 0.508 mm (er 3.66) to give the same CPWG impedance as the drawing (about 55 ohm); ground vias 0.3/0.6 mm at 0.63-0.78 mm pitch instead of the drawing 0.20 mm at 0.46 mm, skipped near the screw holes. Origin at the board edge on the line axis; board towards +X.")
+		(at 100 106.5)
+		(descr "Amphenol CDI TMB-E9F2-1L1-01, 2.92 mm jack, solderless narrow-body edge launch, DC-40 GHz. Outline, 2x 2.18 mm NPTH (4.06 apart, 3.18 from edge) and 6.35x6.53 mm keep-out from drawing TMB-E9F2-1L1-01 (rev - and rev D agree). Launch: 0.135 mm CPWG gap and 0.58 mm signal width derived from rev - sheet 2 option 1 (0.457 mm substrate, 0.55/0.82 mm), widened to the same calculated impedance on RO4350B 0.508 mm (er 3.66). Rev D only gives references for 0.203 mm CPW and 0.127 mm stripline. NOTE: rev D PCB slot is 1.57 mm; clamping a thinner board is not stated by the drawing. Ground vias 0.3/0.6 mm, skipped near the screw holes. Origin at the board edge on the line axis; board towards +X.")
 		(tags "2.92mm K connector edge launch end launch solderless 40GHz Amphenol CDI")
-		(property "Reference" "J11"
+		(property "Reference" "J12"
 			(at -5 -4.2 0)
 			(layer "F.SilkS")
-			(uuid "94776863-d5d6-4a90-9650-b4ada94974b4")
+			(uuid "0af99825-9c28-4e38-9d23-fb13f3942e4a")
 			(effects
 				(font
 					(size 0.8 0.8)
@@ -21908,10 +21908,10 @@
 				)
 			)
 		)
-		(property "Value" "RF32N"
+		(property "Value" "RF32P"
 			(at -5 4.2 0)
 			(layer "F.Fab")
-			(uuid "a82ad347-a81b-4c3b-b031-c8f8a70bde3b")
+			(uuid "75a420f9-4033-42d6-8674-23b18eabf007")
 			(effects
 				(font
 					(size 0.8 0.8)
@@ -21923,7 +21923,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "4f6b03b9-22a0-48f5-828b-f9d93b8779f0")
+			(uuid "9cf58c62-5158-4ae0-a2f6-f2d11c7dace7")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -21934,14 +21934,14 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "c52b2168-bb65-4170-8403-a58c38af6e3e")
+			(uuid "2387cfe2-3ac3-48a0-9af0-f9c4d02302dc")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(path "/b6a8fbbb-1b49-4415-9369-9b4436f8291d/4223e6c2-1092-4c7f-a736-2e70bdffac65/bb1c0149-665b-4a66-947a-25cab84073d6")
+		(path "/b6a8fbbb-1b49-4415-9369-9b4436f8291d/4223e6c2-1092-4c7f-a736-2e70bdffac65/94bd0fbe-c85b-43d4-a685-b90fd6d755cb")
 		(sheetname "/TX Chain/Synthesizer/")
 		(sheetfile "sintetizador.kicad_sch")
 		(attr smd)
@@ -22038,7 +22038,7 @@
 			(at 0.55 0)
 			(size 0.9 0.58)
 			(layers "F.Cu" "F.Mask")
-			(net "/TX Chain/Synthesizer/P11")
+			(net "/TX Chain/Synthesizer/P12")
 			(uuid "49b4aef3-0499-4c1c-98fd-53b30d53e1d2")
 		)
 		(pad "2" thru_hole circle
@@ -55508,6 +55508,14 @@
 		(uuid "0ca70677-fd77-4dd8-93b2-625c206913c6")
 	)
 	(via
+		(at 154.975 148.475)
+		(size 0.6)
+		(drill 0.3)
+		(layers "F.Cu" "B.Cu")
+		(net "GND")
+		(uuid "0cbbea29-865c-4cd4-a989-e4136a68c1cc")
+	)
+	(via
 		(at 105.68 104.3)
 		(size 0.6)
 		(drill 0.3)
@@ -56060,6 +56068,14 @@
 		(uuid "180cefd5-a8d7-4d4d-a6d9-c8a117f24033")
 	)
 	(via
+		(at 175.915038 75.818875)
+		(size 0.6)
+		(drill 0.3)
+		(layers "F.Cu" "B.Cu")
+		(net "GND")
+		(uuid "18430901-7a3c-4fa2-a2e8-1f5b0d596237")
+	)
+	(via
 		(at 195 120)
 		(size 0.6)
 		(drill 0.3)
@@ -56122,6 +56138,14 @@
 		(layers "F.Cu" "B.Cu")
 		(net "GND")
 		(uuid "1a9ce87f-5e72-4fce-800c-2d66993b1a3f")
+	)
+	(via
+		(at 185.3 113.2)
+		(size 0.6)
+		(drill 0.3)
+		(layers "F.Cu" "B.Cu")
+		(net "GND")
+		(uuid "1b1750ed-cdb0-4e58-9020-5e6b5fa51f24")
 	)
 	(via
 		(at 177.840801 131.6)
@@ -56362,6 +56386,14 @@
 		(layers "F.Cu" "B.Cu")
 		(net "GND")
 		(uuid "211e06e9-78b5-4f45-8895-8fbadf72d449")
+	)
+	(via
+		(at 168.41295 78.698025)
+		(size 0.6)
+		(drill 0.3)
+		(layers "F.Cu" "B.Cu")
+		(net "GND")
+		(uuid "2196e6e3-793a-4231-8bb8-228b15ff3bab")
 	)
 	(via
 		(at 164.610096 77.830296)
@@ -56740,6 +56772,14 @@
 		(uuid "2b009324-c978-467f-a210-f2969c994070")
 	)
 	(via
+		(at 106.32 108.725)
+		(size 0.6)
+		(drill 0.3)
+		(layers "F.Cu" "B.Cu")
+		(net "GND")
+		(uuid "2b4cb2d1-b550-49cf-ab70-892205bdd12e")
+	)
+	(via
 		(at 119.4 64.1)
 		(size 0.6)
 		(drill 0.3)
@@ -56978,6 +57018,14 @@
 		(layers "F.Cu" "B.Cu")
 		(net "GND")
 		(uuid "31d38124-fb41-44fc-a1d5-48f5d1ecea46")
+	)
+	(via
+		(at 140.3 60.1)
+		(size 0.6)
+		(drill 0.3)
+		(layers "F.Cu" "B.Cu")
+		(net "GND")
+		(uuid "31e0fc61-1457-46c3-b066-70415fe454b7")
 	)
 	(via
 		(at 139.975 142.475)
@@ -58764,6 +58812,14 @@
 		(uuid "57434ef1-a46a-4bc7-861a-aead1728f6ee")
 	)
 	(via
+		(at 186 111)
+		(size 0.6)
+		(drill 0.3)
+		(layers "F.Cu" "B.Cu")
+		(net "GND")
+		(uuid "576dd3f2-513c-4b91-a9e5-cf1d505a6e20")
+	)
+	(via
 		(at 173.08595 86.748451)
 		(size 0.6)
 		(drill 0.3)
@@ -59020,6 +59076,14 @@
 		(uuid "5e92cf0e-8bb6-48d4-aded-5d5eb324156c")
 	)
 	(via
+		(at 174 81)
+		(size 0.6)
+		(drill 0.3)
+		(layers "F.Cu" "B.Cu")
+		(net "GND")
+		(uuid "5e9b41a5-09d5-47d9-bd1d-ddbb7df17e06")
+	)
+	(via
 		(at 183.057692 104.28)
 		(size 0.6)
 		(drill 0.3)
@@ -59106,6 +59170,14 @@
 		(layers "F.Cu" "B.Cu")
 		(net "GND")
 		(uuid "614f3d35-510e-4632-bd11-40e40069446a")
+	)
+	(via
+		(at 170.73 72.93)
+		(size 0.6)
+		(drill 0.3)
+		(layers "F.Cu" "B.Cu")
+		(net "GND")
+		(uuid "615a1be7-9c62-46e9-8071-41ad10e7eece")
 	)
 	(via
 		(at 119.352409 107.58496)
@@ -60244,6 +60316,14 @@
 		(uuid "7ccf83a9-6bbf-4f5c-8e90-9d9215ca6a8a")
 	)
 	(via
+		(at 127.070758 134.788207)
+		(size 0.6)
+		(drill 0.3)
+		(layers "F.Cu" "B.Cu")
+		(net "GND")
+		(uuid "7cdc70eb-8dd8-49b8-aea8-05d199218a7d")
+	)
+	(via
 		(at 183 81)
 		(size 0.6)
 		(drill 0.3)
@@ -60556,6 +60636,14 @@
 		(uuid "870658b7-f4a5-402b-ba8c-2eb3f54c56f4")
 	)
 	(via
+		(at 189 111)
+		(size 0.6)
+		(drill 0.3)
+		(layers "F.Cu" "B.Cu")
+		(net "GND")
+		(uuid "870dcd29-a623-46f5-a896-e6644acba5d1")
+	)
+	(via
 		(at 179.3 142.7)
 		(size 0.6)
 		(drill 0.3)
@@ -60786,6 +60874,14 @@
 		(layers "F.Cu" "B.Cu")
 		(net "GND")
 		(uuid "8c0ba2b2-f3fd-4576-8ea1-a1ca9975fc88")
+	)
+	(via
+		(at 173.27 72.93)
+		(size 0.6)
+		(drill 0.3)
+		(layers "F.Cu" "B.Cu")
+		(net "GND")
+		(uuid "8c25ffc4-61ff-4d12-b2c4-201c421ba773")
 	)
 	(via
 		(at 124.022015 125.255122)
@@ -61476,6 +61572,14 @@
 		(uuid "9c83819d-8d8a-4a96-8c9e-e27c73c9fcd9")
 	)
 	(via
+		(at 108 60)
+		(size 0.6)
+		(drill 0.3)
+		(layers "F.Cu" "B.Cu")
+		(net "GND")
+		(uuid "9cd8ad13-10a1-40ee-b595-8e35f763b794")
+	)
+	(via
 		(at 174 129)
 		(size 0.6)
 		(drill 0.3)
@@ -61932,6 +62036,14 @@
 		(uuid "a8d79574-176d-4781-9750-fe7ff47e7a36")
 	)
 	(via
+		(at 159 63)
+		(size 0.6)
+		(drill 0.3)
+		(layers "F.Cu" "B.Cu")
+		(net "GND")
+		(uuid "a8e1f391-b246-497a-9019-2863523a9b10")
+	)
+	(via
 		(at 162 87)
 		(size 0.6)
 		(drill 0.3)
@@ -62252,6 +62364,14 @@
 		(uuid "b2255b20-458f-445e-9f38-a80b588b9698")
 	)
 	(via
+		(at 186 120)
+		(size 0.6)
+		(drill 0.3)
+		(layers "F.Cu" "B.Cu")
+		(net "GND")
+		(uuid "b25fa036-a09d-46da-acc2-83e4e755176f")
+	)
+	(via
 		(at 126.0775 143.351443)
 		(size 0.6)
 		(drill 0.3)
@@ -62450,6 +62570,14 @@
 		(layers "F.Cu" "B.Cu")
 		(net "GND")
 		(uuid "b74fac15-b8ca-433d-b2c9-a58b382bfda2")
+	)
+	(via
+		(at 162 63)
+		(size 0.6)
+		(drill 0.3)
+		(layers "F.Cu" "B.Cu")
+		(net "GND")
+		(uuid "b77b532d-cd87-42db-937e-467d433fb51f")
 	)
 	(via
 		(at 134.3 119.1)
@@ -62978,6 +63106,22 @@
 		(layers "F.Cu" "B.Cu")
 		(net "GND")
 		(uuid "c26f7b27-6ecd-45f0-9f32-abd0a00c7c2a")
+	)
+	(via
+		(at 161.3 145.65)
+		(size 0.6)
+		(drill 0.3)
+		(layers "F.Cu" "B.Cu")
+		(net "GND")
+		(uuid "c2ac3bd7-fcd2-4ffc-8439-ec2304b93b69")
+	)
+	(via
+		(at 167.998839 75.652166)
+		(size 0.6)
+		(drill 0.3)
+		(layers "F.Cu" "B.Cu")
+		(net "GND")
+		(uuid "c33e2aa8-5d27-49b2-9659-e496a95b5bc6")
 	)
 	(via
 		(at 110.508655 108.22)
@@ -64516,6 +64660,14 @@
 		(uuid "e9e399eb-60ec-4ca7-8558-930b58e9f4e4")
 	)
 	(via
+		(at 157.975 148.475)
+		(size 0.6)
+		(drill 0.3)
+		(layers "F.Cu" "B.Cu")
+		(net "GND")
+		(uuid "e9f3a47d-0f98-4ae4-9114-f88ea5a31622")
+	)
+	(via
 		(at 133.425 56.32)
 		(size 0.6)
 		(drill 0.3)
@@ -64986,6 +65138,14 @@
 		(layers "F.Cu" "B.Cu")
 		(net "GND")
 		(uuid "f48612f2-080b-4b87-908c-5d902d9e4cbd")
+	)
+	(via
+		(at 106.32 96.725)
+		(size 0.6)
+		(drill 0.3)
+		(layers "F.Cu" "B.Cu")
+		(net "GND")
+		(uuid "f4a8816b-0ea7-4f00-b62e-39fbc969147a")
 	)
 	(via
 		(at 161.3 116.15)
