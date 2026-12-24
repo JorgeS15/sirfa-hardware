@@ -1287,7 +1287,7 @@
 			)
 		)
 	)
-	(global_label "5V_DET"
+	(global_label "5V_DET_S"
 		(shape input)
 		(at 38.1 63.5 90)
 		(fields_autoplaced yes)
@@ -1440,16 +1440,29 @@
 		)
 		(uuid "16aa184d-5f76-455c-a8f8-80d1f45946f0")
 	)
-	(hierarchical_label "RX_ATT4"
+	(global_label "RX1_ATT4"
 		(shape input)
 		(at 194.31 83.82 270)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify right)
 		)
-		(uuid "1823b90e-9863-4d6c-a431-33496afc30ca")
+		(uuid "c9bf46cf-ab77-40ae-8d65-70eb79e1f400")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 194.31 94.82 270)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
 	)
 	(hierarchical_label "RX_ATT4"
 		(shape input)
@@ -1462,16 +1475,29 @@
 		)
 		(uuid "3ff784fb-bc03-4279-9332-65c301f48c21")
 	)
-	(hierarchical_label "RX_ATT2"
+	(global_label "RX1_ATT2"
 		(shape input)
 		(at 199.39 83.82 270)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify right)
 		)
-		(uuid "469eb51c-cbc2-4c13-acb4-65cc0a01f993")
+		(uuid "fdd9c86c-fc5b-4c56-b4d9-ede65169865c")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 199.39 94.82 270)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
 	)
 	(hierarchical_label "DET_RX_VOUT"
 		(shape output)
@@ -1506,16 +1532,29 @@
 		)
 		(uuid "7b8fc89d-e0ec-4c8b-8156-f88aefb90a32")
 	)
-	(hierarchical_label "RX_ATT5"
+	(global_label "RX1_ATT5"
 		(shape input)
 		(at 191.77 83.82 270)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify right)
 		)
-		(uuid "99769a1d-dcad-44e5-b493-922f50e785a3")
+		(uuid "9d23d1c5-829b-44df-8390-645dc32b328c")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 191.77 94.82 270)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
 	)
 	(hierarchical_label "DET_RX_TEMP"
 		(shape output)
@@ -1528,16 +1567,29 @@
 		)
 		(uuid "bd540ec3-6835-424b-823c-f21b65acec48")
 	)
-	(hierarchical_label "RX_ATT1"
+	(global_label "RX1_ATT1"
 		(shape input)
 		(at 201.93 83.82 270)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify right)
 		)
-		(uuid "be3fc34e-5c15-4d9f-a093-7dc3f1c0b54c")
+		(uuid "b1626897-7d8b-4786-899f-3ee30edb1ba4")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 201.93 94.82 270)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
 	)
 	(hierarchical_label "RX_ATT2"
 		(shape input)
@@ -1561,16 +1613,29 @@
 		)
 		(uuid "d378d870-df4f-4aad-85f4-db898a719cfa")
 	)
-	(hierarchical_label "RX_ATT6"
+	(global_label "RX1_ATT6"
 		(shape input)
 		(at 189.23 83.82 270)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify right)
 		)
-		(uuid "d83748a8-7a01-4eb7-91ef-ec2881d1d9e2")
+		(uuid "185b2e60-d397-433c-8e76-db289fb5300a")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 189.23 94.82 270)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
 	)
 	(hierarchical_label "DET_RX_EN"
 		(shape input)
@@ -1583,16 +1648,29 @@
 		)
 		(uuid "f6ff16db-ddb9-44c3-a701-0c888d63e130")
 	)
-	(hierarchical_label "RX_ATT3"
+	(global_label "RX1_ATT3"
 		(shape input)
 		(at 196.85 83.82 270)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify right)
 		)
-		(uuid "ffad4ed4-0440-46ea-9820-3092f8f518e2")
+		(uuid "4f1355b3-e94c-49bd-9fb8-d1c662780d72")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 196.85 94.82 270)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
 	)
 	(symbol
 		(lib_id "Connector:Conn_Coaxial")
@@ -2128,9 +2206,29 @@
 				(justify left)
 			)
 		)
-		(pin "VDD" input
+		(pin "VDD_S" input
 			(at 38.1 66.04 90)
-			(uuid "c6bc7dfb-b136-4cc0-946c-d7559d2f2e10")
+			(uuid "e9ec35b2-a718-403a-ac1e-b57752035abf")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "VDD_P" input
+			(at 35.56 66.04 90)
+			(uuid "6af427e4-ed86-45ff-a837-4cb9e5927017")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "VDD_TP" input
+			(at 33.02 66.04 90)
+			(uuid "602b9c4b-4c9b-49ea-9c25-4d138b543b94")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3048,6 +3146,74 @@
 					(reference "#PWR0905")
 					(unit 1)
 				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 35.56 66.04) (xy 35.56 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "50bc91ed-f313-4452-9d38-72ef98cf9883")
+	)
+	(global_label "5V_DET"
+		(shape input)
+		(at 35.56 63.5 90)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "4a87fd00-f27a-4e3d-9de5-46e89a727307")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 35.56 52.5 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 33.02 66.04) (xy 33.02 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0d1169a2-a3f2-44bf-b24f-bde7203dd0a1")
+	)
+	(global_label "5V_DET_S"
+		(shape input)
+		(at 33.02 63.5 90)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "ad694865-b31c-40d7-8445-91b73cebdba3")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 33.02 52.5 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
 			)
 		)
 	)

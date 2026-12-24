@@ -955,7 +955,7 @@
 			)
 		)
 	)
-	(global_label "5V_DET"
+	(global_label "5V_C"
 		(shape input)
 		(at 173.99 104.14 180)
 		(fields_autoplaced yes)
@@ -979,7 +979,7 @@
 			)
 		)
 	)
-	(global_label "5V_DET"
+	(global_label "5V_A"
 		(shape input)
 		(at 214.63 104.14 180)
 		(fields_autoplaced yes)
@@ -1350,6 +1350,142 @@
 		(uuid "b9dbdbaa-1b01-410b-bf25-4e68dc19e10b")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 201.93 90 270)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 217.17 106.68) (xy 214.63 106.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b0211656-b5bb-4e2f-8d0a-d6e4cd83b49b")
+	)
+	(global_label "5V_B"
+		(shape input)
+		(at 214.63 106.68 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "57de7fea-49ad-4bc3-a2be-082c663b54ef")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 203.63 106.68 180)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 217.17 109.22) (xy 214.63 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "738a0fb6-1d38-4065-ac0b-7be99e6ba23f")
+	)
+	(global_label "5V_A"
+		(shape input)
+		(at 214.63 109.22 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "13d14bc2-144a-44c0-9b76-f7c9f5c7308c")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 203.63 109.22 180)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 176.53 106.68) (xy 173.99 106.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "872fc7a1-c0ee-400d-9b91-f2194e126a9d")
+	)
+	(global_label "5V_D"
+		(shape input)
+		(at 173.99 106.68 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "4f52b541-c231-4549-a944-6f01e2835faf")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 162.99 106.68 180)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 176.53 109.22) (xy 173.99 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f7bd5bd3-5146-436c-93be-16fe5b8ea82e")
+	)
+	(global_label "5V_A"
+		(shape input)
+		(at 173.99 109.22 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "13942a11-776f-4bcd-93cc-5fa226f6c447")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 162.99 109.22 180)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1885,9 +2021,29 @@
 				(justify left)
 			)
 		)
-		(pin "VDD" input
+		(pin "VDD_S" input
 			(at 217.17 104.14 180)
-			(uuid "7764f7c1-05bb-415f-b61d-179977f0aebc")
+			(uuid "cb8837db-ff5b-4196-b6df-901a5df4e326")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "VDD_P" input
+			(at 217.17 106.68 180)
+			(uuid "0671dbd4-1781-4c6e-a577-382c72b76877")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "VDD_TP" input
+			(at 217.17 109.22 180)
+			(uuid "f91c1239-4345-4e95-a4bf-d996a0c609f3")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2069,9 +2225,29 @@
 				(justify left)
 			)
 		)
-		(pin "VDD" input
+		(pin "VDD_S" input
 			(at 176.53 104.14 180)
-			(uuid "6a799729-c845-419e-8704-f2831acd699d")
+			(uuid "f9b49ff9-b892-4a14-a117-8fea89c70ab5")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "VDD_P" input
+			(at 176.53 106.68 180)
+			(uuid "f93f0780-1900-41e9-8853-896c15c3a1f3")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "VDD_TP" input
+			(at 176.53 109.22 180)
+			(uuid "181b98cc-e5a6-40e9-bf8e-9d93f2ff9ddc")
 			(effects
 				(font
 					(size 1.27 1.27)

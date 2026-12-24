@@ -1,0 +1,5 @@
+#VRML V2.0 utf8
+# NCR2-113 body: 2.490 x 2.010 x 0.890 mm (datasheet outline dimensions)
+Transform { translation 0 0 0.175197 children [
+ Shape { appearance Appearance { material Material { diffuseColor 0.92 0.92 0.90 specularColor 0.3 0.3 0.3 shininess 0.4 } }
+  geometry Box { size 0.980315 0.791339 0.350394 } } ] }

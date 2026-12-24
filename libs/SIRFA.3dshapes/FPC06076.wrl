@@ -1,0 +1,5 @@
+#VRML V2.0 utf8
+# FPC06076 body: 2.030 x 4.320 x 0.380 mm (datasheet outline dimensions)
+Transform { translation 0 0 0.074803 children [
+ Shape { appearance Appearance { material Material { diffuseColor 0.95 0.93 0.88 specularColor 0.3 0.3 0.3 shininess 0.4 } }
+  geometry Box { size 0.799213 1.700787 0.149606 } } ] }

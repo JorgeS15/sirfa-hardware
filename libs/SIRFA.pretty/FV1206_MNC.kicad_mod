@@ -41,4 +41,15 @@
   (pad "3" smd rect (at 1.5212 0) (size 0.858 1.6002) (layers "F.Cu" "F.Paste" "F.Mask"))
   (pad "4" smd rect (at 0 -0.8608) (size 0.8128 0.5786) (layers "F.Cu" "F.Paste" "F.Mask"))
   (pad "2" smd rect (at 0 0.8608) (size 0.8128 0.5786) (layers "F.Cu" "F.Paste" "F.Mask"))
+	(model "${KIPRJMOD}/../libs/SIRFA.3dshapes/LFCN-6000D.wrl"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
 )

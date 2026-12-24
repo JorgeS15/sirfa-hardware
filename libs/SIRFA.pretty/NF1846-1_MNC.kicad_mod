@@ -118,4 +118,15 @@
   (pad "4" smd rect (at 0.9144 0.7112) (size 0.7112 0.3556) (layers "F.Cu" "F.Paste" "F.Mask"))
   (pad "5" smd rect (at 0.9144 0) (size 0.7112 0.3556) (layers "F.Cu" "F.Paste" "F.Mask"))
   (pad "6" smd rect (at 0.9144 -0.7112) (size 0.7112 0.3556) (layers "F.Cu" "F.Paste" "F.Mask"))
+	(model "${KIPRJMOD}/../libs/SIRFA.3dshapes/NCR2-113.wrl"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
 )

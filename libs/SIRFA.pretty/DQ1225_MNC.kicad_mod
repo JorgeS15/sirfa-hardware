@@ -123,4 +123,15 @@
   (pad "11" smd rect (at 0 -1.4454) (size 0.1786 0.706399) (layers "F.Cu" "F.Paste" "F.Mask"))
   (pad "12" smd rect (at -0.499999 -1.4454) (size 0.1786 0.706399) (layers "F.Cu" "F.Paste" "F.Mask"))
   (pad "13" smd rect (at 0 0) (size 1.4478 1.4478) (layers "F.Cu" "F.Paste" "F.Mask"))
+	(model "${KICAD10_3DMODEL_DIR}/Package_DFN_QFN.3dshapes/QFN-12-1EP_3x3mm_P0.5mm_EP1.65x1.65mm.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
 )

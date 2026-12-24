@@ -1216,12 +1216,6 @@
 		(uuid "943fef00-e398-4a28-8efb-bc8aa2a3e427")
 	)
 	(junction
-		(at 182.88 69.85)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "118cceb9-d470-465d-9d51-e039bf84450a")
-	)
-	(junction
 		(at 120.65 74.93)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -1244,18 +1238,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "7da76783-8afd-4d02-9430-f3427fb83239")
-	)
-	(junction
-		(at 97.79 60.96)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "82cda4f1-5b13-44a6-91fc-518d84d238b9")
-	)
-	(junction
-		(at 190.5 69.85)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "87ed8406-7039-429d-9bd4-c03441ec8305")
 	)
 	(junction
 		(at 127 109.22)
@@ -1459,16 +1441,6 @@
 	)
 	(wire
 		(pts
-			(xy 82.55 60.96) (xy 97.79 60.96)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "42207b02-94e0-41a0-8c3a-6f8784d19602")
-	)
-	(wire
-		(pts
 			(xy 172.72 109.22) (xy 180.34 109.22)
 		)
 		(stroke
@@ -1606,16 +1578,6 @@
 			(type default)
 		)
 		(uuid "69c94b7d-87dd-47f2-810d-44a5ae3548f5")
-	)
-	(wire
-		(pts
-			(xy 200.66 69.85) (xy 190.5 69.85)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "73211f71-ff0d-401d-91f1-c057de1c5c52")
 	)
 	(wire
 		(pts
@@ -1897,16 +1859,6 @@
 		)
 		(uuid "f152bb0b-b5e9-4a13-8498-264ae807c288")
 	)
-	(wire
-		(pts
-			(xy 190.5 69.85) (xy 182.88 69.85)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "fe0c7d3c-cbf0-434d-ae0a-9feecb804d8b")
-	)
 	(label "RF_DET_INT"
 		(at 114.3 96.52 0)
 		(effects
@@ -1939,7 +1891,7 @@
 		)
 		(uuid "6eb74175-cee8-490c-a399-18ae074e5c89")
 	)
-	(hierarchical_label "VDD"
+	(hierarchical_label "VDD_P"
 		(shape input)
 		(at 97.79 59.69 90)
 		(effects
@@ -1950,7 +1902,7 @@
 		)
 		(uuid "a648459a-4a85-4b77-b79b-0694d2cf5c23")
 	)
-	(hierarchical_label "VDD"
+	(hierarchical_label "VDD_S"
 		(shape input)
 		(at 182.88 66.04 90)
 		(effects
@@ -2488,7 +2440,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric_Pad0.74x0.62mm_HandSolder"
 			(at 200.66 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -4515,5 +4467,38 @@
 				)
 			)
 		)
+	)
+	(hierarchical_label "VDD_S"
+		(shape input)
+		(at 82.55 60.96 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "264b6a3d-0a24-4ade-86d2-f7cf1ff1673d")
+	)
+	(hierarchical_label "VDD_P"
+		(shape input)
+		(at 200.66 69.85 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "15e9a694-6828-4025-ae4d-0bb18423c09a")
+	)
+	(hierarchical_label "VDD_TP"
+		(shape input)
+		(at 190.5 69.85 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "7648f124-2dee-4887-b4f7-a044f4b82238")
 	)
 )
