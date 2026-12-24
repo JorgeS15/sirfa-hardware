@@ -6,8 +6,8 @@
 	(paper "A4")
 	(title_block
 		(title "System of Interrogation via RF for Authentication")
-		(date "2026-12-23")
-		(rev "0.7")
+		(date "2026-12-24")
+		(rev "0.8")
 		(company "University of Leiria e Oeste - School of Technology and Management")
 		(comment 1 "BSc in Electrical and Computer Engineering")
 		(comment 2 "Jorge Santos")
@@ -1953,7 +1953,7 @@
 		)
 		(uuid "0092a89f-dbe8-547e-9969-24951cb8a4b5")
 	)
-	(text "Module 106 x 68 mm, on the top side of this board. Socket on the top side.\nPin 1 corner and hole positions taken from the module drawing (page 2 of the Waveshare PDF).\nThe module header has the odd row on the outside, so the socket footprint is mirrored.\nWaveshare photos show a male 2x20 header on the module; their wiki gives 4.3 mm mounting holes.\nTo check: module standoff height against the height of this socket."
+	(text "Module 106 x 68 mm, on the top side of this board. Socket on the top side.\nPin 1 corner and hole positions taken from the module drawing (page 2 of the Waveshare PDF).\nThe module header has the odd row on the outside, so the socket footprint is mirrored.\n3D model of the module: male 2x20 header, 4 standoffs (5.5 mm outside, 2.0 mm bore, 4.1 mm high).\nWith an 8.5 mm socket the boards are 11.1 mm apart: 7 mm spacers are needed at H6 and H8.\nThe module is wider than this board: only H6 and H8 fit, the left side needs support from the case.\nTo check on the module: thread of the standoffs."
 		(exclude_from_sim no)
 		(at 45.72 121.92 0)
 		(effects

@@ -6,14 +6,14 @@
 	(paper "A4")
 	(title_block
 		(title "System of Interrogation via RF for Authentication")
-		(date "2026-12-23")
-		(rev "0.7")
+		(date "2026-12-24")
+		(rev "0.8")
 		(company "University of Leiria e Oeste - School of Technology and Management")
 		(comment 1 "BSc in Electrical and Computer Engineering")
 		(comment 2 "Jorge Santos")
 	)
 	(lib_symbols)
-	(text "SIRFA_MB: motherboard.\nIt sits on top of the RF board (SIRFA_RF), through\nthe connectors J8, J9, J10, J13, J14 and J15."
+	(text "SIRFA_MB: motherboard.\nIt sits on top of the RF board (SIRFA_RF), through\nthe connectors J8, J9, J10, J13 to J18."
 		(exclude_from_sim no)
 		(at 106.68 172.72 0)
 		(effects
