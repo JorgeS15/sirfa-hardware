@@ -10064,4 +10064,825 @@
 		)
 		(uuid "27540777-49e3-481c-b403-8cbb0846e09c")
 	)
+	(text "GND support headers (mechanical, RF board to MB)"
+		(exclude_from_sim no)
+		(at 236.22 45.72 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "c1caceb9-8105-4e59-ae2c-0cfa36c23de6")
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_02x05_Odd_Even")
+		(at 246.38 58.42 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "b26446ab-731e-41ac-b909-2b51661c8066")
+		(property "Reference" "J16"
+			(at 247.65 50.80 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND support"
+			(at 247.65 66.04 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_2x05_P2.54mm_Vertical"
+			(at 246.38 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 246.38 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mechanical support header between RF board and MB, all pins GND"
+			(at 246.38 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "698fa8ec-9727-41ca-b5a0-7ef4a1bd2b6e")
+		)
+		(pin "2"
+			(uuid "186743eb-0f39-438a-98f1-8d0458151f93")
+		)
+		(pin "3"
+			(uuid "b5b241b5-ce41-43ba-9546-f048aa9692a3")
+		)
+		(pin "4"
+			(uuid "5e60b5d7-f78b-4870-8fe5-2e402ce46425")
+		)
+		(pin "5"
+			(uuid "fe388cfd-5660-4021-9d7a-53d8af583fff")
+		)
+		(pin "6"
+			(uuid "c05c5b4e-ac23-4164-8555-d8596cd880d5")
+		)
+		(pin "7"
+			(uuid "e5ea0033-b387-4ccf-9527-26d3ac7b4c87")
+		)
+		(pin "8"
+			(uuid "cdd1b676-0754-4479-9740-7358404c1e3d")
+		)
+		(pin "9"
+			(uuid "61aea6aa-4aa7-42b9-a42b-f087f86870eb")
+		)
+		(pin "10"
+			(uuid "286cf6ae-93ae-44bb-a098-3ae656b9cc94")
+		)
+		(instances
+			(project "SIRFA_RF"
+				(path "/d919106d-9758-4d74-9133-dc92fb12733b/ca5ad1e5-a899-4f36-8a96-d5105009a034"
+					(reference "J16")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 241.30 53.34) (xy 241.30 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3b36c87e-3a85-4367-9f76-af2823051a3f")
+	)
+	(wire
+		(pts
+			(xy 241.30 55.88) (xy 241.30 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d0d4ef88-72e2-45f9-a125-74208329c528")
+	)
+	(wire
+		(pts
+			(xy 241.30 58.42) (xy 241.30 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8bac8d4a-eb27-4869-93a6-5c7ffbc8d162")
+	)
+	(wire
+		(pts
+			(xy 241.30 60.96) (xy 241.30 63.50)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c8170bc3-7a76-4a9c-aa10-54a2605ce5c9")
+	)
+	(junction
+		(at 241.30 55.88)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "07270403-5dc1-41b8-9a31-a5e24dcf46c0")
+	)
+	(junction
+		(at 241.30 58.42)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d6095e53-d71d-4b8d-8042-8926974858a8")
+	)
+	(junction
+		(at 241.30 60.96)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "189f79f5-1c5e-4678-984f-06a0d9c92367")
+	)
+	(wire
+		(pts
+			(xy 241.30 63.50) (xy 241.30 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fb9bb206-1f40-4174-91ee-fc1a01b6bf7e")
+	)
+	(junction
+		(at 241.30 63.50)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "51f79541-550c-4995-84e4-296d9007e305")
+	)
+	(symbol
+		(lib_id "power:GNDREF")
+		(at 241.30 66.04 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "18bfbdac-62aa-4ae1-b33a-b06709cff9e9")
+		(property "Reference" "#PWR0913"
+			(at 241.30 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 241.30 71.12 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 241.30 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 241.30 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GNDREF\" , reference supply ground"
+			(at 241.30 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "97f0783f-4226-43db-8c24-f636467281be")
+		)
+		(instances
+			(project "SIRFA_RF"
+				(path "/d919106d-9758-4d74-9133-dc92fb12733b/ca5ad1e5-a899-4f36-8a96-d5105009a034"
+					(reference "#PWR0913")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 254.00 53.34) (xy 254.00 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7d1ea185-81f3-4138-ad12-b0540c74a2ed")
+	)
+	(wire
+		(pts
+			(xy 254.00 55.88) (xy 254.00 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3929df56-bdeb-437f-8efc-3382a00c655e")
+	)
+	(wire
+		(pts
+			(xy 254.00 58.42) (xy 254.00 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cc571e0d-3e77-4500-ae3a-c0624618bbf6")
+	)
+	(wire
+		(pts
+			(xy 254.00 60.96) (xy 254.00 63.50)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "feae0ee6-3995-4893-9705-0e790f6bbf31")
+	)
+	(junction
+		(at 254.00 55.88)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "494f65e0-d925-4f1d-aa61-2c5adfad9076")
+	)
+	(junction
+		(at 254.00 58.42)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "76129a3b-e88c-4668-b0b2-b02d02a2834e")
+	)
+	(junction
+		(at 254.00 60.96)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "4cc6ddba-4b53-4c30-b408-93c8ad2ab9df")
+	)
+	(wire
+		(pts
+			(xy 254.00 63.50) (xy 254.00 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "63843f67-5642-4c22-bb88-40e7621f23a7")
+	)
+	(junction
+		(at 254.00 63.50)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d1349b58-5b83-456d-ab20-454d5b629d1f")
+	)
+	(symbol
+		(lib_id "power:GNDREF")
+		(at 254.00 66.04 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "36b75bd2-56bf-4565-a47c-2859aa678a8d")
+		(property "Reference" "#PWR0914"
+			(at 254.00 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 254.00 71.12 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 254.00 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 254.00 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GNDREF\" , reference supply ground"
+			(at 254.00 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "69d3caca-0964-407e-8340-8f549ca3247a")
+		)
+		(instances
+			(project "SIRFA_RF"
+				(path "/d919106d-9758-4d74-9133-dc92fb12733b/ca5ad1e5-a899-4f36-8a96-d5105009a034"
+					(reference "#PWR0914")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_02x05_Odd_Even")
+		(at 246.38 83.82 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "330572cf-8dcb-4355-affe-2636a47129bf")
+		(property "Reference" "J17"
+			(at 247.65 76.20 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND support"
+			(at 247.65 91.44 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_2x05_P2.54mm_Vertical"
+			(at 246.38 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 246.38 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mechanical support header between RF board and MB, all pins GND"
+			(at 246.38 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f4c9771e-c93d-4b73-9b88-92622f7123b8")
+		)
+		(pin "2"
+			(uuid "494c3890-0843-4e53-be74-89862d75d4f5")
+		)
+		(pin "3"
+			(uuid "e8511e4f-a52e-4844-a138-d6c54ae1c38a")
+		)
+		(pin "4"
+			(uuid "15162166-fa3a-4844-a400-f21dc44b227b")
+		)
+		(pin "5"
+			(uuid "c8c99127-e273-457f-ab57-8c7a45ab7dc9")
+		)
+		(pin "6"
+			(uuid "e61a00d5-dc5d-4cae-9bb3-db070033d96f")
+		)
+		(pin "7"
+			(uuid "cba946ba-8b87-4057-a55f-c1af591da6bf")
+		)
+		(pin "8"
+			(uuid "aa401a03-c805-4c39-b27a-250be2bd7ce0")
+		)
+		(pin "9"
+			(uuid "e017f32d-81a6-46c2-82db-fc8abfd2f531")
+		)
+		(pin "10"
+			(uuid "b3365ba0-6eb5-420e-8124-0358fb7257ab")
+		)
+		(instances
+			(project "SIRFA_RF"
+				(path "/d919106d-9758-4d74-9133-dc92fb12733b/ca5ad1e5-a899-4f36-8a96-d5105009a034"
+					(reference "J17")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 241.30 78.74) (xy 241.30 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ebb363af-6c2d-4b92-857e-cb7cf13d01e0")
+	)
+	(wire
+		(pts
+			(xy 241.30 81.28) (xy 241.30 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7b2c224c-9892-4b5e-ab6a-743d9847b84f")
+	)
+	(wire
+		(pts
+			(xy 241.30 83.82) (xy 241.30 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b210e980-2fa5-4ccd-a854-627bedbb8820")
+	)
+	(wire
+		(pts
+			(xy 241.30 86.36) (xy 241.30 88.90)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8767ba2d-4f62-490e-ae8d-4cf5d9008c3b")
+	)
+	(junction
+		(at 241.30 81.28)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "c1d625b1-dd74-4b0f-8f1c-9c9a08cdde7c")
+	)
+	(junction
+		(at 241.30 83.82)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "cd078574-6d8e-4f5d-83de-d5ecb35672de")
+	)
+	(junction
+		(at 241.30 86.36)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "fa0e7d5e-c2ff-4d04-ba94-298233ca9650")
+	)
+	(wire
+		(pts
+			(xy 241.30 88.90) (xy 241.30 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c234806a-e4be-4b7b-8520-90ab21d198b2")
+	)
+	(junction
+		(at 241.30 88.90)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a0456478-24c0-4fa2-b603-44850584c136")
+	)
+	(symbol
+		(lib_id "power:GNDREF")
+		(at 241.30 91.44 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "9c9a2739-478e-4ddc-9e02-3e4531fcde6f")
+		(property "Reference" "#PWR0915"
+			(at 241.30 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 241.30 96.52 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 241.30 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 241.30 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GNDREF\" , reference supply ground"
+			(at 241.30 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "262e1e59-15b8-4027-893a-4c4c9034ad05")
+		)
+		(instances
+			(project "SIRFA_RF"
+				(path "/d919106d-9758-4d74-9133-dc92fb12733b/ca5ad1e5-a899-4f36-8a96-d5105009a034"
+					(reference "#PWR0915")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 254.00 78.74) (xy 254.00 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "24f4dc73-e0ee-42fb-a6d6-95e325a7de20")
+	)
+	(wire
+		(pts
+			(xy 254.00 81.28) (xy 254.00 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7f4b0bfd-330a-48b2-985a-c2c6ba97647d")
+	)
+	(wire
+		(pts
+			(xy 254.00 83.82) (xy 254.00 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1fdeedb5-1318-4a42-961b-95482a3fce58")
+	)
+	(wire
+		(pts
+			(xy 254.00 86.36) (xy 254.00 88.90)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1ad50cc9-cf62-4625-8a2d-a2c5102fa5de")
+	)
+	(junction
+		(at 254.00 81.28)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "12858e59-09ac-4db1-b67a-e77e965432ab")
+	)
+	(junction
+		(at 254.00 83.82)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "4a246db4-a5bb-410d-af5d-ac684f7be5bc")
+	)
+	(junction
+		(at 254.00 86.36)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "5848a1d7-a2bf-42b3-8c85-a501ca004d62")
+	)
+	(wire
+		(pts
+			(xy 254.00 88.90) (xy 254.00 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "115d0d1d-4925-421e-84df-deb13bf78ae9")
+	)
+	(junction
+		(at 254.00 88.90)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "676aee1a-2a83-441a-82f9-5da37aa44117")
+	)
+	(symbol
+		(lib_id "power:GNDREF")
+		(at 254.00 91.44 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "66db12ad-96da-43c9-bfbc-66e66d81b2f1")
+		(property "Reference" "#PWR0916"
+			(at 254.00 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 254.00 96.52 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 254.00 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 254.00 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GNDREF\" , reference supply ground"
+			(at 254.00 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "20fc327f-3355-4dab-9a78-2247a0d91319")
+		)
+		(instances
+			(project "SIRFA_RF"
+				(path "/d919106d-9758-4d74-9133-dc92fb12733b/ca5ad1e5-a899-4f36-8a96-d5105009a034"
+					(reference "#PWR0916")
+					(unit 1)
+				)
+			)
+		)
+	)
 )
