@@ -3428,7 +3428,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Connector_Coaxial:SMA_Amphenol_132289_EdgeMount"
+		(property "Footprint" "SIRFA:Amphenol_TMB-E9F2-1L1-01_EdgeLaunch"
 			(at 182.88 113.03 0)
 			(hide yes)
 			(show_name no)
@@ -3439,7 +3439,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/5341/TMB-E9F2-1L1-01.PDF"
 			(at 182.88 113.03 0)
 			(hide yes)
 			(show_name no)
@@ -3509,7 +3509,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Connector_Coaxial:SMA_Amphenol_132289_EdgeMount"
+		(property "Footprint" "SIRFA:Amphenol_TMB-E9F2-1L1-01_EdgeLaunch"
 			(at 182.88 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -3520,7 +3520,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/5341/TMB-E9F2-1L1-01.PDF"
 			(at 182.88 118.11 0)
 			(hide yes)
 			(show_name no)

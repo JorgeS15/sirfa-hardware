@@ -76,3 +76,14 @@
 (rule "Plane clearance for the six RF branches"
  (condition "A.NetName == '*/RF_DIFF_*' && A.NetName != '*/RF_DIFF_BAL_*' && B.Type == 'Zone' && !A.intersectsCourtyard('U*')")
  (constraint clearance (min 0.8mm)))
+
+# J11/J12 2.92 mm edge launch (Amphenol CDI TMB-E9F2-1L1-01): grounded coplanar entry.
+# 0.135 mm gap from the manufacturer's drawing (0.82 mm slot, option 1). Inside the connector
+# courtyard the top ground may come to the gap; outside it, the 0.8 mm microstrip rule applies.
+(rule "J11 J12 CPWG gap"
+ (condition "(A.NetName == '/TX Chain/Synthesizer/P11' || A.NetName == '/TX Chain/Synthesizer/P12') && (B.memberOfFootprint('J11') || B.memberOfFootprint('J12'))")
+ (constraint clearance (min 0.13mm)))
+
+(rule "J11 J12 CPWG ground pour"
+ (condition "(A.NetName == '/TX Chain/Synthesizer/P11' || A.NetName == '/TX Chain/Synthesizer/P12') && A.Type == 'Track' && B.Type == 'Zone' && (A.intersectsCourtyard('J11') || A.intersectsCourtyard('J12'))")
+ (constraint clearance (min 0.13mm)))
