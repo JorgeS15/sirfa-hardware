@@ -5451,7 +5451,7 @@
 			)
 		)
 		)
-		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_2x03_P2.54mm_Vertical_SMD"
+		(property "Footprint" "SIRFA:HX_PZ2.54-2x3P_TP"
 			(at 208.28 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -5667,7 +5667,7 @@
 			)
 		)
 		)
-		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_2x03_P2.54mm_Vertical_SMD"
+		(property "Footprint" "SIRFA:HX_PZ2.54-2x3P_TP"
 			(at 132.08 113.03 0)
 			(hide yes)
 			(show_name no)
