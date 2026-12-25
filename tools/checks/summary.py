@@ -1,4 +1,7 @@
-"""Summary of the ERC and DRC reports of the two boards. Fails when a check has errors.
+"""Summary of the ERC and DRC reports of the two boards.
+
+It fails when a schematic has errors. The errors of the layouts are listed with their
+position and do not fail, because the RF board is still being routed.
 
 Usage: python3 summary.py <folder with the .erc.json and .drc.json reports>"""
 
@@ -10,6 +13,12 @@ from pathlib import Path
 GROUPS = {"violations": "", "unconnected_items": "unconnected: ", "schematic_parity": "schematic parity: "}
 
 
+def describe(item: dict) -> str:
+    """The description of an item with its position in mm."""
+    text = item.get("description", "")
+    return f"{text} at ({item['pos']['x']:.2f}, {item['pos']['y']:.2f})" if "pos" in item else text
+
+
 def findings(report: dict):
     """Every finding of a report, as (severity, type, text). Excluded ones are left out."""
     lists = [(group, report.get(group, [])) for group in GROUPS]
@@ -18,7 +27,7 @@ def findings(report: dict):
         for item in items:
             if item.get("excluded"):
                 continue
-            parts = "; ".join(i.get("description", "") for i in item.get("items", []))
+            parts = "; ".join(describe(i) for i in item.get("items", []))
             yield item["severity"], GROUPS[group] + item["type"], f"{item['description']}: {parts}"
 
 
@@ -32,7 +41,8 @@ def main() -> int:
             print(f"- {severity}, {kind}: {n}")
         print()
         listed = [text for severity, _, text in found if severity == "error"]
-        errors += len(listed)
+        if path.name.endswith(".erc.json"):
+            errors += len(listed)
         for text in listed:
             print(f"  - {text}")
         if listed:

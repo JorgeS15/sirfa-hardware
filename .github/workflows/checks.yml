@@ -1,4 +1,4 @@
-# Runs the electrical and design rule checks of KiCad on the two boards.
+# Runs the electrical and design rule checks of KiCad on the two boards and lists the results.
 name: ERC and DRC
 
 on:
