@@ -6,8 +6,8 @@
 	(paper "A4")
 	(title_block
 		(title "System of Interrogation via RF for Authentication")
-		(date "2026-12-11")
-		(rev "0.9")
+		(date "2026-12-25")
+		(rev "0.10")
 		(company "University of Leiria e Oeste - School of Technology and Management")
 		(comment 1 "BSc in Electrical and Computer Engineering")
 		(comment 2 "Jorge Santos")
@@ -2891,7 +2891,7 @@
 		)
 		(uuid "69266ee4-d13a-409e-a64e-96c6298b8e2b")
 	)
-	(text "Integer mode, FRAC = 0\nN from 40 to 80\n40 steps of 100 MHz"
+	(text "Fractional mode\nN from 40 to 80\nStep set by the firmware: 10 MHz default"
 		(exclude_from_sim no)
 		(at -16.764 161.036 0)
 		(effects

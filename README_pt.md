@@ -30,6 +30,7 @@ Está dividido em quatro repositórios:
 | `libs/` | Bibliotecas partilhadas pelas duas placas: símbolos (`SIRFA.kicad_sym`) e footprints (`SIRFA.pretty/`), e os da placa-mãe (`SIRFA_MB.kicad_sym` e `SIRFA_MB.pretty/`) |
 | `docs/` | Visualizador 3D das placas, publicado no GitHub Pages |
 | `tools/viewer3d/` | Scripts que geram o modelo do visualizador 3D |
+| `tools/checks/` | Resumo das verificações do KiCad (ERC e DRC), que correm no GitHub quando uma placa muda |
 
 As duas placas ligam-se por nove conectores de 2,54 mm: J8, J9, J10, J13, J14, J15 e J18 levam alimentações e sinais, J16 e J17 são apoios a GND. Os LDO e os conversores comutados ficam na placa-mãe, com os LDO numa zona de baixo ruído separada.
 
@@ -52,7 +53,7 @@ As duas placas ligam-se por nove conectores de 2,54 mm: J8, J9, J10, J13, J14, J
 
 - Substrato **Rogers RO4350B**: εr = 3,48, tan δ = 0,0037, dielétrico de 0,51 mm, cobre de 35 µm (valores do stack-up do projeto).
 - Net classes no projeto:
-  - `RF_50`: linhas de 50 Ω em microstrip, largura nominal 1,12 mm (1,17 mm nas saídas de 32 GHz). Junto aos pads dos integrados a pista estreita.
+  - `RF_50`: linhas de 50 Ω em microstrip, largura nominal 1,12 mm (1,17 mm no par de 32 GHz, com uma entrada coplanar com massa de 0,58 mm em J11 e J12). Junto aos pads dos integrados a pista estreita.
   - `RF_DIFF`: pares diferenciais de 100 Ω do sintetizador.
 
 ## PCB da placa-mãe
@@ -65,7 +66,7 @@ As duas placas ligam-se por nove conectores de 2,54 mm: J8, J9, J10, J13, J14, J
 
 Estado em dezembro de 2026:
 
-- Placa RF: esquema rev. 0.9, com os sinais encaminhados na camada de cima. As blindagens ainda não estão na placa.
+- Placa RF: esquema rev. 0.10, com todos os sinais encaminhados na camada de cima. Cada zona recebe as alimentações e o controlo pelo seu próprio conector, por isso 3V3_CTRL, -2V5, 6V_AMP e FILT_SEL só se juntam na placa-mãe, e o DRC desta placa sozinha indica 10 ligações em falta. As [blindagens](SIRFA_RF/Shielding.md) ainda não estão na placa.
 - Em avaliação na placa RF: o divisor da cadeia RX (PDR06390 no esquema atual) e o encaixe dos conectores SMA e de 2,92 mm na espessura da placa.
 - Placa-mãe: esquema e primeiro layout, rev. 0.8. Alimentação por jack DC ou USB-C, para já sem bateria. Há peças por confirmar.
 - Nenhuma das placas foi ainda fabricada.

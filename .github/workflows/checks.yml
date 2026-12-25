@@ -1,0 +1,42 @@
+# Runs the electrical and design rule checks of KiCad on the two boards and lists the results.
+name: ERC and DRC
+
+on:
+  push:
+    branches: [main]
+    paths: &paths
+      - 'SIRFA_RF/*.kicad_*'
+      - 'SIRFA_MB/*.kicad_*'
+      - 'libs/**'
+      - 'tools/checks/**'
+      - '.github/workflows/checks.yml'
+  pull_request:
+    paths: *paths
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  checks:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - name: Get KiCad
+        run: docker pull -q kicad/kicad:10.0-full
+      - name: Run the checks
+        run: |
+          mkdir reports && chmod 777 reports
+          docker run --rm --user root -v "$PWD:/work" -w /work kicad/kicad:10.0-full sh -c '
+            for b in SIRFA_RF SIRFA_MB; do
+              kicad-cli sch erc --format json --severity-all -o reports/$b.erc.json $b/$b.kicad_sch
+              kicad-cli pcb drc --format json --severity-all --schematic-parity -o reports/$b.drc.json $b/$b.kicad_pcb
+            done'
+      - name: Summary
+        shell: bash  # with pipefail, so that the errors reach the job
+        run: python3 tools/checks/summary.py reports | tee -a "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: reports
+          path: reports

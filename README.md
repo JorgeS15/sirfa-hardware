@@ -30,6 +30,7 @@ It is divided into four repositories:
 | `libs/` | Libraries shared by the two boards: symbols (`SIRFA.kicad_sym`) and footprints (`SIRFA.pretty/`), and those of the motherboard (`SIRFA_MB.kicad_sym` and `SIRFA_MB.pretty/`) |
 | `docs/` | 3D viewer of the boards, published on GitHub Pages |
 | `tools/viewer3d/` | Scripts that build the model of the 3D viewer |
+| `tools/checks/` | Summary of the KiCad checks (ERC and DRC), which run on GitHub when a board changes |
 
 The two boards connect through nine 2.54 mm connectors: J8, J9, J10, J13, J14, J15 and J18 carry supplies and signals, J16 and J17 are GND supports. The LDOs and the switching converters are on the motherboard, with the LDOs in a separate low-noise zone.
 
@@ -52,7 +53,7 @@ The two boards connect through nine 2.54 mm connectors: J8, J9, J10, J13, J14, J
 
 - **Rogers RO4350B** substrate: εr = 3.48, tan δ = 0.0037, 0.51 mm dielectric, 35 µm copper (values from the project stack-up).
 - Net classes in the project:
-  - `RF_50`: 50 Ω microstrip lines, nominal width 1.12 mm (1.17 mm on the 32 GHz outputs). The track narrows next to the IC pads.
+  - `RF_50`: 50 Ω microstrip lines, nominal width 1.12 mm (1.17 mm on the 32 GHz pair, with a 0.58 mm grounded coplanar entry at J11 and J12). The track narrows next to the IC pads.
   - `RF_DIFF`: 100 Ω differential pairs of the synthesizer.
 
 ## Motherboard PCB
@@ -65,7 +66,7 @@ The two boards connect through nine 2.54 mm connectors: J8, J9, J10, J13, J14, J
 
 State in December 2026:
 
-- RF board: schematic rev. 0.9, with the signals routed on the top layer. The shields are not on the board yet.
+- RF board: schematic rev. 0.10, with all the signals routed on the top layer. Each zone receives its supplies and control lines from its own connector, so 3V3_CTRL, -2V5, 6V_AMP and FILT_SEL are only joined on the motherboard, and the DRC of this board alone lists them as 10 missing connections. The [shields](SIRFA_RF/Shielding.md) are not on the board yet.
 - Under evaluation on the RF board: the divider of the RX chain (PDR06390 in the current schematic) and the fit of the SMA and 2.92 mm connectors to the thickness of the board.
 - Motherboard: schematic and first layout, rev. 0.8. Powered from a DC jack or USB-C, without battery for now. Some parts are still to be confirmed.
 - Neither board has been fabricated yet.

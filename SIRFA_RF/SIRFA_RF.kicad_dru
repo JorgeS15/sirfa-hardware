@@ -40,7 +40,7 @@
 # GND pins of the mezzanine connectors with thermal relief (for hand soldering).
 # There are several GND pins in parallel, so one connection to the plane per pin is enough.
 (rule "mezzanine thermal relief"
-	(condition "A.memberOfFootprint('J8') || A.memberOfFootprint('J9') || A.memberOfFootprint('J10') || A.memberOfFootprint('J13') || A.memberOfFootprint('J14') || A.memberOfFootprint('J15')")
+	(condition "A.memberOfFootprint('J8') || A.memberOfFootprint('J9') || A.memberOfFootprint('J10') || A.memberOfFootprint('J13') || A.memberOfFootprint('J14') || A.memberOfFootprint('J15') || A.memberOfFootprint('J16') || A.memberOfFootprint('J17') || A.memberOfFootprint('J18')")
 	(constraint min_resolved_spokes 1)
 	(constraint thermal_relief_gap (min 0.2mm))
 	(constraint thermal_spoke_width (min 0.3mm) (opt 0.4mm)))
@@ -48,7 +48,7 @@
 # With 0.3 mm clearance the plane does not pass between the pins (2.54 mm pitch, 1.7 mm pad)
 # and leaves a slot the size of the connector. With 0.2 mm the plane passes between all pins.
 (rule "mezzanine plane between pins"
-	(condition "A.Type == 'Zone' && (B.memberOfFootprint('J8') || B.memberOfFootprint('J9') || B.memberOfFootprint('J10') || B.memberOfFootprint('J13') || B.memberOfFootprint('J14') || B.memberOfFootprint('J15'))")
+	(condition "A.Type == 'Zone' && (B.memberOfFootprint('J8') || B.memberOfFootprint('J9') || B.memberOfFootprint('J10') || B.memberOfFootprint('J13') || B.memberOfFootprint('J14') || B.memberOfFootprint('J15') || B.memberOfFootprint('J16') || B.memberOfFootprint('J17') || B.memberOfFootprint('J18'))")
 	(constraint clearance (min 0.2mm)))
 
 (rule "RF8 RF16 RF32 coupled pairs"
