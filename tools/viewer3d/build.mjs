@@ -212,10 +212,10 @@ const src = ['SIRFA_RF/SIRFA_RF.kicad_pcb', 'SIRFA_MB/SIRFA_MB.kicad_pcb'];
 const head = {
   commit: process.env.SOURCE_COMMIT || git('log', '-1', '--format=%h', '--', ...src),
   date: process.env.SOURCE_DATE || git('log', '-1', '--format=%cs', '--', ...src),
-  notes: `Parts without a 3D model are not shown: ${missing.rf.join(', ')} on the RF board and ${missing.mb.join(', ')} on the motherboard. Parts marked as not fitted are also left out.`,
+  missing,
   parts, components,
 };
-console.log(head.commit, head.date, head.notes);
+console.log(head.commit, head.date, 'without 3D model:', JSON.stringify(missing));
 let json = Buffer.from(JSON.stringify(head));
 json = Buffer.concat([json, Buffer.alloc(-(json.length + 4) & 3, 32)]);
 const size = Buffer.alloc(4); size.writeUInt32LE(json.length);

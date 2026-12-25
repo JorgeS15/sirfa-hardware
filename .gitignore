@@ -11,3 +11,6 @@ _autosave-*
 
 # Ficheiros de conflito do ownCloud
 *conflict*
+# 3D model of the viewer, built by GitHub Actions
+docs/scene.bin.gz
+export/

@@ -6,52 +6,65 @@
 <title>SIRFA reader boards in 3D</title>
 <meta name="description" content="Interactive 3D view of the SIRFA reader: RF board, motherboard and display.">
 <link rel="icon" href="data:,">
+<link rel="stylesheet" href="site.css">
 <link rel="stylesheet" href="viewer.css">
 </head>
 <body>
-<main id="stage">
+<header class="site">
+  <strong>SIRFA</strong>
+  <nav>
+    <a href="https://jorges15.github.io/sirfa-hardware/" aria-current="page" data-t="boards">Boards in 3D</a>
+    <a href="https://jorges15.github.io/sirfa-firmware/" data-t="simulator">Simulator</a>
+    <a href="https://jorges15.github.io/sirfa-rf-budget/" data-t="budget">RF budget</a>
+  </nav>
+  <a class="repo" href="https://github.com/JorgeS15/sirfa-hardware">GitHub</a>
+  <button id="lang" lang="pt" aria-label="Mudar para português">PT</button>
+</header>
+<div class="page">
+<main class="stage">
   <canvas id="view" tabindex="0" aria-label="3D view of the boards. Drag or use the arrow keys to rotate, plus and minus to zoom."></canvas>
-  <div id="status" role="status">Loading the 3D model…</div>
+  <div id="status" role="status" data-t="loading">Loading the 3D model…</div>
   <div id="part" aria-live="polite" hidden></div>
 </main>
 <aside>
-  <h1>SIRFA reader boards</h1>
-  <p>Drag to rotate, scroll or pinch to zoom, right-drag or use two fingers to move. Click a part to identify it.</p>
+  <h1 data-t="title">SIRFA reader boards</h1>
+  <p data-t="help">Drag to rotate, scroll or pinch to zoom, right-drag or use two fingers to move. Click a part to identify it.</p>
 
-  <h2>Show</h2>
+  <h2 data-t="show">Show</h2>
   <div class="buttons" id="presets">
-    <button data-show="display mb rf">Full assembly</button>
-    <button data-show="mb rf">Without display</button>
-    <button data-show="mb">Motherboard</button>
-    <button data-show="rf">RF board</button>
+    <button data-show="display mb rf" data-t="full">Full assembly</button>
+    <button data-show="mb rf" data-t="nodisplay">Without display</button>
+    <button data-show="mb" data-t="mb">Motherboard</button>
+    <button data-show="rf" data-t="rf">RF board</button>
   </div>
 
-  <h2>Layers</h2>
+  <h2 data-t="layers">Layers</h2>
   <div id="layers">
-    <label><input type="checkbox" data-group="display" checked> Display</label>
-    <label><input type="checkbox" data-group="mb" checked> Motherboard</label>
-    <label class="sub"><input type="checkbox" data-parts="mb" checked> Components</label>
-    <label><input type="checkbox" data-group="rf" checked> RF board</label>
-    <label class="sub"><input type="checkbox" data-parts="rf" checked> Components</label>
+    <label><input type="checkbox" data-group="display" checked> <span data-t="display">Display</span></label>
+    <label><input type="checkbox" data-group="mb" checked> <span data-t="mb">Motherboard</span></label>
+    <label class="sub"><input type="checkbox" data-parts="mb" checked> <span data-t="parts">Components</span></label>
+    <label><input type="checkbox" data-group="rf" checked> <span data-t="rf">RF board</span></label>
+    <label class="sub"><input type="checkbox" data-parts="rf" checked> <span data-t="parts">Components</span></label>
   </div>
 
-  <h2><label for="gap" style="min-height:0">Separate the boards</label></h2>
+  <h2><label for="gap" data-t="gap">Separate the boards</label></h2>
   <input type="range" id="gap" min="0" max="60" value="0" step="1">
 
-  <h2>View</h2>
+  <h2 data-t="view">View</h2>
   <div class="buttons" id="views">
-    <button data-view="iso">Perspective</button>
-    <button data-view="side">Side</button>
-    <button data-view="top">Top</button>
-    <button data-view="bottom">Bottom</button>
+    <button data-view="iso" data-t="iso">Perspective</button>
+    <button data-view="side" data-t="side">Side</button>
+    <button data-view="top" data-t="top">Top</button>
+    <button data-view="bottom" data-t="bottom">Bottom</button>
   </div>
 
   <footer>
     <p id="source"></p>
     <p id="notes"></p>
-    <p><a href="https://github.com/JorgeS15/sirfa-hardware">Schematics and PCB files on GitHub</a></p>
+    <p><a href="https://github.com/JorgeS15/sirfa-hardware" data-t="files">Schematics and PCB files on GitHub</a></p>
   </footer>
 </aside>
+</div>
 <script type="module" src="viewer.js"></script>
 </body>
 </html>
