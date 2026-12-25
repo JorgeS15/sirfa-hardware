@@ -5,7 +5,8 @@ Substrate: RO4350B, 0.51 mm, Dk 3.48 (process value), Df 0.0037, 35 µm copper.
 | File | What it calculates |
 |---|---|
 | `microstrip.py` | Impedance, width and loss of a single microstrip line (Hammerstad and Jensen, with the dispersion of Kirschning and Jansen). `python microstrip.py rogers` uses the design Dk of 3.66 |
-| `laplace2d.py`, `../RF8_odd.py` | Differential impedance of the coupled pairs, with a two-dimensional electrostatic model |
+| `laplace2d.py` | Independent check of the single line, with a two-dimensional electrostatic model (needs scipy) |
+| `../RF8_odd.py` | Differential impedance of the coupled pairs, with the same kind of model |
 | `../phase_check.py` | Length and phase difference of the two lines of each pair, from the tracks of the PCB. The result is in `../SIRFA_RF.phase.csv` |
 
 ## Results

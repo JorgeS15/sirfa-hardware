@@ -33,7 +33,7 @@ def main() -> int:
         print()
         listed = [text for severity, _, text in found if severity == "error"]
         errors += len(listed)
-        for text in listed[:20]:
+        for text in listed:
             print(f"  - {text}")
         if listed:
             print()

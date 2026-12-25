@@ -1,10 +1,10 @@
-# Microstrip: Hammerstad-Jensen (estatico, com espessura) + Kirschning-Jansen (dispersao de eeff e Z0)
+# Microstrip: Hammerstad-Jensen (static, with thickness) and Kirschning-Jansen (dispersion of eeff and Z0)
 import math,sys
-# Uso: python microstrip.py [ptfe|rogers]
-#  ptfe:   ZYF300CA-C 0,76 mm, er 2,94, tan d 0,0016 (Componentes/PCB_PTFE_Teflon_Datasheet.pdf)
-#  rogers: RO4350B 0,508 mm, er de projeto 3,66, tan d 0,0037 a 10 GHz (datasheet Rogers RO4003C/RO4350B)
-SUB={'ptfe':(2.94,0.76,0.035,0.0016,1.9),'rogers':(3.66,0.508,0.035,0.0037,1.08)}
-ER,H,T,TD,W0=SUB[sys.argv[1] if len(sys.argv)>1 else 'ptfe']
+# Usage: python microstrip.py [process|rogers]
+#  process: RO4350B 0.51 mm, process er 3.48, as in the stack-up of the PCB, line of 1.12 mm
+#  rogers:  RO4350B 0.508 mm, design er 3.66 (Rogers RO4003C/RO4350B datasheet), line of 1.08 mm
+SUB={'process':(3.48,0.51,0.035,0.0037,1.12),'rogers':(3.66,0.508,0.035,0.0037,1.08)}
+ER,H,T,TD,W0=SUB[sys.argv[1] if len(sys.argv)>1 else 'process']
 def static(W,er=ER,h=H,t=T):
     u=W/h
     if t>0:
@@ -34,7 +34,7 @@ def disp(W,f,er=ER,h=H,t=T):
 def loss(W,f,er=ER,h=H,td=TD,sig=5.8e7):
     Z,ef,_,_=disp(W,f);l0=300/f  # mm
     ad=27.3*er/(er-1)*(ef-1)/ef*td/l0*10    # dB/cm
-    Rs=math.sqrt(math.pi*f*1e9*4e-7*math.pi/sig);ac=8.686*Rs/(Z*W*1e-3)/100   # dB/cm, aproximacao W/h>1 sem rugosidade
+    Rs=math.sqrt(math.pi*f*1e9*4e-7*math.pi/sig);ac=8.686*Rs/(Z*W*1e-3)/100   # dB/cm, approximation for W/h>1, without roughness
     return ad,ac
 def width(Zt,f):
     lo,hi=0.1,4
@@ -43,8 +43,8 @@ def width(Zt,f):
         lo,hi=(m,hi) if z>Zt else (lo,m)
     return m
 if __name__=='__main__':
-    print('W=%.2f estatico'%W0,[round(x,3) for x in static(W0)])
+    print('W=%.2f static'%W0,[round(x,3) for x in static(W0)])
     for f in(0.625,4,8,12,16,24,32):
-        Z,ef,Z0,e0=disp(W0,f);ad,ac=loss(W0,f);print('f %5.3f  Z %.2f  eeff %.3f  lambda_g %.2f mm  W50 %.3f  perdas d %.3f c %.3f dB/cm'%(f,Z,ef,300/f/math.sqrt(ef),width(50,f),ad,ac))
-    W=W0;print('modo transversal fc ~ %.1f GHz'%(300/(math.sqrt(ER)*(2*W+0.8*H))),' onda de superficie TM1 fc %.1f GHz'%(300/(4*H*math.sqrt(ER-1))))
+        Z,ef,Z0,e0=disp(W0,f);ad,ac=loss(W0,f);print('f %5.3f  Z %.2f  eeff %.3f  lambda_g %.2f mm  W50 %.3f  loss d %.3f c %.3f dB/cm'%(f,Z,ef,300/f/math.sqrt(ef),width(50,f),ad,ac))
+    W=W0;print('transverse mode fc ~ %.1f GHz'%(300/(math.sqrt(ER)*(2*W+0.8*H))),' surface wave TM1 fc %.1f GHz'%(300/(4*H*math.sqrt(ER-1))))
     for W in [round(W0*k,3) for k in(0.9,0.95,1,1.05,1.1,1.15)]: print(W,[round(disp(W,f)[0],2) for f in(0.625,8,16,32)])

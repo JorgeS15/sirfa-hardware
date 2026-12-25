@@ -33,6 +33,7 @@ jobs:
               kicad-cli pcb drc --format json --severity-all --schematic-parity -o reports/$b.drc.json $b/$b.kicad_pcb
             done'
       - name: Summary
+        shell: bash  # with pipefail, so that the errors reach the job
         run: python3 tools/checks/summary.py reports | tee -a "$GITHUB_STEP_SUMMARY"
       - uses: actions/upload-artifact@v4
         if: always()
