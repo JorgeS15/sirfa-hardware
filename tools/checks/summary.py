@@ -1,7 +1,8 @@
 """Summary of the ERC and DRC reports of the two boards.
 
 It fails when a schematic has errors. The errors of the layouts are listed with their
-position and do not fail, because the RF board is still being routed.
+position and do not fail, because four nets of the RF board are only joined on the
+motherboard and KiCad reports them as missing connections.
 
 Usage: python3 summary.py <folder with the .erc.json and .drc.json reports>"""
 
