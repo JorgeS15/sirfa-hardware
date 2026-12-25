@@ -6,6 +6,8 @@
 
 O leitor emite um tom de cada vez entre **4 e 8 GHz** pela antena TX e mede a potência recebida na antena RX com um detetor de potência. Este repositório contém os esquemas e a PCB do leitor, desenhados em KiCad.
 
+**[Ver as placas em 3D](https://jorges15.github.io/sirfa-hardware/)**: placa RF, placa-mãe e display, em conjunto ou uma de cada vez.
+
 ## Estrutura
 
 | Pasta | Conteúdo |
@@ -13,6 +15,8 @@ O leitor emite um tom de cada vez entre **4 e 8 GHz** pela antena TX e mede a po
 | `SIRFA_RF/` | Placa RF: sintetizador, cadeia TX, cadeia RX e conectores para a placa-mãe |
 | `SIRFA_MB/` | Placa-mãe: alimentação, reguladores de baixo ruído, controlo (MCU), periféricos e conectores para a placa RF (em desenvolvimento) |
 | `libs/` | Bibliotecas partilhadas pelas duas placas: símbolos (`SIRFA.kicad_sym`) e footprints (`SIRFA.pretty/`), e os da placa-mãe (`SIRFA_MB.kicad_sym` e `SIRFA_MB.pretty/`) |
+| `docs/` | Visualizador 3D das placas, publicado no GitHub Pages |
+| `tools/viewer3d/` | Scripts que geram o modelo do visualizador 3D |
 
 As duas placas ligam-se por nove conectores de 2,54 mm: J8, J9, J10, J13, J14, J15 e J18 levam alimentações e sinais, J16 e J17 são apoios a GND. Os LDO e os conversores comutados ficam na placa-mãe, com os LDO numa zona de baixo ruído separada.
 

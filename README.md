@@ -6,6 +6,8 @@
 
 The reader sends one tone at a time between **4 and 8 GHz** through the TX antenna and measures the power received at the RX antenna with a power detector. This repository holds the schematics and the PCB of the reader, designed in KiCad.
 
+**[See the boards in 3D](https://jorges15.github.io/sirfa-hardware/)**: RF board, motherboard and display, together or one at a time.
+
 ## Structure
 
 | Folder | Contents |
@@ -13,6 +15,8 @@ The reader sends one tone at a time between **4 and 8 GHz** through the TX anten
 | `SIRFA_RF/` | RF board: synthesizer, TX chain, RX chain and connectors to the motherboard |
 | `SIRFA_MB/` | Motherboard: power supply, low-noise regulators, control (MCU), peripherals and connectors to the RF board (in development) |
 | `libs/` | Libraries shared by the two boards: symbols (`SIRFA.kicad_sym`) and footprints (`SIRFA.pretty/`), and those of the motherboard (`SIRFA_MB.kicad_sym` and `SIRFA_MB.pretty/`) |
+| `docs/` | 3D viewer of the boards, published on GitHub Pages |
+| `tools/viewer3d/` | Scripts that build the model of the 3D viewer |
 
 The two boards connect through nine 2.54 mm connectors: J8, J9, J10, J13, J14, J15 and J18 carry supplies and signals, J16 and J17 are GND supports. The LDOs and the switching converters are on the motherboard, with the LDOs in a separate low-noise zone.
 
