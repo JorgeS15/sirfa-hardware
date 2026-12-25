@@ -1,18 +1,20 @@
 # 3D viewer of the boards
 
-`docs/` is the page published at <https://jorges15.github.io/sirfa-hardware/>. It has no dependencies: `viewer.js` draws `scene.bin.gz` with WebGL2. The model does not follow the PCB files by itself, so build it again when a board changes.
+`docs/` is the page published at <https://jorges15.github.io/sirfa-hardware/>. It has no dependencies: `viewer.js` draws `scene.bin.gz` with WebGL2.
 
-1. Export both boards with KiCad 10 (run in the root of the repository):
+The model is not in the repository. When a board, a library or the page changes on `main`, the workflow `.github/workflows/pages.yml` exports both boards with KiCad 10, builds the model and publishes the page. If a step fails, the page that is online stays as it was. On a pull request the same steps run without publishing.
 
-   ```
-   kicad-cli pcb export glb --subst-models --include-tracks --include-pads --include-zones --include-silkscreen --include-soldermask --no-dnp --user-origin 100x50mm -o SIRFA_RF.glb SIRFA_RF/SIRFA_RF.kicad_pcb
-   kicad-cli pcb export glb --subst-models --include-tracks --include-pads --include-zones --include-silkscreen --include-soldermask --no-dnp --user-origin 100x50mm -o SIRFA_MB.glb SIRFA_MB/SIRFA_MB.kicad_pcb
-   ```
+`docs/site.css` is the common look of the SIRFA pages, copied by the simulator (`sirfa-firmware`).
 
-2. Get `1.stp` from the Waveshare 3D drawing of the 4.3inch Capacitive Touch LCD.
-3. With Node.js 18 or later: `node tools/viewer3d/build.mjs SIRFA_RF.glb SIRFA_MB.glb 1.stp`. It writes `docs/scene.bin.gz`.
+To build it on the PC, with KiCad 10 and Node.js 18 or later (in Git Bash on Windows):
 
-To see the page on the PC, serve the folder (`python -m http.server -d docs`); opening `index.html` as a file does not work.
+```
+tools/viewer3d/export.sh export
+node tools/viewer3d/build.mjs export/SIRFA_RF.glb export/SIRFA_MB.glb tools/viewer3d/waveshare_4.3inch.stp
+python -m http.server -d docs
+```
+
+`waveshare_4.3inch.stp` is `1.stp` of the Waveshare 3D drawing of the 4.3inch Capacitive Touch LCD.
 
 What the build does:
 

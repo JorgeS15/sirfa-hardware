@@ -1,31 +1,58 @@
-name: Publish the 3D viewer
+# Builds the 3D model from the PCB files and publishes the viewer on GitHub Pages.
+# On a pull request it only builds, to show that the export still works.
+name: 3D viewer
 
 on:
   push:
     branches: [main]
-    paths: ['docs/**', '.github/workflows/pages.yml']
+    paths: &paths
+      - 'SIRFA_RF/SIRFA_RF.kicad_pcb'
+      - 'SIRFA_MB/SIRFA_MB.kicad_pcb'
+      - 'libs/**'
+      - 'docs/**'
+      - 'tools/viewer3d/**'
+      - '.github/workflows/pages.yml'
+  pull_request:
+    paths: *paths
   workflow_dispatch:
 
 permissions:
   contents: read
-  pages: write
-  id-token: write
-
-concurrency:
-  group: pages
-  cancel-in-progress: false
 
 jobs:
+  build:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0 # the page shows the last commit that changed a board
+      - name: Get KiCad with its 3D models
+        run: docker pull -q kicad/kicad:10.0-full
+      - name: Export the boards
+        run: |
+          docker run --rm --user root -v "$PWD:/work" -w /work kicad/kicad:10.0-full \
+            tools/viewer3d/export.sh /work/export 2>&1 | tee export.log
+          test -s export/SIRFA_RF.glb && test -s export/SIRFA_MB.glb
+      - name: Build the model of the page
+        run: node tools/viewer3d/build.mjs export/SIRFA_RF.glb export/SIRFA_MB.glb tools/viewer3d/waveshare_4.3inch.stp | tee -a "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: docs
+
   deploy:
-    runs-on: ubuntu-latest
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+    needs: build
+    runs-on: ubuntu-24.04
+    permissions:
+      pages: write
+      id-token: write
+    concurrency:
+      group: pages
+      cancel-in-progress: false
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
-      - uses: actions/checkout@v4
       - uses: actions/configure-pages@v5
-      - uses: actions/upload-pages-artifact@v3
-        with:
-          path: docs
       - id: deployment
         uses: actions/deploy-pages@v4

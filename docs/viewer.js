@@ -1,5 +1,7 @@
 // Viewer for scene.bin.gz (made by tools/viewer3d/build.mjs). Plain WebGL2, no dependencies.
 // Units are millimetres; x to the right and y to the back of the board seen from above, z up.
+import { text, translatePage } from './text.js';
+
 const $ = (s) => document.querySelector(s);
 const canvas = $('#view'), statusBox = $('#status'), partBox = $('#part');
 
@@ -44,7 +46,7 @@ void main() {
 const gl = canvas.getContext('webgl2', { antialias: true, alpha: true, premultipliedAlpha: false });
 const state = { groups: { display: true, mb: true, rf: true }, parts: { mb: true, rf: true }, gap: 0, picked: 0 };
 const cam = { yaw: -0.6, pitch: 0.62, dist: 260, target: [0, 0, 0] };
-const LEVEL = { rf: 0, mb: 1, display: 2 }, NAMES = { rf: 'RF board', mb: 'Motherboard', display: 'Display' };
+const LEVEL = { rf: 0, mb: 1, display: 2 };
 let scene, draws = [], prog, U = {}, pickBuffer, queued = false;
 
 const dot = (a, b) => a[0] * b[0] + a[1] * b[1] + a[2] * b[2];
@@ -117,16 +119,15 @@ function pickAt(x, y) {
   gl.bindFramebuffer(gl.FRAMEBUFFER, null);
   return px[0] + 256 * px[1];
 }
-function select(id) {
-  state.picked = id;
-  const c = scene.components[id - 1];
+function select(id) { state.picked = id; describe(); redraw(); }
+function describe() {
+  const c = scene.components[state.picked - 1];
   partBox.hidden = !c;
   if (c) {
     const b = document.createElement('b'), s = document.createElement('span');
-    b.textContent = c.ref; s.textContent = [c.value, NAMES[c.group]].filter(Boolean).join(' · ');
+    b.textContent = c.ref; s.textContent = [c.value, text(c.group)].filter(Boolean).join(' · ');
     partBox.replaceChildren(b, s);
   }
-  redraw();
 }
 
 function bounds() {
@@ -241,9 +242,9 @@ function setup() {
 }
 
 async function start() {
-  if (!gl) throw new Error('This browser has no WebGL2, which the 3D view needs.');
+  if (!gl) throw new Error(text('webgl'));
   const res = await fetch('scene.bin.gz');
-  if (!res.ok) throw new Error(`The 3D model could not be loaded (HTTP ${res.status}).`);
+  if (!res.ok) throw new Error(text('http', res.status));
   let buf = await res.arrayBuffer();
   const magic = new Uint8Array(buf, 0, 2);
   // Some servers already undo the gzip through Content-Encoding.
@@ -252,9 +253,15 @@ async function start() {
   scene = JSON.parse(new TextDecoder().decode(new Uint8Array(buf, 4, size)));
   scene.data = buf.slice(4 + size);
   setup(); controls(); syncControls(); resize(); fit(); redraw();
-  $('#source').textContent = `Made from the KiCad files of commit ${scene.commit} (${scene.date}).`;
-  $('#notes').textContent = scene.notes;
+  labels();
   statusBox.hidden = true;
 }
-canvas.addEventListener('webglcontextlost', (e) => { e.preventDefault(); statusBox.textContent = 'The 3D view stopped. Reload the page.'; statusBox.hidden = false; });
+canvas.addEventListener('webglcontextlost', (e) => { e.preventDefault(); statusBox.textContent = text('lost'); statusBox.hidden = false; });
+function labels() {
+  canvas.setAttribute('aria-label', text('canvas'));
+  if (!scene) return;
+  $('#source').textContent = text('source', scene); $('#notes').textContent = text('missing', scene.missing);
+  describe();
+}
+translatePage(labels);
 start().catch((e) => { statusBox.textContent = e.message; });
