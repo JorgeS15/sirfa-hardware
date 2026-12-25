@@ -2851,7 +2851,7 @@
 		)
 		(uuid "464ec3c0-b1d8-423e-9ca3-262e9a212951")
 	)
-	(text "*(1) Edge-coupled differential transmission lines\n     (Zdiff = 2*Zodd = 100 ohm, Zodd = 50 ohm; \n     Zeven = 55 - 70 ohm; Zcomm = Zeven/2 = 27.5 - 35 ohm)\n\n*(2) 50 ohm transmission lines (not coupled)"
+	(text "*(1) RFAUX8 pair up to the balun: as short as possible (3 mm).\n     Single lines: 50 ohm.\n\n*(2) Edge-coupled pairs, 100 ohm differential\n     (0.87 mm wide, 0.60 mm gap), then two 50 ohm lines to the connectors"
 		(exclude_from_sim no)
 		(at 212.344 108.204 0)
 		(effects
