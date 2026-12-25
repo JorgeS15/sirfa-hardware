@@ -2,18 +2,31 @@
 
 [Versão portuguesa](README_pt.md)
 
-**SIRFA** (*System of Interrogation via RF for Authentication*) is a portable authentication reader.
+**SIRFA** (*System of Interrogation via RF for Authentication*) is a portable reader that authenticates products by their spectral response. It sends one tone at a time between **4 and 8 GHz** through one antenna and measures the power received at a second antenna.
 
-The reader sends one tone at a time between **4 and 8 GHz** through the TX antenna and measures the power received at the RX antenna with a power detector. This repository holds the schematics and the PCB of the reader, designed in KiCad.
+This repository holds the schematics and the PCBs of the reader, designed in KiCad.
 
 **[See the boards in 3D](https://jorges15.github.io/sirfa-hardware/)**: RF board, motherboard and display, together or one at a time.
+
+## About the project
+
+SIRFA is an academic project, developed in the Project course unit of the Bachelor's degree in Electrical and Computer Engineering (Licenciatura em Engenharia Eletrotécnica e de Computadores) at the Escola Superior de Tecnologia e Gestão (ESTG) of the Universidade de Leiria e Oeste (ULO), in the 2026/2027 academic year.
+
+It is divided into four repositories:
+
+| Repository | Contents | Online |
+|---|---|---|
+| **sirfa-hardware** | Schematics and printed circuit boards, in KiCad | [3D view of the boards](https://jorges15.github.io/sirfa-hardware/) |
+| [sirfa-firmware](https://github.com/JorgeS15/sirfa-firmware) | Program of the microcontroller and simulated reader | [Simulator of the reader](https://jorges15.github.io/sirfa-firmware/) |
+| [sirfa-software](https://github.com/JorgeS15/sirfa-software) | Windows program that controls the reader and exports the measurements |  |
+| [sirfa-rf-budget](https://github.com/JorgeS15/sirfa-rf-budget) | Analysis tool used to dimension the TX and RX chains | [RF budget](https://jorges15.github.io/sirfa-rf-budget/) |
 
 ## Structure
 
 | Folder | Contents |
 |---|---|
 | `SIRFA_RF/` | RF board: synthesizer, TX chain, RX chain and connectors to the motherboard |
-| `SIRFA_MB/` | Motherboard: power supply, low-noise regulators, control (MCU), peripherals and connectors to the RF board (in development) |
+| `SIRFA_MB/` | Motherboard: power supply, low-noise regulators, control (MCU), peripherals and connectors to the RF board |
 | `libs/` | Libraries shared by the two boards: symbols (`SIRFA.kicad_sym`) and footprints (`SIRFA.pretty/`), and those of the motherboard (`SIRFA_MB.kicad_sym` and `SIRFA_MB.pretty/`) |
 | `docs/` | 3D viewer of the boards, published on GitHub Pages |
 | `tools/viewer3d/` | Scripts that build the model of the 3D viewer |
@@ -48,13 +61,17 @@ The two boards connect through nine 2.54 mm connectors: J8, J9, J10, J13, J14, J
 - Sockets J8, J9, J10 and J13 to J18 on the bottom side (J10 and J14 are SMD), at the same positions as the headers of the RF board. Display socket J4 on the top side; the display is fixed at H6 and H8 and its left side needs support from the case.
 - The stack-up dielectric values are still the KiCad defaults, to be replaced by those of the manufacturer.
 
-## Current status (December 2026)
+## Current status
 
-- RF board schematic (rev. 0.9) with the corrections from the review of 10 December 2026 and labels on the RF lines.
-- Pending in the schematic: resistive divider instead of the PDR06390, choice of the SMA connectors.
-- RF board PCB in progress.
-- Motherboard schematic: complete version (rev. 0.7). Powered from a DC jack or USB-C, without battery for now.
+State in December 2026:
+
+- RF board: schematic rev. 0.9, with the signals routed on the top layer. The shields are not on the board yet.
+- Under evaluation on the RF board: the divider of the RX chain (PDR06390 in the current schematic) and the fit of the SMA and 2.92 mm connectors to the thickness of the board.
+- Motherboard: schematic and first layout, rev. 0.8. Powered from a DC jack or USB-C, without battery for now. Some parts are still to be confirmed.
+- Neither board has been fabricated yet.
 
 ## Author
 
-Jorge Santos, BSc in Electrical and Computer Engineering, School of Technology and Management, University of Leiria e Oeste. Project course (UC de Projeto), 2026/2027.
+Jorge Santos, ESTG, Universidade de Leiria e Oeste.
+
+Supervisor: Professor Doutor Luís Miguel Moreira Mendes.
