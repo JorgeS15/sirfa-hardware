@@ -2,18 +2,31 @@
 
 [English version](README.md)
 
-**SIRFA** (*Sistema de Interrogação por Radiofrequência para Autenticação*) é um leitor portátil de autenticação.
+O **SIRFA** (*Sistema de Interrogação por Radiofrequência para Autenticação*) é um leitor portátil que autentica produtos pela sua resposta espectral. Emite um tom de cada vez entre **4 e 8 GHz** por uma antena e mede a potência recebida numa segunda antena.
 
-O leitor emite um tom de cada vez entre **4 e 8 GHz** pela antena TX e mede a potência recebida na antena RX com um detetor de potência. Este repositório contém os esquemas e a PCB do leitor, desenhados em KiCad.
+Este repositório contém os esquemas e as PCB do leitor, desenhados em KiCad.
 
-**[Ver as placas em 3D](https://jorges15.github.io/sirfa-hardware/)**: placa RF, placa-mãe e display, em conjunto ou uma de cada vez.
+**[Ver as placas em 3D](https://jorges15.github.io/sirfa-hardware/)**: placa RF, placa-mãe e ecrã, em conjunto ou uma de cada vez.
+
+## Sobre o projeto
+
+O SIRFA é um projeto académico, desenvolvido na unidade curricular de Projeto da Licenciatura em Engenharia Eletrotécnica e de Computadores da Escola Superior de Tecnologia e Gestão (ESTG) da Universidade de Leiria e Oeste (ULO), no ano letivo de 2026/2027.
+
+Está dividido em quatro repositórios:
+
+| Repositório | Conteúdo | Online |
+|---|---|---|
+| **sirfa-hardware** | Esquemas e placas de circuito impresso, em KiCad | [Vista 3D das placas](https://jorges15.github.io/sirfa-hardware/) |
+| [sirfa-firmware](https://github.com/JorgeS15/sirfa-firmware) | Programa do microcontrolador e leitor simulado | [Simulador do leitor](https://jorges15.github.io/sirfa-firmware/) |
+| [sirfa-software](https://github.com/JorgeS15/sirfa-software) | Programa para Windows que controla o leitor e exporta as medições |  |
+| [sirfa-rf-budget](https://github.com/JorgeS15/sirfa-rf-budget) | Ferramenta de análise usada para dimensionar as cadeias TX e RX | [Balanço RF](https://jorges15.github.io/sirfa-rf-budget/) |
 
 ## Estrutura
 
 | Pasta | Conteúdo |
 |---|---|
 | `SIRFA_RF/` | Placa RF: sintetizador, cadeia TX, cadeia RX e conectores para a placa-mãe |
-| `SIRFA_MB/` | Placa-mãe: alimentação, reguladores de baixo ruído, controlo (MCU), periféricos e conectores para a placa RF (em desenvolvimento) |
+| `SIRFA_MB/` | Placa-mãe: alimentação, reguladores de baixo ruído, controlo (MCU), periféricos e conectores para a placa RF |
 | `libs/` | Bibliotecas partilhadas pelas duas placas: símbolos (`SIRFA.kicad_sym`) e footprints (`SIRFA.pretty/`), e os da placa-mãe (`SIRFA_MB.kicad_sym` e `SIRFA_MB.pretty/`) |
 | `docs/` | Visualizador 3D das placas, publicado no GitHub Pages |
 | `tools/viewer3d/` | Scripts que geram o modelo do visualizador 3D |
@@ -48,14 +61,17 @@ As duas placas ligam-se por nove conectores de 2,54 mm: J8, J9, J10, J13, J14, J
 - Fichas fêmea J8, J9, J10 e J13 a J18 na face de baixo (J10 e J14 são SMD), nas mesmas posições dos headers da placa RF. Ficha do ecrã J4 na face de cima; o ecrã prende em H6 e H8 e o lado esquerdo precisa de apoio na caixa.
 - Os valores do dielétrico do stack-up ainda são os do KiCad por defeito, a substituir pelos do fabricante.
 
-## Estado atual (dezembro de 2026)
+## Estado atual
 
-- Esquema da placa RF (rev. 0.9) com as correções da revisão de 10/12/2026 e etiquetas nas linhas RF.
-- Pendente no esquema: divisor resistivo em vez do PDR06390, escolha dos conectores SMA.
-- PCB da placa RF em curso.
-- Esquema da placa-mãe: versão completa (rev. 0.7). Alimentação por jack DC ou USB-C, para já sem bateria.
+Estado em dezembro de 2026:
+
+- Placa RF: esquema rev. 0.9, com os sinais encaminhados na camada de cima. As blindagens ainda não estão na placa.
+- Em avaliação na placa RF: o divisor da cadeia RX (PDR06390 no esquema atual) e o encaixe dos conectores SMA e de 2,92 mm na espessura da placa.
+- Placa-mãe: esquema e primeiro layout, rev. 0.8. Alimentação por jack DC ou USB-C, para já sem bateria. Há peças por confirmar.
+- Nenhuma das placas foi ainda fabricada.
 
 ## Autor
 
-Jorge Santos, Licenciatura em Engenharia Eletrotécnica e de Computadores, Escola Superior de Tecnologia e Gestão, Universidade de Leiria e Oeste. UC de Projeto, 2026/2027.
+Jorge Santos, ESTG, Universidade de Leiria e Oeste.
 
+Orientador: Professor Doutor Luís Miguel Moreira Mendes.
