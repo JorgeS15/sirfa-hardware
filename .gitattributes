@@ -6,3 +6,4 @@
 *-lib-table    text eol=lf
 *.step         binary
 *.pdf          binary
+*.gz           binary
