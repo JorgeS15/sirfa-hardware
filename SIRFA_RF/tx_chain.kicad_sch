@@ -7,7 +7,7 @@
 	(title_block
 		(title "System of Interrogation via RF for Authentication")
 		(date "2026-12-28")
-		(rev "0.23")
+		(rev "0.24")
 		(company "University of Leiria e Oeste - School of Technology and Management")
 		(comment 1 "BSc in Electrical and Computer Engineering")
 		(comment 2 "Jorge Santos")
@@ -1391,7 +1391,7 @@
 			(color 0 0 0 0)
 		)
 		(uuid "07add5ed-0afa-45a1-ac76-af58932d45b2")
-		(property "Sheetname" "AmplifierTX"
+		(property "Sheetname" "TX Amplifier"
 			(at 83.82 65.3284 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1402,7 +1402,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "amplificador.kicad_sch"
+		(property "Sheetfile" "amplifier.kicad_sch"
 			(at 83.82 81.8646 0)
 			(hide yes)
 			(show_name no)
@@ -1468,7 +1468,7 @@
 			(color 0 0 0 0)
 		)
 		(uuid "300185d6-9a08-43e5-b93c-377f43705bf4")
-		(property "Sheetname" "SwitchTX2"
+		(property "Sheetname" "TX Switch 2"
 			(at 187.96 65.3284 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1479,7 +1479,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "interruptor.kicad_sch"
+		(property "Sheetfile" "switch.kicad_sch"
 			(at 187.96 81.8646 0)
 			(hide yes)
 			(show_name no)
@@ -1585,7 +1585,7 @@
 			(color 0 0 0 0)
 		)
 		(uuid "397223fc-699f-457b-bb23-e672804bffea")
-		(property "Sheetname" "LPF_6G_TX"
+		(property "Sheetname" "TX LPF 6 GHz"
 			(at 165.1 65.3284 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1596,7 +1596,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "lpf6g.kicad_sch"
+		(property "Sheetfile" "lpf_6ghz.kicad_sch"
 			(at 165.1 81.8646 0)
 			(hide yes)
 			(show_name no)
@@ -1662,7 +1662,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "sintetizador.kicad_sch"
+		(property "Sheetfile" "synthesizer.kicad_sch"
 			(at 20.32 81.8646 0)
 			(hide yes)
 			(show_name no)
@@ -1788,7 +1788,7 @@
 			(color 0 0 0 0)
 		)
 		(uuid "42464655-67fd-4f36-94cb-f211da2a238a")
-		(property "Sheetname" "AntennaTX"
+		(property "Sheetname" "TX Antenna"
 			(at 252.73 65.3284 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1799,7 +1799,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "antTX.kicad_sch"
+		(property "Sheetfile" "antenna_tx.kicad_sch"
 			(at 252.73 81.8646 0)
 			(hide yes)
 			(show_name no)
@@ -1856,7 +1856,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "detetor.kicad_sch"
+		(property "Sheetfile" "detector.kicad_sch"
 			(at 217.17 131.3946 0)
 			(hide yes)
 			(show_name no)
@@ -1942,7 +1942,7 @@
 			(color 0 0 0 0)
 		)
 		(uuid "9f6dd8a8-613d-44a5-85f3-d8dd149acdac")
-		(property "Sheetname" "Directional Coupler"
+		(property "Sheetname" "TX Directional Coupler"
 			(at 218.44 65.3284 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1953,7 +1953,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "acoplador.kicad_sch"
+		(property "Sheetfile" "directional_coupler.kicad_sch"
 			(at 218.44 81.8646 0)
 			(hide yes)
 			(show_name no)
@@ -2040,7 +2040,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "detetor.kicad_sch"
+		(property "Sheetfile" "detector.kicad_sch"
 			(at 176.53 131.3946 0)
 			(hide yes)
 			(show_name no)
@@ -2126,7 +2126,7 @@
 			(color 0 0 0 0)
 		)
 		(uuid "c7630435-c63d-4a6d-ac17-3974554e11f4")
-		(property "Sheetname" "SwitchTX1"
+		(property "Sheetname" "TX Switch 1"
 			(at 134.62 65.3284 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2137,7 +2137,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "interruptor.kicad_sch"
+		(property "Sheetfile" "switch.kicad_sch"
 			(at 134.62 81.8646 0)
 			(hide yes)
 			(show_name no)
@@ -2243,7 +2243,7 @@
 			(color 0 0 0 0)
 		)
 		(uuid "cd7811b3-e835-4571-bdab-2b461031ef8f")
-		(property "Sheetname" "Attenuator"
+		(property "Sheetname" "TX Attenuator"
 			(at 55.88 65.3284 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2254,7 +2254,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "atenuador.kicad_sch"
+		(property "Sheetfile" "attenuator.kicad_sch"
 			(at 55.88 81.8646 0)
 			(hide yes)
 			(show_name no)
@@ -2380,7 +2380,7 @@
 			(color 0 0 0 0)
 		)
 		(uuid "fe0115bf-1325-4d06-b710-520bab95a138")
-		(property "Sheetname" "LPF_8G_TX"
+		(property "Sheetname" "TX LPF 8 GHz"
 			(at 111.76 65.3284 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2391,7 +2391,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "lpf8g.kicad_sch"
+		(property "Sheetfile" "lpf_8ghz.kicad_sch"
 			(at 111.76 81.8646 0)
 			(hide yes)
 			(show_name no)

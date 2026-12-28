@@ -10,7 +10,7 @@
 	(title_block
 		(title "System of Interrogation via RF for Authentication")
 		(date "2026-12-28")
-		(rev "0.23")
+		(rev "0.24")
 		(company "University of Leiria e Oeste - School of Technology and Management")
 		(comment 1 "BSc in Electrical and Computer Engineering")
 		(comment 2 "Jorge Santos")
@@ -180,8 +180,8 @@
 			)
 		)
 		(path "/b6a8fbbb-1b49-4415-9369-9b4436f8291d/9f6dd8a8-613d-44a5-85f3-d8dd149acdac/23ee6668-cee0-4126-b45e-01c6fce9c42a")
-		(sheetname "/TX Chain/Directional Coupler/")
-		(sheetfile "acoplador.kicad_sch")
+		(sheetname "/TX Chain/TX Directional Coupler/")
+		(sheetfile "directional_coupler.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -521,8 +521,8 @@
 		)
 		(property ki_fp_filters "R_*")
 		(path "/b6a8fbbb-1b49-4415-9369-9b4436f8291d/cd7811b3-e835-4571-bdab-2b461031ef8f/8a40da8c-ed5c-42d3-a725-554620d7cb37")
-		(sheetname "/TX Chain/Attenuator/")
-		(sheetfile "atenuador.kicad_sch")
+		(sheetname "/TX Chain/TX Attenuator/")
+		(sheetfile "attenuator.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -681,7 +681,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/b6a8fbbb-1b49-4415-9369-9b4436f8291d/4223e6c2-1092-4c7f-a736-2e70bdffac65/3a401eb9-89f5-4586-825d-dcc3789e1b96")
 		(sheetname "/TX Chain/Synthesizer/")
-		(sheetfile "sintetizador.kicad_sch")
+		(sheetfile "synthesizer.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -840,7 +840,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/b6a8fbbb-1b49-4415-9369-9b4436f8291d/c758c63b-b9fe-4a1f-b5d1-e4f04100be1e/a0bf7eda-f12e-44f3-bf03-8a0785f55248")
 		(sheetname "/TX Chain/TX Isolated Detector/")
-		(sheetfile "detetor.kicad_sch")
+		(sheetfile "detector.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -998,8 +998,8 @@
 		)
 		(property ki_fp_filters "C_*")
 		(path "/b6a8fbbb-1b49-4415-9369-9b4436f8291d/cd7811b3-e835-4571-bdab-2b461031ef8f/dab859a9-c42a-4b43-9726-8650eb423fd7")
-		(sheetname "/TX Chain/Attenuator/")
-		(sheetfile "atenuador.kicad_sch")
+		(sheetname "/TX Chain/TX Attenuator/")
+		(sheetfile "attenuator.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -1158,7 +1158,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/b6a8fbbb-1b49-4415-9369-9b4436f8291d/650f5a2c-df3c-4982-ab94-4ea2b19b9b92/adadb011-a5c5-4f91-995c-ead2fd6af206")
 		(sheetname "/TX Chain/TX Coupled Detector/")
-		(sheetfile "detetor.kicad_sch")
+		(sheetfile "detector.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -1319,7 +1319,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/b6a8fbbb-1b49-4415-9369-9b4436f8291d/4223e6c2-1092-4c7f-a736-2e70bdffac65/6ee273e8-c108-43c5-9ca8-0bc73c3da1d1")
 		(sheetname "/TX Chain/Synthesizer/")
-		(sheetfile "sintetizador.kicad_sch")
+		(sheetfile "synthesizer.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -1480,7 +1480,7 @@
 		(property ki_fp_filters "*SG?WLL?2?3*")
 		(path "/b6a8fbbb-1b49-4415-9369-9b4436f8291d/4223e6c2-1092-4c7f-a736-2e70bdffac65/75a4e91a-cfba-42b9-99ce-01f41864a1fa")
 		(sheetname "/TX Chain/Synthesizer/")
-		(sheetfile "sintetizador.kicad_sch")
+		(sheetfile "synthesizer.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -1652,7 +1652,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/b6a8fbbb-1b49-4415-9369-9b4436f8291d/4223e6c2-1092-4c7f-a736-2e70bdffac65/36440936-52d5-49f0-8f9d-54dd98fb5b55")
 		(sheetname "/TX Chain/Synthesizer/")
-		(sheetfile "sintetizador.kicad_sch")
+		(sheetfile "synthesizer.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -1812,8 +1812,8 @@
 		)
 		(property ki_fp_filters "R_*")
 		(path "/5ad4870f-0167-4b81-9d08-991e153d652c/32255f74-497c-4286-aa8a-51e64c610011/401018bb-1403-402e-8e00-689da1a61f8e")
-		(sheetname "/RX Chain/AttenuatorRX1/")
-		(sheetfile "atenuador.kicad_sch")
+		(sheetname "/RX Chain/RX Attenuator 1/")
+		(sheetfile "attenuator.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -1971,8 +1971,8 @@
 		)
 		(property ki_fp_filters "R_*")
 		(path "/5ad4870f-0167-4b81-9d08-991e153d652c/32255f74-497c-4286-aa8a-51e64c610011/a44a332a-1de2-40bc-965b-14f2693e3522")
-		(sheetname "/RX Chain/AttenuatorRX1/")
-		(sheetfile "atenuador.kicad_sch")
+		(sheetname "/RX Chain/RX Attenuator 1/")
+		(sheetfile "attenuator.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -2131,7 +2131,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/b6a8fbbb-1b49-4415-9369-9b4436f8291d/650f5a2c-df3c-4982-ab94-4ea2b19b9b92/519a0d98-40f9-47ae-9058-aa9df59fb4c3")
 		(sheetname "/TX Chain/TX Coupled Detector/")
-		(sheetfile "detetor.kicad_sch")
+		(sheetfile "detector.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -2256,7 +2256,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "PMA3-14LN+"
+		(property "Datasheet" "https://www.minicircuits.com/WebStore/dashboard.html?model=PMA3-14LN%2B"
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
@@ -2280,8 +2280,8 @@
 		)
 		(property ki_fp_filters "DQ1225_MNC DQ1225_MNC-M DQ1225_MNC-L")
 		(path "/5ad4870f-0167-4b81-9d08-991e153d652c/9790255f-2dc7-4cfe-b685-230a65e7ea33/d6d82530-3d2b-4d04-bf90-136b02b7c9d4")
-		(sheetname "/RX Chain/AmplifierRX/")
-		(sheetfile "amplificador.kicad_sch")
+		(sheetname "/RX Chain/RX Amplifier/")
+		(sheetfile "amplifier.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -3171,7 +3171,7 @@
 			(at -1.4454 0 270)
 			(size 0.1786 0.706399)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "/RX Chain/AmplifierRX/RF_AMP_IN_INT")
+			(net "/RX Chain/RX Amplifier/RF_AMP_IN_INT")
 			(pinfunction "RF-IN_2")
 			(pintype "passive")
 			(uuid "709debaf-8b90-4d6a-b2c3-4763d8b91958")
@@ -3354,7 +3354,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/b6a8fbbb-1b49-4415-9369-9b4436f8291d/4223e6c2-1092-4c7f-a736-2e70bdffac65/619a87ec-26c7-488f-a261-24cdc90b1824")
 		(sheetname "/TX Chain/Synthesizer/")
-		(sheetfile "sintetizador.kicad_sch")
+		(sheetfile "synthesizer.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -3515,7 +3515,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/b6a8fbbb-1b49-4415-9369-9b4436f8291d/650f5a2c-df3c-4982-ab94-4ea2b19b9b92/6a8d2bea-8ff2-4845-b281-d66da001dfa1")
 		(sheetname "/TX Chain/TX Coupled Detector/")
-		(sheetfile "detetor.kicad_sch")
+		(sheetfile "detector.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -3675,8 +3675,8 @@
 		)
 		(property ki_fp_filters "C_*")
 		(path "/5ad4870f-0167-4b81-9d08-991e153d652c/7a3d3205-a229-4aae-890c-18916d0ba2f5/5d9e9eb5-291f-4ca7-8431-05dea58540d4")
-		(sheetname "/RX Chain/AttenuatorRX2/")
-		(sheetfile "atenuador.kicad_sch")
+		(sheetname "/RX Chain/RX Attenuator 2/")
+		(sheetfile "attenuator.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -3834,8 +3834,8 @@
 		)
 		(property ki_fp_filters "C_*")
 		(path "/b6a8fbbb-1b49-4415-9369-9b4436f8291d/fe0115bf-1325-4d06-b710-520bab95a138/cf64ff49-f0a8-4221-a8a3-c7047acf3a9d")
-		(sheetname "/TX Chain/LPF_8G_TX/")
-		(sheetfile "lpf8g.kicad_sch")
+		(sheetname "/TX Chain/TX LPF 8 GHz/")
+		(sheetfile "lpf_8ghz.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -3913,7 +3913,7 @@
 			(size 0.735 0.62)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "/TX Chain/LPF_8G_TX/RF_LPF8_IN_INT")
+			(net "/TX Chain/TX LPF 8 GHz/RF_LPF8_IN_INT")
 			(pintype "passive")
 			(uuid "6fa19f70-ceb5-45f7-adda-fda6e3545e43")
 		)
@@ -3995,8 +3995,8 @@
 		)
 		(property ki_fp_filters "C_*")
 		(path "/5ad4870f-0167-4b81-9d08-991e153d652c/9790255f-2dc7-4cfe-b685-230a65e7ea33/2b5ee2cc-42d7-485d-9b4e-365a8f2dc725")
-		(sheetname "/RX Chain/AmplifierRX/")
-		(sheetfile "amplificador.kicad_sch")
+		(sheetname "/RX Chain/RX Amplifier/")
+		(sheetfile "amplifier.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -4107,7 +4107,7 @@
 				)
 			)
 		)
-		(property "Value" "1000pF"
+		(property "Value" "1nF"
 			(at 0 1.16 180)
 			(layer "F.Fab")
 			(uuid "f146d51b-124a-4076-9461-7752573224e6")
@@ -4155,7 +4155,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/b6a8fbbb-1b49-4415-9369-9b4436f8291d/4223e6c2-1092-4c7f-a736-2e70bdffac65/35577a60-ad96-420a-bba3-2fc4464236c3")
 		(sheetname "/TX Chain/Synthesizer/")
-		(sheetfile "sintetizador.kicad_sch")
+		(sheetfile "synthesizer.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -4266,7 +4266,7 @@
 				)
 			)
 		)
-		(property "Value" "0.1uF"
+		(property "Value" "100nF"
 			(at 0 1.16 180)
 			(layer "F.Fab")
 			(uuid "6ba82c60-45e2-4aba-af32-2325ab2c2efb")
@@ -4313,8 +4313,8 @@
 		)
 		(property ki_fp_filters "C_*")
 		(path "/5ad4870f-0167-4b81-9d08-991e153d652c/9790255f-2dc7-4cfe-b685-230a65e7ea33/b7b382b9-758f-4d35-97d2-d6c1f34d4f3b")
-		(sheetname "/RX Chain/AmplifierRX/")
-		(sheetfile "amplificador.kicad_sch")
+		(sheetname "/RX Chain/RX Amplifier/")
+		(sheetfile "amplifier.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -4473,7 +4473,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/5ad4870f-0167-4b81-9d08-991e153d652c/47a7de53-499f-4501-9943-54e2d713dea7/b5892972-8524-4048-b90c-b2beab030b93")
 		(sheetname "/RX Chain/RX Detector/")
-		(sheetfile "detetor.kicad_sch")
+		(sheetfile "detector.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -4632,7 +4632,7 @@
 		(property ki_fp_filters "*SG?WLL?2?3*")
 		(path "/b6a8fbbb-1b49-4415-9369-9b4436f8291d/4223e6c2-1092-4c7f-a736-2e70bdffac65/f02e3804-2a2b-482c-946e-3be4f24ba93b")
 		(sheetname "/TX Chain/Synthesizer/")
-		(sheetfile "sintetizador.kicad_sch")
+		(sheetfile "synthesizer.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -4804,7 +4804,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/b6a8fbbb-1b49-4415-9369-9b4436f8291d/650f5a2c-df3c-4982-ab94-4ea2b19b9b92/627b90ae-1030-4813-9580-52f7ae5b8151")
 		(sheetname "/TX Chain/TX Coupled Detector/")
-		(sheetfile "detetor.kicad_sch")
+		(sheetfile "detector.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -4917,7 +4917,7 @@
 				)
 			)
 		)
-		(property "Value" "0.1uF"
+		(property "Value" "100nF"
 			(at 0 1.43 90)
 			(layer "F.Fab")
 			(uuid "ba97b729-83df-423a-983c-1ee3a7e6deb4")
@@ -4965,7 +4965,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/5ad4870f-0167-4b81-9d08-991e153d652c/47a7de53-499f-4501-9943-54e2d713dea7/10cd48b3-8b03-4aa2-b128-76ab7d7bc603")
 		(sheetname "/RX Chain/RX Detector/")
-		(sheetfile "detetor.kicad_sch")
+		(sheetfile "detector.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -5123,8 +5123,8 @@
 		)
 		(property ki_fp_filters "C_*")
 		(path "/b6a8fbbb-1b49-4415-9369-9b4436f8291d/07add5ed-0afa-45a1-ac76-af58932d45b2/80e14e9e-e74c-46f4-ae74-48efafd9d4b4")
-		(sheetname "/TX Chain/AmplifierTX/")
-		(sheetfile "amplificador.kicad_sch")
+		(sheetname "/TX Chain/TX Amplifier/")
+		(sheetfile "amplifier.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -5285,7 +5285,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/5ad4870f-0167-4b81-9d08-991e153d652c/47a7de53-499f-4501-9943-54e2d713dea7/49b952c8-c85f-4b2e-9228-23fe36e63159")
 		(sheetname "/RX Chain/RX Detector/")
-		(sheetfile "detetor.kicad_sch")
+		(sheetfile "detector.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -5444,7 +5444,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/b6a8fbbb-1b49-4415-9369-9b4436f8291d/4223e6c2-1092-4c7f-a736-2e70bdffac65/2f15cf46-25b2-43e5-bad3-a79b8db26f9b")
 		(sheetname "/TX Chain/Synthesizer/")
-		(sheetfile "sintetizador.kicad_sch")
+		(sheetfile "synthesizer.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -5604,7 +5604,7 @@
 		(property ki_fp_filters "Connector*:*_2x??_*")
 		(path "/ca5ad1e5-a899-4f36-8a96-d5105009a034/b26446ab-731e-41ac-b909-2b51661c8066")
 		(sheetname "/Connectors/")
-		(sheetfile "conectores.kicad_sch")
+		(sheetfile "connectors.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -5888,7 +5888,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/5ad4870f-0167-4b81-9d08-991e153d652c/47a7de53-499f-4501-9943-54e2d713dea7/adadb011-a5c5-4f91-995c-ead2fd6af206")
 		(sheetname "/RX Chain/RX Detector/")
-		(sheetfile "detetor.kicad_sch")
+		(sheetfile "detector.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -6046,8 +6046,8 @@
 		)
 		(property ki_fp_filters "C_*")
 		(path "/b6a8fbbb-1b49-4415-9369-9b4436f8291d/cd7811b3-e835-4571-bdab-2b461031ef8f/5d9e9eb5-291f-4ca7-8431-05dea58540d4")
-		(sheetname "/TX Chain/Attenuator/")
-		(sheetfile "atenuador.kicad_sch")
+		(sheetname "/TX Chain/TX Attenuator/")
+		(sheetfile "attenuator.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -6207,7 +6207,7 @@
 		(property ki_fp_filters "Connector*:*_2x??_*")
 		(path "/ca5ad1e5-a899-4f36-8a96-d5105009a034/bc0367d3-e217-4a3c-acf7-b73dea59009a")
 		(sheetname "/Connectors/")
-		(sheetfile "conectores.kicad_sch")
+		(sheetfile "connectors.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -6556,8 +6556,8 @@
 		)
 		(property ki_fp_filters "C_*")
 		(path "/5ad4870f-0167-4b81-9d08-991e153d652c/ede68bb5-1835-45d5-afd5-7d47df9701bc/decaaf9c-6e14-4693-9346-80f251e39c63")
-		(sheetname "/RX Chain/SwitchRX2/")
-		(sheetfile "interruptor.kicad_sch")
+		(sheetname "/RX Chain/RX Switch 2/")
+		(sheetfile "switch.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -6668,7 +6668,7 @@
 				)
 			)
 		)
-		(property "Value" "80Ohm @ 100MHz"
+		(property "Value" "80Ω @ 100MHz"
 			(at 0 1.17 90)
 			(layer "F.Fab")
 			(uuid "fb2d8c9a-a7c7-451e-a1ac-04911e5c1165")
@@ -6716,7 +6716,7 @@
 		(property ki_fp_filters "Inductor_* L_* *Ferrite*")
 		(path "/b6a8fbbb-1b49-4415-9369-9b4436f8291d/4223e6c2-1092-4c7f-a736-2e70bdffac65/18b37bd7-83a8-41ac-bfa0-460f50436b6f")
 		(sheetname "/TX Chain/Synthesizer/")
-		(sheetfile "sintetizador.kicad_sch")
+		(sheetfile "synthesizer.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -6809,7 +6809,7 @@
 				)
 			)
 		)
-		(property "Value" "0.1uF"
+		(property "Value" "100nF"
 			(at 0.000001 1.16 70)
 			(layer "F.Fab")
 			(uuid "a9d1418c-8c5b-46e0-84a1-2d4de72fa16f")
@@ -6856,8 +6856,8 @@
 		)
 		(property ki_fp_filters "C_*")
 		(path "/b6a8fbbb-1b49-4415-9369-9b4436f8291d/07add5ed-0afa-45a1-ac76-af58932d45b2/c6b8ee0c-e896-4f4b-be36-b944a53c8f38")
-		(sheetname "/TX Chain/AmplifierTX/")
-		(sheetfile "amplificador.kicad_sch")
+		(sheetname "/TX Chain/TX Amplifier/")
+		(sheetfile "amplifier.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -7009,7 +7009,7 @@
 		(property ki_fp_filters "*BNC* *SMA* *SMB* *SMC* *Cinch* *LEMO* *UMRF* *MCX* *U.FL*")
 		(path "/b6a8fbbb-1b49-4415-9369-9b4436f8291d/4223e6c2-1092-4c7f-a736-2e70bdffac65/f3e4ae5a-4c8f-41fe-94cc-3abf78881998")
 		(sheetname "/TX Chain/Synthesizer/")
-		(sheetfile "sintetizador.kicad_sch")
+		(sheetfile "synthesizer.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -7355,7 +7355,7 @@
 				)
 			)
 		)
-		(property "Value" "LFCN6000D+"
+		(property "Value" "LFCN-6000D+"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -7367,7 +7367,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "LFCN6000D+"
+		(property "Datasheet" "https://www.minicircuits.com/pdfs/LFCN-6000D+.pdf"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -7391,8 +7391,8 @@
 		)
 		(property ki_fp_filters "FV1206_MNC FV1206_MNC-M FV1206_MNC-L")
 		(path "/b6a8fbbb-1b49-4415-9369-9b4436f8291d/397223fc-699f-457b-bb23-e672804bffea/3112b035-0280-461a-8030-493b7e40b225")
-		(sheetname "/TX Chain/LPF_6G_TX/")
-		(sheetfile "lpf6g.kicad_sch")
+		(sheetname "/TX Chain/TX LPF 6 GHz/")
+		(sheetfile "lpf_6ghz.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -7789,8 +7789,8 @@
 		)
 		(property ki_fp_filters "C_*")
 		(path "/b6a8fbbb-1b49-4415-9369-9b4436f8291d/300185d6-9a08-43e5-b93c-377f43705bf4/89b6f964-d732-44b2-ac7a-a7039766be68")
-		(sheetname "/TX Chain/SwitchTX2/")
-		(sheetfile "interruptor.kicad_sch")
+		(sheetname "/TX Chain/TX Switch 2/")
+		(sheetfile "switch.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -7948,8 +7948,8 @@
 		)
 		(property ki_fp_filters "C_*")
 		(path "/5ad4870f-0167-4b81-9d08-991e153d652c/32255f74-497c-4286-aa8a-51e64c610011/897ccd10-7340-49c6-8649-a1c2c6306bba")
-		(sheetname "/RX Chain/AttenuatorRX1/")
-		(sheetfile "atenuador.kicad_sch")
+		(sheetname "/RX Chain/RX Attenuator 1/")
+		(sheetfile "attenuator.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -8107,8 +8107,8 @@
 		)
 		(property ki_fp_filters "R_*")
 		(path "/b6a8fbbb-1b49-4415-9369-9b4436f8291d/cd7811b3-e835-4571-bdab-2b461031ef8f/1df78e1b-f80a-4171-a2f9-54c410a4b05c")
-		(sheetname "/TX Chain/Attenuator/")
-		(sheetfile "atenuador.kicad_sch")
+		(sheetname "/TX Chain/TX Attenuator/")
+		(sheetfile "attenuator.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -8258,7 +8258,7 @@
 		(property ki_fp_filters "*BNC* *SMA* *SMB* *SMC* *Cinch* *LEMO* *UMRF* *MCX* *U.FL*")
 		(path "/5ad4870f-0167-4b81-9d08-991e153d652c/517a8641-da92-4155-a0b3-52b6f9d5d717")
 		(sheetname "/RX Chain/")
-		(sheetfile "cadeia_rx.kicad_sch")
+		(sheetfile "rx_chain.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -8652,7 +8652,7 @@
 		(property ki_fp_filters "MountingHole*Pad*")
 		(path "/ca5ad1e5-a899-4f36-8a96-d5105009a034/9e566114-d8c9-4132-a460-cdc2c94e9067")
 		(sheetname "/Connectors/")
-		(sheetfile "conectores.kicad_sch")
+		(sheetfile "connectors.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -8774,7 +8774,7 @@
 		(property ki_fp_filters "MountingHole*Pad*")
 		(path "/ca5ad1e5-a899-4f36-8a96-d5105009a034/36ca7e0f-092e-41e0-ad83-3f20aaf6f01e")
 		(sheetname "/Connectors/")
-		(sheetfile "conectores.kicad_sch")
+		(sheetfile "connectors.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -8896,7 +8896,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/b6a8fbbb-1b49-4415-9369-9b4436f8291d/c758c63b-b9fe-4a1f-b5d1-e4f04100be1e/91ea2786-fcd2-43aa-9889-f2caf5ea6b1b")
 		(sheetname "/TX Chain/TX Isolated Detector/")
-		(sheetfile "detetor.kicad_sch")
+		(sheetfile "detector.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -9055,7 +9055,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/b6a8fbbb-1b49-4415-9369-9b4436f8291d/650f5a2c-df3c-4982-ab94-4ea2b19b9b92/1d24af34-2c55-407d-9784-157f881bf803")
 		(sheetname "/TX Chain/TX Coupled Detector/")
-		(sheetfile "detetor.kicad_sch")
+		(sheetfile "detector.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -9215,8 +9215,8 @@
 		)
 		(property ki_fp_filters "C_*")
 		(path "/5ad4870f-0167-4b81-9d08-991e153d652c/507ac093-4f40-4cbd-aaa0-8476712b8187/cf64ff49-f0a8-4221-a8a3-c7047acf3a9d")
-		(sheetname "/RX Chain/LPF_8G_RX/")
-		(sheetfile "lpf8g.kicad_sch")
+		(sheetname "/RX Chain/RX LPF 8 GHz/")
+		(sheetfile "lpf_8ghz.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -9292,7 +9292,7 @@
 			(size 0.735 0.62)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "/RX Chain/LPF_8G_RX/RF_LPF8_IN_INT")
+			(net "/RX Chain/RX LPF 8 GHz/RF_LPF8_IN_INT")
 			(pintype "passive")
 			(uuid "fe37688e-54c5-4b2f-b3ce-2218d8723e91")
 		)
@@ -9374,7 +9374,7 @@
 		(property ki_fp_filters "Connector*:*_2x??_*")
 		(path "/ca5ad1e5-a899-4f36-8a96-d5105009a034/11a827dc-fd23-452f-bb25-e3a10fc4a67e")
 		(sheetname "/Connectors/")
-		(sheetfile "conectores.kicad_sch")
+		(sheetfile "connectors.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -9877,8 +9877,8 @@
 		)
 		(property ki_fp_filters "Choke_* *Coil* Inductor_* L_*")
 		(path "/b6a8fbbb-1b49-4415-9369-9b4436f8291d/07add5ed-0afa-45a1-ac76-af58932d45b2/0858d872-3dad-4923-aa47-df689dfe5d85")
-		(sheetname "/TX Chain/AmplifierTX/")
-		(sheetfile "amplificador.kicad_sch")
+		(sheetname "/TX Chain/TX Amplifier/")
+		(sheetfile "amplifier.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -9936,7 +9936,7 @@
 			(size 0.59 0.64)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "/TX Chain/AmplifierTX/RF_AMP_IN_INT")
+			(net "/TX Chain/TX Amplifier/RF_AMP_IN_INT")
 			(pintype "passive")
 			(uuid "e1a54a6f-f77a-4c77-957a-8e9fc9135662")
 		)
@@ -10018,8 +10018,8 @@
 		)
 		(property ki_fp_filters "Choke_* *Coil* Inductor_* L_*")
 		(path "/b6a8fbbb-1b49-4415-9369-9b4436f8291d/07add5ed-0afa-45a1-ac76-af58932d45b2/18bcdb58-6466-4325-a154-cb53525bfc3d")
-		(sheetname "/TX Chain/AmplifierTX/")
-		(sheetfile "amplificador.kicad_sch")
+		(sheetname "/TX Chain/TX Amplifier/")
+		(sheetfile "amplifier.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -10112,7 +10112,7 @@
 				)
 			)
 		)
-		(property "Value" "0.01uF"
+		(property "Value" "10nF"
 			(at 0 1.16 0)
 			(layer "F.Fab")
 			(uuid "4911a059-3237-4f28-86bd-71f73271c144")
@@ -10160,7 +10160,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/b6a8fbbb-1b49-4415-9369-9b4436f8291d/4223e6c2-1092-4c7f-a736-2e70bdffac65/b88be5bd-12f7-4573-a62d-0e167cc98f6e")
 		(sheetname "/TX Chain/Synthesizer/")
-		(sheetfile "sintetizador.kicad_sch")
+		(sheetfile "synthesizer.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -10320,8 +10320,8 @@
 		)
 		(property ki_fp_filters "C_*")
 		(path "/5ad4870f-0167-4b81-9d08-991e153d652c/7a3d3205-a229-4aae-890c-18916d0ba2f5/115816f8-a1f1-4b2c-b8c8-4f1016077a5b")
-		(sheetname "/RX Chain/AttenuatorRX2/")
-		(sheetfile "atenuador.kicad_sch")
+		(sheetname "/RX Chain/RX Attenuator 2/")
+		(sheetfile "attenuator.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -10397,7 +10397,7 @@
 			(size 0.735 0.62)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "/RX Chain/AttenuatorRX2/RF_ATT_IN_INT")
+			(net "/RX Chain/RX Attenuator 2/RF_ATT_IN_INT")
 			(pintype "passive")
 			(uuid "cb35b606-519b-4a2d-b03d-4fd1c2087906")
 		)
@@ -10480,7 +10480,7 @@
 		(property ki_fp_filters "*SG?WLL?2?3*")
 		(path "/b6a8fbbb-1b49-4415-9369-9b4436f8291d/4223e6c2-1092-4c7f-a736-2e70bdffac65/b842a935-6e5b-4a18-934c-af2e2c07a911")
 		(sheetname "/TX Chain/Synthesizer/")
-		(sheetfile "sintetizador.kicad_sch")
+		(sheetfile "synthesizer.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -10652,7 +10652,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/b6a8fbbb-1b49-4415-9369-9b4436f8291d/4223e6c2-1092-4c7f-a736-2e70bdffac65/17bfc511-1368-49eb-96a1-3b055f8d69d9")
 		(sheetname "/TX Chain/Synthesizer/")
-		(sheetfile "sintetizador.kicad_sch")
+		(sheetfile "synthesizer.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -10813,7 +10813,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/5ad4870f-0167-4b81-9d08-991e153d652c/47a7de53-499f-4501-9943-54e2d713dea7/a9af6a33-fee0-4c17-8b01-985c09117b8b")
 		(sheetname "/RX Chain/RX Detector/")
-		(sheetfile "detetor.kicad_sch")
+		(sheetfile "detector.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -10971,8 +10971,8 @@
 		)
 		(property ki_fp_filters "R_*")
 		(path "/b6a8fbbb-1b49-4415-9369-9b4436f8291d/cd7811b3-e835-4571-bdab-2b461031ef8f/a44a332a-1de2-40bc-965b-14f2693e3522")
-		(sheetname "/TX Chain/Attenuator/")
-		(sheetfile "atenuador.kicad_sch")
+		(sheetname "/TX Chain/TX Attenuator/")
+		(sheetfile "attenuator.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -11119,8 +11119,8 @@
 		)
 		(property ki_fp_filters "CP-16-38_ADI CP-16-38_ADI-M CP-16-38_ADI-L")
 		(path "/5ad4870f-0167-4b81-9d08-991e153d652c/ede68bb5-1835-45d5-afd5-7d47df9701bc/4b38f5c2-8d2d-42d1-afad-3d4e0b3b14c9")
-		(sheetname "/RX Chain/SwitchRX2/")
-		(sheetfile "interruptor.kicad_sch")
+		(sheetname "/RX Chain/RX Switch 2/")
+		(sheetfile "switch.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -12420,7 +12420,7 @@
 		(property ki_fp_filters "CP_16_23_ADI CP_16_23_ADI-M CP_16_23_ADI-L")
 		(path "/b6a8fbbb-1b49-4415-9369-9b4436f8291d/c758c63b-b9fe-4a1f-b5d1-e4f04100be1e/4ce2c19e-135e-46af-b145-a770bf452b67")
 		(sheetname "/TX Chain/TX Isolated Detector/")
-		(sheetfile "detetor.kicad_sch")
+		(sheetfile "detector.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -13731,7 +13731,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/5ad4870f-0167-4b81-9d08-991e153d652c/47a7de53-499f-4501-9943-54e2d713dea7/6894ed27-19e9-4f63-b3dc-c97d2814f713")
 		(sheetname "/RX Chain/RX Detector/")
-		(sheetfile "detetor.kicad_sch")
+		(sheetfile "detector.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -13890,7 +13890,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/b6a8fbbb-1b49-4415-9369-9b4436f8291d/4223e6c2-1092-4c7f-a736-2e70bdffac65/d028e7a0-43aa-49a6-9996-1e0fa46215ee")
 		(sheetname "/TX Chain/Synthesizer/")
-		(sheetfile "sintetizador.kicad_sch")
+		(sheetfile "synthesizer.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -14013,7 +14013,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "CCHD-575-50-100.000"
+		(property "Datasheet" "https://www.crystek.com/Specification/CCHD-575"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -14038,7 +14038,7 @@
 		(property ki_fp_filters "OSC-CCHD-575_CRX OSC-CCHD-575_CRX-M OSC-CCHD-575_CRX-L")
 		(path "/b6a8fbbb-1b49-4415-9369-9b4436f8291d/4223e6c2-1092-4c7f-a736-2e70bdffac65/ac6a69e1-5eaa-4b1f-ab93-61e95f1248f6")
 		(sheetname "/TX Chain/Synthesizer/")
-		(sheetfile "sintetizador.kicad_sch")
+		(sheetfile "synthesizer.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -14542,7 +14542,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/5ad4870f-0167-4b81-9d08-991e153d652c/92b25ae0-ef42-4664-ad45-051b54477b7f")
 		(sheetname "/RX Chain/")
-		(sheetfile "cadeia_rx.kicad_sch")
+		(sheetfile "rx_chain.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -14703,7 +14703,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/b6a8fbbb-1b49-4415-9369-9b4436f8291d/650f5a2c-df3c-4982-ab94-4ea2b19b9b92/49b952c8-c85f-4b2e-9228-23fe36e63159")
 		(sheetname "/TX Chain/TX Coupled Detector/")
-		(sheetfile "detetor.kicad_sch")
+		(sheetfile "detector.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -14863,8 +14863,8 @@
 		)
 		(property ki_fp_filters "R_*")
 		(path "/5ad4870f-0167-4b81-9d08-991e153d652c/9790255f-2dc7-4cfe-b685-230a65e7ea33/824a5575-9aa0-4030-9d88-82b446b2ce05")
-		(sheetname "/RX Chain/AmplifierRX/")
-		(sheetfile "amplificador.kicad_sch")
+		(sheetname "/RX Chain/RX Amplifier/")
+		(sheetfile "amplifier.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -15022,8 +15022,8 @@
 		)
 		(property ki_fp_filters "C_*")
 		(path "/b6a8fbbb-1b49-4415-9369-9b4436f8291d/cd7811b3-e835-4571-bdab-2b461031ef8f/897ccd10-7340-49c6-8649-a1c2c6306bba")
-		(sheetname "/TX Chain/Attenuator/")
-		(sheetfile "atenuador.kicad_sch")
+		(sheetname "/TX Chain/TX Attenuator/")
+		(sheetfile "attenuator.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -15182,7 +15182,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/5ad4870f-0167-4b81-9d08-991e153d652c/47a7de53-499f-4501-9943-54e2d713dea7/6a8d2bea-8ff2-4845-b281-d66da001dfa1")
 		(sheetname "/RX Chain/RX Detector/")
-		(sheetfile "detetor.kicad_sch")
+		(sheetfile "detector.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -15305,7 +15305,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "LFCW-8000+"
+		(property "Datasheet" "https://www.minicircuits.com/pdfs/LFCW-8000+.pdf"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -15329,8 +15329,8 @@
 		)
 		(property ki_fp_filters "JC0603C-1_MNC JC0603C-1_MNC-M JC0603C-1_MNC-L")
 		(path "/b6a8fbbb-1b49-4415-9369-9b4436f8291d/fe0115bf-1325-4d06-b710-520bab95a138/50963e98-0149-49ef-b651-a9735b2e2769")
-		(sheetname "/TX Chain/LPF_8G_TX/")
-		(sheetfile "lpf8g.kicad_sch")
+		(sheetname "/TX Chain/TX LPF 8 GHz/")
+		(sheetfile "lpf_8ghz.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -15679,7 +15679,7 @@
 			(at -0.8739 0 90)
 			(size 0.2548 0.452399)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "/TX Chain/LPF_8G_TX/RF_LPF8_IN_INT")
+			(net "/TX Chain/TX LPF 8 GHz/RF_LPF8_IN_INT")
 			(pinfunction "INPUT_1")
 			(pintype "passive")
 			(uuid "19a30b2a-8bcb-41ed-9865-dad5aad2450a")
@@ -15789,8 +15789,8 @@
 		)
 		(property ki_fp_filters "R_*")
 		(path "/5ad4870f-0167-4b81-9d08-991e153d652c/7a3d3205-a229-4aae-890c-18916d0ba2f5/a44a332a-1de2-40bc-965b-14f2693e3522")
-		(sheetname "/RX Chain/AttenuatorRX2/")
-		(sheetfile "atenuador.kicad_sch")
+		(sheetname "/RX Chain/RX Attenuator 2/")
+		(sheetfile "attenuator.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -15948,7 +15948,7 @@
 		(property ki_fp_filters "Connector*:*_2x??_*")
 		(path "/ca5ad1e5-a899-4f36-8a96-d5105009a034/e9668bff-0cf4-4d1c-84fd-57a9b0883c0d")
 		(sheetname "/Connectors/")
-		(sheetfile "conectores.kicad_sch")
+		(sheetfile "connectors.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -16275,8 +16275,8 @@
 		)
 		(property ki_fp_filters "R_*")
 		(path "/5ad4870f-0167-4b81-9d08-991e153d652c/7a3d3205-a229-4aae-890c-18916d0ba2f5/44563698-da1f-4ba0-bf7d-acc235a4d7be")
-		(sheetname "/RX Chain/AttenuatorRX2/")
-		(sheetfile "atenuador.kicad_sch")
+		(sheetname "/RX Chain/RX Attenuator 2/")
+		(sheetfile "attenuator.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -16435,7 +16435,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/b6a8fbbb-1b49-4415-9369-9b4436f8291d/4223e6c2-1092-4c7f-a736-2e70bdffac65/a441e5cf-c09f-4f01-8df6-c224cabf0f89")
 		(sheetname "/TX Chain/Synthesizer/")
-		(sheetfile "sintetizador.kicad_sch")
+		(sheetfile "synthesizer.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -16594,7 +16594,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/b6a8fbbb-1b49-4415-9369-9b4436f8291d/c758c63b-b9fe-4a1f-b5d1-e4f04100be1e/4a445f9f-0b2d-459f-a7c9-fc06590a81c6")
 		(sheetname "/TX Chain/TX Isolated Detector/")
-		(sheetfile "detetor.kicad_sch")
+		(sheetfile "detector.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -16753,7 +16753,7 @@
 		(property ki_fp_filters "*SG?WLL?2?3*")
 		(path "/b6a8fbbb-1b49-4415-9369-9b4436f8291d/4223e6c2-1092-4c7f-a736-2e70bdffac65/8a4902da-19ff-4e7b-aa5c-6cd1f3dfee02")
 		(sheetname "/TX Chain/Synthesizer/")
-		(sheetfile "sintetizador.kicad_sch")
+		(sheetfile "synthesizer.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -16877,7 +16877,7 @@
 				)
 			)
 		)
-		(property "Value" "0.1uF"
+		(property "Value" "100nF"
 			(at 0.000002 1.160001 160)
 			(layer "F.Fab")
 			(uuid "683f529f-f5ff-4d07-81bb-ba2287483d60")
@@ -16924,8 +16924,8 @@
 		)
 		(property ki_fp_filters "C_*")
 		(path "/b6a8fbbb-1b49-4415-9369-9b4436f8291d/07add5ed-0afa-45a1-ac76-af58932d45b2/b7b382b9-758f-4d35-97d2-d6c1f34d4f3b")
-		(sheetname "/TX Chain/AmplifierTX/")
-		(sheetfile "amplificador.kicad_sch")
+		(sheetname "/TX Chain/TX Amplifier/")
+		(sheetfile "amplifier.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -17086,7 +17086,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/b6a8fbbb-1b49-4415-9369-9b4436f8291d/4223e6c2-1092-4c7f-a736-2e70bdffac65/c6dd67e5-8257-417e-b40f-74f64760606a")
 		(sheetname "/TX Chain/Synthesizer/")
-		(sheetfile "sintetizador.kicad_sch")
+		(sheetfile "synthesizer.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -17246,8 +17246,8 @@
 		)
 		(property ki_fp_filters "C_*")
 		(path "/5ad4870f-0167-4b81-9d08-991e153d652c/483a7914-a89e-4a64-9df8-aea4a588f895/89b6f964-d732-44b2-ac7a-a7039766be68")
-		(sheetname "/RX Chain/SwitchRX1/")
-		(sheetfile "interruptor.kicad_sch")
+		(sheetname "/RX Chain/RX Switch 1/")
+		(sheetfile "switch.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -17405,8 +17405,8 @@
 		)
 		(property ki_fp_filters "R_*")
 		(path "/b6a8fbbb-1b49-4415-9369-9b4436f8291d/07add5ed-0afa-45a1-ac76-af58932d45b2/824a5575-9aa0-4030-9d88-82b446b2ce05")
-		(sheetname "/TX Chain/AmplifierTX/")
-		(sheetfile "amplificador.kicad_sch")
+		(sheetname "/TX Chain/TX Amplifier/")
+		(sheetfile "amplifier.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -17557,8 +17557,8 @@
 		)
 		(property ki_fp_filters "*BNC* *SMA* *SMB* *SMC* *Cinch* *LEMO* *UMRF* *MCX* *U.FL*")
 		(path "/5ad4870f-0167-4b81-9d08-991e153d652c/d07b1708-6d4b-48a3-930a-c1ca53027562/0a18ad38-64b6-4eae-8a2b-71062c76547f")
-		(sheetname "/RX Chain/AntennaRX/")
-		(sheetfile "antRX.kicad_sch")
+		(sheetname "/RX Chain/RX Antenna/")
+		(sheetfile "antenna_rx.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -17951,8 +17951,8 @@
 		)
 		(property ki_fp_filters "R_*")
 		(path "/5ad4870f-0167-4b81-9d08-991e153d652c/7a3d3205-a229-4aae-890c-18916d0ba2f5/1df78e1b-f80a-4171-a2f9-54c410a4b05c")
-		(sheetname "/RX Chain/AttenuatorRX2/")
-		(sheetfile "atenuador.kicad_sch")
+		(sheetname "/RX Chain/RX Attenuator 2/")
+		(sheetfile "attenuator.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -18110,8 +18110,8 @@
 		)
 		(property ki_fp_filters "R_*")
 		(path "/5ad4870f-0167-4b81-9d08-991e153d652c/7a3d3205-a229-4aae-890c-18916d0ba2f5/8a40da8c-ed5c-42d3-a725-554620d7cb37")
-		(sheetname "/RX Chain/AttenuatorRX2/")
-		(sheetfile "atenuador.kicad_sch")
+		(sheetname "/RX Chain/RX Attenuator 2/")
+		(sheetfile "attenuator.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -18270,7 +18270,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/b6a8fbbb-1b49-4415-9369-9b4436f8291d/c758c63b-b9fe-4a1f-b5d1-e4f04100be1e/b5892972-8524-4048-b90c-b2beab030b93")
 		(sheetname "/TX Chain/TX Isolated Detector/")
-		(sheetfile "detetor.kicad_sch")
+		(sheetfile "detector.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -18431,7 +18431,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/b6a8fbbb-1b49-4415-9369-9b4436f8291d/650f5a2c-df3c-4982-ab94-4ea2b19b9b92/4a445f9f-0b2d-459f-a7c9-fc06590a81c6")
 		(sheetname "/TX Chain/TX Coupled Detector/")
-		(sheetfile "detetor.kicad_sch")
+		(sheetfile "detector.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -18591,8 +18591,8 @@
 		)
 		(property ki_fp_filters "C_*")
 		(path "/5ad4870f-0167-4b81-9d08-991e153d652c/32255f74-497c-4286-aa8a-51e64c610011/dab859a9-c42a-4b43-9726-8650eb423fd7")
-		(sheetname "/RX Chain/AttenuatorRX1/")
-		(sheetfile "atenuador.kicad_sch")
+		(sheetname "/RX Chain/RX Attenuator 1/")
+		(sheetfile "attenuator.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -18751,7 +18751,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/b6a8fbbb-1b49-4415-9369-9b4436f8291d/4223e6c2-1092-4c7f-a736-2e70bdffac65/5c22570e-3a60-4b6f-81f2-8cc22d4912bc")
 		(sheetname "/TX Chain/Synthesizer/")
-		(sheetfile "sintetizador.kicad_sch")
+		(sheetfile "synthesizer.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -18911,7 +18911,7 @@
 		(property ki_fp_filters "Connector*:*_2x??_*")
 		(path "/ca5ad1e5-a899-4f36-8a96-d5105009a034/72076594-67c2-43fa-9c5b-dfa943742c43")
 		(sheetname "/Connectors/")
-		(sheetfile "conectores.kicad_sch")
+		(sheetfile "connectors.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -19339,8 +19339,8 @@
 		)
 		(property ki_fp_filters "CP-16-38_ADI CP-16-38_ADI-M CP-16-38_ADI-L")
 		(path "/5ad4870f-0167-4b81-9d08-991e153d652c/483a7914-a89e-4a64-9df8-aea4a588f895/4b38f5c2-8d2d-42d1-afad-3d4e0b3b14c9")
-		(sheetname "/RX Chain/SwitchRX1/")
-		(sheetfile "interruptor.kicad_sch")
+		(sheetname "/RX Chain/RX Switch 1/")
+		(sheetfile "switch.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -20651,7 +20651,7 @@
 		(property ki_fp_filters "*SG?WLL?2?3*")
 		(path "/b6a8fbbb-1b49-4415-9369-9b4436f8291d/4223e6c2-1092-4c7f-a736-2e70bdffac65/c629575e-9cf7-4d16-a94a-193d26289636")
 		(sheetname "/TX Chain/Synthesizer/")
-		(sheetfile "sintetizador.kicad_sch")
+		(sheetfile "synthesizer.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -20822,8 +20822,8 @@
 		)
 		(property ki_fp_filters "C_*")
 		(path "/5ad4870f-0167-4b81-9d08-991e153d652c/9790255f-2dc7-4cfe-b685-230a65e7ea33/59c540bf-1f65-4438-a5a1-51009d93cf45")
-		(sheetname "/RX Chain/AmplifierRX/")
-		(sheetfile "amplificador.kicad_sch")
+		(sheetname "/RX Chain/RX Amplifier/")
+		(sheetfile "amplifier.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -20981,8 +20981,8 @@
 		)
 		(property ki_fp_filters "C_*")
 		(path "/5ad4870f-0167-4b81-9d08-991e153d652c/7a3d3205-a229-4aae-890c-18916d0ba2f5/897ccd10-7340-49c6-8649-a1c2c6306bba")
-		(sheetname "/RX Chain/AttenuatorRX2/")
-		(sheetfile "atenuador.kicad_sch")
+		(sheetname "/RX Chain/RX Attenuator 2/")
+		(sheetfile "attenuator.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -21140,8 +21140,8 @@
 		)
 		(property ki_fp_filters "R_*")
 		(path "/5ad4870f-0167-4b81-9d08-991e153d652c/32255f74-497c-4286-aa8a-51e64c610011/8a40da8c-ed5c-42d3-a725-554620d7cb37")
-		(sheetname "/RX Chain/AttenuatorRX1/")
-		(sheetfile "atenuador.kicad_sch")
+		(sheetname "/RX Chain/RX Attenuator 1/")
+		(sheetfile "attenuator.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -21299,8 +21299,8 @@
 		)
 		(property ki_fp_filters "C_*")
 		(path "/5ad4870f-0167-4b81-9d08-991e153d652c/ee1a31a5-bedf-4b8c-b058-7829e2bab500/2642f94a-415a-46ac-9be8-34a8fde4485a")
-		(sheetname "/RX Chain/Divider/")
-		(sheetfile "divisor.kicad_sch")
+		(sheetname "/RX Chain/RX Divider/")
+		(sheetfile "divider.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -21376,7 +21376,7 @@
 			(size 0.735 0.62)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "/RX Chain/Divider/RF_DIV_IN_INT")
+			(net "/RX Chain/RX Divider/RF_DIV_IN_INT")
 			(pintype "passive")
 			(uuid "514e0426-5d82-4eae-a623-378bad2a0efe")
 		)
@@ -21458,8 +21458,8 @@
 		)
 		(property ki_fp_filters "C_*")
 		(path "/b6a8fbbb-1b49-4415-9369-9b4436f8291d/42464655-67fd-4f36-94cb-f211da2a238a/554284b9-1385-4dcf-be07-c4c22a3003ef")
-		(sheetname "/TX Chain/AntennaTX/")
-		(sheetfile "antTX.kicad_sch")
+		(sheetname "/TX Chain/TX Antenna/")
+		(sheetfile "antenna_tx.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -21619,8 +21619,8 @@
 		)
 		(property ki_fp_filters "C_*")
 		(path "/5ad4870f-0167-4b81-9d08-991e153d652c/7a3d3205-a229-4aae-890c-18916d0ba2f5/dab859a9-c42a-4b43-9726-8650eb423fd7")
-		(sheetname "/RX Chain/AttenuatorRX2/")
-		(sheetfile "atenuador.kicad_sch")
+		(sheetname "/RX Chain/RX Attenuator 2/")
+		(sheetfile "attenuator.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -21778,8 +21778,8 @@
 		)
 		(property ki_fp_filters "C_*")
 		(path "/b6a8fbbb-1b49-4415-9369-9b4436f8291d/cd7811b3-e835-4571-bdab-2b461031ef8f/115816f8-a1f1-4b2c-b8c8-4f1016077a5b")
-		(sheetname "/TX Chain/Attenuator/")
-		(sheetfile "atenuador.kicad_sch")
+		(sheetname "/TX Chain/TX Attenuator/")
+		(sheetfile "attenuator.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -21855,7 +21855,7 @@
 			(size 0.735 0.62)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "/TX Chain/Attenuator/RF_ATT_IN_INT")
+			(net "/TX Chain/TX Attenuator/RF_ATT_IN_INT")
 			(pintype "passive")
 			(uuid "14284218-4447-45eb-a5f9-6b88a36baa88")
 		)
@@ -21925,7 +21925,7 @@
 		(property ki_fp_filters "*BNC* *SMA* *SMB* *SMC* *Cinch* *LEMO* *UMRF* *MCX* *U.FL*")
 		(path "/b6a8fbbb-1b49-4415-9369-9b4436f8291d/4223e6c2-1092-4c7f-a736-2e70bdffac65/94bd0fbe-c85b-43d4-a685-b90fd6d755cb")
 		(sheetname "/TX Chain/Synthesizer/")
-		(sheetfile "sintetizador.kicad_sch")
+		(sheetfile "synthesizer.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -22263,7 +22263,7 @@
 				)
 			)
 		)
-		(property "Value" "0.01uF"
+		(property "Value" "10nF"
 			(at -0.000001 1.429999 90)
 			(layer "F.Fab")
 			(uuid "ef2efbca-8b3e-4ffe-b3af-991ad19ed20b")
@@ -22311,7 +22311,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/b6a8fbbb-1b49-4415-9369-9b4436f8291d/4223e6c2-1092-4c7f-a736-2e70bdffac65/b6614e00-376a-4d24-88f1-096862d708e1")
 		(sheetname "/TX Chain/Synthesizer/")
-		(sheetfile "sintetizador.kicad_sch")
+		(sheetfile "synthesizer.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -22471,8 +22471,8 @@
 		)
 		(property ki_fp_filters "R_*")
 		(path "/b6a8fbbb-1b49-4415-9369-9b4436f8291d/cd7811b3-e835-4571-bdab-2b461031ef8f/e8df0722-d08e-494c-b883-2a8312b18021")
-		(sheetname "/TX Chain/Attenuator/")
-		(sheetfile "atenuador.kicad_sch")
+		(sheetname "/TX Chain/TX Attenuator/")
+		(sheetfile "attenuator.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -22630,8 +22630,8 @@
 		)
 		(property ki_fp_filters "C_*")
 		(path "/5ad4870f-0167-4b81-9d08-991e153d652c/32255f74-497c-4286-aa8a-51e64c610011/5d9e9eb5-291f-4ca7-8431-05dea58540d4")
-		(sheetname "/RX Chain/AttenuatorRX1/")
-		(sheetfile "atenuador.kicad_sch")
+		(sheetname "/RX Chain/RX Attenuator 1/")
+		(sheetfile "attenuator.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -22780,8 +22780,8 @@
 		)
 		(property ki_fp_filters "*BNC* *SMA* *SMB* *SMC* *Cinch* *LEMO* *UMRF* *MCX* *U.FL*")
 		(path "/b6a8fbbb-1b49-4415-9369-9b4436f8291d/42464655-67fd-4f36-94cb-f211da2a238a/ef0a626c-537d-4059-9a28-7cb4b26fc32c")
-		(sheetname "/TX Chain/AntennaTX/")
-		(sheetfile "antTX.kicad_sch")
+		(sheetname "/TX Chain/TX Antenna/")
+		(sheetfile "antenna_tx.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -23174,8 +23174,8 @@
 		)
 		(property ki_fp_filters "C_*")
 		(path "/5ad4870f-0167-4b81-9d08-991e153d652c/9790255f-2dc7-4cfe-b685-230a65e7ea33/c0939117-b870-4b3d-9d1c-ff2f9a929f78")
-		(sheetname "/RX Chain/AmplifierRX/")
-		(sheetfile "amplificador.kicad_sch")
+		(sheetname "/RX Chain/RX Amplifier/")
+		(sheetfile "amplifier.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -23251,7 +23251,7 @@
 			(size 0.735 0.62)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "/RX Chain/AmplifierRX/RF_AMP_IN_INT")
+			(net "/RX Chain/RX Amplifier/RF_AMP_IN_INT")
 			(pintype "passive")
 			(uuid "b15c6b62-f59d-4f57-9f61-8b85f2a8603e")
 		)
@@ -23334,7 +23334,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/b6a8fbbb-1b49-4415-9369-9b4436f8291d/650f5a2c-df3c-4982-ab94-4ea2b19b9b92/b5892972-8524-4048-b90c-b2beab030b93")
 		(sheetname "/TX Chain/TX Coupled Detector/")
-		(sheetfile "detetor.kicad_sch")
+		(sheetfile "detector.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -23494,8 +23494,8 @@
 		)
 		(property ki_fp_filters "C_*")
 		(path "/b6a8fbbb-1b49-4415-9369-9b4436f8291d/c7630435-c63d-4a6d-ac17-3974554e11f4/89b6f964-d732-44b2-ac7a-a7039766be68")
-		(sheetname "/TX Chain/SwitchTX1/")
-		(sheetfile "interruptor.kicad_sch")
+		(sheetname "/TX Chain/TX Switch 1/")
+		(sheetfile "switch.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -23653,8 +23653,8 @@
 		)
 		(property ki_fp_filters "C_*")
 		(path "/b6a8fbbb-1b49-4415-9369-9b4436f8291d/300185d6-9a08-43e5-b93c-377f43705bf4/decaaf9c-6e14-4693-9346-80f251e39c63")
-		(sheetname "/TX Chain/SwitchTX2/")
-		(sheetfile "interruptor.kicad_sch")
+		(sheetname "/TX Chain/TX Switch 2/")
+		(sheetfile "switch.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -23813,7 +23813,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/b6a8fbbb-1b49-4415-9369-9b4436f8291d/c758c63b-b9fe-4a1f-b5d1-e4f04100be1e/1d24af34-2c55-407d-9784-157f881bf803")
 		(sheetname "/TX Chain/TX Isolated Detector/")
-		(sheetfile "detetor.kicad_sch")
+		(sheetfile "detector.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -23971,8 +23971,8 @@
 		)
 		(property ki_fp_filters "Choke_* *Coil* Inductor_* L_*")
 		(path "/5ad4870f-0167-4b81-9d08-991e153d652c/9790255f-2dc7-4cfe-b685-230a65e7ea33/0858d872-3dad-4923-aa47-df689dfe5d85")
-		(sheetname "/RX Chain/AmplifierRX/")
-		(sheetfile "amplificador.kicad_sch")
+		(sheetname "/RX Chain/RX Amplifier/")
+		(sheetfile "amplifier.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -24028,7 +24028,7 @@
 			(size 0.59 0.64)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "/RX Chain/AmplifierRX/RF_AMP_IN_INT")
+			(net "/RX Chain/RX Amplifier/RF_AMP_IN_INT")
 			(pintype "passive")
 			(uuid "48ce3a43-c65a-4fd7-8b0f-08350f1b3958")
 		)
@@ -24063,7 +24063,7 @@
 				)
 			)
 		)
-		(property "Value" "0.1uF"
+		(property "Value" "100nF"
 			(at 0 1.43 180)
 			(layer "F.Fab")
 			(uuid "6aaba94c-7c90-4595-9e5c-1b8735696eb6")
@@ -24111,7 +24111,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/b6a8fbbb-1b49-4415-9369-9b4436f8291d/c758c63b-b9fe-4a1f-b5d1-e4f04100be1e/10cd48b3-8b03-4aa2-b128-76ab7d7bc603")
 		(sheetname "/TX Chain/TX Isolated Detector/")
-		(sheetfile "detetor.kicad_sch")
+		(sheetfile "detector.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -24270,7 +24270,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/b6a8fbbb-1b49-4415-9369-9b4436f8291d/c758c63b-b9fe-4a1f-b5d1-e4f04100be1e/adadb011-a5c5-4f91-995c-ead2fd6af206")
 		(sheetname "/TX Chain/TX Isolated Detector/")
-		(sheetfile "detetor.kicad_sch")
+		(sheetfile "detector.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -24429,7 +24429,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/5ad4870f-0167-4b81-9d08-991e153d652c/47a7de53-499f-4501-9943-54e2d713dea7/519a0d98-40f9-47ae-9058-aa9df59fb4c3")
 		(sheetname "/RX Chain/RX Detector/")
-		(sheetfile "detetor.kicad_sch")
+		(sheetfile "detector.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -24588,7 +24588,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/b6a8fbbb-1b49-4415-9369-9b4436f8291d/4223e6c2-1092-4c7f-a736-2e70bdffac65/de98569b-dd97-42ef-a358-83291264904f")
 		(sheetname "/TX Chain/Synthesizer/")
-		(sheetfile "sintetizador.kicad_sch")
+		(sheetfile "synthesizer.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -24748,8 +24748,8 @@
 		)
 		(property ki_fp_filters "C_*")
 		(path "/b6a8fbbb-1b49-4415-9369-9b4436f8291d/c7630435-c63d-4a6d-ac17-3974554e11f4/decaaf9c-6e14-4693-9346-80f251e39c63")
-		(sheetname "/TX Chain/SwitchTX1/")
-		(sheetfile "interruptor.kicad_sch")
+		(sheetname "/TX Chain/TX Switch 1/")
+		(sheetfile "switch.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -24860,7 +24860,7 @@
 				)
 			)
 		)
-		(property "Value" "0.1uF"
+		(property "Value" "100nF"
 			(at 0 1.16 270)
 			(layer "F.Fab")
 			(uuid "80d24772-a3d9-497f-a35b-8f6bd687932d")
@@ -24907,8 +24907,8 @@
 		)
 		(property ki_fp_filters "C_*")
 		(path "/5ad4870f-0167-4b81-9d08-991e153d652c/9790255f-2dc7-4cfe-b685-230a65e7ea33/c6b8ee0c-e896-4f4b-be36-b944a53c8f38")
-		(sheetname "/RX Chain/AmplifierRX/")
-		(sheetfile "amplificador.kicad_sch")
+		(sheetname "/RX Chain/RX Amplifier/")
+		(sheetfile "amplifier.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -25066,7 +25066,7 @@
 		(property ki_fp_filters "Connector*:*_2x??_*")
 		(path "/ca5ad1e5-a899-4f36-8a96-d5105009a034/330572cf-8dcb-4355-affe-2636a47129bf")
 		(sheetname "/Connectors/")
-		(sheetfile "conectores.kicad_sch")
+		(sheetfile "connectors.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -25407,7 +25407,7 @@
 		(property ki_fp_filters "*BNC* *SMA* *SMB* *SMC* *Cinch* *LEMO* *UMRF* *MCX* *U.FL*")
 		(path "/b6a8fbbb-1b49-4415-9369-9b4436f8291d/4223e6c2-1092-4c7f-a736-2e70bdffac65/d58b788d-cf01-4032-b083-87acd6e02dd6")
 		(sheetname "/TX Chain/Synthesizer/")
-		(sheetfile "sintetizador.kicad_sch")
+		(sheetfile "synthesizer.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -25801,7 +25801,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/b6a8fbbb-1b49-4415-9369-9b4436f8291d/4223e6c2-1092-4c7f-a736-2e70bdffac65/badecb1b-e7aa-4307-a352-5865119e39ef")
 		(sheetname "/TX Chain/Synthesizer/")
-		(sheetfile "sintetizador.kicad_sch")
+		(sheetfile "synthesizer.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -25959,8 +25959,8 @@
 		)
 		(property ki_fp_filters "C_*")
 		(path "/b6a8fbbb-1b49-4415-9369-9b4436f8291d/07add5ed-0afa-45a1-ac76-af58932d45b2/2b5ee2cc-42d7-485d-9b4e-365a8f2dc725")
-		(sheetname "/TX Chain/AmplifierTX/")
-		(sheetfile "amplificador.kicad_sch")
+		(sheetname "/TX Chain/TX Amplifier/")
+		(sheetfile "amplifier.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -26109,7 +26109,7 @@
 		)
 		(path "/b6a8fbbb-1b49-4415-9369-9b4436f8291d/4223e6c2-1092-4c7f-a736-2e70bdffac65/9b194d0e-655a-41d0-97d8-98280fcd785c")
 		(sheetname "/TX Chain/Synthesizer/")
-		(sheetfile "sintetizador.kicad_sch")
+		(sheetfile "synthesizer.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -28905,7 +28905,7 @@
 		(property ki_fp_filters "Connector*:*_2x??_*")
 		(path "/ca5ad1e5-a899-4f36-8a96-d5105009a034/8a4a4511-4fe7-499b-b192-e1722828f5c7")
 		(sheetname "/Connectors/")
-		(sheetfile "conectores.kicad_sch")
+		(sheetfile "connectors.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -29229,7 +29229,7 @@
 				)
 			)
 		)
-		(property "Value" "0.1uF"
+		(property "Value" "100nF"
 			(at -0.000001 1.429999 90)
 			(layer "F.Fab")
 			(uuid "bfb5c85a-34f1-460f-9885-6464302bf86e")
@@ -29277,7 +29277,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/b6a8fbbb-1b49-4415-9369-9b4436f8291d/650f5a2c-df3c-4982-ab94-4ea2b19b9b92/10cd48b3-8b03-4aa2-b128-76ab7d7bc603")
 		(sheetname "/TX Chain/TX Coupled Detector/")
-		(sheetfile "detetor.kicad_sch")
+		(sheetfile "detector.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -29438,7 +29438,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/5ad4870f-0167-4b81-9d08-991e153d652c/47a7de53-499f-4501-9943-54e2d713dea7/627b90ae-1030-4813-9580-52f7ae5b8151")
 		(sheetname "/RX Chain/RX Detector/")
-		(sheetfile "detetor.kicad_sch")
+		(sheetfile "detector.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -29596,7 +29596,7 @@
 		(property ki_fp_filters "Connector*:*_2x??_*")
 		(path "/ca5ad1e5-a899-4f36-8a96-d5105009a034/d87c77c1-222b-49bb-8eee-469c5a32106c")
 		(sheetname "/Connectors/")
-		(sheetfile "conectores.kicad_sch")
+		(sheetfile "connectors.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -30088,8 +30088,8 @@
 		)
 		(property ki_fp_filters "CP_16_50_ADI CP_16_50_ADI-M CP_16_50_ADI-L")
 		(path "/5ad4870f-0167-4b81-9d08-991e153d652c/7a3d3205-a229-4aae-890c-18916d0ba2f5/29f305cf-0983-4a57-816d-8f2337597334")
-		(sheetname "/RX Chain/AttenuatorRX2/")
-		(sheetfile "atenuador.kicad_sch")
+		(sheetname "/RX Chain/RX Attenuator 2/")
+		(sheetfile "attenuator.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -31181,7 +31181,7 @@
 			(at -1.424998 -0.25 270)
 			(size 0.25 0.849999)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "/RX Chain/AttenuatorRX2/RF_ATT_IN_INT")
+			(net "/RX Chain/RX Attenuator 2/RF_ATT_IN_INT")
 			(pinfunction "RFIN_2")
 			(pintype "passive")
 			(uuid "8b3d1623-043a-40d5-9b3a-700d962d369b")
@@ -31399,8 +31399,8 @@
 		)
 		(property ki_fp_filters "R_*")
 		(path "/5ad4870f-0167-4b81-9d08-991e153d652c/7a3d3205-a229-4aae-890c-18916d0ba2f5/e8df0722-d08e-494c-b883-2a8312b18021")
-		(sheetname "/RX Chain/AttenuatorRX2/")
-		(sheetfile "atenuador.kicad_sch")
+		(sheetname "/RX Chain/RX Attenuator 2/")
+		(sheetfile "attenuator.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -31559,7 +31559,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/b6a8fbbb-1b49-4415-9369-9b4436f8291d/650f5a2c-df3c-4982-ab94-4ea2b19b9b92/91ea2786-fcd2-43aa-9889-f2caf5ea6b1b")
 		(sheetname "/TX Chain/TX Coupled Detector/")
-		(sheetfile "detetor.kicad_sch")
+		(sheetfile "detector.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -31717,8 +31717,8 @@
 		)
 		(property ki_fp_filters "R_*")
 		(path "/5ad4870f-0167-4b81-9d08-991e153d652c/7a3d3205-a229-4aae-890c-18916d0ba2f5/401018bb-1403-402e-8e00-689da1a61f8e")
-		(sheetname "/RX Chain/AttenuatorRX2/")
-		(sheetfile "atenuador.kicad_sch")
+		(sheetname "/RX Chain/RX Attenuator 2/")
+		(sheetfile "attenuator.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -31876,8 +31876,8 @@
 		)
 		(property ki_fp_filters "C_*")
 		(path "/5ad4870f-0167-4b81-9d08-991e153d652c/32255f74-497c-4286-aa8a-51e64c610011/115816f8-a1f1-4b2c-b8c8-4f1016077a5b")
-		(sheetname "/RX Chain/AttenuatorRX1/")
-		(sheetfile "atenuador.kicad_sch")
+		(sheetname "/RX Chain/RX Attenuator 1/")
+		(sheetfile "attenuator.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -31953,7 +31953,7 @@
 			(size 0.735 0.62)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "/RX Chain/AttenuatorRX1/RF_ATT_IN_INT")
+			(net "/RX Chain/RX Attenuator 1/RF_ATT_IN_INT")
 			(pintype "passive")
 			(uuid "9b0d964a-fffe-4787-9ab8-db6e54f56073")
 		)
@@ -31988,7 +31988,7 @@
 				)
 			)
 		)
-		(property "Value" "0.01uF"
+		(property "Value" "10nF"
 			(at 0 1.16 0)
 			(layer "F.Fab")
 			(uuid "b660750c-48f4-457c-86c6-4de1e87703d8")
@@ -32036,7 +32036,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/b6a8fbbb-1b49-4415-9369-9b4436f8291d/4223e6c2-1092-4c7f-a736-2e70bdffac65/7958c496-d7f6-450a-b436-eff3d8e373da")
 		(sheetname "/TX Chain/Synthesizer/")
-		(sheetfile "sintetizador.kicad_sch")
+		(sheetfile "synthesizer.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -32196,7 +32196,7 @@
 		(property ki_fp_filters "Connector*:*_2x??_*")
 		(path "/ca5ad1e5-a899-4f36-8a96-d5105009a034/1cd54763-bfa2-4938-8905-b8430381f036")
 		(sheetname "/Connectors/")
-		(sheetfile "conectores.kicad_sch")
+		(sheetfile "connectors.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -32589,8 +32589,8 @@
 		)
 		(property ki_fp_filters "C_*")
 		(path "/5ad4870f-0167-4b81-9d08-991e153d652c/9790255f-2dc7-4cfe-b685-230a65e7ea33/80e14e9e-e74c-46f4-ae74-48efafd9d4b4")
-		(sheetname "/RX Chain/AmplifierRX/")
-		(sheetfile "amplificador.kicad_sch")
+		(sheetname "/RX Chain/RX Amplifier/")
+		(sheetfile "amplifier.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -32749,7 +32749,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/b6a8fbbb-1b49-4415-9369-9b4436f8291d/c758c63b-b9fe-4a1f-b5d1-e4f04100be1e/519a0d98-40f9-47ae-9058-aa9df59fb4c3")
 		(sheetname "/TX Chain/TX Isolated Detector/")
-		(sheetfile "detetor.kicad_sch")
+		(sheetfile "detector.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -32860,7 +32860,7 @@
 				)
 			)
 		)
-		(property "Value" "0.01uF"
+		(property "Value" "10nF"
 			(at 0.000001 1.160001 160)
 			(layer "F.Fab")
 			(uuid "03f2aece-da1a-43ee-b7db-7967ef057067")
@@ -32907,8 +32907,8 @@
 		)
 		(property ki_fp_filters "C_*")
 		(path "/b6a8fbbb-1b49-4415-9369-9b4436f8291d/07add5ed-0afa-45a1-ac76-af58932d45b2/77d64345-bddd-46c3-aed6-5789478016aa")
-		(sheetname "/TX Chain/AmplifierTX/")
-		(sheetfile "amplificador.kicad_sch")
+		(sheetname "/TX Chain/TX Amplifier/")
+		(sheetfile "amplifier.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -32986,7 +32986,7 @@
 			(size 0.735 0.62)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "/TX Chain/AmplifierTX/RF_AMP_IN_INT")
+			(net "/TX Chain/TX Amplifier/RF_AMP_IN_INT")
 			(pintype "passive")
 			(uuid "57ecffbe-7a4a-4a8c-9c7c-9f8ed10d9be9")
 		)
@@ -33069,7 +33069,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/b6a8fbbb-1b49-4415-9369-9b4436f8291d/c758c63b-b9fe-4a1f-b5d1-e4f04100be1e/a9af6a33-fee0-4c17-8b01-985c09117b8b")
 		(sheetname "/TX Chain/TX Isolated Detector/")
-		(sheetfile "detetor.kicad_sch")
+		(sheetfile "detector.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -33216,8 +33216,8 @@
 		)
 		(property ki_fp_filters "CP_16_50_ADI CP_16_50_ADI-M CP_16_50_ADI-L")
 		(path "/5ad4870f-0167-4b81-9d08-991e153d652c/32255f74-497c-4286-aa8a-51e64c610011/29f305cf-0983-4a57-816d-8f2337597334")
-		(sheetname "/RX Chain/AttenuatorRX1/")
-		(sheetfile "atenuador.kicad_sch")
+		(sheetname "/RX Chain/RX Attenuator 1/")
+		(sheetfile "attenuator.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -34309,7 +34309,7 @@
 			(at -1.424998 -0.25 270)
 			(size 0.25 0.849999)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "/RX Chain/AttenuatorRX1/RF_ATT_IN_INT")
+			(net "/RX Chain/RX Attenuator 1/RF_ATT_IN_INT")
 			(pinfunction "RFIN_2")
 			(pintype "passive")
 			(uuid "42862d6b-9ed7-422e-86a5-35240637b451")
@@ -34527,8 +34527,8 @@
 		)
 		(property ki_fp_filters "R_*")
 		(path "/5ad4870f-0167-4b81-9d08-991e153d652c/32255f74-497c-4286-aa8a-51e64c610011/44563698-da1f-4ba0-bf7d-acc235a4d7be")
-		(sheetname "/RX Chain/AttenuatorRX1/")
-		(sheetfile "atenuador.kicad_sch")
+		(sheetname "/RX Chain/RX Attenuator 1/")
+		(sheetfile "attenuator.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -34686,8 +34686,8 @@
 		)
 		(property ki_fp_filters "C_*")
 		(path "/b6a8fbbb-1b49-4415-9369-9b4436f8291d/07add5ed-0afa-45a1-ac76-af58932d45b2/59c540bf-1f65-4438-a5a1-51009d93cf45")
-		(sheetname "/TX Chain/AmplifierTX/")
-		(sheetfile "amplificador.kicad_sch")
+		(sheetname "/TX Chain/TX Amplifier/")
+		(sheetfile "amplifier.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -34848,7 +34848,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/5ad4870f-0167-4b81-9d08-991e153d652c/47a7de53-499f-4501-9943-54e2d713dea7/1d24af34-2c55-407d-9784-157f881bf803")
 		(sheetname "/RX Chain/RX Detector/")
-		(sheetfile "detetor.kicad_sch")
+		(sheetfile "detector.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -34995,8 +34995,8 @@
 		)
 		(property ki_fp_filters "CP-16-38_ADI CP-16-38_ADI-M CP-16-38_ADI-L")
 		(path "/b6a8fbbb-1b49-4415-9369-9b4436f8291d/c7630435-c63d-4a6d-ac17-3974554e11f4/4b38f5c2-8d2d-42d1-afad-3d4e0b3b14c9")
-		(sheetname "/TX Chain/SwitchTX1/")
-		(sheetfile "interruptor.kicad_sch")
+		(sheetname "/TX Chain/TX Switch 1/")
+		(sheetfile "switch.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -36307,7 +36307,7 @@
 		(property ki_fp_filters "MountingHole*Pad*")
 		(path "/ca5ad1e5-a899-4f36-8a96-d5105009a034/aff99a19-72db-416e-8f0c-5c7779f969f9")
 		(sheetname "/Connectors/")
-		(sheetfile "conectores.kicad_sch")
+		(sheetfile "connectors.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -36428,8 +36428,8 @@
 		)
 		(property ki_fp_filters "*SG?WLL?2?3*")
 		(path "/b6a8fbbb-1b49-4415-9369-9b4436f8291d/42464655-67fd-4f36-94cb-f211da2a238a/000b8a37-e732-4efc-8c57-90080c5c7954")
-		(sheetname "/TX Chain/AntennaTX/")
-		(sheetfile "antTX.kicad_sch")
+		(sheetname "/TX Chain/TX Antenna/")
+		(sheetfile "antenna_tx.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -36601,7 +36601,7 @@
 		(property ki_fp_filters "*SG?WLL?2?3*")
 		(path "/b6a8fbbb-1b49-4415-9369-9b4436f8291d/4223e6c2-1092-4c7f-a736-2e70bdffac65/e7a8382c-1d33-4715-b6e2-fc2736ee282a")
 		(sheetname "/TX Chain/Synthesizer/")
-		(sheetfile "sintetizador.kicad_sch")
+		(sheetfile "synthesizer.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -36760,7 +36760,7 @@
 		(property ki_fp_filters "*BNC* *SMA* *SMB* *SMC* *Cinch* *LEMO* *UMRF* *MCX* *U.FL*")
 		(path "/b6a8fbbb-1b49-4415-9369-9b4436f8291d/4223e6c2-1092-4c7f-a736-2e70bdffac65/bb1c0149-665b-4a66-947a-25cab84073d6")
 		(sheetname "/TX Chain/Synthesizer/")
-		(sheetfile "sintetizador.kicad_sch")
+		(sheetfile "synthesizer.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -37146,7 +37146,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/5ad4870f-0167-4b81-9d08-991e153d652c/47a7de53-499f-4501-9943-54e2d713dea7/4a445f9f-0b2d-459f-a7c9-fc06590a81c6")
 		(sheetname "/RX Chain/RX Detector/")
-		(sheetfile "detetor.kicad_sch")
+		(sheetfile "detector.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -37305,7 +37305,7 @@
 		(property ki_fp_filters "*SG?WLL?2?3*")
 		(path "/5ad4870f-0167-4b81-9d08-991e153d652c/59f0c8d1-4f58-47ea-a4c4-07e8c574789e")
 		(sheetname "/RX Chain/")
-		(sheetfile "cadeia_rx.kicad_sch")
+		(sheetfile "rx_chain.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -37429,7 +37429,7 @@
 				)
 			)
 		)
-		(property "Value" "LFCN6000D+"
+		(property "Value" "LFCN-6000D+"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -37441,7 +37441,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "LFCN6000D+"
+		(property "Datasheet" "https://www.minicircuits.com/pdfs/LFCN-6000D+.pdf"
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
@@ -37465,8 +37465,8 @@
 		)
 		(property ki_fp_filters "FV1206_MNC FV1206_MNC-M FV1206_MNC-L")
 		(path "/5ad4870f-0167-4b81-9d08-991e153d652c/06e5250b-978d-444e-be32-2724ed3f225e/3112b035-0280-461a-8030-493b7e40b225")
-		(sheetname "/RX Chain/LPF_6G_RX/")
-		(sheetfile "lpf6g.kicad_sch")
+		(sheetname "/RX Chain/RX LPF 6 GHz/")
+		(sheetfile "lpf_6ghz.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -37864,7 +37864,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/b6a8fbbb-1b49-4415-9369-9b4436f8291d/c758c63b-b9fe-4a1f-b5d1-e4f04100be1e/627b90ae-1030-4813-9580-52f7ae5b8151")
 		(sheetname "/TX Chain/TX Isolated Detector/")
-		(sheetfile "detetor.kicad_sch")
+		(sheetfile "detector.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -38023,7 +38023,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/b6a8fbbb-1b49-4415-9369-9b4436f8291d/4223e6c2-1092-4c7f-a736-2e70bdffac65/d2310dcd-859a-4551-9a4c-10d7d6ee08b7")
 		(sheetname "/TX Chain/Synthesizer/")
-		(sheetfile "sintetizador.kicad_sch")
+		(sheetfile "synthesizer.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -38184,7 +38184,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/b6a8fbbb-1b49-4415-9369-9b4436f8291d/c758c63b-b9fe-4a1f-b5d1-e4f04100be1e/6894ed27-19e9-4f63-b3dc-c97d2814f713")
 		(sheetname "/TX Chain/TX Isolated Detector/")
-		(sheetfile "detetor.kicad_sch")
+		(sheetfile "detector.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -38345,7 +38345,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/b6a8fbbb-1b49-4415-9369-9b4436f8291d/650f5a2c-df3c-4982-ab94-4ea2b19b9b92/a0bf7eda-f12e-44f3-bf03-8a0785f55248")
 		(sheetname "/TX Chain/TX Coupled Detector/")
-		(sheetfile "detetor.kicad_sch")
+		(sheetfile "detector.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -38505,8 +38505,8 @@
 		)
 		(property ki_fp_filters "C_*")
 		(path "/5ad4870f-0167-4b81-9d08-991e153d652c/483a7914-a89e-4a64-9df8-aea4a588f895/decaaf9c-6e14-4693-9346-80f251e39c63")
-		(sheetname "/RX Chain/SwitchRX1/")
-		(sheetfile "interruptor.kicad_sch")
+		(sheetname "/RX Chain/RX Switch 1/")
+		(sheetfile "switch.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -38617,7 +38617,7 @@
 				)
 			)
 		)
-		(property "Value" "0.01uF"
+		(property "Value" "10nF"
 			(at 0 1.16 180)
 			(layer "F.Fab")
 			(uuid "017171dd-5384-4afb-b651-570a820bfbf4")
@@ -38664,8 +38664,8 @@
 		)
 		(property ki_fp_filters "C_*")
 		(path "/5ad4870f-0167-4b81-9d08-991e153d652c/9790255f-2dc7-4cfe-b685-230a65e7ea33/77d64345-bddd-46c3-aed6-5789478016aa")
-		(sheetname "/RX Chain/AmplifierRX/")
-		(sheetfile "amplificador.kicad_sch")
+		(sheetname "/RX Chain/RX Amplifier/")
+		(sheetfile "amplifier.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -38741,7 +38741,7 @@
 			(size 0.735 0.62)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "/RX Chain/AmplifierRX/RF_AMP_IN_INT")
+			(net "/RX Chain/RX Amplifier/RF_AMP_IN_INT")
 			(pintype "passive")
 			(uuid "e968cfda-471b-47f6-a005-2eceadcd0d1a")
 		)
@@ -38823,8 +38823,8 @@
 		)
 		(property ki_fp_filters "C_*")
 		(path "/5ad4870f-0167-4b81-9d08-991e153d652c/ede68bb5-1835-45d5-afd5-7d47df9701bc/89b6f964-d732-44b2-ac7a-a7039766be68")
-		(sheetname "/RX Chain/SwitchRX2/")
-		(sheetfile "interruptor.kicad_sch")
+		(sheetname "/RX Chain/RX Switch 2/")
+		(sheetfile "switch.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -38983,7 +38983,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/5ad4870f-0167-4b81-9d08-991e153d652c/47a7de53-499f-4501-9943-54e2d713dea7/91ea2786-fcd2-43aa-9889-f2caf5ea6b1b")
 		(sheetname "/RX Chain/RX Detector/")
-		(sheetfile "detetor.kicad_sch")
+		(sheetfile "detector.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -39141,8 +39141,8 @@
 		)
 		(property ki_fp_filters "R_*")
 		(path "/5ad4870f-0167-4b81-9d08-991e153d652c/32255f74-497c-4286-aa8a-51e64c610011/1df78e1b-f80a-4171-a2f9-54c410a4b05c")
-		(sheetname "/RX Chain/AttenuatorRX1/")
-		(sheetfile "atenuador.kicad_sch")
+		(sheetname "/RX Chain/RX Attenuator 1/")
+		(sheetfile "attenuator.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -39265,7 +39265,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "NCR2-113+"
+		(property "Datasheet" "https://www.minicircuits.com/WebStore/dashboard.html?model=NCR2-113%2B"
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
@@ -39290,7 +39290,7 @@
 		(property ki_fp_filters "NF1846-1_MNC")
 		(path "/b6a8fbbb-1b49-4415-9369-9b4436f8291d/4223e6c2-1092-4c7f-a736-2e70bdffac65/c23d1e17-ead1-49be-8f4c-74c923b22b2e")
 		(sheetname "/TX Chain/Synthesizer/")
-		(sheetfile "sintetizador.kicad_sch")
+		(sheetfile "synthesizer.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -39650,8 +39650,8 @@
 		)
 		(property ki_fp_filters "*SG?WLL?2?3*")
 		(path "/5ad4870f-0167-4b81-9d08-991e153d652c/d07b1708-6d4b-48a3-930a-c1ca53027562/ceeba8e4-ada9-4813-9d70-83f9cc4a70f4")
-		(sheetname "/RX Chain/AntennaRX/")
-		(sheetfile "antRX.kicad_sch")
+		(sheetname "/RX Chain/RX Antenna/")
+		(sheetfile "antenna_rx.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -39812,7 +39812,7 @@
 		(property ki_fp_filters "CP_16_23_ADI CP_16_23_ADI-M CP_16_23_ADI-L")
 		(path "/b6a8fbbb-1b49-4415-9369-9b4436f8291d/650f5a2c-df3c-4982-ab94-4ea2b19b9b92/4ce2c19e-135e-46af-b145-a770bf452b67")
 		(sheetname "/TX Chain/TX Coupled Detector/")
-		(sheetfile "detetor.kicad_sch")
+		(sheetfile "detector.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -41114,7 +41114,7 @@
 		(property ki_fp_filters "*BNC* *SMA* *SMB* *SMC* *Cinch* *LEMO* *UMRF* *MCX* *U.FL*")
 		(path "/b6a8fbbb-1b49-4415-9369-9b4436f8291d/4223e6c2-1092-4c7f-a736-2e70bdffac65/a838d9ea-fd0b-4f05-acf0-dace5fe25804")
 		(sheetname "/TX Chain/Synthesizer/")
-		(sheetfile "sintetizador.kicad_sch")
+		(sheetfile "synthesizer.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -41508,7 +41508,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/b6a8fbbb-1b49-4415-9369-9b4436f8291d/c758c63b-b9fe-4a1f-b5d1-e4f04100be1e/6a8d2bea-8ff2-4845-b281-d66da001dfa1")
 		(sheetname "/TX Chain/TX Isolated Detector/")
-		(sheetfile "detetor.kicad_sch")
+		(sheetfile "detector.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -41667,7 +41667,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/b6a8fbbb-1b49-4415-9369-9b4436f8291d/650f5a2c-df3c-4982-ab94-4ea2b19b9b92/6894ed27-19e9-4f63-b3dc-c97d2814f713")
 		(sheetname "/TX Chain/TX Coupled Detector/")
-		(sheetfile "detetor.kicad_sch")
+		(sheetfile "detector.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -41816,8 +41816,8 @@
 			)
 		)
 		(path "/5ad4870f-0167-4b81-9d08-991e153d652c/ee1a31a5-bedf-4b8c-b058-7829e2bab500/638866e2-0e56-4c0f-b803-5976eca5dc7f")
-		(sheetname "/RX Chain/Divider/")
-		(sheetfile "divisor.kicad_sch")
+		(sheetname "/RX Chain/RX Divider/")
+		(sheetfile "divider.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -41905,7 +41905,7 @@
 			(at 0 0.60579 90)
 			(size 0.508 0.508)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "/RX Chain/Divider/RF_DIV_IN_INT")
+			(net "/RX Chain/RX Divider/RF_DIV_IN_INT")
 			(pinfunction "COMMON_1")
 			(pintype "passive")
 			(uuid "3bd2c917-669c-460a-a656-f613195d2fad")
@@ -41996,7 +41996,7 @@
 		(property ki_fp_filters "CP_16_23_ADI CP_16_23_ADI-M CP_16_23_ADI-L")
 		(path "/5ad4870f-0167-4b81-9d08-991e153d652c/47a7de53-499f-4501-9943-54e2d713dea7/4ce2c19e-135e-46af-b145-a770bf452b67")
 		(sheetname "/RX Chain/RX Detector/")
-		(sheetfile "detetor.kicad_sch")
+		(sheetfile "detector.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -43271,7 +43271,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "PMA3-14LN+"
+		(property "Datasheet" "https://www.minicircuits.com/WebStore/dashboard.html?model=PMA3-14LN%2B"
 			(at 0 0 160)
 			(layer "F.Fab")
 			(hide yes)
@@ -43295,8 +43295,8 @@
 		)
 		(property ki_fp_filters "DQ1225_MNC DQ1225_MNC-M DQ1225_MNC-L")
 		(path "/b6a8fbbb-1b49-4415-9369-9b4436f8291d/07add5ed-0afa-45a1-ac76-af58932d45b2/d6d82530-3d2b-4d04-bf90-136b02b7c9d4")
-		(sheetname "/TX Chain/AmplifierTX/")
-		(sheetfile "amplificador.kicad_sch")
+		(sheetname "/TX Chain/TX Amplifier/")
+		(sheetfile "amplifier.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -44186,7 +44186,7 @@
 			(at -1.4454 0 70)
 			(size 0.1786 0.706399)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "/TX Chain/AmplifierTX/RF_AMP_IN_INT")
+			(net "/TX Chain/TX Amplifier/RF_AMP_IN_INT")
 			(pinfunction "RF-IN_2")
 			(pintype "passive")
 			(uuid "199a395a-e0a0-4915-8a02-847d7a3c438d")
@@ -44369,7 +44369,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/b6a8fbbb-1b49-4415-9369-9b4436f8291d/c758c63b-b9fe-4a1f-b5d1-e4f04100be1e/49b952c8-c85f-4b2e-9228-23fe36e63159")
 		(sheetname "/TX Chain/TX Isolated Detector/")
-		(sheetfile "detetor.kicad_sch")
+		(sheetfile "detector.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -44492,7 +44492,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "LFCW-8000+"
+		(property "Datasheet" "https://www.minicircuits.com/pdfs/LFCW-8000+.pdf"
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
@@ -44516,8 +44516,8 @@
 		)
 		(property ki_fp_filters "JC0603C-1_MNC JC0603C-1_MNC-M JC0603C-1_MNC-L")
 		(path "/5ad4870f-0167-4b81-9d08-991e153d652c/507ac093-4f40-4cbd-aaa0-8476712b8187/50963e98-0149-49ef-b651-a9735b2e2769")
-		(sheetname "/RX Chain/LPF_8G_RX/")
-		(sheetfile "lpf8g.kicad_sch")
+		(sheetname "/RX Chain/RX LPF 8 GHz/")
+		(sheetfile "lpf_8ghz.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -44866,7 +44866,7 @@
 			(at -0.8739 0 270)
 			(size 0.2548 0.452399)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "/RX Chain/LPF_8G_RX/RF_LPF8_IN_INT")
+			(net "/RX Chain/RX LPF 8 GHz/RF_LPF8_IN_INT")
 			(pinfunction "INPUT_1")
 			(pintype "passive")
 			(uuid "9655ea5d-6481-4c2a-bf31-cee3f4de1d76")
@@ -44977,7 +44977,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/5ad4870f-0167-4b81-9d08-991e153d652c/47a7de53-499f-4501-9943-54e2d713dea7/a0bf7eda-f12e-44f3-bf03-8a0785f55248")
 		(sheetname "/RX Chain/RX Detector/")
-		(sheetfile "detetor.kicad_sch")
+		(sheetfile "detector.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -45124,8 +45124,8 @@
 		)
 		(property ki_fp_filters "CP_16_50_ADI CP_16_50_ADI-M CP_16_50_ADI-L")
 		(path "/b6a8fbbb-1b49-4415-9369-9b4436f8291d/cd7811b3-e835-4571-bdab-2b461031ef8f/29f305cf-0983-4a57-816d-8f2337597334")
-		(sheetname "/TX Chain/Attenuator/")
-		(sheetfile "atenuador.kicad_sch")
+		(sheetname "/TX Chain/TX Attenuator/")
+		(sheetfile "attenuator.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -46217,7 +46217,7 @@
 			(at -1.424998 -0.25 90)
 			(size 0.25 0.849999)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "/TX Chain/Attenuator/RF_ATT_IN_INT")
+			(net "/TX Chain/TX Attenuator/RF_ATT_IN_INT")
 			(pinfunction "RFIN_2")
 			(pintype "passive")
 			(uuid "a62c7cf5-af3b-4ae5-912e-4050f52dee3c")
@@ -46436,7 +46436,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/b6a8fbbb-1b49-4415-9369-9b4436f8291d/4223e6c2-1092-4c7f-a736-2e70bdffac65/cd9a4396-d26b-49ad-8807-bae917f8d731")
 		(sheetname "/TX Chain/Synthesizer/")
-		(sheetfile "sintetizador.kicad_sch")
+		(sheetfile "synthesizer.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -46596,8 +46596,8 @@
 		)
 		(property ki_fp_filters "R_*")
 		(path "/5ad4870f-0167-4b81-9d08-991e153d652c/32255f74-497c-4286-aa8a-51e64c610011/e8df0722-d08e-494c-b883-2a8312b18021")
-		(sheetname "/RX Chain/AttenuatorRX1/")
-		(sheetfile "atenuador.kicad_sch")
+		(sheetname "/RX Chain/RX Attenuator 1/")
+		(sheetfile "attenuator.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -46755,8 +46755,8 @@
 		)
 		(property ki_fp_filters "R_*")
 		(path "/b6a8fbbb-1b49-4415-9369-9b4436f8291d/cd7811b3-e835-4571-bdab-2b461031ef8f/44563698-da1f-4ba0-bf7d-acc235a4d7be")
-		(sheetname "/TX Chain/Attenuator/")
-		(sheetfile "atenuador.kicad_sch")
+		(sheetname "/TX Chain/TX Attenuator/")
+		(sheetfile "attenuator.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -46903,8 +46903,8 @@
 		)
 		(property ki_fp_filters "CP-16-38_ADI CP-16-38_ADI-M CP-16-38_ADI-L")
 		(path "/b6a8fbbb-1b49-4415-9369-9b4436f8291d/300185d6-9a08-43e5-b93c-377f43705bf4/4b38f5c2-8d2d-42d1-afad-3d4e0b3b14c9")
-		(sheetname "/TX Chain/SwitchTX2/")
-		(sheetfile "interruptor.kicad_sch")
+		(sheetname "/TX Chain/TX Switch 2/")
+		(sheetfile "switch.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -48166,7 +48166,7 @@
 				)
 			)
 		)
-		(property "Value" "0.1uF"
+		(property "Value" "100nF"
 			(at 0 1.43 180)
 			(layer "F.Fab")
 			(uuid "f4f7c499-729d-4836-9195-566ff3446111")
@@ -48214,7 +48214,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/5ad4870f-0167-4b81-9d08-991e153d652c/47a7de53-499f-4501-9943-54e2d713dea7/47970a8f-407e-4130-92c1-ba4f7c810897")
 		(sheetname "/RX Chain/RX Detector/")
-		(sheetfile "detetor.kicad_sch")
+		(sheetfile "detector.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -48373,7 +48373,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/b6a8fbbb-1b49-4415-9369-9b4436f8291d/650f5a2c-df3c-4982-ab94-4ea2b19b9b92/a9af6a33-fee0-4c17-8b01-985c09117b8b")
 		(sheetname "/TX Chain/TX Coupled Detector/")
-		(sheetfile "detetor.kicad_sch")
+		(sheetfile "detector.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -48533,8 +48533,8 @@
 		)
 		(property ki_fp_filters "Choke_* *Coil* Inductor_* L_*")
 		(path "/5ad4870f-0167-4b81-9d08-991e153d652c/9790255f-2dc7-4cfe-b685-230a65e7ea33/18bcdb58-6466-4325-a154-cb53525bfc3d")
-		(sheetname "/RX Chain/AmplifierRX/")
-		(sheetfile "amplificador.kicad_sch")
+		(sheetname "/RX Chain/RX Amplifier/")
+		(sheetfile "amplifier.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -48672,8 +48672,8 @@
 		)
 		(property ki_fp_filters "C_*")
 		(path "/b6a8fbbb-1b49-4415-9369-9b4436f8291d/07add5ed-0afa-45a1-ac76-af58932d45b2/c0939117-b870-4b3d-9d1c-ff2f9a929f78")
-		(sheetname "/TX Chain/AmplifierTX/")
-		(sheetfile "amplificador.kicad_sch")
+		(sheetname "/TX Chain/TX Amplifier/")
+		(sheetfile "amplifier.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -48751,7 +48751,7 @@
 			(size 0.735 0.62)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "/TX Chain/AmplifierTX/RF_AMP_IN_INT")
+			(net "/TX Chain/TX Amplifier/RF_AMP_IN_INT")
 			(pintype "passive")
 			(uuid "17cf3849-dc5b-4a7f-a55c-009c74b172d7")
 		)
@@ -48825,7 +48825,7 @@
 		(property ki_fp_filters "*BNC* *SMA* *SMB* *SMC* *Cinch* *LEMO* *UMRF* *MCX* *U.FL*")
 		(path "/b6a8fbbb-1b49-4415-9369-9b4436f8291d/4223e6c2-1092-4c7f-a736-2e70bdffac65/e024356a-8b2b-484c-9009-c84eebd7c2a1")
 		(sheetname "/TX Chain/Synthesizer/")
-		(sheetfile "sintetizador.kicad_sch")
+		(sheetfile "synthesizer.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -49218,8 +49218,8 @@
 		)
 		(property ki_fp_filters "R_*")
 		(path "/b6a8fbbb-1b49-4415-9369-9b4436f8291d/cd7811b3-e835-4571-bdab-2b461031ef8f/401018bb-1403-402e-8e00-689da1a61f8e")
-		(sheetname "/TX Chain/Attenuator/")
-		(sheetfile "atenuador.kicad_sch")
+		(sheetname "/TX Chain/TX Attenuator/")
+		(sheetfile "attenuator.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -49378,7 +49378,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/b6a8fbbb-1b49-4415-9369-9b4436f8291d/4223e6c2-1092-4c7f-a736-2e70bdffac65/ab321674-3ee4-4b8f-95f7-722bac18a101")
 		(sheetname "/TX Chain/Synthesizer/")
-		(sheetfile "sintetizador.kicad_sch")
+		(sheetfile "synthesizer.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -49539,7 +49539,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/b6a8fbbb-1b49-4415-9369-9b4436f8291d/4223e6c2-1092-4c7f-a736-2e70bdffac65/ef90dd03-935b-48f4-b8e8-be9741adc78a")
 		(sheetname "/TX Chain/Synthesizer/")
-		(sheetfile "sintetizador.kicad_sch")
+		(sheetfile "synthesizer.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -49650,7 +49650,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "0.1uF"
+		(property "Value" "100nF"
 			(at 0 -1.43 0)
 			(layer "B.Fab")
 			(uuid "d56079dd-961f-4a33-a80d-38fce5f5fe9d")
@@ -49702,7 +49702,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/b6a8fbbb-1b49-4415-9369-9b4436f8291d/650f5a2c-df3c-4982-ab94-4ea2b19b9b92/47970a8f-407e-4130-92c1-ba4f7c810897")
 		(sheetname "/TX Chain/TX Coupled Detector/")
-		(sheetfile "detetor.kicad_sch")
+		(sheetfile "detector.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -49815,7 +49815,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "0.01uF"
+		(property "Value" "10nF"
 			(at 0.000001 -1.429999 0)
 			(layer "B.Fab")
 			(uuid "e6329d64-c2d5-4b5e-a2d1-8f94ec3bac8f")
@@ -49867,7 +49867,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/b6a8fbbb-1b49-4415-9369-9b4436f8291d/4223e6c2-1092-4c7f-a736-2e70bdffac65/17d2ec17-e868-42e0-b271-298860b0b991")
 		(sheetname "/TX Chain/Synthesizer/")
-		(sheetfile "sintetizador.kicad_sch")
+		(sheetfile "synthesizer.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -49981,7 +49981,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "0.1uF"
+		(property "Value" "100nF"
 			(at 0 -1.43 0)
 			(layer "B.Fab")
 			(uuid "485d3416-4ee9-4674-bcc0-74751a7bc089")
@@ -50033,7 +50033,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/b6a8fbbb-1b49-4415-9369-9b4436f8291d/c758c63b-b9fe-4a1f-b5d1-e4f04100be1e/47970a8f-407e-4130-92c1-ba4f7c810897")
 		(sheetname "/TX Chain/TX Isolated Detector/")
-		(sheetfile "detetor.kicad_sch")
+		(sheetfile "detector.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -50198,7 +50198,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/b6a8fbbb-1b49-4415-9369-9b4436f8291d/4223e6c2-1092-4c7f-a736-2e70bdffac65/f2dbf830-1dd2-476f-9c26-bd986cab3ede")
 		(sheetname "/TX Chain/Synthesizer/")
-		(sheetfile "sintetizador.kicad_sch")
+		(sheetfile "synthesizer.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -50365,7 +50365,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/b6a8fbbb-1b49-4415-9369-9b4436f8291d/4223e6c2-1092-4c7f-a736-2e70bdffac65/852316c3-e1d9-41b1-b4f7-4ba9120de5df")
 		(sheetname "/TX Chain/Synthesizer/")
-		(sheetfile "sintetizador.kicad_sch")
+		(sheetfile "synthesizer.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -50532,7 +50532,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/b6a8fbbb-1b49-4415-9369-9b4436f8291d/4223e6c2-1092-4c7f-a736-2e70bdffac65/97df7c6f-27f1-409e-97ac-ea2b60540d28")
 		(sheetname "/TX Chain/Synthesizer/")
-		(sheetfile "sintetizador.kicad_sch")
+		(sheetfile "synthesizer.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -50794,7 +50794,7 @@
 		)
 		(fill yes)
 		(layer "F.Cu")
-		(net "/TX Chain/LPF_8G_TX/RF_LPF8_IN_INT")
+		(net "/TX Chain/TX LPF 8 GHz/RF_LPF8_IN_INT")
 		(uuid "5be8d465-cb2b-4e14-9eae-5f6b22dce329")
 	)
 	(gr_poly
@@ -50807,7 +50807,7 @@
 		)
 		(fill yes)
 		(layer "F.Cu")
-		(net "/TX Chain/LPF_8G_TX/RF_LPF8_IN_INT")
+		(net "/TX Chain/TX LPF 8 GHz/RF_LPF8_IN_INT")
 		(uuid "653da137-5e0c-4501-ab8b-185065039f2f")
 	)
 	(gr_poly
@@ -51411,7 +51411,7 @@
 		)
 		(fill yes)
 		(layer "F.Cu")
-		(net "/TX Chain/AmplifierTX/RF_AMP_IN_INT")
+		(net "/TX Chain/TX Amplifier/RF_AMP_IN_INT")
 		(uuid "2483b9d4-ab5c-41b4-8dba-63a92609c7e0")
 	)
 	(gr_poly
@@ -51496,7 +51496,7 @@
 		)
 		(fill yes)
 		(layer "F.Cu")
-		(net "/RX Chain/AmplifierRX/RF_AMP_IN_INT")
+		(net "/RX Chain/RX Amplifier/RF_AMP_IN_INT")
 		(uuid "b49cebba-d96e-49a8-a921-cfc020854295")
 	)
 	(gr_poly
@@ -51513,7 +51513,7 @@
 		)
 		(fill yes)
 		(layer "F.Cu")
-		(net "/TX Chain/Attenuator/RF_ATT_IN_INT")
+		(net "/TX Chain/TX Attenuator/RF_ATT_IN_INT")
 		(uuid "9803022c-1287-4ad6-b65b-55b7ad0d57ba")
 	)
 	(gr_poly
@@ -51548,7 +51548,7 @@
 		)
 		(fill yes)
 		(layer "F.Cu")
-		(net "/RX Chain/AttenuatorRX2/RF_ATT_IN_INT")
+		(net "/RX Chain/RX Attenuator 2/RF_ATT_IN_INT")
 		(uuid "081bdfc8-e2fb-43f3-bde2-29aa61e6223a")
 	)
 	(gr_poly
@@ -51566,7 +51566,7 @@
 		)
 		(fill yes)
 		(layer "F.Cu")
-		(net "/RX Chain/AttenuatorRX1/RF_ATT_IN_INT")
+		(net "/RX Chain/RX Attenuator 1/RF_ATT_IN_INT")
 		(uuid "0cb078ec-0fc9-429d-9d6e-2ff4858bdde1")
 	)
 	(gr_poly
@@ -51620,7 +51620,7 @@
 		)
 		(fill yes)
 		(layer "F.Cu")
-		(net "/RX Chain/LPF_8G_RX/RF_LPF8_IN_INT")
+		(net "/RX Chain/RX LPF 8 GHz/RF_LPF8_IN_INT")
 		(uuid "81d202f2-0ccc-482e-bdf4-49d0b18b0a83")
 	)
 	(gr_poly
@@ -51638,7 +51638,7 @@
 		)
 		(fill yes)
 		(layer "F.Cu")
-		(net "/RX Chain/Divider/RF_DIV_IN_INT")
+		(net "/RX Chain/RX Divider/RF_DIV_IN_INT")
 		(uuid "943608fe-048b-4a60-99c4-defcfcc48316")
 	)
 	(gr_poly
@@ -51751,7 +51751,7 @@
 		)
 		(fill yes)
 		(layer "F.Cu")
-		(net "/RX Chain/LPF_8G_RX/RF_LPF8_IN_INT")
+		(net "/RX Chain/RX LPF 8 GHz/RF_LPF8_IN_INT")
 		(uuid "43019c37-fca0-4749-90db-c11ada91ea9e")
 	)
 	(gr_poly
@@ -51794,7 +51794,7 @@
 		)
 		(fill yes)
 		(layer "F.Cu")
-		(net "/RX Chain/LPF_8G_RX/RF_LPF8_IN_INT")
+		(net "/RX Chain/RX LPF 8 GHz/RF_LPF8_IN_INT")
 		(uuid "60c044bf-0365-425b-bf84-1dbb88412158")
 	)
 	(gr_poly
@@ -60542,7 +60542,7 @@
 		(width 0.3)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/RX Chain/AmplifierRX/RF_AMP_IN_INT")
+		(net "/RX Chain/RX Amplifier/RF_AMP_IN_INT")
 		(uuid "390d6eb4-98a8-43de-8310-edc52746bb11")
 	)
 	(segment
@@ -60551,7 +60551,7 @@
 		(width 0.28)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/RX Chain/AmplifierRX/RF_AMP_IN_INT")
+		(net "/RX Chain/RX Amplifier/RF_AMP_IN_INT")
 		(uuid "4bc3248f-c1ba-4da1-ad59-989a40b12a5b")
 	)
 	(segment
@@ -60560,7 +60560,7 @@
 		(width 0.3)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/RX Chain/AmplifierRX/RF_AMP_IN_INT")
+		(net "/RX Chain/RX Amplifier/RF_AMP_IN_INT")
 		(uuid "90caadda-3660-4cde-8acc-1b63237212c1")
 	)
 	(segment
@@ -60569,7 +60569,7 @@
 		(width 0.6)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/RX Chain/AmplifierRX/RF_AMP_IN_INT")
+		(net "/RX Chain/RX Amplifier/RF_AMP_IN_INT")
 		(uuid "b4283344-f841-4d6a-b02d-b090e3f63216")
 	)
 	(segment
@@ -61002,7 +61002,7 @@
 		(width 0.45)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/TX Chain/LPF_8G_TX/RF_LPF8_IN_INT")
+		(net "/TX Chain/TX LPF 8 GHz/RF_LPF8_IN_INT")
 		(uuid "03660d77-4e5c-4517-853a-0e9692cc3f8e")
 	)
 	(segment
@@ -61011,7 +61011,7 @@
 		(width 0.45)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/TX Chain/LPF_8G_TX/RF_LPF8_IN_INT")
+		(net "/TX Chain/TX LPF 8 GHz/RF_LPF8_IN_INT")
 		(uuid "2157ed3e-4dfd-40e6-82ca-f302295c7a02")
 	)
 	(segment
@@ -61020,7 +61020,7 @@
 		(width 0.62)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/TX Chain/LPF_8G_TX/RF_LPF8_IN_INT")
+		(net "/TX Chain/TX LPF 8 GHz/RF_LPF8_IN_INT")
 		(uuid "371f4d72-faf4-430b-92cf-2455477aa31a")
 	)
 	(segment
@@ -61029,7 +61029,7 @@
 		(width 1.12)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/TX Chain/LPF_8G_TX/RF_LPF8_IN_INT")
+		(net "/TX Chain/TX LPF 8 GHz/RF_LPF8_IN_INT")
 		(uuid "533e3f59-baea-495f-94f6-0756b8a94a45")
 	)
 	(segment
@@ -61038,7 +61038,7 @@
 		(width 1.12)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/TX Chain/LPF_8G_TX/RF_LPF8_IN_INT")
+		(net "/TX Chain/TX LPF 8 GHz/RF_LPF8_IN_INT")
 		(uuid "d7a30d98-62e9-4b4f-8c00-02729f36c862")
 	)
 	(segment
@@ -61047,7 +61047,7 @@
 		(width 0.62)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/TX Chain/LPF_8G_TX/RF_LPF8_IN_INT")
+		(net "/TX Chain/TX LPF 8 GHz/RF_LPF8_IN_INT")
 		(uuid "f2aadb84-3013-408e-85ea-f4d9cc466eeb")
 	)
 	(arc
@@ -61057,7 +61057,7 @@
 		(width 1.12)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/TX Chain/LPF_8G_TX/RF_LPF8_IN_INT")
+		(net "/TX Chain/TX LPF 8 GHz/RF_LPF8_IN_INT")
 		(uuid "28ec5c12-7700-4a26-85e3-abb657c02e0c")
 	)
 	(segment
@@ -62192,7 +62192,7 @@
 		(width 0.25)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/RX Chain/LPF_8G_RX/RF_LPF8_IN_INT")
+		(net "/RX Chain/RX LPF 8 GHz/RF_LPF8_IN_INT")
 		(uuid "5ac8f2ce-444c-4789-ae9c-feecb68fa391")
 	)
 	(segment
@@ -62201,7 +62201,7 @@
 		(width 0.62)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/RX Chain/LPF_8G_RX/RF_LPF8_IN_INT")
+		(net "/RX Chain/RX LPF 8 GHz/RF_LPF8_IN_INT")
 		(uuid "d3241324-8948-4504-8df9-2642013ef153")
 	)
 	(segment
@@ -62210,7 +62210,7 @@
 		(width 0.45)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/RX Chain/LPF_8G_RX/RF_LPF8_IN_INT")
+		(net "/RX Chain/RX LPF 8 GHz/RF_LPF8_IN_INT")
 		(uuid "f7d987d0-7b3b-454e-9850-efce005c34f6")
 	)
 	(segment
@@ -62267,7 +62267,7 @@
 		(width 0.28)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/TX Chain/AmplifierTX/RF_AMP_IN_INT")
+		(net "/TX Chain/TX Amplifier/RF_AMP_IN_INT")
 		(uuid "08361915-6f8a-439a-9e02-23d28666cf45")
 	)
 	(segment
@@ -62276,7 +62276,7 @@
 		(width 0.28)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/TX Chain/AmplifierTX/RF_AMP_IN_INT")
+		(net "/TX Chain/TX Amplifier/RF_AMP_IN_INT")
 		(uuid "088a09f5-5688-45b2-bb9a-1147760b3a17")
 	)
 	(segment
@@ -62285,7 +62285,7 @@
 		(width 0.3)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/TX Chain/AmplifierTX/RF_AMP_IN_INT")
+		(net "/TX Chain/TX Amplifier/RF_AMP_IN_INT")
 		(uuid "3f7c4a5f-71b0-428b-8eeb-03be2be987a7")
 	)
 	(segment
@@ -62294,7 +62294,7 @@
 		(width 0.3)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/TX Chain/AmplifierTX/RF_AMP_IN_INT")
+		(net "/TX Chain/TX Amplifier/RF_AMP_IN_INT")
 		(uuid "99024f87-e3d9-4f88-87eb-7c6af9597b76")
 	)
 	(segment
@@ -62303,7 +62303,7 @@
 		(width 0.6)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/TX Chain/AmplifierTX/RF_AMP_IN_INT")
+		(net "/TX Chain/TX Amplifier/RF_AMP_IN_INT")
 		(uuid "ca5faf08-99df-4360-a85d-ae3091059708")
 	)
 	(segment
@@ -62355,7 +62355,7 @@
 		(width 0.6)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/RX Chain/AttenuatorRX2/RF_ATT_IN_INT")
+		(net "/RX Chain/RX Attenuator 2/RF_ATT_IN_INT")
 		(uuid "81637421-7fa1-4935-8d05-229b982b9346")
 	)
 	(segment
@@ -62364,7 +62364,7 @@
 		(width 0.25)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/RX Chain/AttenuatorRX2/RF_ATT_IN_INT")
+		(net "/RX Chain/RX Attenuator 2/RF_ATT_IN_INT")
 		(uuid "ec66e79b-4b69-443d-afda-afc7c51b0c33")
 	)
 	(segment
@@ -63892,7 +63892,7 @@
 		(width 0.5)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/RX Chain/Divider/RF_DIV_IN_INT")
+		(net "/RX Chain/RX Divider/RF_DIV_IN_INT")
 		(uuid "b2ee9fc2-a5b6-430b-adc4-38495f851d75")
 	)
 	(segment
@@ -63901,7 +63901,7 @@
 		(width 0.62)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/RX Chain/Divider/RF_DIV_IN_INT")
+		(net "/RX Chain/RX Divider/RF_DIV_IN_INT")
 		(uuid "e29d40ef-6a33-41f3-ad89-e505e5ba8661")
 	)
 	(segment
@@ -63955,7 +63955,7 @@
 		(width 0.25)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/TX Chain/Attenuator/RF_ATT_IN_INT")
+		(net "/TX Chain/TX Attenuator/RF_ATT_IN_INT")
 		(uuid "519cc03b-4c9a-4a71-b2e1-cadf7f0743a8")
 	)
 	(segment
@@ -63964,7 +63964,7 @@
 		(width 0.6)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/TX Chain/Attenuator/RF_ATT_IN_INT")
+		(net "/TX Chain/TX Attenuator/RF_ATT_IN_INT")
 		(uuid "ebf6f67d-9b06-413b-b148-87b8ce2e52ea")
 	)
 	(segment
@@ -64690,7 +64690,7 @@
 		(width 0.6)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/RX Chain/AttenuatorRX1/RF_ATT_IN_INT")
+		(net "/RX Chain/RX Attenuator 1/RF_ATT_IN_INT")
 		(uuid "5aacd58c-5c57-4731-b424-ab9728af0efa")
 	)
 	(segment
@@ -64699,7 +64699,7 @@
 		(width 0.25)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "/RX Chain/AttenuatorRX1/RF_ATT_IN_INT")
+		(net "/RX Chain/RX Attenuator 1/RF_ATT_IN_INT")
 		(uuid "ea9dfd51-6738-4831-87d9-89d22d34e613")
 	)
 	(segment

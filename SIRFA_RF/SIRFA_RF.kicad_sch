@@ -7,7 +7,7 @@
 	(title_block
 		(title "System of Interrogation via RF for Authentication")
 		(date "2026-12-28")
-		(rev "0.23")
+		(rev "0.24")
 		(company "University of Leiria e Oeste - School of Technology and Management")
 		(comment 1 "BSc in Electrical and Computer Engineering")
 		(comment 2 "Jorge Santos")
@@ -1380,7 +1380,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "cadeia_rx.kicad_sch"
+		(property "Sheetfile" "rx_chain.kicad_sch"
 			(at 34.29 154.2546 0)
 			(hide yes)
 			(show_name no)
@@ -1587,7 +1587,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "cadeia_tx.kicad_sch"
+		(property "Sheetfile" "tx_chain.kicad_sch"
 			(at 34.29 90.7546 0)
 			(hide yes)
 			(show_name no)
@@ -1814,7 +1814,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "conectores.kicad_sch"
+		(property "Sheetfile" "connectors.kicad_sch"
 			(at 238.76 154.2546 0)
 			(hide yes)
 			(show_name no)

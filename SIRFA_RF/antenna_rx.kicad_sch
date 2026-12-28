@@ -7,7 +7,7 @@
 	(title_block
 		(title "System of Interrogation via RF for Authentication")
 		(date "2026-12-28")
-		(rev "0.23")
+		(rev "0.24")
 		(company "University of Leiria e Oeste - School of Technology and Management")
 		(comment 1 "BSc in Electrical and Computer Engineering")
 		(comment 2 "Jorge Santos")
@@ -540,7 +540,7 @@
 		)
 		(uuid "1440b539-5153-4c1a-98f9-5548ebb9b7c5")
 	)
-	(text "DC block: C72, at the input of the next block (AmplifierRX)"
+	(text "DC block: C72, at the input of the next block (RX Amplifier)"
 		(exclude_from_sim no)
 		(at 118.62 125.73 0)
 		(effects

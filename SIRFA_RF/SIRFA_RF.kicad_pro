@@ -762,31 +762,31 @@
     ],
     [
       "cd7811b3-e835-4571-bdab-2b461031ef8f",
-      "Attenuator"
+      "TX Attenuator"
     ],
     [
       "07add5ed-0afa-45a1-ac76-af58932d45b2",
-      "AmplifierTX"
+      "TX Amplifier"
     ],
     [
       "fe0115bf-1325-4d06-b710-520bab95a138",
-      "LPF_8G_TX"
+      "TX LPF 8 GHz"
     ],
     [
       "c7630435-c63d-4a6d-ac17-3974554e11f4",
-      "SwitchTX1"
+      "TX Switch 1"
     ],
     [
       "397223fc-699f-457b-bb23-e672804bffea",
-      "LPF_6G_TX"
+      "TX LPF 6 GHz"
     ],
     [
       "300185d6-9a08-43e5-b93c-377f43705bf4",
-      "SwitchTX2"
+      "TX Switch 2"
     ],
     [
       "9f6dd8a8-613d-44a5-85f3-d8dd149acdac",
-      "Directional Coupler"
+      "TX Directional Coupler"
     ],
     [
       "650f5a2c-df3c-4982-ab94-4ea2b19b9b92",
@@ -798,7 +798,7 @@
     ],
     [
       "42464655-67fd-4f36-94cb-f211da2a238a",
-      "AntennaTX"
+      "TX Antenna"
     ],
     [
       "5ad4870f-0167-4b81-9d08-991e153d652c",
@@ -806,39 +806,39 @@
     ],
     [
       "d07b1708-6d4b-48a3-930a-c1ca53027562",
-      "AntennaRX"
+      "RX Antenna"
     ],
     [
       "9790255f-2dc7-4cfe-b685-230a65e7ea33",
-      "AmplifierRX"
+      "RX Amplifier"
     ],
     [
       "ee1a31a5-bedf-4b8c-b058-7829e2bab500",
-      "Divider"
+      "RX Divider"
     ],
     [
       "32255f74-497c-4286-aa8a-51e64c610011",
-      "AttenuatorRX1"
+      "RX Attenuator 1"
     ],
     [
       "7a3d3205-a229-4aae-890c-18916d0ba2f5",
-      "AttenuatorRX2"
+      "RX Attenuator 2"
     ],
     [
       "507ac093-4f40-4cbd-aaa0-8476712b8187",
-      "LPF_8G_RX"
+      "RX LPF 8 GHz"
     ],
     [
       "483a7914-a89e-4a64-9df8-aea4a588f895",
-      "SwitchRX1"
+      "RX Switch 1"
     ],
     [
       "06e5250b-978d-444e-be32-2724ed3f225e",
-      "LPF_6G_RX"
+      "RX LPF 6 GHz"
     ],
     [
       "ede68bb5-1835-45d5-afd5-7d47df9701bc",
-      "SwitchRX2"
+      "RX Switch 2"
     ],
     [
       "47a7de53-499f-4501-9943-54e2d713dea7",

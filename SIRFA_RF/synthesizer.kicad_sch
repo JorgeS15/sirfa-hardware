@@ -7,7 +7,7 @@
 	(title_block
 		(title "System of Interrogation via RF for Authentication")
 		(date "2026-12-28")
-		(rev "0.23")
+		(rev "0.24")
 		(company "University of Leiria e Oeste - School of Technology and Management")
 		(comment 1 "BSc in Electrical and Computer Engineering")
 		(comment 2 "Jorge Santos")
@@ -1090,7 +1090,7 @@
 					)
 				)
 				(pin output line
-					(at 25.4 -20.32 180)
+					(at 25.4 -22.86 180)
 					(length 2.54)
 					(name "RF32N"
 						(effects
@@ -1108,7 +1108,7 @@
 					)
 				)
 				(pin output line
-					(at 25.4 -22.86 180)
+					(at 25.4 -20.32 180)
 					(length 2.54)
 					(name "RF32P"
 						(effects
@@ -1853,7 +1853,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "CCHD-575-50-100.000"
+			(property "Datasheet" "https://www.crystek.com/Specification/CCHD-575"
 				(at 27.432 11.938 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2073,7 +2073,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "NCR2-113+"
+			(property "Datasheet" "https://www.minicircuits.com/WebStore/dashboard.html?model=NCR2-113%2B"
 				(at 32.004 20.828 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -10961,7 +10961,7 @@
 		)
 		(uuid "4b889b3e-90b8-4b80-b030-89d990e5467a")
 	)
-	(label "P11"
+	(label "P12"
 		(at 177.8 142.24 90)
 		(effects
 			(font
@@ -10981,7 +10981,7 @@
 		)
 		(uuid "679426d3-d2c7-494a-b866-508d86b365b4")
 	)
-	(label "RF_DIFF_32N"
+	(label "RF_DIFF_32P"
 		(at 140.97 93.98 0)
 		(effects
 			(font
@@ -11001,7 +11001,7 @@
 		)
 		(uuid "9dbe63b9-c6cb-4731-873d-2242ab279462")
 	)
-	(label "P12"
+	(label "P11"
 		(at 177.8 147.32 90)
 		(effects
 			(font
@@ -11031,7 +11031,7 @@
 		)
 		(uuid "d0991c0c-d88e-4b58-a6d3-43f9d08ccb2a")
 	)
-	(label "RF_DIFF_32P"
+	(label "RF_DIFF_32N"
 		(at 140.97 96.52 0)
 		(effects
 			(font
@@ -11383,7 +11383,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "0.01uF"
+		(property "Value" "10nF"
 			(at 139.7 29.2099 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11464,7 +11464,7 @@
 				)
 			)
 		)
-		(property "Value" "80Ohm @ 100MHz"
+		(property "Value" "80Ω @ 100MHz"
 			(at 120.6881 19.05 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11782,7 +11782,7 @@
 				)
 			)
 		)
-		(property "Value" "1000pF"
+		(property "Value" "1nF"
 			(at 78.74 62.23 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13277,7 +13277,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "0.01uF"
+		(property "Value" "10nF"
 			(at 21.59 67.3099 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13664,8 +13664,8 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "94bd0fbe-c85b-43d4-a685-b90fd6d755cb")
-		(property "Reference" "J12"
+		(uuid "bb1c0149-665b-4a66-947a-25cab84073d6")
+		(property "Reference" "J11"
 			(at 203.2 146.05 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13676,7 +13676,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "RF32P"
+		(property "Value" "RF32N"
 			(at 203.2 148.59 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13721,15 +13721,15 @@
 			)
 		)
 		(pin "2"
-			(uuid "6249b240-b714-4a3a-bae9-3e9bb14ee240")
+			(uuid "51de4414-df74-41b1-8356-24bc9929f49b")
 		)
 		(pin "1"
-			(uuid "1b625b42-b580-4ac5-ae3a-b50ca005776d")
+			(uuid "d8dfb898-5909-43d8-9350-e156ac90f360")
 		)
 		(instances
 			(project "SIRFA_RF"
 				(path "/d919106d-9758-4d74-9133-dc92fb12733b/b6a8fbbb-1b49-4415-9369-9b4436f8291d/4223e6c2-1092-4c7f-a736-2e70bdffac65"
-					(reference "J12")
+					(reference "J11")
 					(unit 1)
 				)
 			)
@@ -14290,8 +14290,8 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "ab321674-3ee4-4b8f-95f7-722bac18a101")
-		(property "Reference" "C120"
+		(uuid "cd9a4396-d26b-49ad-8807-bae917f8d731")
+		(property "Reference" "C121"
 			(at 171.45 137.16 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14345,15 +14345,15 @@
 			)
 		)
 		(pin "1"
-			(uuid "fb01493d-e976-4a3c-8c8f-85c6e5281868")
+			(uuid "c9821bd1-8e1d-43b6-9992-3ac5f46e925f")
 		)
 		(pin "2"
-			(uuid "2ebbad0c-9129-4126-aafb-6eea49020de2")
+			(uuid "4e7c6cc4-4781-4f61-85d1-7561f178504e")
 		)
 		(instances
 			(project "SIRFA_RF"
 				(path "/d919106d-9758-4d74-9133-dc92fb12733b/b6a8fbbb-1b49-4415-9369-9b4436f8291d/4223e6c2-1092-4c7f-a736-2e70bdffac65"
-					(reference "C120")
+					(reference "C121")
 					(unit 1)
 				)
 			)
@@ -14403,7 +14403,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "CCHD-575-50-100.000"
+		(property "Datasheet" "https://www.crystek.com/Specification/CCHD-575"
 			(at 60.452 61.722 0)
 			(hide yes)
 			(show_name no)
@@ -14547,7 +14547,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "0.01uF"
+		(property "Value" "10nF"
 			(at 111.76 29.2099 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14712,7 +14712,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "0.01uF"
+		(property "Value" "10nF"
 			(at 69.85 74.9299 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14862,8 +14862,8 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "bb1c0149-665b-4a66-947a-25cab84073d6")
-		(property "Reference" "J11"
+		(uuid "94bd0fbe-c85b-43d4-a685-b90fd6d755cb")
+		(property "Reference" "J12"
 			(at 203.2 143.51 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14874,7 +14874,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "RF32N"
+		(property "Value" "RF32P"
 			(at 203.2 140.97 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14919,15 +14919,15 @@
 			)
 		)
 		(pin "2"
-			(uuid "51de4414-df74-41b1-8356-24bc9929f49b")
+			(uuid "6249b240-b714-4a3a-bae9-3e9bb14ee240")
 		)
 		(pin "1"
-			(uuid "d8dfb898-5909-43d8-9350-e156ac90f360")
+			(uuid "1b625b42-b580-4ac5-ae3a-b50ca005776d")
 		)
 		(instances
 			(project "SIRFA_RF"
 				(path "/d919106d-9758-4d74-9133-dc92fb12733b/b6a8fbbb-1b49-4415-9369-9b4436f8291d/4223e6c2-1092-4c7f-a736-2e70bdffac65"
-					(reference "J11")
+					(reference "J12")
 					(unit 1)
 				)
 			)
@@ -14977,7 +14977,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "NCR2-113+"
+		(property "Datasheet" "https://www.minicircuits.com/WebStore/dashboard.html?model=NCR2-113%2B"
 			(at 200.406 66.802 0)
 			(hide yes)
 			(show_name no)
@@ -15038,8 +15038,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "c629575e-9cf7-4d16-a94a-193d26289636")
-		(property "Reference" "D22"
+		(uuid "e7a8382c-1d33-4715-b6e2-fc2736ee282a")
+		(property "Reference" "D21"
 			(at 185.42 152.4 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15095,15 +15095,15 @@
 			)
 		)
 		(pin "2"
-			(uuid "9427cac9-b871-4381-bd96-4fa2cda56722")
+			(uuid "d02ad798-6d83-4cce-8c66-fa9726b6f5a3")
 		)
 		(pin "1"
-			(uuid "795b3422-f7be-4578-8bb3-f414b0454218")
+			(uuid "d637a589-247b-438e-b4c6-adb4b30a55f1")
 		)
 		(instances
 			(project "SIRFA_RF"
 				(path "/d919106d-9758-4d74-9133-dc92fb12733b/b6a8fbbb-1b49-4415-9369-9b4436f8291d/4223e6c2-1092-4c7f-a736-2e70bdffac65"
-					(reference "D22")
+					(reference "D21")
 					(unit 1)
 				)
 			)
@@ -15355,8 +15355,8 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "cd9a4396-d26b-49ad-8807-bae917f8d731")
-		(property "Reference" "C121"
+		(uuid "ab321674-3ee4-4b8f-95f7-722bac18a101")
+		(property "Reference" "C120"
 			(at 171.45 150.368 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15410,15 +15410,15 @@
 			)
 		)
 		(pin "1"
-			(uuid "c9821bd1-8e1d-43b6-9992-3ac5f46e925f")
+			(uuid "fb01493d-e976-4a3c-8c8f-85c6e5281868")
 		)
 		(pin "2"
-			(uuid "4e7c6cc4-4781-4f61-85d1-7561f178504e")
+			(uuid "2ebbad0c-9129-4126-aafb-6eea49020de2")
 		)
 		(instances
 			(project "SIRFA_RF"
 				(path "/d919106d-9758-4d74-9133-dc92fb12733b/b6a8fbbb-1b49-4415-9369-9b4436f8291d/4223e6c2-1092-4c7f-a736-2e70bdffac65"
-					(reference "C121")
+					(reference "C120")
 					(unit 1)
 				)
 			)
@@ -15922,8 +15922,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "e7a8382c-1d33-4715-b6e2-fc2736ee282a")
-		(property "Reference" "D21"
+		(uuid "c629575e-9cf7-4d16-a94a-193d26289636")
+		(property "Reference" "D22"
 			(at 185.42 134.62 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15979,15 +15979,15 @@
 			)
 		)
 		(pin "2"
-			(uuid "d02ad798-6d83-4cce-8c66-fa9726b6f5a3")
+			(uuid "9427cac9-b871-4381-bd96-4fa2cda56722")
 		)
 		(pin "1"
-			(uuid "d637a589-247b-438e-b4c6-adb4b30a55f1")
+			(uuid "795b3422-f7be-4578-8bb3-f414b0454218")
 		)
 		(instances
 			(project "SIRFA_RF"
 				(path "/d919106d-9758-4d74-9133-dc92fb12733b/b6a8fbbb-1b49-4415-9369-9b4436f8291d/4223e6c2-1092-4c7f-a736-2e70bdffac65"
-					(reference "D21")
+					(reference "D22")
 					(unit 1)
 				)
 			)
