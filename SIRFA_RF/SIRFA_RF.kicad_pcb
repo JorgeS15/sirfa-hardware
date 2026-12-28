@@ -10,7 +10,7 @@
 	(title_block
 		(title "System of Interrogation via RF for Authentication")
 		(date "2026-12-28")
-		(rev "0.25")
+		(rev "0.26")
 		(company "University of Leiria e Oeste - School of Technology and Management")
 		(comment 1 "BSc in Electrical and Computer Engineering")
 		(comment 2 "Jorge Santos")
@@ -134,7 +134,7 @@
 		(at 186.710592 76.242451 -90)
 		(descr "Knowles DLI FPC06076, directional coupler 4-8 GHz 20 dB, 4.318x2.032 mm. Pads and clearances from the Recommended PCB Layout (R.012, R.025, .170 x .080 in). Ground vias not dimensioned in the datasheet.")
 		(tags "directional coupler DLI Knowles FPC06076")
-		(property "Reference" "U4"
+		(property "Reference" "U9"
 			(at 0 -3.2 90)
 			(layer "F.SilkS")
 			(hide yes)
@@ -462,7 +462,7 @@
 		(at 138.01 76.8675 -90)
 		(descr "Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor handsolder")
-		(property "Reference" "R18"
+		(property "Reference" "R9"
 			(at 0 -1.17 270)
 			(layer "F.SilkS")
 			(hide yes)
@@ -589,7 +589,7 @@
 			(size 0.715 0.64)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "Net-(U2-V4)")
+			(net "Net-(U3-V4)")
 			(pintype "passive")
 			(uuid "44739ae3-f44d-4b9b-96a1-9e5ec38bbc64")
 		)
@@ -621,7 +621,7 @@
 		(at 184.5 94 180)
 		(descr "Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor handsolder")
-		(property "Reference" "C101"
+		(property "Reference" "C10"
 			(at 0 -1.16 180)
 			(layer "F.SilkS")
 			(hide yes)
@@ -780,7 +780,7 @@
 		(at 188.3425 59.625)
 		(descr "Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor handsolder")
-		(property "Reference" "C63"
+		(property "Reference" "C49"
 			(at 0 -1.16 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -916,7 +916,7 @@
 			(size 0.735 0.62)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "Net-(U23-VPSO)")
+			(net "Net-(U11-VPSO)")
 			(pintype "passive")
 			(uuid "67b14dd6-a810-4bb0-98aa-318d4494be0d")
 		)
@@ -939,7 +939,7 @@
 		(at 134.9025 74.85 180)
 		(descr "Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor handsolder")
-		(property "Reference" "C39"
+		(property "Reference" "C22"
 			(at 0 -1.16 180)
 			(layer "F.SilkS")
 			(hide yes)
@@ -1066,7 +1066,7 @@
 			(size 0.735 0.62)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "Net-(U2-V6)")
+			(net "Net-(U3-V6)")
 			(pintype "passive")
 			(uuid "54ef824b-d29b-45c9-8497-93e5ceb94439")
 		)
@@ -1098,7 +1098,7 @@
 		(at 179.2875 65.266999 180)
 		(descr "Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor handsolder")
-		(property "Reference" "R64"
+		(property "Reference" "R14"
 			(at 0 -1.17 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -1259,7 +1259,7 @@
 		(at 118.515001 83.672498 -90)
 		(descr "Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor handsolder")
-		(property "Reference" "C34"
+		(property "Reference" "C3"
 			(at 0 -1.16 90)
 			(layer "F.SilkS")
 			(hide yes)
@@ -1420,7 +1420,7 @@
 		(at 131.94 56.32)
 		(descr "Diode SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf)")
 		(tags "diode")
-		(property "Reference" "D11"
+		(property "Reference" "D1"
 			(at 0 -1.17 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -1592,7 +1592,7 @@
 		(at 131 58.15 -90)
 		(descr "Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor handsolder")
-		(property "Reference" "C102"
+		(property "Reference" "C11"
 			(at 0 -1.16 270)
 			(layer "F.SilkS")
 			(hide yes)
@@ -1753,7 +1753,7 @@
 		(at 162.9533 129.632499 90)
 		(descr "Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor handsolder")
-		(property "Reference" "R47"
+		(property "Reference" "R35"
 			(at 0 -1.17 90)
 			(layer "F.SilkS")
 			(hide yes)
@@ -1880,7 +1880,7 @@
 			(size 0.715 0.64)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "Net-(U14-V1)")
+			(net "Net-(U15-V1)")
 			(pintype "passive")
 			(uuid "4a31f2f4-1f15-44bd-9178-563da67dcbf5")
 		)
@@ -1912,7 +1912,7 @@
 		(at 169.3033 129.632499 90)
 		(descr "Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor handsolder")
-		(property "Reference" "R43"
+		(property "Reference" "R40"
 			(at 0 -1.17 90)
 			(layer "F.SilkS")
 			(hide yes)
@@ -2039,7 +2039,7 @@
 			(size 0.715 0.64)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "Net-(U14-V6)")
+			(net "Net-(U15-V6)")
 			(pintype "passive")
 			(uuid "0dd8aad3-c3ca-411f-bb00-013410397591")
 		)
@@ -2071,7 +2071,7 @@
 		(at 184.51 58.7025 -90)
 		(descr "Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor handsolder")
-		(property "Reference" "R63"
+		(property "Reference" "R13"
 			(at 0 -1.17 90)
 			(layer "F.SilkS")
 			(hide yes)
@@ -2209,7 +2209,7 @@
 			(size 0.715 0.64)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "Net-(C108-Pad2)")
+			(net "Net-(C37-Pad2)")
 			(pintype "passive")
 			(uuid "cb29dc18-9a18-4207-a285-d04694f58875")
 		)
@@ -2231,7 +2231,7 @@
 		(uuid "137428a2-5892-4565-83c4-5ca12588bbdd")
 		(at 181.9521 133.5 180)
 		(tags "PMA3-14LN+ ")
-		(property "Reference" "U13"
+		(property "Reference" "U12"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.SilkS")
@@ -3162,7 +3162,7 @@
 			(at -1.4454 -0.499999 270)
 			(size 0.1786 0.706399)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "Net-(U13-CURRENT_MIRROR)")
+			(net "Net-(U12-CURRENT_MIRROR)")
 			(pinfunction "CURRENT_MIRROR_1")
 			(pintype "passive")
 			(uuid "d8303050-13ac-4261-bd1f-9fe72835f288")
@@ -3180,7 +3180,7 @@
 			(at -1.4454 0.499998 270)
 			(size 0.1786 0.706399)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "unconnected-(U13-NC-Pad3)")
+			(net "unconnected-(U12-NC-Pad3)")
 			(pinfunction "NC_3")
 			(pintype "no_connect")
 			(uuid "c88c0972-aaf7-45ab-a812-78d53831320b")
@@ -3189,7 +3189,7 @@
 			(at -0.499999 1.4454 180)
 			(size 0.1786 0.706399)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "unconnected-(U13-NC-Pad4)")
+			(net "unconnected-(U12-NC-Pad4)")
 			(pinfunction "NC_4")
 			(pintype "no_connect")
 			(uuid "9407b864-e70b-4204-9f2a-3467084a2d29")
@@ -3198,7 +3198,7 @@
 			(at 0 1.4454 180)
 			(size 0.1786 0.706399)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "unconnected-(U13-NC-Pad5)")
+			(net "unconnected-(U12-NC-Pad5)")
 			(pinfunction "NC_5")
 			(pintype "no_connect")
 			(uuid "5f9a273e-517b-4243-a34c-67951f36d175")
@@ -3207,7 +3207,7 @@
 			(at 0.499998 1.4454 180)
 			(size 0.1786 0.706399)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "unconnected-(U13-NC-Pad6)")
+			(net "unconnected-(U12-NC-Pad6)")
 			(pinfunction "NC_6")
 			(pintype "no_connect")
 			(uuid "406c7ae5-1626-4360-811f-60d0381f2a2f")
@@ -3216,7 +3216,7 @@
 			(at 1.4454 0.499999 270)
 			(size 0.1786 0.706399)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "unconnected-(U13-NC-Pad7)")
+			(net "unconnected-(U12-NC-Pad7)")
 			(pinfunction "NC_7")
 			(pintype "no_connect")
 			(uuid "b79824f2-3f97-4e74-8394-301b52488324")
@@ -3234,7 +3234,7 @@
 			(at 1.4454 -0.499998 270)
 			(size 0.1786 0.706399)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "unconnected-(U13-NC-Pad9)")
+			(net "unconnected-(U12-NC-Pad9)")
 			(pinfunction "NC_9")
 			(pintype "no_connect")
 			(uuid "1a35857a-9a37-4c5e-ae2a-02de5dbc7bf2")
@@ -3243,7 +3243,7 @@
 			(at 0.499999 -1.4454 180)
 			(size 0.1786 0.706399)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "unconnected-(U13-NC-Pad10)")
+			(net "unconnected-(U12-NC-Pad10)")
 			(pinfunction "NC_10")
 			(pintype "no_connect")
 			(uuid "6a9d4ea9-02bf-402e-a952-27672a9ed3da")
@@ -3252,7 +3252,7 @@
 			(at 0 -1.4454 180)
 			(size 0.1786 0.706399)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "unconnected-(U13-NC-Pad11)")
+			(net "unconnected-(U12-NC-Pad11)")
 			(pinfunction "NC_11")
 			(pintype "no_connect")
 			(uuid "4df7e2d5-8e32-4d54-ac29-adbfaf9b0cfc")
@@ -3261,7 +3261,7 @@
 			(at -0.499998 -1.4454 180)
 			(size 0.1786 0.706399)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "unconnected-(U13-NC-Pad12)")
+			(net "unconnected-(U12-NC-Pad12)")
 			(pinfunction "NC_12")
 			(pintype "no_connect")
 			(uuid "d53c7fd4-b7bb-4100-8b16-cc4f156074bb")
@@ -3294,7 +3294,7 @@
 		(at 115.915 86.0025 90)
 		(descr "Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor handsolder")
-		(property "Reference" "R12"
+		(property "Reference" "R2"
 			(at 0 -1.17 90)
 			(layer "F.SilkS")
 			(hide yes)
@@ -3423,7 +3423,7 @@
 			(size 0.715 0.64)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "Net-(C32-Pad2)")
+			(net "Net-(C1-Pad2)")
 			(pintype "passive")
 			(uuid "a8e4e781-0a30-4e6f-9f56-05689a7ee141")
 		)
@@ -3432,7 +3432,7 @@
 			(size 0.715 0.64)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "Net-(R11-Pad1)")
+			(net "Net-(R1-Pad1)")
 			(pintype "passive")
 			(uuid "45f9d723-55d5-46d6-ad1a-4bcb956290d5")
 		)
@@ -3455,7 +3455,7 @@
 		(at 181.3105 56.8 180)
 		(descr "Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor handsolder")
-		(property "Reference" "R68"
+		(property "Reference" "R18"
 			(at 0 -1.17 180)
 			(layer "F.SilkS")
 			(hide yes)
@@ -3593,7 +3593,7 @@
 			(size 0.715 0.64)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "Net-(U24-VSET)")
+			(net "Net-(U10-VSET)")
 			(pintype "passive")
 			(uuid "3b95a9e8-bc27-4594-9d33-bdc3ae7af997")
 		)
@@ -3616,7 +3616,7 @@
 		(at 152.2325 136.25 180)
 		(descr "Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor handsolder")
-		(property "Reference" "C86"
+		(property "Reference" "C71"
 			(at 0 -1.16 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -3775,7 +3775,7 @@
 		(at 153.419353 76.319172 -20)
 		(descr "Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor handsolder")
-		(property "Reference" "C35"
+		(property "Reference" "C31"
 			(at -0.000001 -1.16 160)
 			(layer "F.SilkS")
 			(hide yes)
@@ -3936,7 +3936,7 @@
 		(at 185.5871 137.1375 -90)
 		(descr "Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor handsolder")
-		(property "Reference" "C74"
+		(property "Reference" "C57"
 			(at 0 -1.16 270)
 			(layer "F.SilkS")
 			(hide yes)
@@ -4063,7 +4063,7 @@
 			(size 0.735 0.62)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "Net-(U13-CURRENT_MIRROR)")
+			(net "Net-(U12-CURRENT_MIRROR)")
 			(pintype "passive")
 			(uuid "6b0b5047-9399-4cfc-a65c-0c4afbd60afb")
 		)
@@ -4095,7 +4095,7 @@
 		(at 113.2 75.25 180)
 		(descr "Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor handsolder")
-		(property "Reference" "C104"
+		(property "Reference" "C13"
 			(at 0 -1.16 180)
 			(layer "F.SilkS")
 			(hide yes)
@@ -4254,7 +4254,7 @@
 		(at 180.8796 130.08)
 		(descr "Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor handsolder")
-		(property "Reference" "C77"
+		(property "Reference" "C55"
 			(at 0 -1.16 180)
 			(layer "F.SilkS")
 			(hide yes)
@@ -4413,7 +4413,7 @@
 		(at 112.737612 129.975 180)
 		(descr "Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor handsolder")
-		(property "Reference" "C25"
+		(property "Reference" "C60"
 			(at 0 -1.16 180)
 			(layer "F.SilkS")
 			(hide yes)
@@ -4549,7 +4549,7 @@
 			(size 0.735 0.62)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "Net-(C25-Pad2)")
+			(net "Net-(C60-Pad2)")
 			(pintype "passive")
 			(uuid "a728fa79-dd6d-45a9-8039-0c3affb61356")
 		)
@@ -4572,7 +4572,7 @@
 		(at 193.3 106.94 -90)
 		(descr "Diode SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf)")
 		(tags "diode")
-		(property "Reference" "D17"
+		(property "Reference" "D4"
 			(at 0 -1.17 270)
 			(layer "F.SilkS")
 			(hide yes)
@@ -4744,7 +4744,7 @@
 		(at 182.285 64.6995 -90)
 		(descr "Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor handsolder")
-		(property "Reference" "C110"
+		(property "Reference" "C39"
 			(at 0 -1.16 90)
 			(layer "F.SilkS")
 			(hide yes)
@@ -4873,7 +4873,7 @@
 			(size 0.735 0.62)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "Net-(U24-INLO)")
+			(net "Net-(U10-INLO)")
 			(pintype "passive")
 			(uuid "68c2d830-35ff-4246-bb92-0d42fbfa6420")
 		)
@@ -4905,7 +4905,7 @@
 		(at 107.75 137.25 90)
 		(descr "Capacitor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor handsolder")
-		(property "Reference" "C24"
+		(property "Reference" "C59"
 			(at 0 -1.43 90)
 			(layer "F.SilkS")
 			(hide yes)
@@ -5064,7 +5064,7 @@
 		(at 155.024774 73.263998 -20)
 		(descr "Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor handsolder")
-		(property "Reference" "C44"
+		(property "Reference" "C27"
 			(at -0.000001 -1.159997 160)
 			(layer "F.SilkS")
 			(hide yes)
@@ -5225,7 +5225,7 @@
 		(at 108.1276 131.425)
 		(descr "Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor handsolder")
-		(property "Reference" "C21"
+		(property "Reference" "C63"
 			(at 0 -1.16 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -5361,7 +5361,7 @@
 			(size 0.735 0.62)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "Net-(U5-CLPF)")
+			(net "Net-(U14-CLPF)")
 			(pintype "passive")
 			(uuid "edf5bc4e-85ff-4151-9313-a2018f0a8d3f")
 		)
@@ -5384,7 +5384,7 @@
 		(at 117.365001 83.702498 90)
 		(descr "Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor handsolder")
-		(property "Reference" "R14"
+		(property "Reference" "R4"
 			(at 0 -1.17 90)
 			(layer "F.SilkS")
 			(hide yes)
@@ -5513,7 +5513,7 @@
 			(size 0.715 0.64)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "Net-(C32-Pad2)")
+			(net "Net-(C1-Pad2)")
 			(pintype "passive")
 			(uuid "1eb7aacb-6ebb-49b6-bd0f-08c4556e4936")
 		)
@@ -5828,7 +5828,7 @@
 		(at 117.1621 135.1975 -90)
 		(descr "Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor handsolder")
-		(property "Reference" "R4"
+		(property "Reference" "R29"
 			(at 0 -1.17 270)
 			(layer "F.SilkS")
 			(hide yes)
@@ -5987,7 +5987,7 @@
 		(at 137.8275 70.25 180)
 		(descr "Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor handsolder")
-		(property "Reference" "C38"
+		(property "Reference" "C21"
 			(at 0 -1.16 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -6497,7 +6497,7 @@
 		(at 125.294999 136.6075 -90)
 		(descr "Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor handsolder")
-		(property "Reference" "C65"
+		(property "Reference" "C77"
 			(at 0 -1.16 270)
 			(layer "F.SilkS")
 			(hide yes)
@@ -6797,7 +6797,7 @@
 		(at 149.975096 71.194625 70)
 		(descr "Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor handsolder")
-		(property "Reference" "C46"
+		(property "Reference" "C29"
 			(at -0.000001 -1.16 70)
 			(layer "F.SilkS")
 			(hide yes)
@@ -6926,7 +6926,7 @@
 			(size 0.735 0.62)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "Net-(U3-CURRENT_MIRROR)")
+			(net "Net-(U4-CURRENT_MIRROR)")
 			(pintype "passive")
 			(uuid "849fe3a1-87ca-4f96-8931-0a37a417d15e")
 		)
@@ -7342,7 +7342,7 @@
 		(uuid "3211e7cd-bce9-4e0e-9f45-fc6d2057a069")
 		(at 172.163994 69.458451)
 		(tags "LFCN6000D+ ")
-		(property "Reference" "U18"
+		(property "Reference" "U7"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.SilkS")
@@ -7730,7 +7730,7 @@
 		(at 177.539 80.365951 90)
 		(descr "Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor handsolder")
-		(property "Reference" "C50"
+		(property "Reference" "C35"
 			(at 0 -1.16 90)
 			(layer "F.SilkS")
 			(hide yes)
@@ -7889,7 +7889,7 @@
 		(at 162.3858 131.65 180)
 		(descr "Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor handsolder")
-		(property "Reference" "C84"
+		(property "Reference" "C69"
 			(at 0 -1.16 180)
 			(layer "F.SilkS")
 			(hide yes)
@@ -8016,7 +8016,7 @@
 			(size 0.735 0.62)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "Net-(U14-V1)")
+			(net "Net-(U15-V1)")
 			(pintype "passive")
 			(uuid "0bfd1949-9432-467a-ba77-d94728f14a47")
 		)
@@ -8048,7 +8048,7 @@
 		(at 139.28 76.8675 -90)
 		(descr "Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor handsolder")
-		(property "Reference" "R17"
+		(property "Reference" "R8"
 			(at 0 -1.17 270)
 			(layer "F.SilkS")
 			(hide yes)
@@ -8175,7 +8175,7 @@
 			(size 0.715 0.64)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "Net-(U2-V3)")
+			(net "Net-(U3-V3)")
 			(pintype "passive")
 			(uuid "834886f4-11f8-46c4-814a-0ac27a808ebe")
 		)
@@ -8836,7 +8836,7 @@
 		(at 188.91 58.0525 -90)
 		(descr "Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor handsolder")
-		(property "Reference" "R36"
+		(property "Reference" "R26"
 			(at 0 -1.17 270)
 			(layer "F.SilkS")
 			(hide yes)
@@ -8972,7 +8972,7 @@
 			(size 0.715 0.64)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "Net-(U23-VPSO)")
+			(net "Net-(U11-VPSO)")
 			(pintype "passive")
 			(uuid "e42ba64e-9655-4192-a7e0-9fd823c7c042")
 		)
@@ -8995,7 +8995,7 @@
 		(at 180.985 64.7 -90)
 		(descr "Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor handsolder")
-		(property "Reference" "C109"
+		(property "Reference" "C38"
 			(at 0 -1.16 90)
 			(layer "F.SilkS")
 			(hide yes)
@@ -9156,7 +9156,7 @@
 		(at 149.744203 133.5 180)
 		(descr "Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor handsolder")
-		(property "Reference" "C88"
+		(property "Reference" "C74"
 			(at 0 -1.16 180)
 			(layer "F.SilkS")
 			(hide yes)
@@ -9927,7 +9927,7 @@
 			(size 0.59 0.64)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "Net-(U3-CURRENT_MIRROR)")
+			(net "Net-(U4-CURRENT_MIRROR)")
 			(pintype "passive")
 			(uuid "21f42d2e-8323-4023-9e52-ffbd2701ae72")
 		)
@@ -10100,7 +10100,7 @@
 		(at 115.6 75.9)
 		(descr "Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor handsolder")
-		(property "Reference" "C105"
+		(property "Reference" "C14"
 			(at 0 -1.16 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -10261,7 +10261,7 @@
 		(at 157.112401 133.5 180)
 		(descr "Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor handsolder")
-		(property "Reference" "C85"
+		(property "Reference" "C70"
 			(at 0 -1.16 180)
 			(layer "F.SilkS")
 			(hide yes)
@@ -10420,7 +10420,7 @@
 		(at 193.3 94.94 -90)
 		(descr "Diode SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf)")
 		(tags "diode")
-		(property "Reference" "D16"
+		(property "Reference" "D3"
 			(at 0 -1.17 270)
 			(layer "F.SilkS")
 			(hide yes)
@@ -10592,7 +10592,7 @@
 		(at 117.9325 88.9 180)
 		(descr "Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor handsolder")
-		(property "Reference" "C33"
+		(property "Reference" "C2"
 			(at 0 -1.16 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -10730,7 +10730,7 @@
 			(size 0.735 0.62)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "Net-(C33-Pad2)")
+			(net "Net-(C2-Pad2)")
 			(pintype "passive")
 			(uuid "c6a4f78e-2bc9-4165-84fd-dfd55baef34c")
 		)
@@ -10753,7 +10753,7 @@
 		(at 112.7951 136.9725 -90)
 		(descr "Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor handsolder")
-		(property "Reference" "R9"
+		(property "Reference" "R32"
 			(at 0 -1.17 270)
 			(layer "F.SilkS")
 			(hide yes)
@@ -10880,7 +10880,7 @@
 			(size 0.715 0.64)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "Net-(U5-TADJ)")
+			(net "Net-(U14-TADJ)")
 			(pintype "passive")
 			(uuid "e327495f-6a0a-4540-9b9e-3e9055aed844")
 		)
@@ -10912,7 +10912,7 @@
 		(at 135.47 76.8675 -90)
 		(descr "Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor handsolder")
-		(property "Reference" "R20"
+		(property "Reference" "R11"
 			(at 0 -1.17 270)
 			(layer "F.SilkS")
 			(hide yes)
@@ -11039,7 +11039,7 @@
 			(size 0.715 0.64)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "Net-(U2-V6)")
+			(net "Net-(U3-V6)")
 			(pintype "passive")
 			(uuid "8b399223-4a24-49f4-9bfa-19bda50888d9")
 		)
@@ -11070,7 +11070,7 @@
 		(uuid "4e2bb4cc-c0cc-4441-9e5a-b08d4df80ca4")
 		(at 122.461009 133.25)
 		(tags "ADRF5019BCPZN-R7 ")
-		(property "Reference" "U10"
+		(property "Reference" "U20"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.SilkS")
@@ -12370,7 +12370,7 @@
 		(uuid "4ffd5949-3698-4fd9-8631-82d4b3891eb4")
 		(at 192.110001 60.6 180)
 		(tags "AD8318SCPZ-EP-RL7 ")
-		(property "Reference" "U23"
+		(property "Reference" "U11"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.SilkS")
@@ -13521,7 +13521,7 @@
 			(at -1.802399 0.325001 270)
 			(size 0.2992 1.1048)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "Net-(C27-Pad2)")
+			(net "Net-(C44-Pad2)")
 			(pinfunction "VPSI_3")
 			(pintype "power_in")
 			(uuid "b94f05b6-177c-4d11-ad77-8e13e7fa89d6")
@@ -13530,7 +13530,7 @@
 			(at -1.802399 0.974999 270)
 			(size 0.2992 1.1048)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "Net-(C27-Pad2)")
+			(net "Net-(C44-Pad2)")
 			(pinfunction "VPSI_4")
 			(pintype "power_in")
 			(uuid "aa5636d0-5cc0-406e-aeaf-ee0d54685f4e")
@@ -13539,7 +13539,7 @@
 			(at -0.974999 1.802399 180)
 			(size 0.2992 1.1048)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "Net-(U23-CLPF)")
+			(net "Net-(U11-CLPF)")
 			(pinfunction "CLPF_5")
 			(pintype "passive")
 			(uuid "ef7ff7a5-91a4-409a-a28e-4b567e6e3a18")
@@ -13557,7 +13557,7 @@
 			(at 0.325001 1.802399 180)
 			(size 0.2992 1.1048)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "Net-(U23-VSET)")
+			(net "Net-(U11-VSET)")
 			(pinfunction "VSET_7")
 			(pintype "input")
 			(uuid "12749a52-284f-412c-87ec-5578661c780e")
@@ -13575,7 +13575,7 @@
 			(at 1.802399 0.974999 270)
 			(size 0.2992 1.1048)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "Net-(U23-VPSO)")
+			(net "Net-(U11-VPSO)")
 			(pinfunction "VPSO_9")
 			(pintype "power_in")
 			(uuid "6bccdac9-53a4-49e0-8f75-15eb3aae3c30")
@@ -13584,7 +13584,7 @@
 			(at 1.802399 0.325001 270)
 			(size 0.2992 1.1048)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "Net-(U23-TADJ)")
+			(net "Net-(U11-TADJ)")
 			(pinfunction "TADJ_10")
 			(pintype "passive")
 			(uuid "ab7e0cf7-5c90-40af-83a7-cbafe6fd6909")
@@ -13611,7 +13611,7 @@
 			(at 0.974999 -1.802399 180)
 			(size 0.2992 1.1048)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "Net-(U23-TEMP)")
+			(net "Net-(U11-TEMP)")
 			(pinfunction "TEMP_13")
 			(pintype "output")
 			(uuid "3935aead-f720-4ef4-a200-ad0c8e8a01b7")
@@ -13629,7 +13629,7 @@
 			(at -0.325001 -1.802399 180)
 			(size 0.2992 1.1048)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "Net-(U23-INLO)")
+			(net "Net-(U11-INLO)")
 			(pinfunction "INLO_15")
 			(pintype "passive")
 			(uuid "6dd99f5a-0241-4ef0-b1ed-a23f340d9c2b")
@@ -13671,7 +13671,7 @@
 		(at 115.395112 137.0325 -90)
 		(descr "Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor handsolder")
-		(property "Reference" "R8"
+		(property "Reference" "R31"
 			(at 0 -1.17 270)
 			(layer "F.SilkS")
 			(hide yes)
@@ -13798,7 +13798,7 @@
 			(size 0.715 0.64)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "Net-(U5-TEMP)")
+			(net "Net-(U14-TEMP)")
 			(pintype "passive")
 			(uuid "b1aa0c08-c537-4b6f-aefb-5505b63b9cea")
 		)
@@ -13830,7 +13830,7 @@
 		(at 115.915001 83.702498 90)
 		(descr "Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor handsolder")
-		(property "Reference" "R11"
+		(property "Reference" "R1"
 			(at 0 -1.17 90)
 			(layer "F.SilkS")
 			(hide yes)
@@ -13957,7 +13957,7 @@
 			(size 0.715 0.64)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "Net-(R11-Pad1)")
+			(net "Net-(R1-Pad1)")
 			(pintype "passive")
 			(uuid "1235aefe-049f-4e40-b519-f04051a9b7a2")
 		)
@@ -14482,7 +14482,7 @@
 		(at 174.355 140 90)
 		(descr "Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor handsolder")
-		(property "Reference" "C123"
+		(property "Reference" "C79"
 			(at 0 -1.16 90)
 			(layer "F.SilkS")
 			(hide yes)
@@ -14643,7 +14643,7 @@
 		(at 183.06 56.2325 -90)
 		(descr "Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor handsolder")
-		(property "Reference" "C111"
+		(property "Reference" "C40"
 			(at 0 -1.16 90)
 			(layer "F.SilkS")
 			(hide yes)
@@ -14781,7 +14781,7 @@
 			(size 0.735 0.62)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "Net-(U24-CLPF)")
+			(net "Net-(U10-CLPF)")
 			(pintype "passive")
 			(uuid "394ba1e4-75d5-4818-998d-ca9ea082ab90")
 		)
@@ -14804,7 +14804,7 @@
 		(at 184.4921 137.1675 -90)
 		(descr "Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor handsolder")
-		(property "Reference" "R41"
+		(property "Reference" "R27"
 			(at 0 -1.17 270)
 			(layer "F.SilkS")
 			(hide yes)
@@ -14931,7 +14931,7 @@
 			(size 0.715 0.64)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "Net-(U13-CURRENT_MIRROR)")
+			(net "Net-(U12-CURRENT_MIRROR)")
 			(pintype "passive")
 			(uuid "bd39da95-e694-48bb-8c1e-b367fd4e6675")
 		)
@@ -14963,7 +14963,7 @@
 		(at 142.3875 74.85)
 		(descr "Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor handsolder")
-		(property "Reference" "C40"
+		(property "Reference" "C23"
 			(at 0 -1.16 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -15090,7 +15090,7 @@
 			(size 0.735 0.62)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "Net-(U2-V1)")
+			(net "Net-(U3-V1)")
 			(pintype "passive")
 			(uuid "088e971b-3570-4b2d-b2d6-6df69696856b")
 		)
@@ -15122,7 +15122,7 @@
 		(at 108.6951 133.174499 -90)
 		(descr "Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor handsolder")
-		(property "Reference" "R10"
+		(property "Reference" "R33"
 			(at 0 -1.17 270)
 			(layer "F.SilkS")
 			(hide yes)
@@ -15258,7 +15258,7 @@
 			(size 0.715 0.64)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "Net-(U5-VSET)")
+			(net "Net-(U14-VSET)")
 			(pintype "passive")
 			(uuid "a67546ad-481f-4bcc-ad34-9af573426b6e")
 		)
@@ -15280,7 +15280,7 @@
 		(uuid "60538199-9b73-4aeb-8ec2-c9243893d784")
 		(at 159.256097 77.258451)
 		(tags "LFCW-8000+ ")
-		(property "Reference" "U22"
+		(property "Reference" "U5"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.SilkS")
@@ -15730,7 +15730,7 @@
 		(at 156.6033 129.632499 90)
 		(descr "Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor handsolder")
-		(property "Reference" "R49"
+		(property "Reference" "R46"
 			(at 0 -1.17 90)
 			(layer "F.SilkS")
 			(hide yes)
@@ -15857,7 +15857,7 @@
 			(size 0.715 0.64)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "Net-(U15-V6)")
+			(net "Net-(U16-V6)")
 			(pintype "passive")
 			(uuid "887311c1-e138-4082-95f0-aa6c0b62e87e")
 		)
@@ -16216,7 +16216,7 @@
 		(at 151.5233 129.632499 90)
 		(descr "Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor handsolder")
-		(property "Reference" "R48"
+		(property "Reference" "R42"
 			(at 0 -1.17 90)
 			(layer "F.SilkS")
 			(hide yes)
@@ -16343,7 +16343,7 @@
 			(size 0.715 0.64)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "Net-(U15-V2)")
+			(net "Net-(U16-V2)")
 			(pintype "passive")
 			(uuid "cb6dd575-7fab-4286-9d81-24244e0afe96")
 		)
@@ -16375,7 +16375,7 @@
 		(at 110.8025 75.25 180)
 		(descr "Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor handsolder")
-		(property "Reference" "R62"
+		(property "Reference" "R5"
 			(at 0 -1.17 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -16534,7 +16534,7 @@
 		(at 194.31 64.7295 -90)
 		(descr "Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor handsolder")
-		(property "Reference" "R32"
+		(property "Reference" "R22"
 			(at 0 -1.17 90)
 			(layer "F.SilkS")
 			(hide yes)
@@ -16693,7 +16693,7 @@
 		(at 119.94 56.32)
 		(descr "Diode SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf)")
 		(tags "diode")
-		(property "Reference" "D12"
+		(property "Reference" "D2"
 			(at 0 -1.17 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -16865,7 +16865,7 @@
 		(at 152.266823 72.260204 160)
 		(descr "Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor handsolder")
-		(property "Reference" "C45"
+		(property "Reference" "C28"
 			(at -0.000002 -1.160001 160)
 			(layer "F.SilkS")
 			(hide yes)
@@ -17026,7 +17026,7 @@
 		(at 119 58.15 -90)
 		(descr "Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor handsolder")
-		(property "Reference" "C103"
+		(property "Reference" "C12"
 			(at 0 -1.16 270)
 			(layer "F.SilkS")
 			(hide yes)
@@ -17187,7 +17187,7 @@
 		(at 136.045 136.6075 90)
 		(descr "Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor handsolder")
-		(property "Reference" "C66"
+		(property "Reference" "C76"
 			(at 0 -1.16 90)
 			(layer "F.SilkS")
 			(hide yes)
@@ -17346,7 +17346,7 @@
 		(at 148.956857 70.792034 70)
 		(descr "Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor handsolder")
-		(property "Reference" "R21"
+		(property "Reference" "R12"
 			(at 0.000001 -1.17 70)
 			(layer "F.SilkS")
 			(hide yes)
@@ -17475,7 +17475,7 @@
 			(size 0.715 0.64)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "Net-(U3-CURRENT_MIRROR)")
+			(net "Net-(U4-CURRENT_MIRROR)")
 			(pintype "passive")
 			(uuid "e3ee894f-f4fc-4152-88a0-1eb027570e26")
 		)
@@ -17892,7 +17892,7 @@
 		(at 152.7933 129.632499 90)
 		(descr "Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor handsolder")
-		(property "Reference" "R50"
+		(property "Reference" "R43"
 			(at 0 -1.17 90)
 			(layer "F.SilkS")
 			(hide yes)
@@ -18019,7 +18019,7 @@
 			(size 0.715 0.64)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "Net-(U15-V3)")
+			(net "Net-(U16-V3)")
 			(pintype "passive")
 			(uuid "657f8c49-a670-45b4-9e8c-568d274ff3bf")
 		)
@@ -18051,7 +18051,7 @@
 		(at 154.0633 129.632499 90)
 		(descr "Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor handsolder")
-		(property "Reference" "R51"
+		(property "Reference" "R44"
 			(at 0 -1.17 90)
 			(layer "F.SilkS")
 			(hide yes)
@@ -18178,7 +18178,7 @@
 			(size 0.715 0.64)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "Net-(U15-V4)")
+			(net "Net-(U16-V4)")
 			(pintype "passive")
 			(uuid "d0e722e0-e2e7-4df0-a86e-3f6ef661c8ff")
 		)
@@ -18210,7 +18210,7 @@
 		(at 195.31 60.8425 90)
 		(descr "Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor handsolder")
-		(property "Reference" "C27"
+		(property "Reference" "C44"
 			(at 0 -1.16 90)
 			(layer "F.SilkS")
 			(hide yes)
@@ -18348,7 +18348,7 @@
 			(size 0.735 0.62)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "Net-(C27-Pad2)")
+			(net "Net-(C44-Pad2)")
 			(pintype "passive")
 			(uuid "2e6c97ef-96ec-43e7-a8d4-f5a3071078f2")
 		)
@@ -18371,7 +18371,7 @@
 		(at 183.51 64.7295 -90)
 		(descr "Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor handsolder")
-		(property "Reference" "R65"
+		(property "Reference" "R15"
 			(at 0 -1.17 90)
 			(layer "F.SilkS")
 			(hide yes)
@@ -18532,7 +18532,7 @@
 		(at 169.8708 131.65)
 		(descr "Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor handsolder")
-		(property "Reference" "C82"
+		(property "Reference" "C68"
 			(at 0 -1.16 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -18659,7 +18659,7 @@
 			(size 0.735 0.62)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "Net-(U14-V6)")
+			(net "Net-(U15-V6)")
 			(pintype "passive")
 			(uuid "fc9de468-232d-402e-acff-cfcd5f9ede38")
 		)
@@ -18691,7 +18691,7 @@
 		(at 184.5 106 180)
 		(descr "Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor handsolder")
-		(property "Reference" "C100"
+		(property "Reference" "C9"
 			(at 0 -1.16 180)
 			(layer "F.SilkS")
 			(hide yes)
@@ -19290,7 +19290,7 @@
 		(uuid "8093fb4c-9396-45f9-90bb-17f3e659283a")
 		(at 138.879207 133.75 180)
 		(tags "ADRF5019BCPZN-R7 ")
-		(property "Reference" "U11"
+		(property "Reference" "U18"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.SilkS")
@@ -20591,7 +20591,7 @@
 		(at 107.22 107.44 -90)
 		(descr "Diode SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf)")
 		(tags "diode")
-		(property "Reference" "D22"
+		(property "Reference" "D6"
 			(at 0 -1.17 270)
 			(layer "F.SilkS")
 			(hide yes)
@@ -20763,7 +20763,7 @@
 		(at 179.4121 137.3675 90)
 		(descr "Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor handsolder")
-		(property "Reference" "C76"
+		(property "Reference" "C53"
 			(at 0 -1.16 90)
 			(layer "F.SilkS")
 			(hide yes)
@@ -20922,7 +20922,7 @@
 		(at 149.6858 131.65 180)
 		(descr "Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor handsolder")
-		(property "Reference" "C89"
+		(property "Reference" "C73"
 			(at 0 -1.16 180)
 			(layer "F.SilkS")
 			(hide yes)
@@ -21049,7 +21049,7 @@
 			(size 0.735 0.62)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "Net-(U15-V1)")
+			(net "Net-(U16-V1)")
 			(pintype "passive")
 			(uuid "dd0a6b7e-87db-4a32-b929-50cf5b657a5e")
 		)
@@ -21081,7 +21081,7 @@
 		(at 166.7633 129.632499 90)
 		(descr "Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor handsolder")
-		(property "Reference" "R45"
+		(property "Reference" "R38"
 			(at 0 -1.17 90)
 			(layer "F.SilkS")
 			(hide yes)
@@ -21208,7 +21208,7 @@
 			(size 0.715 0.64)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "Net-(U14-V4)")
+			(net "Net-(U15-V4)")
 			(pintype "passive")
 			(uuid "668fe362-173a-470b-bba6-2f273be6df36")
 		)
@@ -21240,7 +21240,7 @@
 		(at 178.408301 133.5 180)
 		(descr "Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor handsolder")
-		(property "Reference" "C79"
+		(property "Reference" "C58"
 			(at 0 -1.16 180)
 			(layer "F.SilkS")
 			(hide yes)
@@ -21399,7 +21399,7 @@
 		(at 191.3 77.258451 180)
 		(descr "Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor handsolder")
-		(property "Reference" "C122"
+		(property "Reference" "C50"
 			(at 0 -1.16 180)
 			(layer "F.SilkS")
 			(hide yes)
@@ -21528,7 +21528,7 @@
 			(size 0.735 0.62)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "Net-(D3-A1)")
+			(net "Net-(D7-A1)")
 			(pintype "passive")
 			(uuid "e08fbe59-832f-430c-aadb-0d5d5b87e6f2")
 		)
@@ -21560,7 +21560,7 @@
 		(at 157.1708 131.65)
 		(descr "Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor handsolder")
-		(property "Reference" "C87"
+		(property "Reference" "C72"
 			(at 0 -1.16 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -21687,7 +21687,7 @@
 			(size 0.735 0.62)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "Net-(U15-V6)")
+			(net "Net-(U16-V6)")
 			(pintype "passive")
 			(uuid "793edb55-1680-440c-806c-db5f292a20db")
 		)
@@ -21719,7 +21719,7 @@
 		(at 134.960902 73)
 		(descr "Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor handsolder")
-		(property "Reference" "C37"
+		(property "Reference" "C20"
 			(at 0 -1.16 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -22251,7 +22251,7 @@
 		(at 118.15 70.85 -90)
 		(descr "Capacitor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor handsolder")
-		(property "Reference" "C61"
+		(property "Reference" "C5"
 			(at 0.000001 -1.429999 90)
 			(layer "F.SilkS")
 			(hide yes)
@@ -22412,7 +22412,7 @@
 		(at 136.74 76.8675 -90)
 		(descr "Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor handsolder")
-		(property "Reference" "R19"
+		(property "Reference" "R10"
 			(at 0 -1.17 270)
 			(layer "F.SilkS")
 			(hide yes)
@@ -22539,7 +22539,7 @@
 			(size 0.715 0.64)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "Net-(U2-V5)")
+			(net "Net-(U3-V5)")
 			(pintype "passive")
 			(uuid "ee12a933-f6ae-494b-9487-1ceab574eaf0")
 		)
@@ -22571,7 +22571,7 @@
 		(at 166.9458 136.25)
 		(descr "Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor handsolder")
-		(property "Reference" "C81"
+		(property "Reference" "C67"
 			(at 0 -1.16 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -23055,7 +23055,7 @@
 			(at 0 0 90)
 			(size 1.5 5.08)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "Net-(D3-A1)")
+			(net "Net-(D7-A1)")
 			(pinfunction "In_1")
 			(pintype "passive")
 			(uuid "300cbc76-3b1c-40ed-8223-0e1ac30a057f")
@@ -23115,7 +23115,7 @@
 		(at 184.4921 129.632499 -90)
 		(descr "Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor handsolder")
-		(property "Reference" "C75"
+		(property "Reference" "C51"
 			(at 0 -1.16 270)
 			(layer "F.SilkS")
 			(hide yes)
@@ -23274,7 +23274,7 @@
 		(at 184.51 60.8425 90)
 		(descr "Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor handsolder")
-		(property "Reference" "C108"
+		(property "Reference" "C37"
 			(at 0 -1.16 270)
 			(layer "F.SilkS")
 			(hide yes)
@@ -23412,7 +23412,7 @@
 			(size 0.735 0.62)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "Net-(C108-Pad2)")
+			(net "Net-(C37-Pad2)")
 			(pintype "passive")
 			(uuid "a8e77be1-7a2b-4703-8b45-a392568229f0")
 		)
@@ -23435,7 +23435,7 @@
 		(at 166.789 74.15095 -90)
 		(descr "Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor handsolder")
-		(property "Reference" "C49"
+		(property "Reference" "C33"
 			(at 0 -1.16 90)
 			(layer "F.SilkS")
 			(hide yes)
@@ -23594,7 +23594,7 @@
 		(at 177.539 74.15095 90)
 		(descr "Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor handsolder")
-		(property "Reference" "C51"
+		(property "Reference" "C34"
 			(at 0 -1.16 90)
 			(layer "F.SilkS")
 			(hide yes)
@@ -23753,7 +23753,7 @@
 		(at 191.785 64.7 -90)
 		(descr "Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor handsolder")
-		(property "Reference" "C28"
+		(property "Reference" "C45"
 			(at 0 -1.16 90)
 			(layer "F.SilkS")
 			(hide yes)
@@ -24019,7 +24019,7 @@
 			(size 0.59 0.64)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "Net-(U13-CURRENT_MIRROR)")
+			(net "Net-(U12-CURRENT_MIRROR)")
 			(pintype "passive")
 			(uuid "56336210-2a6e-4807-b68a-8c4c741811bd")
 		)
@@ -24051,7 +24051,7 @@
 		(at 189.7725 55 180)
 		(descr "Capacitor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor handsolder")
-		(property "Reference" "C26"
+		(property "Reference" "C43"
 			(at 0 -1.43 180)
 			(layer "F.SilkS")
 			(hide yes)
@@ -24210,7 +24210,7 @@
 		(at 190.0875 65.266999 180)
 		(descr "Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor handsolder")
-		(property "Reference" "R31"
+		(property "Reference" "R21"
 			(at 0 -1.17 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -24369,7 +24369,7 @@
 		(at 110.5976 129.975)
 		(descr "Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor handsolder")
-		(property "Reference" "R6"
+		(property "Reference" "R28"
 			(at 0 -1.17 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -24505,7 +24505,7 @@
 			(size 0.715 0.64)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "Net-(C25-Pad2)")
+			(net "Net-(C60-Pad2)")
 			(pintype "passive")
 			(uuid "576f9c6c-c442-45b0-ae3f-d071333b4d30")
 		)
@@ -24528,7 +24528,7 @@
 		(at 117.932501 86.599998 180)
 		(descr "Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor handsolder")
-		(property "Reference" "C32"
+		(property "Reference" "C1"
 			(at 0 -1.16 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -24666,7 +24666,7 @@
 			(size 0.735 0.62)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "Net-(C32-Pad2)")
+			(net "Net-(C1-Pad2)")
 			(pintype "passive")
 			(uuid "cc8f3131-3c6e-4af7-8704-78c7b2261178")
 		)
@@ -24689,7 +24689,7 @@
 		(at 166.789 80.365951 -90)
 		(descr "Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor handsolder")
-		(property "Reference" "C48"
+		(property "Reference" "C32"
 			(at 0 -1.16 90)
 			(layer "F.SilkS")
 			(hide yes)
@@ -24848,7 +24848,7 @@
 		(at 183.3975 137.1375 -90)
 		(descr "Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor handsolder")
-		(property "Reference" "C73"
+		(property "Reference" "C56"
 			(at 0 -1.16 270)
 			(layer "F.SilkS")
 			(hide yes)
@@ -24975,7 +24975,7 @@
 			(size 0.735 0.62)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "Net-(U13-CURRENT_MIRROR)")
+			(net "Net-(U12-CURRENT_MIRROR)")
 			(pintype "passive")
 			(uuid "27e9fceb-038b-43dd-a613-aeee768f1a9b")
 		)
@@ -25741,7 +25741,7 @@
 		(at 128.41 72.2888 180)
 		(descr "Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor handsolder")
-		(property "Reference" "C99"
+		(property "Reference" "C8"
 			(at 0 -1.16 180)
 			(layer "F.SilkS")
 			(hide yes)
@@ -25900,7 +25900,7 @@
 		(at 147.917596 70.445725 70)
 		(descr "Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor handsolder")
-		(property "Reference" "C47"
+		(property "Reference" "C30"
 			(at -0.000001 -1.16 250)
 			(layer "F.SilkS")
 			(hide yes)
@@ -26029,7 +26029,7 @@
 			(size 0.735 0.62)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "Net-(U3-CURRENT_MIRROR)")
+			(net "Net-(U4-CURRENT_MIRROR)")
 			(pintype "passive")
 			(uuid "b1f00419-cc6b-4329-8a06-663eaeb1f9a4")
 		)
@@ -29217,7 +29217,7 @@
 		(at 175 56.8625 90)
 		(descr "Capacitor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor handsolder")
-		(property "Reference" "C107"
+		(property "Reference" "C36"
 			(at 0.000001 -1.429999 90)
 			(layer "F.SilkS")
 			(hide yes)
@@ -29378,7 +29378,7 @@
 		(at 116.5946 132.199999)
 		(descr "Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor handsolder")
-		(property "Reference" "C20"
+		(property "Reference" "C62"
 			(at 0 -1.16 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -29505,7 +29505,7 @@
 			(size 0.735 0.62)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "Net-(U5-INLO)")
+			(net "Net-(U14-INLO)")
 			(pintype "passive")
 			(uuid "18438cf2-5541-46cd-a933-f9e6378e8327")
 		)
@@ -30039,7 +30039,7 @@
 		(uuid "b52fc8a9-6b10-4be6-83f6-ed00e8ea8ed7")
 		(at 153.428302 133.25 180)
 		(tags "HMC425ALP3E ")
-		(property "Reference" "U15"
+		(property "Reference" "U16"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.SilkS")
@@ -31199,7 +31199,7 @@
 			(at -1.424998 0.75 270)
 			(size 0.25 0.849999)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "Net-(U15-V6)")
+			(net "Net-(U16-V6)")
 			(pinfunction "V6_4")
 			(pintype "input")
 			(uuid "b05a0681-aac1-455a-9879-f8026b57b26e")
@@ -31208,7 +31208,7 @@
 			(at -0.750001 1.424998 180)
 			(size 0.25 0.849999)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "Net-(U15-V5)")
+			(net "Net-(U16-V5)")
 			(pinfunction "V5_5")
 			(pintype "input")
 			(uuid "154c2974-73aa-4893-83e0-d2038ca946b9")
@@ -31217,7 +31217,7 @@
 			(at -0.25 1.424998 180)
 			(size 0.25 0.849999)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "Net-(U15-V4)")
+			(net "Net-(U16-V4)")
 			(pinfunction "V4_6")
 			(pintype "input")
 			(uuid "f55580f3-6ce3-4c8c-bdb7-55e73a7726ab")
@@ -31226,7 +31226,7 @@
 			(at 0.249999 1.424998 180)
 			(size 0.25 0.849999)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "Net-(U15-V3)")
+			(net "Net-(U16-V3)")
 			(pinfunction "V3_7")
 			(pintype "input")
 			(uuid "df0e854d-dbe3-4c65-a0e7-7b9effccad49")
@@ -31235,7 +31235,7 @@
 			(at 0.75 1.424998 180)
 			(size 0.25 0.849999)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "Net-(U15-V2)")
+			(net "Net-(U16-V2)")
 			(pinfunction "V2_8")
 			(pintype "input")
 			(uuid "b2cab381-1aa2-4485-8153-834cd4a17590")
@@ -31244,7 +31244,7 @@
 			(at 1.424998 0.750001 270)
 			(size 0.25 0.849999)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "Net-(U15-V1)")
+			(net "Net-(U16-V1)")
 			(pinfunction "V1_9")
 			(pintype "input")
 			(uuid "31943530-60d3-4e8d-879e-1beac65f0f47")
@@ -31280,7 +31280,7 @@
 			(at 0.750001 -1.424998 180)
 			(size 0.25 0.849999)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "unconnected-(U15-NC-Pad13)")
+			(net "unconnected-(U16-NC-Pad13)")
 			(pinfunction "NC_13")
 			(pintype "no_connect")
 			(uuid "052dfb9e-1cd9-401d-b730-b3640f282cfe")
@@ -31289,7 +31289,7 @@
 			(at 0.25 -1.424998 180)
 			(size 0.25 0.849999)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "unconnected-(U15-NC-Pad14)")
+			(net "unconnected-(U16-NC-Pad14)")
 			(pinfunction "NC_14")
 			(pintype "no_connect")
 			(uuid "2dd246ad-7527-46a4-87b1-9c34c3321898")
@@ -31307,7 +31307,7 @@
 			(at -0.75 -1.424998 180)
 			(size 0.25 0.849999)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "unconnected-(U15-NC-Pad16)")
+			(net "unconnected-(U16-NC-Pad16)")
 			(pinfunction "NC_16")
 			(pintype "no_connect")
 			(uuid "bb761846-274f-4542-962d-cfdf6ebeda0f")
@@ -31340,7 +31340,7 @@
 		(at 155.3333 129.632499 90)
 		(descr "Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor handsolder")
-		(property "Reference" "R52"
+		(property "Reference" "R45"
 			(at 0 -1.17 90)
 			(layer "F.SilkS")
 			(hide yes)
@@ -31467,7 +31467,7 @@
 			(size 0.715 0.64)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "Net-(U15-V5)")
+			(net "Net-(U16-V5)")
 			(pintype "passive")
 			(uuid "6266d249-af93-4f0d-9f9c-fa88fa9b0293")
 		)
@@ -31499,7 +31499,7 @@
 		(at 178.11 58 -90)
 		(descr "Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor handsolder")
-		(property "Reference" "R69"
+		(property "Reference" "R19"
 			(at 0 -1.17 270)
 			(layer "F.SilkS")
 			(hide yes)
@@ -31635,7 +31635,7 @@
 			(size 0.715 0.64)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "Net-(U24-VPSO)")
+			(net "Net-(U10-VPSO)")
 			(pintype "passive")
 			(uuid "385dc127-4177-4b5f-bffa-f01a971b6fb7")
 		)
@@ -31658,7 +31658,7 @@
 		(at 150.2533 129.632499 90)
 		(descr "Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor handsolder")
-		(property "Reference" "R53"
+		(property "Reference" "R41"
 			(at 0 -1.17 90)
 			(layer "F.SilkS")
 			(hide yes)
@@ -31785,7 +31785,7 @@
 			(size 0.715 0.64)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "Net-(U15-V1)")
+			(net "Net-(U16-V1)")
 			(pintype "passive")
 			(uuid "25c6016a-04dd-4a96-9993-1ed45398ae4f")
 		)
@@ -31817,7 +31817,7 @@
 		(at 169.8124 133.5 180)
 		(descr "Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor handsolder")
-		(property "Reference" "C80"
+		(property "Reference" "C66"
 			(at 0 -1.16 180)
 			(layer "F.SilkS")
 			(hide yes)
@@ -31976,7 +31976,7 @@
 		(at 106.8875 76 180)
 		(descr "Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor handsolder")
-		(property "Reference" "C106"
+		(property "Reference" "C15"
 			(at 0 -1.16 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -32530,7 +32530,7 @@
 		(at 177.9446 130.08 180)
 		(descr "Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor handsolder")
-		(property "Reference" "C78"
+		(property "Reference" "C54"
 			(at 0 -1.16 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -32689,7 +32689,7 @@
 		(at 195.31 58.7025 -90)
 		(descr "Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor handsolder")
-		(property "Reference" "R30"
+		(property "Reference" "R20"
 			(at 0 -1.17 90)
 			(layer "F.SilkS")
 			(hide yes)
@@ -32825,7 +32825,7 @@
 			(size 0.715 0.64)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "Net-(C27-Pad2)")
+			(net "Net-(C44-Pad2)")
 			(pintype "passive")
 			(uuid "db229262-b5a0-472e-b68b-3cfd4bc91371")
 		)
@@ -32848,7 +32848,7 @@
 		(at 146.759187 73.89507 -20)
 		(descr "Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor handsolder")
-		(property "Reference" "C42"
+		(property "Reference" "C25"
 			(at -0.000001 -1.160001 160)
 			(layer "F.SilkS")
 			(hide yes)
@@ -33009,7 +33009,7 @@
 		(at 188.3125 60.9 180)
 		(descr "Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor handsolder")
-		(property "Reference" "R34"
+		(property "Reference" "R24"
 			(at 0 -1.17 180)
 			(layer "F.SilkS")
 			(hide yes)
@@ -33136,7 +33136,7 @@
 			(size 0.715 0.64)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "Net-(U23-TADJ)")
+			(net "Net-(U11-TADJ)")
 			(pintype "passive")
 			(uuid "623bfb6a-7525-49aa-a557-f3be7c50ab5a")
 		)
@@ -33167,7 +33167,7 @@
 		(uuid "c747045d-a67b-40d8-80da-9e3abce2f19a")
 		(at 166.128301 133.25 180)
 		(tags "HMC425ALP3E ")
-		(property "Reference" "U14"
+		(property "Reference" "U15"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.SilkS")
@@ -34327,7 +34327,7 @@
 			(at -1.424998 0.75 270)
 			(size 0.25 0.849999)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "Net-(U14-V6)")
+			(net "Net-(U15-V6)")
 			(pinfunction "V6_4")
 			(pintype "input")
 			(uuid "d97438ba-4348-406c-8b58-868e81b6046a")
@@ -34336,7 +34336,7 @@
 			(at -0.750001 1.424998 180)
 			(size 0.25 0.849999)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "Net-(U14-V5)")
+			(net "Net-(U15-V5)")
 			(pinfunction "V5_5")
 			(pintype "input")
 			(uuid "ec087057-2113-46c2-bd50-b299209ef355")
@@ -34345,7 +34345,7 @@
 			(at -0.25 1.424998 180)
 			(size 0.25 0.849999)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "Net-(U14-V4)")
+			(net "Net-(U15-V4)")
 			(pinfunction "V4_6")
 			(pintype "input")
 			(uuid "53da5f76-55cc-4282-a8f0-1320300887f1")
@@ -34354,7 +34354,7 @@
 			(at 0.249999 1.424998 180)
 			(size 0.25 0.849999)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "Net-(U14-V3)")
+			(net "Net-(U15-V3)")
 			(pinfunction "V3_7")
 			(pintype "input")
 			(uuid "23325d8f-c4e2-4637-8775-b177336ec0c0")
@@ -34363,7 +34363,7 @@
 			(at 0.75 1.424998 180)
 			(size 0.25 0.849999)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "Net-(U14-V2)")
+			(net "Net-(U15-V2)")
 			(pinfunction "V2_8")
 			(pintype "input")
 			(uuid "28ed06c8-3598-4b8f-9844-e1aab4130c8c")
@@ -34372,7 +34372,7 @@
 			(at 1.424998 0.750001 270)
 			(size 0.25 0.849999)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "Net-(U14-V1)")
+			(net "Net-(U15-V1)")
 			(pinfunction "V1_9")
 			(pintype "input")
 			(uuid "03ca1d9b-e033-4c31-b52f-989022ce57a7")
@@ -34408,7 +34408,7 @@
 			(at 0.750001 -1.424998 180)
 			(size 0.25 0.849999)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "unconnected-(U14-NC-Pad13)")
+			(net "unconnected-(U15-NC-Pad13)")
 			(pinfunction "NC_13")
 			(pintype "no_connect")
 			(uuid "510d5887-59a8-471d-83fe-4613532bf8f8")
@@ -34417,7 +34417,7 @@
 			(at 0.25 -1.424998 180)
 			(size 0.25 0.849999)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "unconnected-(U14-NC-Pad14)")
+			(net "unconnected-(U15-NC-Pad14)")
 			(pinfunction "NC_14")
 			(pintype "no_connect")
 			(uuid "c5fd4d8b-6d31-4142-8022-087349ce2470")
@@ -34435,7 +34435,7 @@
 			(at -0.75 -1.424998 180)
 			(size 0.25 0.849999)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "unconnected-(U14-NC-Pad16)")
+			(net "unconnected-(U15-NC-Pad16)")
 			(pinfunction "NC_16")
 			(pintype "no_connect")
 			(uuid "9223034f-15a7-4a38-9c8c-e1a1b8fded74")
@@ -34468,7 +34468,7 @@
 		(at 164.2233 129.632499 90)
 		(descr "Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor handsolder")
-		(property "Reference" "R42"
+		(property "Reference" "R36"
 			(at 0 -1.17 90)
 			(layer "F.SilkS")
 			(hide yes)
@@ -34595,7 +34595,7 @@
 			(size 0.715 0.64)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "Net-(U14-V2)")
+			(net "Net-(U15-V2)")
 			(pintype "passive")
 			(uuid "2053dc78-8a97-49ac-bf46-144d38e5ef2c")
 		)
@@ -34627,7 +34627,7 @@
 		(at 151.154547 79.610558 70)
 		(descr "Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor handsolder")
-		(property "Reference" "C43"
+		(property "Reference" "C26"
 			(at -0.000001 -1.16 70)
 			(layer "F.SilkS")
 			(hide yes)
@@ -34788,7 +34788,7 @@
 		(at 116.595112 133.5)
 		(descr "Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor handsolder")
-		(property "Reference" "C19"
+		(property "Reference" "C61"
 			(at 0 -1.16 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -34946,7 +34946,7 @@
 		(uuid "cb7a8030-25d6-4106-ad4d-96092671643a")
 		(at 163.954896 77.008388)
 		(tags "ADRF5019BCPZN-R7 ")
-		(property "Reference" "U9"
+		(property "Reference" "U6"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.SilkS")
@@ -36369,7 +36369,7 @@
 		(at 193.1 78.198451 -90)
 		(descr "Diode SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf)")
 		(tags "diode")
-		(property "Reference" "D3"
+		(property "Reference" "D7"
 			(at 0 -1.17 270)
 			(layer "F.SilkS")
 			(hide yes)
@@ -36507,7 +36507,7 @@
 			(size 0.59 0.64)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "Net-(D3-A1)")
+			(net "Net-(D7-A1)")
 			(pinfunction "A1_1")
 			(pintype "passive")
 			(uuid "c11371e4-6821-4fea-a300-581d88504ec8")
@@ -36541,7 +36541,7 @@
 		(at 107.22 95.44 -90)
 		(descr "Diode SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf)")
 		(tags "diode")
-		(property "Reference" "D21"
+		(property "Reference" "D5"
 			(at 0 -1.17 270)
 			(layer "F.SilkS")
 			(hide yes)
@@ -37086,7 +37086,7 @@
 		(at 116.6246 130.975)
 		(descr "Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor handsolder")
-		(property "Reference" "R7"
+		(property "Reference" "R30"
 			(at 0 -1.17 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -37245,7 +37245,7 @@
 		(at 173.415 143.3 180)
 		(descr "Diode SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf)")
 		(tags "diode")
-		(property "Reference" "D15"
+		(property "Reference" "D9"
 			(at 0 -1.17 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -37804,7 +37804,7 @@
 		(at 193.085 64.6995 -90)
 		(descr "Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor handsolder")
-		(property "Reference" "C29"
+		(property "Reference" "C46"
 			(at 0 -1.16 90)
 			(layer "F.SilkS")
 			(hide yes)
@@ -37931,7 +37931,7 @@
 			(size 0.735 0.62)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "Net-(U23-INLO)")
+			(net "Net-(U11-INLO)")
 			(pintype "passive")
 			(uuid "cc18fddd-2cb8-451c-ae53-b2fded614358")
 		)
@@ -37963,7 +37963,7 @@
 		(at 115.915001 88.302498 90)
 		(descr "Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor handsolder")
-		(property "Reference" "R13"
+		(property "Reference" "R3"
 			(at 0 -1.17 90)
 			(layer "F.SilkS")
 			(hide yes)
@@ -38092,7 +38092,7 @@
 			(size 0.715 0.64)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "Net-(C33-Pad2)")
+			(net "Net-(C2-Pad2)")
 			(pintype "passive")
 			(uuid "ef6d32ce-d95b-4762-9e1d-a7a8b8934f7d")
 		)
@@ -38101,7 +38101,7 @@
 			(size 0.715 0.64)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "Net-(C32-Pad2)")
+			(net "Net-(C1-Pad2)")
 			(pintype "passive")
 			(uuid "cf62d9eb-81d5-4785-bf64-1245b8f28ebd")
 		)
@@ -38124,7 +38124,7 @@
 		(at 188.2525 63.5 180)
 		(descr "Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor handsolder")
-		(property "Reference" "R33"
+		(property "Reference" "R23"
 			(at 0 -1.17 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -38253,7 +38253,7 @@
 			(size 0.715 0.64)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "Net-(U23-TEMP)")
+			(net "Net-(U11-TEMP)")
 			(pintype "passive")
 			(uuid "e48caada-fc54-479e-9d43-8362b9dadaaa")
 		)
@@ -38285,7 +38285,7 @@
 		(at 177.5425 59.625)
 		(descr "Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor handsolder")
-		(property "Reference" "C113"
+		(property "Reference" "C42"
 			(at 0 -1.16 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -38423,7 +38423,7 @@
 			(size 0.735 0.62)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "Net-(U24-VPSO)")
+			(net "Net-(U10-VPSO)")
 			(pintype "passive")
 			(uuid "55218644-562b-449c-ad40-170f9553aae4")
 		)
@@ -38446,7 +38446,7 @@
 		(at 136.045 130.3925 90)
 		(descr "Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor handsolder")
-		(property "Reference" "C67"
+		(property "Reference" "C75"
 			(at 0 -1.16 90)
 			(layer "F.SilkS")
 			(hide yes)
@@ -38605,7 +38605,7 @@
 		(at 185.495899 133.5 180)
 		(descr "Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor handsolder")
-		(property "Reference" "C72"
+		(property "Reference" "C52"
 			(at 0 -1.16 180)
 			(layer "F.SilkS")
 			(hide yes)
@@ -38764,7 +38764,7 @@
 		(at 125.294999 130.3925 -90)
 		(descr "Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor handsolder")
-		(property "Reference" "C64"
+		(property "Reference" "C78"
 			(at 0 -1.16 270)
 			(layer "F.SilkS")
 			(hide yes)
@@ -38923,7 +38923,7 @@
 		(at 109.9476 136.375)
 		(descr "Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor handsolder")
-		(property "Reference" "R5"
+		(property "Reference" "R34"
 			(at 0 -1.17 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -39059,7 +39059,7 @@
 			(size 0.715 0.64)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "Net-(U5-VPSO)")
+			(net "Net-(U14-VPSO)")
 			(pintype "passive")
 			(uuid "475f5a57-6e70-4e99-82d3-2db4a673e2ff")
 		)
@@ -39082,7 +39082,7 @@
 		(at 165.4933 129.632499 90)
 		(descr "Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor handsolder")
-		(property "Reference" "R44"
+		(property "Reference" "R37"
 			(at 0 -1.17 90)
 			(layer "F.SilkS")
 			(hide yes)
@@ -39209,7 +39209,7 @@
 			(size 0.715 0.64)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "Net-(U14-V3)")
+			(net "Net-(U15-V3)")
 			(pintype "passive")
 			(uuid "3e0ba2b7-adfc-45f0-9255-44de5617efcb")
 		)
@@ -39240,7 +39240,7 @@
 		(uuid "e2ffb87b-0e41-4514-943f-6aa31dbd8525")
 		(at 131.2 73 180)
 		(tags "NCR2-113+ ")
-		(property "Reference" "U25"
+		(property "Reference" "U2"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.SilkS")
@@ -39591,7 +39591,7 @@
 		(at 191.5 135.4 -90)
 		(descr "Diode SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf)")
 		(tags "diode")
-		(property "Reference" "D4"
+		(property "Reference" "D8"
 			(at 0 -1.17 270)
 			(layer "F.SilkS")
 			(hide yes)
@@ -39762,7 +39762,7 @@
 		(uuid "e512f4e7-0460-48d5-93f8-1fce798b7077")
 		(at 181.310001 60.6 180)
 		(tags "AD8318SCPZ-EP-RL7 ")
-		(property "Reference" "U24"
+		(property "Reference" "U10"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.SilkS")
@@ -40913,7 +40913,7 @@
 			(at -1.802399 0.325001 270)
 			(size 0.2992 1.1048)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "Net-(C108-Pad2)")
+			(net "Net-(C37-Pad2)")
 			(pinfunction "VPSI_3")
 			(pintype "power_in")
 			(uuid "7d0d1792-d715-400a-ad95-5792b9ede657")
@@ -40922,7 +40922,7 @@
 			(at -1.802399 0.974999 270)
 			(size 0.2992 1.1048)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "Net-(C108-Pad2)")
+			(net "Net-(C37-Pad2)")
 			(pinfunction "VPSI_4")
 			(pintype "power_in")
 			(uuid "65a25f1c-2dc3-4a20-8749-6ef38b6682d6")
@@ -40931,7 +40931,7 @@
 			(at -0.974999 1.802399 180)
 			(size 0.2992 1.1048)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "Net-(U24-CLPF)")
+			(net "Net-(U10-CLPF)")
 			(pinfunction "CLPF_5")
 			(pintype "passive")
 			(uuid "a0bd7bc1-37cc-4a80-80d5-4b0c55202096")
@@ -40949,7 +40949,7 @@
 			(at 0.325001 1.802399 180)
 			(size 0.2992 1.1048)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "Net-(U24-VSET)")
+			(net "Net-(U10-VSET)")
 			(pinfunction "VSET_7")
 			(pintype "input")
 			(uuid "00e3f7fd-e2e0-4c7b-83bd-bc16e7b79526")
@@ -40967,7 +40967,7 @@
 			(at 1.802399 0.974999 270)
 			(size 0.2992 1.1048)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "Net-(U24-VPSO)")
+			(net "Net-(U10-VPSO)")
 			(pinfunction "VPSO_9")
 			(pintype "power_in")
 			(uuid "45edb8ed-6331-447c-b2a5-73607e60d416")
@@ -40976,7 +40976,7 @@
 			(at 1.802399 0.325001 270)
 			(size 0.2992 1.1048)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "Net-(U24-TADJ)")
+			(net "Net-(U10-TADJ)")
 			(pinfunction "TADJ_10")
 			(pintype "passive")
 			(uuid "a7a191bf-d630-4ca7-b009-c737a4be0836")
@@ -41003,7 +41003,7 @@
 			(at 0.974999 -1.802399 180)
 			(size 0.2992 1.1048)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "Net-(U24-TEMP)")
+			(net "Net-(U10-TEMP)")
 			(pinfunction "TEMP_13")
 			(pintype "output")
 			(uuid "e08d0717-bc7d-45fe-af43-8c023fe53fc6")
@@ -41021,7 +41021,7 @@
 			(at -0.325001 -1.802399 180)
 			(size 0.2992 1.1048)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "Net-(U24-INLO)")
+			(net "Net-(U10-INLO)")
 			(pinfunction "INLO_15")
 			(pintype "passive")
 			(uuid "257eb27c-f5db-4aed-ae6f-19e6d16f0f7a")
@@ -41448,7 +41448,7 @@
 		(at 192.1105 56.8 180)
 		(descr "Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor handsolder")
-		(property "Reference" "R35"
+		(property "Reference" "R25"
 			(at 0 -1.17 180)
 			(layer "F.SilkS")
 			(hide yes)
@@ -41584,7 +41584,7 @@
 			(size 0.715 0.64)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "Net-(U23-VSET)")
+			(net "Net-(U11-VSET)")
 			(pintype "passive")
 			(uuid "cd98f439-66ba-4faa-ab84-fd0581fdb672")
 		)
@@ -41607,7 +41607,7 @@
 		(at 177.4525 63.5 180)
 		(descr "Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor handsolder")
-		(property "Reference" "R66"
+		(property "Reference" "R16"
 			(at 0 -1.17 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -41736,7 +41736,7 @@
 			(size 0.715 0.64)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "Net-(U24-TEMP)")
+			(net "Net-(U10-TEMP)")
 			(pintype "passive")
 			(uuid "debf073e-d3f2-466c-a29f-71c84db57bc9")
 		)
@@ -41768,7 +41768,7 @@
 		(at 174.960801 133.5 90)
 		(descr "Knowles/DLI PDR06390, flip chip resistive divider DC-20 GHz, 1.905 x 1.778 mm. Land pattern from the datasheet (Jan 2019), Recommended PCB Layout. COMMON pad height not dimensioned in the datasheet: assumed 20 mil (0.508 mm).")
 		(tags "power divider resistive flip chip Knowles DLI PDR06390")
-		(property "Reference" "U17"
+		(property "Reference" "U13"
 			(at 0 -1.7 90)
 			(layer "F.SilkS")
 			(hide yes)
@@ -41946,7 +41946,7 @@
 		(uuid "eef19787-c942-4dc5-951d-969a66c194ad")
 		(at 112.495112 133.174999 -90)
 		(tags "AD8318SCPZ-EP-RL7 ")
-		(property "Reference" "U5"
+		(property "Reference" "U14"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.SilkS")
@@ -43097,7 +43097,7 @@
 			(at -1.802399 0.325)
 			(size 0.2992 1.1048)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "Net-(C25-Pad2)")
+			(net "Net-(C60-Pad2)")
 			(pinfunction "VPSI_3")
 			(pintype "power_in")
 			(uuid "77565a51-5907-49a7-8e39-a5fdbe93c42e")
@@ -43106,7 +43106,7 @@
 			(at -1.802399 0.974998)
 			(size 0.2992 1.1048)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "Net-(C25-Pad2)")
+			(net "Net-(C60-Pad2)")
 			(pinfunction "VPSI_4")
 			(pintype "power_in")
 			(uuid "f0e13396-8e68-4d62-a240-8527d4c0593d")
@@ -43115,7 +43115,7 @@
 			(at -0.974999 1.802398 270)
 			(size 0.2992 1.1048)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "Net-(U5-CLPF)")
+			(net "Net-(U14-CLPF)")
 			(pinfunction "CLPF_5")
 			(pintype "passive")
 			(uuid "443173f4-0e9d-48ef-a582-33d43afb5c1c")
@@ -43133,7 +43133,7 @@
 			(at 0.325 1.802399 270)
 			(size 0.2992 1.1048)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "Net-(U5-VSET)")
+			(net "Net-(U14-VSET)")
 			(pinfunction "VSET_7")
 			(pintype "input")
 			(uuid "c04bb745-6346-405a-8982-88fc4359536e")
@@ -43151,7 +43151,7 @@
 			(at 1.802398 0.974999)
 			(size 0.2992 1.1048)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "Net-(U5-VPSO)")
+			(net "Net-(U14-VPSO)")
 			(pinfunction "VPSO_9")
 			(pintype "power_in")
 			(uuid "d59d20dd-9c54-4497-b24f-ed5b9ac0cfc4")
@@ -43160,7 +43160,7 @@
 			(at 1.802399 0.325001)
 			(size 0.2992 1.1048)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "Net-(U5-TADJ)")
+			(net "Net-(U14-TADJ)")
 			(pinfunction "TADJ_10")
 			(pintype "passive")
 			(uuid "d3399292-6f69-403f-b555-3a828d15926b")
@@ -43187,7 +43187,7 @@
 			(at 0.974999 -1.802398 270)
 			(size 0.2992 1.1048)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "Net-(U5-TEMP)")
+			(net "Net-(U14-TEMP)")
 			(pinfunction "TEMP_13")
 			(pintype "output")
 			(uuid "3aa75e5a-d920-47d2-8f41-257e41137c28")
@@ -43205,7 +43205,7 @@
 			(at -0.325 -1.802399 270)
 			(size 0.2992 1.1048)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "Net-(U5-INLO)")
+			(net "Net-(U14-INLO)")
 			(pinfunction "INLO_15")
 			(pintype "passive")
 			(uuid "9f518481-5742-4c95-8770-38f1cf6868fd")
@@ -43246,7 +43246,7 @@
 		(uuid "eefa577a-9da3-4cd2-b6ab-4f6e0ef6b626")
 		(at 150.08927 75.107121 -20)
 		(tags "PMA3-14LN+ ")
-		(property "Reference" "U3"
+		(property "Reference" "U4"
 			(at 0 0 340)
 			(unlocked yes)
 			(layer "F.SilkS")
@@ -44177,7 +44177,7 @@
 			(at -1.4454 -0.5 70)
 			(size 0.1786 0.706399)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "Net-(U3-CURRENT_MIRROR)")
+			(net "Net-(U4-CURRENT_MIRROR)")
 			(pinfunction "CURRENT_MIRROR_1")
 			(pintype "passive")
 			(uuid "a3e666ce-7633-4cc6-94d4-ab2a7f6407c7")
@@ -44195,7 +44195,7 @@
 			(at -1.445399 0.499999 70)
 			(size 0.1786 0.706399)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "unconnected-(U3-NC-Pad3)")
+			(net "unconnected-(U4-NC-Pad3)")
 			(pinfunction "NC_3")
 			(pintype "no_connect")
 			(uuid "6e4726d7-6c68-4ac2-8bda-ce4ef1915245")
@@ -44204,7 +44204,7 @@
 			(at -0.5 1.4454 340)
 			(size 0.1786 0.706399)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "unconnected-(U3-NC-Pad4)")
+			(net "unconnected-(U4-NC-Pad4)")
 			(pinfunction "NC_4")
 			(pintype "no_connect")
 			(uuid "51f43faa-e647-4913-bc7a-13620f0a0009")
@@ -44213,7 +44213,7 @@
 			(at 0 1.4454 340)
 			(size 0.1786 0.706399)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "unconnected-(U3-NC-Pad5)")
+			(net "unconnected-(U4-NC-Pad5)")
 			(pinfunction "NC_5")
 			(pintype "no_connect")
 			(uuid "122a1c91-2c1f-4432-9a32-f9ec3513becf")
@@ -44222,7 +44222,7 @@
 			(at 0.499999 1.445399 340)
 			(size 0.1786 0.706399)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "unconnected-(U3-NC-Pad6)")
+			(net "unconnected-(U4-NC-Pad6)")
 			(pinfunction "NC_6")
 			(pintype "no_connect")
 			(uuid "40585880-7a05-47b4-8232-f2d889546dae")
@@ -44231,7 +44231,7 @@
 			(at 1.4454 0.5 70)
 			(size 0.1786 0.706399)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "unconnected-(U3-NC-Pad7)")
+			(net "unconnected-(U4-NC-Pad7)")
 			(pinfunction "NC_7")
 			(pintype "no_connect")
 			(uuid "a07e8785-3c94-4c8c-b089-18d768513dfc")
@@ -44249,7 +44249,7 @@
 			(at 1.445399 -0.499999 70)
 			(size 0.1786 0.706399)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "unconnected-(U3-NC-Pad9)")
+			(net "unconnected-(U4-NC-Pad9)")
 			(pinfunction "NC_9")
 			(pintype "no_connect")
 			(uuid "6e6feb46-eadf-4086-9e45-e54ed8138214")
@@ -44258,7 +44258,7 @@
 			(at 0.5 -1.4454 340)
 			(size 0.1786 0.706399)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "unconnected-(U3-NC-Pad10)")
+			(net "unconnected-(U4-NC-Pad10)")
 			(pinfunction "NC_10")
 			(pintype "no_connect")
 			(uuid "fc1c129e-f832-4e86-805c-150afe7cf2b3")
@@ -44267,7 +44267,7 @@
 			(at 0 -1.4454 340)
 			(size 0.1786 0.706399)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "unconnected-(U3-NC-Pad11)")
+			(net "unconnected-(U4-NC-Pad11)")
 			(pinfunction "NC_11")
 			(pintype "no_connect")
 			(uuid "1423230b-2e2c-438c-b057-a0bc7a32a650")
@@ -44276,7 +44276,7 @@
 			(at -0.499999 -1.445399 340)
 			(size 0.1786 0.706399)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "unconnected-(U3-NC-Pad12)")
+			(net "unconnected-(U4-NC-Pad12)")
 			(pinfunction "NC_12")
 			(pintype "no_connect")
 			(uuid "7d1e529a-a70b-4872-9315-6d1beb64ecbf")
@@ -44309,7 +44309,7 @@
 		(at 193.86 56.2325 -90)
 		(descr "Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor handsolder")
-		(property "Reference" "C30"
+		(property "Reference" "C47"
 			(at 0 -1.16 90)
 			(layer "F.SilkS")
 			(hide yes)
@@ -44445,7 +44445,7 @@
 			(size 0.735 0.62)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "Net-(U23-CLPF)")
+			(net "Net-(U11-CLPF)")
 			(pintype "passive")
 			(uuid "4d4032a2-1ac1-4570-9128-8dfb9f64cb95")
 		)
@@ -44467,7 +44467,7 @@
 		(uuid "ef71f653-cd61-4740-8d17-3eb62f0ab4e6")
 		(at 143.578005 133.5 180)
 		(tags "LFCW-8000+ ")
-		(property "Reference" "U20"
+		(property "Reference" "U17"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.SilkS")
@@ -44917,7 +44917,7 @@
 		(at 111.5201 136.9425 90)
 		(descr "Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor handsolder")
-		(property "Reference" "C22"
+		(property "Reference" "C65"
 			(at 0 -1.16 90)
 			(layer "F.SilkS")
 			(hide yes)
@@ -45053,7 +45053,7 @@
 			(size 0.735 0.62)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "Net-(U5-VPSO)")
+			(net "Net-(U14-VPSO)")
 			(pintype "passive")
 			(uuid "2010b8f6-0000-40b2-9b61-7191d3eaee27")
 		)
@@ -45075,7 +45075,7 @@
 		(uuid "f0a9ac4e-28a8-48ef-8ba1-d0574e703dbd")
 		(at 138.645001 73.25)
 		(tags "HMC425ALP3E ")
-		(property "Reference" "U2"
+		(property "Reference" "U3"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.SilkS")
@@ -46235,7 +46235,7 @@
 			(at -1.424998 0.750001 90)
 			(size 0.25 0.849999)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "Net-(U2-V6)")
+			(net "Net-(U3-V6)")
 			(pinfunction "V6_4")
 			(pintype "input")
 			(uuid "58c6c81d-e428-4e02-b0a3-210fceb1f5a4")
@@ -46244,7 +46244,7 @@
 			(at -0.750001 1.424998)
 			(size 0.25 0.849999)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "Net-(U2-V5)")
+			(net "Net-(U3-V5)")
 			(pinfunction "V5_5")
 			(pintype "input")
 			(uuid "8ad30c0b-c8a2-4c8b-b6e1-d5e15306fb99")
@@ -46253,7 +46253,7 @@
 			(at -0.25 1.424998)
 			(size 0.25 0.849999)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "Net-(U2-V4)")
+			(net "Net-(U3-V4)")
 			(pinfunction "V4_6")
 			(pintype "input")
 			(uuid "e528ba82-b655-4bfb-bfde-8064ae031fb1")
@@ -46262,7 +46262,7 @@
 			(at 0.25 1.424998)
 			(size 0.25 0.849999)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "Net-(U2-V3)")
+			(net "Net-(U3-V3)")
 			(pinfunction "V3_7")
 			(pintype "input")
 			(uuid "c2687a56-a1ed-46c5-9eb1-87cbda901b1b")
@@ -46271,7 +46271,7 @@
 			(at 0.750001 1.424998)
 			(size 0.25 0.849999)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "Net-(U2-V2)")
+			(net "Net-(U3-V2)")
 			(pinfunction "V2_8")
 			(pintype "input")
 			(uuid "57ffebb2-81f6-4493-8ba8-d9ddd73ee5fb")
@@ -46280,7 +46280,7 @@
 			(at 1.424998 0.750001 90)
 			(size 0.25 0.849999)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "Net-(U2-V1)")
+			(net "Net-(U3-V1)")
 			(pinfunction "V1_9")
 			(pintype "input")
 			(uuid "f2584b18-679e-41ee-b3ca-b3d95784f792")
@@ -46316,7 +46316,7 @@
 			(at 0.750001 -1.424998)
 			(size 0.25 0.849999)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "unconnected-(U2-NC-Pad13)")
+			(net "unconnected-(U3-NC-Pad13)")
 			(pinfunction "NC_13")
 			(pintype "no_connect")
 			(uuid "90a2c8a4-f559-4620-87fa-30ef9c3d7a71")
@@ -46325,7 +46325,7 @@
 			(at 0.25 -1.424998)
 			(size 0.25 0.849999)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "unconnected-(U2-NC-Pad14)")
+			(net "unconnected-(U3-NC-Pad14)")
 			(pinfunction "NC_14")
 			(pintype "no_connect")
 			(uuid "cba9f493-4b2e-4cc0-b5b1-c62e4f30adc7")
@@ -46343,7 +46343,7 @@
 			(at -0.750001 -1.424998)
 			(size 0.25 0.849999)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "unconnected-(U2-NC-Pad16)")
+			(net "unconnected-(U3-NC-Pad16)")
 			(pinfunction "NC_16")
 			(pintype "no_connect")
 			(uuid "ce6d687e-6534-4c99-be2f-8060674ec13f")
@@ -46376,7 +46376,7 @@
 		(at 108.875 106.5)
 		(descr "Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor handsolder")
-		(property "Reference" "C121"
+		(property "Reference" "C19"
 			(at 0 -1.16 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -46537,7 +46537,7 @@
 		(at 168.0333 129.632499 90)
 		(descr "Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor handsolder")
-		(property "Reference" "R46"
+		(property "Reference" "R39"
 			(at 0 -1.17 90)
 			(layer "F.SilkS")
 			(hide yes)
@@ -46664,7 +46664,7 @@
 			(size 0.715 0.64)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "Net-(U14-V5)")
+			(net "Net-(U15-V5)")
 			(pintype "passive")
 			(uuid "d21252ae-4aba-48b2-b70b-99abaf0ca54b")
 		)
@@ -46696,7 +46696,7 @@
 		(at 140.55 76.8675 -90)
 		(descr "Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor handsolder")
-		(property "Reference" "R16"
+		(property "Reference" "R7"
 			(at 0 -1.17 270)
 			(layer "F.SilkS")
 			(hide yes)
@@ -46823,7 +46823,7 @@
 			(size 0.715 0.64)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "Net-(U2-V2)")
+			(net "Net-(U3-V2)")
 			(pintype "passive")
 			(uuid "25d3b5e6-eb1b-4627-8948-59384fe6d475")
 		)
@@ -46854,7 +46854,7 @@
 		(uuid "f2ba2689-140b-4067-8ff8-31b9f9223409")
 		(at 180.373093 77.508451 180)
 		(tags "ADRF5019BCPZN-R7 ")
-		(property "Reference" "U6"
+		(property "Reference" "U8"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.SilkS")
@@ -48155,7 +48155,7 @@
 		(at 110.6 128.75 180)
 		(descr "Capacitor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor handsolder")
-		(property "Reference" "C23"
+		(property "Reference" "C64"
 			(at 0 1.43 180)
 			(layer "F.SilkS")
 			(uuid "100f2a3e-cd24-42ba-88af-81120c52fab0")
@@ -48313,7 +48313,7 @@
 		(at 177.5125 60.9 180)
 		(descr "Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor handsolder")
-		(property "Reference" "R67"
+		(property "Reference" "R17"
 			(at 0 -1.17 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -48442,7 +48442,7 @@
 			(size 0.715 0.64)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "Net-(U24-TADJ)")
+			(net "Net-(U10-TADJ)")
 			(pintype "passive")
 			(uuid "c3d6cfb6-6e4c-4ca5-bc0c-3f4b19fb65ae")
 		)
@@ -48613,7 +48613,7 @@
 		(at 146.378467 77.872206 70)
 		(descr "Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor handsolder")
-		(property "Reference" "C41"
+		(property "Reference" "C24"
 			(at -0.000001 -1.16 250)
 			(layer "F.SilkS")
 			(hide yes)
@@ -49159,7 +49159,7 @@
 		(at 141.82 76.8675 -90)
 		(descr "Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor handsolder")
-		(property "Reference" "R15"
+		(property "Reference" "R6"
 			(at 0 -1.17 270)
 			(layer "F.SilkS")
 			(hide yes)
@@ -49286,7 +49286,7 @@
 			(size 0.715 0.64)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "Net-(U2-V1)")
+			(net "Net-(U3-V1)")
 			(pintype "passive")
 			(uuid "dcf17735-7d1a-4e8b-bf9e-7b366c51dd9a")
 		)
@@ -49318,7 +49318,7 @@
 		(at 108.875 94.5 5.68434e-14)
 		(descr "Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor handsolder")
-		(property "Reference" "C120"
+		(property "Reference" "C18"
 			(at 0 -1.16 5.68434e-14)
 			(layer "F.SilkS")
 			(hide yes)
@@ -49479,7 +49479,7 @@
 		(at 128.41 73.7112 180)
 		(descr "Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor handsolder")
-		(property "Reference" "C98"
+		(property "Reference" "C7"
 			(at 0 -1.16 180)
 			(layer "F.SilkS")
 			(hide yes)
@@ -49638,7 +49638,7 @@
 		(at 186.31 57.05 180)
 		(descr "Capacitor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor handsolder")
-		(property "Reference" "C112"
+		(property "Reference" "C41"
 			(at 0 1.43 0)
 			(layer "B.SilkS")
 			(uuid "bce3ae7c-d69d-4723-bba7-7c9f89d87b88")
@@ -49802,7 +49802,7 @@
 		(at 117.8875 79.5)
 		(descr "Capacitor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor handsolder")
-		(property "Reference" "C62"
+		(property "Reference" "C6"
 			(at -0.000001 1.429999 0)
 			(layer "B.SilkS")
 			(hide yes)
@@ -49969,7 +49969,7 @@
 		(at 197.11 57.05 180)
 		(descr "Capacitor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor handsolder")
-		(property "Reference" "C31"
+		(property "Reference" "C48"
 			(at 0 1.43 0)
 			(layer "B.SilkS")
 			(uuid "01959cf1-a503-4688-a0e1-86f87da187dd")
@@ -50133,7 +50133,7 @@
 		(at 127.25 78.5 90)
 		(descr "Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor handsolder")
-		(property "Reference" "C119"
+		(property "Reference" "C17"
 			(at 0 1.16 90)
 			(layer "B.SilkS")
 			(hide yes)
@@ -50300,7 +50300,7 @@
 		(at 117.8875 74.45)
 		(descr "Capacitor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor handsolder")
-		(property "Reference" "C60"
+		(property "Reference" "C4"
 			(at 0.000001 1.429999 0)
 			(layer "B.SilkS")
 			(hide yes)
@@ -50467,7 +50467,7 @@
 		(at 123 81.2505 90)
 		(descr "Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor handsolder")
-		(property "Reference" "C118"
+		(property "Reference" "C16"
 			(at 0 1.16 90)
 			(layer "B.SilkS")
 			(hide yes)
@@ -51015,7 +51015,7 @@
 		)
 		(fill yes)
 		(layer "F.Cu")
-		(net "Net-(D3-A1)")
+		(net "Net-(D7-A1)")
 		(uuid "29399fba-4e87-44e6-bd24-b0ef686796f1")
 	)
 	(gr_poly
@@ -51067,7 +51067,7 @@
 		)
 		(fill yes)
 		(layer "F.Cu")
-		(net "Net-(D3-A1)")
+		(net "Net-(D7-A1)")
 		(uuid "f13c957b-e961-4f50-a941-0c7d219d6728")
 	)
 	(gr_poly
@@ -59812,7 +59812,7 @@
 		(end 138.395 75.885)
 		(width 0.2)
 		(layer "F.Cu")
-		(net "Net-(U2-V4)")
+		(net "Net-(U3-V4)")
 		(uuid "57366afc-8f19-4cdd-a373-d142f91cacd9")
 	)
 	(segment
@@ -59820,7 +59820,7 @@
 		(end 138.01 76.27)
 		(width 0.2)
 		(layer "F.Cu")
-		(net "Net-(U2-V4)")
+		(net "Net-(U3-V4)")
 		(uuid "587b6139-560f-4d3b-8507-18f740a4961b")
 	)
 	(segment
@@ -59967,7 +59967,7 @@
 		(end 188.91 58.65)
 		(width 0.2)
 		(layer "F.Cu")
-		(net "Net-(U23-VPSO)")
+		(net "Net-(U11-VPSO)")
 		(uuid "3971de06-9df3-48b1-875c-5fae2011465b")
 	)
 	(segment
@@ -59975,7 +59975,7 @@
 		(end 188.91 59.625)
 		(width 0.2)
 		(layer "F.Cu")
-		(net "Net-(U23-VPSO)")
+		(net "Net-(U11-VPSO)")
 		(uuid "6745cfd0-aa7d-4f08-aca8-7249982d70a7")
 	)
 	(segment
@@ -59983,7 +59983,7 @@
 		(end 136.32 74)
 		(width 0.2)
 		(layer "F.Cu")
-		(net "Net-(U2-V6)")
+		(net "Net-(U3-V6)")
 		(uuid "33e8078c-8444-4c1d-8db9-72a64ce0e1df")
 	)
 	(segment
@@ -59991,7 +59991,7 @@
 		(end 135.47 74.85)
 		(width 0.2)
 		(layer "F.Cu")
-		(net "Net-(U2-V6)")
+		(net "Net-(U3-V6)")
 		(uuid "c265455d-076a-4f67-830f-a75d1b52f9e7")
 	)
 	(segment
@@ -59999,7 +59999,7 @@
 		(end 135.47 76.27)
 		(width 0.2)
 		(layer "F.Cu")
-		(net "Net-(U2-V6)")
+		(net "Net-(U3-V6)")
 		(uuid "d1ecd062-774c-4038-93b7-9e0af2fa950d")
 	)
 	(segment
@@ -60133,7 +60133,7 @@
 		(end 162.9533 131.65)
 		(width 0.2)
 		(layer "F.Cu")
-		(net "Net-(U14-V1)")
+		(net "Net-(U15-V1)")
 		(uuid "3aa6de38-ff60-4a9e-af7e-a2cd90a1a497")
 	)
 	(segment
@@ -60141,7 +60141,7 @@
 		(end 162.9533 130.229998)
 		(width 0.2)
 		(layer "F.Cu")
-		(net "Net-(U14-V1)")
+		(net "Net-(U15-V1)")
 		(uuid "d5d65126-eb90-46bb-8149-a0e722192df8")
 	)
 	(segment
@@ -60149,7 +60149,7 @@
 		(end 163.8033 132.5)
 		(width 0.2)
 		(layer "F.Cu")
-		(net "Net-(U14-V1)")
+		(net "Net-(U15-V1)")
 		(uuid "fe102e8b-550e-4b94-9af8-8343c6c80277")
 	)
 	(segment
@@ -60165,7 +60165,7 @@
 		(end 168.4533 132.5)
 		(width 0.2)
 		(layer "F.Cu")
-		(net "Net-(U14-V6)")
+		(net "Net-(U15-V6)")
 		(uuid "6228fac5-3653-4d77-9d11-de12f1e4c6e4")
 	)
 	(segment
@@ -60173,7 +60173,7 @@
 		(end 169.3033 131.65)
 		(width 0.2)
 		(layer "F.Cu")
-		(net "Net-(U14-V6)")
+		(net "Net-(U15-V6)")
 		(uuid "b48984cd-6d9e-4663-b2b8-57b3961b84de")
 	)
 	(segment
@@ -60181,7 +60181,7 @@
 		(end 169.3033 130.229998)
 		(width 0.2)
 		(layer "F.Cu")
-		(net "Net-(U14-V6)")
+		(net "Net-(U15-V6)")
 		(uuid "f6e6c4fa-1219-4fea-9c7b-2cd5a5ecfb75")
 	)
 	(segment
@@ -60485,7 +60485,7 @@
 		(end 184.51 60.275)
 		(width 0.2)
 		(layer "F.Cu")
-		(net "Net-(C108-Pad2)")
+		(net "Net-(C37-Pad2)")
 		(uuid "4c9db9ae-e4e3-4cef-a47f-406842bcd2bc")
 	)
 	(segment
@@ -60493,7 +60493,7 @@
 		(end 183.1124 60.275)
 		(width 0.2)
 		(layer "F.Cu")
-		(net "Net-(C108-Pad2)")
+		(net "Net-(C37-Pad2)")
 		(uuid "4ef12fab-0d55-4152-8aee-c7001f4e14d3")
 	)
 	(segment
@@ -60501,7 +60501,7 @@
 		(end 184.51 59.3)
 		(width 0.2)
 		(layer "F.Cu")
-		(net "Net-(C108-Pad2)")
+		(net "Net-(C37-Pad2)")
 		(uuid "c897b202-f5ed-4f71-a8d0-4fc3d85950f7")
 	)
 	(segment
@@ -60509,7 +60509,7 @@
 		(end 184.4921 136.57)
 		(width 0.2)
 		(layer "F.Cu")
-		(net "Net-(U13-CURRENT_MIRROR)")
+		(net "Net-(U12-CURRENT_MIRROR)")
 		(uuid "05ffdddc-d96e-4222-a3ce-bbb92fe7f923")
 	)
 	(segment
@@ -60517,7 +60517,7 @@
 		(end 183.3975 136.57)
 		(width 0.2)
 		(layer "F.Cu")
-		(net "Net-(U13-CURRENT_MIRROR)")
+		(net "Net-(U12-CURRENT_MIRROR)")
 		(uuid "c49d8699-68eb-4b53-8000-aec1b96bf59b")
 	)
 	(segment
@@ -60525,7 +60525,7 @@
 		(end 185.5871 136.57)
 		(width 0.2)
 		(layer "F.Cu")
-		(net "Net-(U13-CURRENT_MIRROR)")
+		(net "Net-(U12-CURRENT_MIRROR)")
 		(uuid "d50143f4-6dc8-4a45-bf2c-b63feb221f2e")
 	)
 	(segment
@@ -60533,7 +60533,7 @@
 		(end 184.4921 135.5)
 		(width 0.2)
 		(layer "F.Cu")
-		(net "Net-(U13-CURRENT_MIRROR)")
+		(net "Net-(U12-CURRENT_MIRROR)")
 		(uuid "d56efc11-7514-4d23-abba-983fe3a2cf8b")
 	)
 	(segment
@@ -60613,7 +60613,7 @@
 		(end 117.365001 86.599998)
 		(width 0.22)
 		(layer "F.Cu")
-		(net "Net-(C32-Pad2)")
+		(net "Net-(C1-Pad2)")
 		(uuid "22ba8a9c-66e3-43aa-96fa-43a929f2698c")
 	)
 	(segment
@@ -60621,7 +60621,7 @@
 		(end 115.915001 86.599998)
 		(width 0.22)
 		(layer "F.Cu")
-		(net "Net-(C32-Pad2)")
+		(net "Net-(C1-Pad2)")
 		(uuid "398f6f2e-658d-4fe0-a0c3-abea31bc42b8")
 	)
 	(segment
@@ -60629,7 +60629,7 @@
 		(end 117.365001 84.299998)
 		(width 0.22)
 		(layer "F.Cu")
-		(net "Net-(C32-Pad2)")
+		(net "Net-(C1-Pad2)")
 		(uuid "837c3128-ef8c-453e-a6c7-27bd3defec6e")
 	)
 	(segment
@@ -60637,7 +60637,7 @@
 		(end 115.915001 85.404998)
 		(width 0.22)
 		(layer "F.Cu")
-		(net "Net-(R11-Pad1)")
+		(net "Net-(R1-Pad1)")
 		(uuid "9a52310d-af85-4a00-b042-fbbf292314f8")
 	)
 	(segment
@@ -60717,7 +60717,7 @@
 		(end 180.713 57.428)
 		(width 0.2)
 		(layer "F.Cu")
-		(net "Net-(U24-VSET)")
+		(net "Net-(U10-VSET)")
 		(uuid "213d02b7-2fe7-4300-a4eb-c45409fa02ec")
 	)
 	(segment
@@ -60725,7 +60725,7 @@
 		(end 180.985 57.7)
 		(width 0.2)
 		(layer "F.Cu")
-		(net "Net-(U24-VSET)")
+		(net "Net-(U10-VSET)")
 		(uuid "5358a571-b953-482e-819f-9e0d2ee4ca32")
 	)
 	(segment
@@ -60733,7 +60733,7 @@
 		(end 180.713 56.8)
 		(width 0.2)
 		(layer "F.Cu")
-		(net "Net-(U24-VSET)")
+		(net "Net-(U10-VSET)")
 		(uuid "952904b0-8ecc-41e5-bd67-cb8bfa592604")
 	)
 	(segment
@@ -61177,7 +61177,7 @@
 		(end 112.1701 131.3726)
 		(width 0.2)
 		(layer "F.Cu")
-		(net "Net-(C25-Pad2)")
+		(net "Net-(C60-Pad2)")
 		(uuid "0dde5a40-56e2-4849-9664-bf387f23609a")
 	)
 	(segment
@@ -61185,7 +61185,7 @@
 		(end 112.1701 129.975)
 		(width 0.2)
 		(layer "F.Cu")
-		(net "Net-(C25-Pad2)")
+		(net "Net-(C60-Pad2)")
 		(uuid "297defc5-34e0-4bef-8a3d-ccc6c7e58b61")
 	)
 	(segment
@@ -61193,7 +61193,7 @@
 		(end 111.1951 129.975)
 		(width 0.2)
 		(layer "F.Cu")
-		(net "Net-(C25-Pad2)")
+		(net "Net-(C60-Pad2)")
 		(uuid "4ae52bf3-987a-44da-a79a-d13516a86ebc")
 	)
 	(segment
@@ -61219,7 +61219,7 @@
 		(end 182.285 64.132)
 		(width 0.25)
 		(layer "F.Cu")
-		(net "Net-(U24-INLO)")
+		(net "Net-(U10-INLO)")
 		(uuid "9d848528-c5fb-4ba5-a491-ef6f1535d295")
 	)
 	(segment
@@ -61227,7 +61227,7 @@
 		(end 181.635 63.1)
 		(width 0.25)
 		(layer "F.Cu")
-		(net "Net-(U24-INLO)")
+		(net "Net-(U10-INLO)")
 		(uuid "d37e5767-2e2e-4861-88ec-d9229db52d9a")
 	)
 	(segment
@@ -61235,7 +61235,7 @@
 		(end 182.285 63.75)
 		(width 0.25)
 		(layer "F.Cu")
-		(net "Net-(U24-INLO)")
+		(net "Net-(U10-INLO)")
 		(uuid "e9625f93-b23f-41df-bd69-63966c128f2b")
 	)
 	(segment
@@ -61243,7 +61243,7 @@
 		(end 109.1201 131.425)
 		(width 0.2)
 		(layer "F.Cu")
-		(net "Net-(U5-CLPF)")
+		(net "Net-(U14-CLPF)")
 		(uuid "22bffbfc-daf9-47c7-b26d-eb8b19b7b6bd")
 	)
 	(segment
@@ -61251,7 +61251,7 @@
 		(end 109.8951 132.199999)
 		(width 0.2)
 		(layer "F.Cu")
-		(net "Net-(U5-CLPF)")
+		(net "Net-(U14-CLPF)")
 		(uuid "40bc13b3-ba32-4d24-b7de-2213f441bc74")
 	)
 	(segment
@@ -61259,7 +61259,7 @@
 		(end 108.6951 131.425)
 		(width 0.2)
 		(layer "F.Cu")
-		(net "Net-(U5-CLPF)")
+		(net "Net-(U14-CLPF)")
 		(uuid "f81773c8-7c09-42ce-9914-b7f78e5108c9")
 	)
 	(segment
@@ -61953,7 +61953,7 @@
 		(end 149.781 71.7279)
 		(width 0.2)
 		(layer "F.Cu")
-		(net "Net-(U3-CURRENT_MIRROR)")
+		(net "Net-(U4-CURRENT_MIRROR)")
 		(uuid "9dc2fddf-449a-4297-ab29-d29368e5f966")
 	)
 	(segment
@@ -61961,7 +61961,7 @@
 		(end 148.7525 71.3535)
 		(width 0.2)
 		(layer "F.Cu")
-		(net "Net-(U3-CURRENT_MIRROR)")
+		(net "Net-(U4-CURRENT_MIRROR)")
 		(uuid "b0e3ec8b-45a4-40b7-a1b9-18023a647e02")
 	)
 	(segment
@@ -61969,7 +61969,7 @@
 		(end 147.7235 70.979)
 		(width 0.2)
 		(layer "F.Cu")
-		(net "Net-(U3-CURRENT_MIRROR)")
+		(net "Net-(U4-CURRENT_MIRROR)")
 		(uuid "be47a1a9-3d1e-44d6-a36c-1b3d8e03e575")
 	)
 	(segment
@@ -61977,7 +61977,7 @@
 		(end 148.3865 72.359)
 		(width 0.2)
 		(layer "F.Cu")
-		(net "Net-(U3-CURRENT_MIRROR)")
+		(net "Net-(U4-CURRENT_MIRROR)")
 		(uuid "c4a4c5c3-619f-4d71-b26f-14445f7f8c41")
 	)
 	(segment
@@ -62121,7 +62121,7 @@
 		(end 138.895 75.885)
 		(width 0.2)
 		(layer "F.Cu")
-		(net "Net-(U2-V3)")
+		(net "Net-(U3-V3)")
 		(uuid "25d22524-5138-4cd9-b73f-9332b7515517")
 	)
 	(segment
@@ -62129,7 +62129,7 @@
 		(end 139.28 76.27)
 		(width 0.2)
 		(layer "F.Cu")
-		(net "Net-(U2-V3)")
+		(net "Net-(U3-V3)")
 		(uuid "bf37e42d-a2b9-41a4-b574-ea647c0610ba")
 	)
 	(segment
@@ -62372,7 +62372,7 @@
 		(end 117.365001 88.899998)
 		(width 0.22)
 		(layer "F.Cu")
-		(net "Net-(C33-Pad2)")
+		(net "Net-(C2-Pad2)")
 		(uuid "ffb8a392-4709-4872-b38a-a4967999eca2")
 	)
 	(segment
@@ -62380,7 +62380,7 @@
 		(end 112.1701 135.575)
 		(width 0.2)
 		(layer "F.Cu")
-		(net "Net-(U5-TADJ)")
+		(net "Net-(U14-TADJ)")
 		(uuid "4cd1104c-a45e-44cc-b2eb-3aee846e8e23")
 	)
 	(segment
@@ -62388,7 +62388,7 @@
 		(end 112.7951 136.2)
 		(width 0.2)
 		(layer "F.Cu")
-		(net "Net-(U5-TADJ)")
+		(net "Net-(U14-TADJ)")
 		(uuid "5bcc4cd6-1fe2-4516-bcc0-6d2211cce2af")
 	)
 	(segment
@@ -62396,7 +62396,7 @@
 		(end 112.7951 136.375)
 		(width 0.2)
 		(layer "F.Cu")
-		(net "Net-(U5-TADJ)")
+		(net "Net-(U14-TADJ)")
 		(uuid "dd5f73d9-e1fa-4d86-bdfc-b555dc64b836")
 	)
 	(segment
@@ -62559,7 +62559,7 @@
 		(end 193.9124 60.275)
 		(width 0.2)
 		(layer "F.Cu")
-		(net "Net-(C27-Pad2)")
+		(net "Net-(C44-Pad2)")
 		(uuid "5a6500fc-d024-40dd-869c-911533bc6e34")
 	)
 	(segment
@@ -62567,7 +62567,7 @@
 		(end 195.31 60.275)
 		(width 0.2)
 		(layer "F.Cu")
-		(net "Net-(C27-Pad2)")
+		(net "Net-(C44-Pad2)")
 		(uuid "c728e205-5147-4694-8b0b-c7310cd02949")
 	)
 	(segment
@@ -62575,7 +62575,7 @@
 		(end 195.31 59.3)
 		(width 0.2)
 		(layer "F.Cu")
-		(net "Net-(C27-Pad2)")
+		(net "Net-(C44-Pad2)")
 		(uuid "d23daadb-4ab0-408e-97af-819c1ed577e7")
 	)
 	(segment
@@ -62583,7 +62583,7 @@
 		(end 193.86 56.8)
 		(width 0.2)
 		(layer "F.Cu")
-		(net "Net-(U23-CLPF)")
+		(net "Net-(U11-CLPF)")
 		(uuid "a033a558-6a3c-4e8c-aa5f-66da4a8fb071")
 	)
 	(segment
@@ -62591,7 +62591,7 @@
 		(end 193.86 57.225)
 		(width 0.2)
 		(layer "F.Cu")
-		(net "Net-(U23-CLPF)")
+		(net "Net-(U11-CLPF)")
 		(uuid "d5171e4e-53b8-4ccb-8f7b-50c6211a78ac")
 	)
 	(segment
@@ -62599,7 +62599,7 @@
 		(end 193.085 58)
 		(width 0.2)
 		(layer "F.Cu")
-		(net "Net-(U23-CLPF)")
+		(net "Net-(U11-CLPF)")
 		(uuid "f2b62fdd-bae2-48b8-94af-7259545a8712")
 	)
 	(segment
@@ -62671,7 +62671,7 @@
 		(end 191.513 57.428)
 		(width 0.2)
 		(layer "F.Cu")
-		(net "Net-(U23-VSET)")
+		(net "Net-(U11-VSET)")
 		(uuid "72a371cd-4952-47f4-aa15-71b8fbc3e6e2")
 	)
 	(segment
@@ -62679,7 +62679,7 @@
 		(end 191.785 57.7)
 		(width 0.2)
 		(layer "F.Cu")
-		(net "Net-(U23-VSET)")
+		(net "Net-(U11-VSET)")
 		(uuid "c3aebe3e-5035-4d69-a507-1ee9e8aab406")
 	)
 	(segment
@@ -62687,7 +62687,7 @@
 		(end 191.513 56.8)
 		(width 0.2)
 		(layer "F.Cu")
-		(net "Net-(U23-VSET)")
+		(net "Net-(U11-VSET)")
 		(uuid "ee67ab33-7d8b-42ae-b775-226cc4b7d249")
 	)
 	(segment
@@ -62695,7 +62695,7 @@
 		(end 188.91 60.9)
 		(width 0.2)
 		(layer "F.Cu")
-		(net "Net-(U23-TADJ)")
+		(net "Net-(U11-TADJ)")
 		(uuid "05771119-bb7f-404c-8dcb-c5c3657e7a3b")
 	)
 	(segment
@@ -62703,7 +62703,7 @@
 		(end 189.085 60.9)
 		(width 0.2)
 		(layer "F.Cu")
-		(net "Net-(U23-TADJ)")
+		(net "Net-(U11-TADJ)")
 		(uuid "23eaa9d9-1fd3-4c73-bbe7-1c8cddfbde3b")
 	)
 	(segment
@@ -62711,7 +62711,7 @@
 		(end 189.71 60.275)
 		(width 0.2)
 		(layer "F.Cu")
-		(net "Net-(U23-TADJ)")
+		(net "Net-(U11-TADJ)")
 		(uuid "aa174d5e-0643-4557-8413-d9ae3b408c44")
 	)
 	(segment
@@ -62719,7 +62719,7 @@
 		(end 188.85 63.5)
 		(width 0.2)
 		(layer "F.Cu")
-		(net "Net-(U23-TEMP)")
+		(net "Net-(U11-TEMP)")
 		(uuid "5b23ef10-1362-4792-8e7e-72260425b000")
 	)
 	(segment
@@ -62727,7 +62727,7 @@
 		(end 190.535 63.5)
 		(width 0.2)
 		(layer "F.Cu")
-		(net "Net-(U23-TEMP)")
+		(net "Net-(U11-TEMP)")
 		(uuid "679bcce8-641d-4e22-9dec-9f2b256b73c2")
 	)
 	(segment
@@ -62735,7 +62735,7 @@
 		(end 191.135 62.9)
 		(width 0.2)
 		(layer "F.Cu")
-		(net "Net-(U23-TEMP)")
+		(net "Net-(U11-TEMP)")
 		(uuid "a9b62d54-a47a-47f6-8287-e0f7ec97d2f4")
 	)
 	(segment
@@ -62761,7 +62761,7 @@
 		(end 193.085 64.132)
 		(width 0.25)
 		(layer "F.Cu")
-		(net "Net-(U23-INLO)")
+		(net "Net-(U11-INLO)")
 		(uuid "342502d2-2876-4b61-9aaa-b1011921e3fc")
 	)
 	(segment
@@ -62769,7 +62769,7 @@
 		(end 193.085 63.75)
 		(width 0.25)
 		(layer "F.Cu")
-		(net "Net-(U23-INLO)")
+		(net "Net-(U11-INLO)")
 		(uuid "a1087e70-84b0-4523-a14f-5e48ef86bc54")
 	)
 	(segment
@@ -62777,7 +62777,7 @@
 		(end 192.435 63.1)
 		(width 0.25)
 		(layer "F.Cu")
-		(net "Net-(U23-INLO)")
+		(net "Net-(U11-INLO)")
 		(uuid "ebd2e23d-4860-4db0-a36f-a91e699eed83")
 	)
 	(segment
@@ -62873,7 +62873,7 @@
 		(end 115.395112 134.75)
 		(width 0.2)
 		(layer "F.Cu")
-		(net "Net-(U5-TEMP)")
+		(net "Net-(U14-TEMP)")
 		(uuid "a14ab7d3-8746-48c2-8436-d6cdfcf2ff72")
 	)
 	(segment
@@ -62881,7 +62881,7 @@
 		(end 114.795112 134.15)
 		(width 0.2)
 		(layer "F.Cu")
-		(net "Net-(U5-TEMP)")
+		(net "Net-(U14-TEMP)")
 		(uuid "a30f4ec0-6020-4e97-9383-b71016c6a8f4")
 	)
 	(segment
@@ -62889,7 +62889,7 @@
 		(end 115.395112 136.435)
 		(width 0.2)
 		(layer "F.Cu")
-		(net "Net-(U5-TEMP)")
+		(net "Net-(U14-TEMP)")
 		(uuid "fdc6fcd7-003e-4983-a909-a6b2c7550c6a")
 	)
 	(segment
@@ -63012,7 +63012,7 @@
 		(end 183.06 57.225)
 		(width 0.2)
 		(layer "F.Cu")
-		(net "Net-(U24-CLPF)")
+		(net "Net-(U10-CLPF)")
 		(uuid "6ce87393-c5de-412a-b5cd-bf9366b731d4")
 	)
 	(segment
@@ -63020,7 +63020,7 @@
 		(end 182.285 58)
 		(width 0.2)
 		(layer "F.Cu")
-		(net "Net-(U24-CLPF)")
+		(net "Net-(U10-CLPF)")
 		(uuid "99e06ef5-06da-4e5f-9229-b96f8234c612")
 	)
 	(segment
@@ -63028,7 +63028,7 @@
 		(end 183.06 56.8)
 		(width 0.2)
 		(layer "F.Cu")
-		(net "Net-(U24-CLPF)")
+		(net "Net-(U10-CLPF)")
 		(uuid "c4a1d0c0-7e61-42f1-b238-a405c14d8433")
 	)
 	(segment
@@ -63036,7 +63036,7 @@
 		(end 140.97 74)
 		(width 0.2)
 		(layer "F.Cu")
-		(net "Net-(U2-V1)")
+		(net "Net-(U3-V1)")
 		(uuid "211b2829-b0de-452e-9080-2bc7b109e646")
 	)
 	(segment
@@ -63044,7 +63044,7 @@
 		(end 141.82 76.27)
 		(width 0.2)
 		(layer "F.Cu")
-		(net "Net-(U2-V1)")
+		(net "Net-(U3-V1)")
 		(uuid "6f3468d1-b2ba-4703-b154-c91198068b50")
 	)
 	(segment
@@ -63052,7 +63052,7 @@
 		(end 141.82 74.85)
 		(width 0.2)
 		(layer "F.Cu")
-		(net "Net-(U2-V1)")
+		(net "Net-(U3-V1)")
 		(uuid "a4bd5b8d-c431-4c08-9e7a-1358a6c69f72")
 	)
 	(segment
@@ -63116,7 +63116,7 @@
 		(end 109.3231 133.771999)
 		(width 0.2)
 		(layer "F.Cu")
-		(net "Net-(U5-VSET)")
+		(net "Net-(U14-VSET)")
 		(uuid "245e6507-6277-4596-99c7-9326cf4d8448")
 	)
 	(segment
@@ -63124,7 +63124,7 @@
 		(end 108.6951 133.771999)
 		(width 0.2)
 		(layer "F.Cu")
-		(net "Net-(U5-VSET)")
+		(net "Net-(U14-VSET)")
 		(uuid "2e276d86-150a-4654-8d00-853eb77a2266")
 	)
 	(segment
@@ -63132,7 +63132,7 @@
 		(end 109.5951 133.5)
 		(width 0.2)
 		(layer "F.Cu")
-		(net "Net-(U5-VSET)")
+		(net "Net-(U14-VSET)")
 		(uuid "f780c0c0-fb9b-4ed1-b2e3-5cd0aaca4f78")
 	)
 	(segment
@@ -63167,7 +63167,7 @@
 		(end 156.6033 130.229999)
 		(width 0.2)
 		(layer "F.Cu")
-		(net "Net-(U15-V6)")
+		(net "Net-(U16-V6)")
 		(uuid "7b7a7e7d-b7ea-41ed-a81c-a23cbe928e36")
 	)
 	(segment
@@ -63175,7 +63175,7 @@
 		(end 155.7533 132.5)
 		(width 0.2)
 		(layer "F.Cu")
-		(net "Net-(U15-V6)")
+		(net "Net-(U16-V6)")
 		(uuid "a49a97fc-db8e-4924-a8ec-0bde68990e8d")
 	)
 	(segment
@@ -63183,7 +63183,7 @@
 		(end 156.6033 131.65)
 		(width 0.2)
 		(layer "F.Cu")
-		(net "Net-(U15-V6)")
+		(net "Net-(U16-V6)")
 		(uuid "c740d391-9fe3-47c6-81c7-4a8691e4c8b0")
 	)
 	(segment
@@ -63255,7 +63255,7 @@
 		(end 152.6783 131.384999)
 		(width 0.2)
 		(layer "F.Cu")
-		(net "Net-(U15-V2)")
+		(net "Net-(U16-V2)")
 		(uuid "4ba7d738-0240-46bd-a243-a6d7a90bdfc7")
 	)
 	(segment
@@ -63263,7 +63263,7 @@
 		(end 151.5233 130.229999)
 		(width 0.2)
 		(layer "F.Cu")
-		(net "Net-(U15-V2)")
+		(net "Net-(U16-V2)")
 		(uuid "7626086c-27c1-46d3-bcc6-70b7dfdc33dd")
 	)
 	(segment
@@ -63435,7 +63435,7 @@
 		(end 152.7933 130.229999)
 		(width 0.2)
 		(layer "F.Cu")
-		(net "Net-(U15-V3)")
+		(net "Net-(U16-V3)")
 		(uuid "2859e605-a95b-4946-a2b5-f9846a58ef37")
 	)
 	(segment
@@ -63443,7 +63443,7 @@
 		(end 153.1783 130.615)
 		(width 0.2)
 		(layer "F.Cu")
-		(net "Net-(U15-V3)")
+		(net "Net-(U16-V3)")
 		(uuid "9587af6c-4c0c-42da-a266-992e578c1d9b")
 	)
 	(segment
@@ -63459,7 +63459,7 @@
 		(end 153.6783 130.615)
 		(width 0.2)
 		(layer "F.Cu")
-		(net "Net-(U15-V4)")
+		(net "Net-(U16-V4)")
 		(uuid "63433847-ff75-4f61-a780-495972b61555")
 	)
 	(segment
@@ -63467,7 +63467,7 @@
 		(end 154.0633 130.229999)
 		(width 0.2)
 		(layer "F.Cu")
-		(net "Net-(U15-V4)")
+		(net "Net-(U16-V4)")
 		(uuid "90741a4e-9ce9-42a8-9e0c-545787e74551")
 	)
 	(segment
@@ -63851,7 +63851,7 @@
 		(end 150.2533 130.229999)
 		(width 0.2)
 		(layer "F.Cu")
-		(net "Net-(U15-V1)")
+		(net "Net-(U16-V1)")
 		(uuid "00d17408-22a0-41b3-afdc-c596c71eeff0")
 	)
 	(segment
@@ -63859,7 +63859,7 @@
 		(end 150.2533 131.65)
 		(width 0.2)
 		(layer "F.Cu")
-		(net "Net-(U15-V1)")
+		(net "Net-(U16-V1)")
 		(uuid "18ac2a7e-6ca0-421d-96d5-ce62002182cb")
 	)
 	(segment
@@ -63867,7 +63867,7 @@
 		(end 151.1033 132.5)
 		(width 0.2)
 		(layer "F.Cu")
-		(net "Net-(U15-V1)")
+		(net "Net-(U16-V1)")
 		(uuid "9b07baad-0c19-4720-8efb-1c4d5ce3bfd9")
 	)
 	(segment
@@ -63875,7 +63875,7 @@
 		(end 166.3783 130.615)
 		(width 0.2)
 		(layer "F.Cu")
-		(net "Net-(U14-V4)")
+		(net "Net-(U15-V4)")
 		(uuid "3136eeb5-26ef-465a-b412-381722b81d6b")
 	)
 	(segment
@@ -63883,7 +63883,7 @@
 		(end 166.7633 130.229998)
 		(width 0.2)
 		(layer "F.Cu")
-		(net "Net-(U14-V4)")
+		(net "Net-(U15-V4)")
 		(uuid "62dafce3-8c13-43b4-b8ef-f87e4ac4f84c")
 	)
 	(segment
@@ -63910,7 +63910,7 @@
 		(width 0.6)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "Net-(D3-A1)")
+		(net "Net-(D7-A1)")
 		(uuid "4129cb05-f233-4208-9f13-fe1da65181a4")
 	)
 	(segment
@@ -63919,7 +63919,7 @@
 		(width 1.12)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.03)
-		(net "Net-(D3-A1)")
+		(net "Net-(D7-A1)")
 		(uuid "d26a4de5-52fe-4a42-bbf3-09beed15a16c")
 	)
 	(segment
@@ -63972,7 +63972,7 @@
 		(end 137.895 75.115)
 		(width 0.2)
 		(layer "F.Cu")
-		(net "Net-(U2-V5)")
+		(net "Net-(U3-V5)")
 		(uuid "20d68bc9-ed55-4ef5-9692-87a6adc71fb5")
 	)
 	(segment
@@ -63980,7 +63980,7 @@
 		(end 136.74 76.27)
 		(width 0.2)
 		(layer "F.Cu")
-		(net "Net-(U2-V5)")
+		(net "Net-(U3-V5)")
 		(uuid "e490e2b8-cf1c-4163-ba70-29d14726e93d")
 	)
 	(segment
@@ -64577,7 +64577,7 @@
 		(end 114.9951 132.85)
 		(width 0.25)
 		(layer "F.Cu")
-		(net "Net-(U5-INLO)")
+		(net "Net-(U14-INLO)")
 		(uuid "5769d1b3-b35d-4255-ad1d-34be178697be")
 	)
 	(segment
@@ -64585,7 +64585,7 @@
 		(end 115.6451 132.199999)
 		(width 0.25)
 		(layer "F.Cu")
-		(net "Net-(U5-INLO)")
+		(net "Net-(U14-INLO)")
 		(uuid "8434b51c-594f-4d07-ac06-965f7c19740f")
 	)
 	(segment
@@ -64593,7 +64593,7 @@
 		(end 116.0271 132.199999)
 		(width 0.25)
 		(layer "F.Cu")
-		(net "Net-(U5-INLO)")
+		(net "Net-(U14-INLO)")
 		(uuid "d59b243a-9b80-45e6-9fdc-8000e27e0a2a")
 	)
 	(segment
@@ -64601,7 +64601,7 @@
 		(end 155.3333 130.229999)
 		(width 0.2)
 		(layer "F.Cu")
-		(net "Net-(U15-V5)")
+		(net "Net-(U16-V5)")
 		(uuid "10e324c6-7ee0-4386-88e7-782fc0574faa")
 	)
 	(segment
@@ -64609,7 +64609,7 @@
 		(end 154.1783 131.384999)
 		(width 0.2)
 		(layer "F.Cu")
-		(net "Net-(U15-V5)")
+		(net "Net-(U16-V5)")
 		(uuid "c01682e3-13a5-40d3-8ebe-62a1ecdcd201")
 	)
 	(segment
@@ -64617,7 +64617,7 @@
 		(end 178.11 59.625)
 		(width 0.2)
 		(layer "F.Cu")
-		(net "Net-(U24-VPSO)")
+		(net "Net-(U10-VPSO)")
 		(uuid "558b6a4d-5620-42e3-a069-3a79f364765a")
 	)
 	(segment
@@ -64625,7 +64625,7 @@
 		(end 178.11 58.65)
 		(width 0.2)
 		(layer "F.Cu")
-		(net "Net-(U24-VPSO)")
+		(net "Net-(U10-VPSO)")
 		(uuid "8280cafd-5092-41c4-a815-44e186386250")
 	)
 	(segment
@@ -64842,7 +64842,7 @@
 		(end 168.0333 130.229998)
 		(width 0.2)
 		(layer "F.Cu")
-		(net "Net-(U14-V5)")
+		(net "Net-(U15-V5)")
 		(uuid "0c168b07-288a-4724-9cfd-0403ee57acb7")
 	)
 	(segment
@@ -64850,7 +64850,7 @@
 		(end 166.8783 131.384999)
 		(width 0.2)
 		(layer "F.Cu")
-		(net "Net-(U14-V5)")
+		(net "Net-(U15-V5)")
 		(uuid "10c67ce6-2550-4fff-9c1a-885300d95af8")
 	)
 	(segment
@@ -64858,7 +64858,7 @@
 		(end 165.4933 130.229998)
 		(width 0.2)
 		(layer "F.Cu")
-		(net "Net-(U14-V3)")
+		(net "Net-(U15-V3)")
 		(uuid "812aea5e-3259-4d49-8e50-d00639e0edd6")
 	)
 	(segment
@@ -64866,7 +64866,7 @@
 		(end 165.8783 130.615)
 		(width 0.2)
 		(layer "F.Cu")
-		(net "Net-(U14-V3)")
+		(net "Net-(U15-V3)")
 		(uuid "9e26e8dd-9dc2-4d53-98c6-a10711b4f358")
 	)
 	(segment
@@ -64874,7 +64874,7 @@
 		(end 165.3783 131.384999)
 		(width 0.2)
 		(layer "F.Cu")
-		(net "Net-(U14-V2)")
+		(net "Net-(U15-V2)")
 		(uuid "a5a0bfe1-12ec-4cad-a411-c28a5f0a3969")
 	)
 	(segment
@@ -64882,7 +64882,7 @@
 		(end 164.2233 130.229998)
 		(width 0.2)
 		(layer "F.Cu")
-		(net "Net-(U14-V2)")
+		(net "Net-(U15-V2)")
 		(uuid "c506b301-3917-480c-bdc9-a48073950c4e")
 	)
 	(segment
@@ -65003,7 +65003,7 @@
 		(end 110.5451 136.375)
 		(width 0.2)
 		(layer "F.Cu")
-		(net "Net-(U5-VPSO)")
+		(net "Net-(U14-VPSO)")
 		(uuid "0c3fdff5-eea5-425a-b92e-1435802d4128")
 	)
 	(segment
@@ -65011,7 +65011,7 @@
 		(end 111.5201 136.375)
 		(width 0.2)
 		(layer "F.Cu")
-		(net "Net-(U5-VPSO)")
+		(net "Net-(U14-VPSO)")
 		(uuid "caf43622-8aae-458f-8bf6-09408c79134c")
 	)
 	(segment
@@ -65028,7 +65028,7 @@
 		(end 178.11 60.9)
 		(width 0.2)
 		(layer "F.Cu")
-		(net "Net-(U24-TADJ)")
+		(net "Net-(U10-TADJ)")
 		(uuid "41098ae3-e375-4c34-a4ef-bbe0e3c721ee")
 	)
 	(segment
@@ -65036,7 +65036,7 @@
 		(end 178.91 60.275)
 		(width 0.2)
 		(layer "F.Cu")
-		(net "Net-(U24-TADJ)")
+		(net "Net-(U10-TADJ)")
 		(uuid "5518e7e9-1adc-49ff-bcd3-7b0de8c2ab41")
 	)
 	(segment
@@ -65044,7 +65044,7 @@
 		(end 178.285 60.9)
 		(width 0.2)
 		(layer "F.Cu")
-		(net "Net-(U24-TADJ)")
+		(net "Net-(U10-TADJ)")
 		(uuid "acce5c43-6d8a-4bca-998f-db2f79824121")
 	)
 	(segment
@@ -65052,7 +65052,7 @@
 		(end 180.335 62.9)
 		(width 0.2)
 		(layer "F.Cu")
-		(net "Net-(U24-TEMP)")
+		(net "Net-(U10-TEMP)")
 		(uuid "afcc4f06-dc7e-478f-b60e-faef89167bac")
 	)
 	(segment
@@ -65060,7 +65060,7 @@
 		(end 178.05 63.5)
 		(width 0.2)
 		(layer "F.Cu")
-		(net "Net-(U24-TEMP)")
+		(net "Net-(U10-TEMP)")
 		(uuid "db80d9ad-202d-4fbc-8441-6d738f15b457")
 	)
 	(segment
@@ -65068,7 +65068,7 @@
 		(end 179.735 63.5)
 		(width 0.2)
 		(layer "F.Cu")
-		(net "Net-(U24-TEMP)")
+		(net "Net-(U10-TEMP)")
 		(uuid "dfd3c49c-6151-4a7a-b245-9241e9aa02b7")
 	)
 	(segment
@@ -65076,7 +65076,7 @@
 		(end 139.395 75.115)
 		(width 0.2)
 		(layer "F.Cu")
-		(net "Net-(U2-V2)")
+		(net "Net-(U3-V2)")
 		(uuid "4c440fd9-9b3e-4ca6-92a4-497dea742829")
 	)
 	(segment
@@ -65084,7 +65084,7 @@
 		(end 140.55 76.27)
 		(width 0.2)
 		(layer "F.Cu")
-		(net "Net-(U2-V2)")
+		(net "Net-(U3-V2)")
 		(uuid "8b0a8e2e-c35e-418a-94af-07b6927f3777")
 	)
 	(zone

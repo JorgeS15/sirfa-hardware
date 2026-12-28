@@ -63,14 +63,14 @@
  (condition "A.NetName == '/TX Chain/Synthesizer/P11' || A.NetName == '/TX Chain/Synthesizer/P12'")
  (constraint track_width (min 0.2mm) (opt 1.17mm) (max 1.17mm)))
 
-# Exceptions: short supply links around U1 and the 5V_DET links to C31 and C112, kept away from the RF lines.
+# Exceptions: short supply links around U1 and the 5V_DET links to C48 and C41, kept away from the RF lines.
 (rule "B.Cu GND only"
  (layer "B.Cu")
  (condition "A.NetName != 'GND' && A.NetName != '3V3_SYN' && A.NetName != '5V_VCO' && A.NetName != '5V_DET' && A.NetName != 'Net-(U1-VCC_LDO_3V)'")
  (constraint disallow track via zone))
 (rule "Loop filter - signal clearance"
  (layer "F.Cu")
- (condition "(A.NetName == 'Net-(U1-CPOUT)' || A.NetName == 'Net-(U1-VTUNE)' || A.NetName == 'Net-(R11-Pad1)' || A.NetName == 'Net-(C32-Pad2)' || A.NetName == 'Net-(C33-Pad2)') && (B.NetName == 'SYN_SCLK' || B.NetName == 'SYN_MUXOUT' || B.NetName == 'SYN_CE' || B.NetName == 'SYN_*' || B.NetName == 'Net-(XTAL1-OUTPUT)' || B.NetName == 'Net-(J*-In)' || B.hasNetclass('RF_50') || B.hasNetclass('RF_DIFF')) && !A.intersectsCourtyard('U1')")
+ (condition "(A.NetName == 'Net-(U1-CPOUT)' || A.NetName == 'Net-(U1-VTUNE)' || A.NetName == 'Net-(R1-Pad1)' || A.NetName == 'Net-(C1-Pad2)' || A.NetName == 'Net-(C2-Pad2)') && (B.NetName == 'SYN_SCLK' || B.NetName == 'SYN_MUXOUT' || B.NetName == 'SYN_CE' || B.NetName == 'SYN_*' || B.NetName == 'Net-(XTAL1-OUTPUT)' || B.NetName == 'Net-(J*-In)' || B.hasNetclass('RF_50') || B.hasNetclass('RF_DIFF')) && !A.intersectsCourtyard('U1')")
  (constraint clearance (min 0.75mm)))
 
 

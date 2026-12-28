@@ -7,7 +7,7 @@
 	(title_block
 		(title "System of Interrogation via RF for Authentication")
 		(date "2026-12-28")
-		(rev "0.25")
+		(rev "0.26")
 		(company "University of Leiria e Oeste - School of Technology and Management")
 		(comment 1 "BSc in Electrical and Computer Engineering")
 		(comment 2 "Jorge Santos")
@@ -1911,7 +1911,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "2b5ee2cc-42d7-485d-9b4e-365a8f2dc725")
-		(property "Reference" "C47"
+		(property "Reference" "C30"
 			(at 81.28 50.8 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1973,11 +1973,11 @@
 		(instances
 			(project "SIRFA_RF"
 				(path "/d919106d-9758-4d74-9133-dc92fb12733b/5ad4870f-0167-4b81-9d08-991e153d652c/9790255f-2dc7-4cfe-b685-230a65e7ea33"
-					(reference "C74")
+					(reference "C57")
 					(unit 1)
 				)
 				(path "/d919106d-9758-4d74-9133-dc92fb12733b/b6a8fbbb-1b49-4415-9369-9b4436f8291d/07add5ed-0afa-45a1-ac76-af58932d45b2"
-					(reference "C47")
+					(reference "C30")
 					(unit 1)
 				)
 			)
@@ -1994,7 +1994,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "59c540bf-1f65-4438-a5a1-51009d93cf45")
-		(property "Reference" "C43"
+		(property "Reference" "C26"
 			(at 182.88 76.1999 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2058,11 +2058,11 @@
 		(instances
 			(project "SIRFA_RF"
 				(path "/d919106d-9758-4d74-9133-dc92fb12733b/5ad4870f-0167-4b81-9d08-991e153d652c/9790255f-2dc7-4cfe-b685-230a65e7ea33"
-					(reference "C76")
+					(reference "C53")
 					(unit 1)
 				)
 				(path "/d919106d-9758-4d74-9133-dc92fb12733b/b6a8fbbb-1b49-4415-9369-9b4436f8291d/07add5ed-0afa-45a1-ac76-af58932d45b2"
-					(reference "C43")
+					(reference "C26")
 					(unit 1)
 				)
 			)
@@ -2081,7 +2081,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "77d64345-bddd-46c3-aed6-5789478016aa")
-		(property "Reference" "C42"
+		(property "Reference" "C25"
 			(at 67.31 69.85 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2143,11 +2143,11 @@
 		(instances
 			(project "SIRFA_RF"
 				(path "/d919106d-9758-4d74-9133-dc92fb12733b/5ad4870f-0167-4b81-9d08-991e153d652c/9790255f-2dc7-4cfe-b685-230a65e7ea33"
-					(reference "C72")
+					(reference "C52")
 					(unit 1)
 				)
 				(path "/d919106d-9758-4d74-9133-dc92fb12733b/b6a8fbbb-1b49-4415-9369-9b4436f8291d/07add5ed-0afa-45a1-ac76-af58932d45b2"
-					(reference "C42")
+					(reference "C25")
 					(unit 1)
 				)
 			)
@@ -2166,7 +2166,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "80e14e9e-e74c-46f4-ae74-48efafd9d4b4")
-		(property "Reference" "C44"
+		(property "Reference" "C27"
 			(at 190.5 49.53 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2228,11 +2228,11 @@
 		(instances
 			(project "SIRFA_RF"
 				(path "/d919106d-9758-4d74-9133-dc92fb12733b/5ad4870f-0167-4b81-9d08-991e153d652c/9790255f-2dc7-4cfe-b685-230a65e7ea33"
-					(reference "C78")
+					(reference "C54")
 					(unit 1)
 				)
 				(path "/d919106d-9758-4d74-9133-dc92fb12733b/b6a8fbbb-1b49-4415-9369-9b4436f8291d/07add5ed-0afa-45a1-ac76-af58932d45b2"
-					(reference "C44")
+					(reference "C27")
 					(unit 1)
 				)
 			)
@@ -2251,7 +2251,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "824a5575-9aa0-4030-9d88-82b446b2ce05")
-		(property "Reference" "R21"
+		(property "Reference" "R12"
 			(at 101.6 50.8 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2313,11 +2313,11 @@
 		(instances
 			(project "SIRFA_RF"
 				(path "/d919106d-9758-4d74-9133-dc92fb12733b/5ad4870f-0167-4b81-9d08-991e153d652c/9790255f-2dc7-4cfe-b685-230a65e7ea33"
-					(reference "R41")
+					(reference "R27")
 					(unit 1)
 				)
 				(path "/d919106d-9758-4d74-9133-dc92fb12733b/b6a8fbbb-1b49-4415-9369-9b4436f8291d/07add5ed-0afa-45a1-ac76-af58932d45b2"
-					(reference "R21")
+					(reference "R12")
 					(unit 1)
 				)
 			)
@@ -2499,7 +2499,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b7b382b9-758f-4d35-97d2-d6c1f34d4f3b")
-		(property "Reference" "C45"
+		(property "Reference" "C28"
 			(at 190.5 39.37 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2561,11 +2561,11 @@
 		(instances
 			(project "SIRFA_RF"
 				(path "/d919106d-9758-4d74-9133-dc92fb12733b/5ad4870f-0167-4b81-9d08-991e153d652c/9790255f-2dc7-4cfe-b685-230a65e7ea33"
-					(reference "C77")
+					(reference "C55")
 					(unit 1)
 				)
 				(path "/d919106d-9758-4d74-9133-dc92fb12733b/b6a8fbbb-1b49-4415-9369-9b4436f8291d/07add5ed-0afa-45a1-ac76-af58932d45b2"
-					(reference "C45")
+					(reference "C28")
 					(unit 1)
 				)
 			)
@@ -2582,7 +2582,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c0939117-b870-4b3d-9d1c-ff2f9a929f78")
-		(property "Reference" "C41"
+		(property "Reference" "C24"
 			(at 95.25 80.0099 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2646,11 +2646,11 @@
 		(instances
 			(project "SIRFA_RF"
 				(path "/d919106d-9758-4d74-9133-dc92fb12733b/5ad4870f-0167-4b81-9d08-991e153d652c/9790255f-2dc7-4cfe-b685-230a65e7ea33"
-					(reference "C75")
+					(reference "C51")
 					(unit 1)
 				)
 				(path "/d919106d-9758-4d74-9133-dc92fb12733b/b6a8fbbb-1b49-4415-9369-9b4436f8291d/07add5ed-0afa-45a1-ac76-af58932d45b2"
-					(reference "C41")
+					(reference "C24")
 					(unit 1)
 				)
 			)
@@ -2668,7 +2668,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c6b8ee0c-e896-4f4b-be36-b944a53c8f38")
-		(property "Reference" "C46"
+		(property "Reference" "C29"
 			(at 81.28 40.64 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2730,11 +2730,11 @@
 		(instances
 			(project "SIRFA_RF"
 				(path "/d919106d-9758-4d74-9133-dc92fb12733b/5ad4870f-0167-4b81-9d08-991e153d652c/9790255f-2dc7-4cfe-b685-230a65e7ea33"
-					(reference "C73")
+					(reference "C56")
 					(unit 1)
 				)
 				(path "/d919106d-9758-4d74-9133-dc92fb12733b/b6a8fbbb-1b49-4415-9369-9b4436f8291d/07add5ed-0afa-45a1-ac76-af58932d45b2"
-					(reference "C46")
+					(reference "C29")
 					(unit 1)
 				)
 			)
@@ -2752,7 +2752,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "d6d82530-3d2b-4d04-bf90-136b02b7c9d4")
-		(property "Reference" "U3"
+		(property "Reference" "U4"
 			(at 135.89 60.96 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2849,11 +2849,11 @@
 		(instances
 			(project "SIRFA_RF"
 				(path "/d919106d-9758-4d74-9133-dc92fb12733b/5ad4870f-0167-4b81-9d08-991e153d652c/9790255f-2dc7-4cfe-b685-230a65e7ea33"
-					(reference "U13")
+					(reference "U12")
 					(unit 1)
 				)
 				(path "/d919106d-9758-4d74-9133-dc92fb12733b/b6a8fbbb-1b49-4415-9369-9b4436f8291d/07add5ed-0afa-45a1-ac76-af58932d45b2"
-					(reference "U3")
+					(reference "U4")
 					(unit 1)
 				)
 			)

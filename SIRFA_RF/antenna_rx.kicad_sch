@@ -7,7 +7,7 @@
 	(title_block
 		(title "System of Interrogation via RF for Authentication")
 		(date "2026-12-28")
-		(rev "0.25")
+		(rev "0.26")
 		(company "University of Leiria e Oeste - School of Technology and Management")
 		(comment 1 "BSc in Electrical and Computer Engineering")
 		(comment 2 "Jorge Santos")
@@ -540,7 +540,7 @@
 		)
 		(uuid "1440b539-5153-4c1a-98f9-5548ebb9b7c5")
 	)
-	(text "DC block: C72, at the input of the next block (RX Amplifier)"
+	(text "DC block: C52, at the input of the next block (RX Amplifier)"
 		(exclude_from_sim no)
 		(at 118.62 125.73 0)
 		(effects
@@ -868,7 +868,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ceeba8e4-ada9-4813-9d70-83f9cc4a70f4")
-		(property "Reference" "D4"
+		(property "Reference" "D8"
 			(at 135.89 104.1399 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -932,7 +932,7 @@
 		(instances
 			(project "SIRFA_RF"
 				(path "/d919106d-9758-4d74-9133-dc92fb12733b/5ad4870f-0167-4b81-9d08-991e153d652c/d07b1708-6d4b-48a3-930a-c1ca53027562"
-					(reference "D4")
+					(reference "D8")
 					(unit 1)
 				)
 			)

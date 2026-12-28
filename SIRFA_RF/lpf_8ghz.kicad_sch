@@ -7,7 +7,7 @@
 	(title_block
 		(title "System of Interrogation via RF for Authentication")
 		(date "2026-12-28")
-		(rev "0.25")
+		(rev "0.26")
 		(company "University of Leiria e Oeste - School of Technology and Management")
 		(comment 1 "BSc in Electrical and Computer Engineering")
 		(comment 2 "Jorge Santos")
@@ -641,7 +641,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "50963e98-0149-49ef-b651-a9735b2e2769")
-		(property "Reference" "U22"
+		(property "Reference" "U5"
 			(at 137.16 82.55 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -711,11 +711,11 @@
 		(instances
 			(project "SIRFA_RF"
 				(path "/d919106d-9758-4d74-9133-dc92fb12733b/5ad4870f-0167-4b81-9d08-991e153d652c/507ac093-4f40-4cbd-aaa0-8476712b8187"
-					(reference "U20")
+					(reference "U17")
 					(unit 1)
 				)
 				(path "/d919106d-9758-4d74-9133-dc92fb12733b/b6a8fbbb-1b49-4415-9369-9b4436f8291d/fe0115bf-1325-4d06-b710-520bab95a138"
-					(reference "U22")
+					(reference "U5")
 					(unit 1)
 				)
 			)
@@ -816,7 +816,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "cf64ff49-f0a8-4221-a8a3-c7047acf3a9d")
-		(property "Reference" "C35"
+		(property "Reference" "C31"
 			(at 88.9 86.36 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -878,11 +878,11 @@
 		(instances
 			(project "SIRFA_RF"
 				(path "/d919106d-9758-4d74-9133-dc92fb12733b/5ad4870f-0167-4b81-9d08-991e153d652c/507ac093-4f40-4cbd-aaa0-8476712b8187"
-					(reference "C88")
+					(reference "C74")
 					(unit 1)
 				)
 				(path "/d919106d-9758-4d74-9133-dc92fb12733b/b6a8fbbb-1b49-4415-9369-9b4436f8291d/fe0115bf-1325-4d06-b710-520bab95a138"
-					(reference "C35")
+					(reference "C31")
 					(unit 1)
 				)
 			)
