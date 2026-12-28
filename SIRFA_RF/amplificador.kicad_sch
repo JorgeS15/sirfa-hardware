@@ -7,7 +7,7 @@
 	(title_block
 		(title "System of Interrogation via RF for Authentication")
 		(date "2026-12-28")
-		(rev "0.22")
+		(rev "0.23")
 		(company "University of Leiria e Oeste - School of Technology and Management")
 		(comment 1 "BSc in Electrical and Computer Engineering")
 		(comment 2 "Jorge Santos")
@@ -1043,7 +1043,7 @@
 		(effects
 			(font
 				(size 1.27 1.27)
-				(color 255 0 0 1)
+				(color 0 0 255 1)
 			)
 			(justify right)
 		)
@@ -1203,7 +1203,7 @@
 	)
 	(wire
 		(pts
-			(xy 64.77 76.2) (xy 69.85 76.2)
+			(xy 59.69 76.2) (xy 64.77 76.2)
 		)
 		(stroke
 			(width 0)
@@ -1303,7 +1303,7 @@
 	)
 	(wire
 		(pts
-			(xy 74.93 76.2) (xy 86.36 76.2)
+			(xy 69.85 76.2) (xy 86.36 76.2)
 		)
 		(stroke
 			(width 0)
@@ -1522,7 +1522,7 @@
 		(uuid "fffd3d79-d457-4748-b084-d3317769fde4")
 	)
 	(label "RF_AMP_IN_INT"
-		(at 77.47 76.2 0)
+		(at 71.12 76.2 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1533,7 +1533,7 @@
 	)
 	(hierarchical_label "RF_IN"
 		(shape input)
-		(at 64.77 76.2 180)
+		(at 59.69 76.2 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2070,7 +2070,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Small")
-		(at 72.39 76.2 90)
+		(at 67.31 76.2 90)
 		(mirror x)
 		(unit 1)
 		(body_style 1)
@@ -2082,7 +2082,7 @@
 		(fields_autoplaced yes)
 		(uuid "77d64345-bddd-46c3-aed6-5789478016aa")
 		(property "Reference" "C42"
-			(at 72.39 69.85 90)
+			(at 67.31 69.85 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2092,7 +2092,7 @@
 			)
 		)
 		(property "Value" "0.01uF"
-			(at 72.39 72.39 90)
+			(at 67.31 72.39 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2102,7 +2102,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric_Pad0.74x0.62mm_HandSolder"
-			(at 72.39 76.2 0)
+			(at 67.31 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2113,7 +2113,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 72.39 76.2 0)
+			(at 67.31 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2124,7 +2124,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 82.55 76.2 0)
+			(at 77.47 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

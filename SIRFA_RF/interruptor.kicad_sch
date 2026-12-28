@@ -7,7 +7,7 @@
 	(title_block
 		(title "System of Interrogation via RF for Authentication")
 		(date "2026-12-28")
-		(rev "0.22")
+		(rev "0.23")
 		(company "University of Leiria e Oeste - School of Technology and Management")
 		(comment 1 "BSc in Electrical and Computer Engineering")
 		(comment 2 "Jorge Santos")
@@ -479,7 +479,7 @@
 				(pin input line
 					(at 0 -2.54 0)
 					(length 7.62)
-					(name "VCRTL"
+					(name "VCTRL"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -6807,7 +6807,7 @@
 		)
 		(uuid "51456f86-581c-4180-9f8b-e93ccdd7f3b5")
 	)
-	(hierarchical_label "VCRTL"
+	(hierarchical_label "VCTRL"
 		(shape input)
 		(at 123.19 82.55 180)
 		(effects

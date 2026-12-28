@@ -10,7 +10,7 @@
 	(title_block
 		(title "System of Interrogation via RF for Authentication")
 		(date "2026-12-28")
-		(rev "0.22")
+		(rev "0.23")
 		(company "University of Leiria e Oeste - School of Technology and Management")
 		(comment 1 "BSc in Electrical and Computer Engineering")
 		(comment 2 "Jorge Santos")
@@ -5556,7 +5556,7 @@
 				)
 			)
 		)
-		(property "Value" "GND support"
+		(property "Value" "Header G - Support"
 			(at 1.27 4.92 0)
 			(layer "F.Fab")
 			(uuid "8587c44b-c3bd-4122-9123-5c1399eaf499")
@@ -5578,7 +5578,7 @@
 				)
 			)
 		)
-		(property "Description" "Mechanical support header between RF board and MB, all pins GND"
+		(property "Description" "Support: GND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -6159,7 +6159,7 @@
 				)
 			)
 		)
-		(property "Value" "J_D - mezzanine"
+		(property "Value" "Header D - TX attenuator"
 			(at 1.27 12.54 90)
 			(layer "F.Fab")
 			(uuid "ef25645b-766e-43a9-9783-bc2d344bcd78")
@@ -6181,7 +6181,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "TX attenuator: TX_ATT1 to TX_ATT6, 3V3_SYN"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -9326,7 +9326,7 @@
 				)
 			)
 		)
-		(property "Value" "J_E - mezzanine"
+		(property "Value" "Header E - RX switches"
 			(at 0 4.92 180)
 			(layer "F.Fab")
 			(uuid "165f3ea0-f952-428a-a9a0-aa0481dfbbf5")
@@ -9348,7 +9348,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "RX switches: FILT_SEL, 3V3_CTRL, -2V5"
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
@@ -12285,7 +12285,7 @@
 			(size 0.2548 0.655599)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "/FILT_SEL")
-			(pinfunction "VCRTL_10")
+			(pinfunction "VCTRL_10")
 			(pintype "input")
 			(uuid "84e45f22-23d8-447b-8f23-ee7b689fab50")
 		)
@@ -15900,7 +15900,7 @@
 				)
 			)
 		)
-		(property "Value" "J_G - mezzanine"
+		(property "Value" "Header F - RX detector"
 			(at 1.27 10 0)
 			(layer "F.Fab")
 			(uuid "6bca6cfc-658f-4317-b72c-4403975a0e95")
@@ -15922,7 +15922,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "RX detector: DET_RX, 5V_DET, 3V3_SYN"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -18863,7 +18863,7 @@
 				)
 			)
 		)
-		(property "Value" "J_G2 - mezzanine"
+		(property "Value" "Header I - RX attenuators"
 			(at 1.27 22.7 90)
 			(layer "F.Fab")
 			(uuid "6e03c2f3-a8ca-47a4-bcef-f411a8a9eb6f")
@@ -18885,7 +18885,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "RX attenuators: RX1_ATT1 to RX1_ATT6, RX2_ATT1 to RX2_ATT6, 6V_AMP"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -20505,7 +20505,7 @@
 			(size 0.2548 0.655599)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "/FILT_SEL")
-			(pinfunction "VCRTL_10")
+			(pinfunction "VCTRL_10")
 			(pintype "input")
 			(uuid "9c83b62d-4cbe-4f1c-8c3f-678d8e443fd4")
 		)
@@ -25018,7 +25018,7 @@
 				)
 			)
 		)
-		(property "Value" "3V3_CTRL + GND support"
+		(property "Value" "Header H - Support and supply"
 			(at 1.27 12.54 90)
 			(layer "F.Fab")
 			(uuid "187ad1dd-50a5-41ae-b4bf-acefc29e4303")
@@ -25040,7 +25040,7 @@
 				)
 			)
 		)
-		(property "Description" "Mechanical support header between RF board and MB, pins 2 and 10 3V3_CTRL, other pins GND"
+		(property "Description" "Support and supply: 3V3_CTRL, GND"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -28857,7 +28857,7 @@
 				)
 			)
 		)
-		(property "Value" "J_A - mezzanine"
+		(property "Value" "Header A - Synthesizer"
 			(at 1.27 15.08 0)
 			(layer "F.Fab")
 			(uuid "c895d24e-01fe-46de-83c2-a2638ba8b8a9")
@@ -28879,7 +28879,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Synthesizer: SPI, CE, MUXOUT, 3V3_SYN, 5V_VCO"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -29548,7 +29548,7 @@
 				)
 			)
 		)
-		(property "Value" "J_C - mezzanine"
+		(property "Value" "Header C - TX switches"
 			(at 0 4.92 180)
 			(layer "F.Fab")
 			(uuid "d3ec26f8-6f98-4e3d-b830-91a7b0db2dbb")
@@ -29570,7 +29570,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "TX switches: FILT_SEL, 3V3_CTRL, -2V5"
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
@@ -32148,7 +32148,7 @@
 				)
 			)
 		)
-		(property "Value" "J_B - mezzanine"
+		(property "Value" "Header B - TX detectors"
 			(at 1.27 17.62 90)
 			(layer "F.Fab")
 			(uuid "7158f0b0-472a-4abf-a2c2-54842f26ad82")
@@ -32170,7 +32170,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "TX detectors: DET_TXC, DET_TXI, 5V_DET, 3V3_CTRL, 6V_AMP"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -36161,7 +36161,7 @@
 			(size 0.2548 0.655599)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "/FILT_SEL")
-			(pinfunction "VCRTL_10")
+			(pinfunction "VCTRL_10")
 			(pintype "input")
 			(uuid "23311b11-5e87-40a6-b1bd-00c4ea650b06")
 		)
@@ -48069,7 +48069,7 @@
 			(size 0.2548 0.655599)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "/FILT_SEL")
-			(pinfunction "VCRTL_10")
+			(pinfunction "VCTRL_10")
 			(pintype "input")
 			(uuid "a4805a76-156a-4f39-8585-800d9bd36312")
 		)

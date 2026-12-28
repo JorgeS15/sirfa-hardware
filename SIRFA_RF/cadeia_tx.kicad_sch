@@ -7,7 +7,7 @@
 	(title_block
 		(title "System of Interrogation via RF for Authentication")
 		(date "2026-12-28")
-		(rev "0.22")
+		(rev "0.23")
 		(company "University of Leiria e Oeste - School of Technology and Management")
 		(comment 1 "BSc in Electrical and Computer Engineering")
 		(comment 2 "Jorge Santos")
@@ -196,6 +196,7 @@
 		(effects
 			(font
 				(size 1.27 1.27)
+				(color 0 0 255 1)
 			)
 		)
 		(uuid "cf17e687-751a-425c-93d1-a846dbad8876")
@@ -1530,7 +1531,7 @@
 				(justify right)
 			)
 		)
-		(pin "VCRTL" input
+		(pin "VCTRL" input
 			(at 205.74 81.28 270)
 			(uuid "44a327a6-ab5b-4895-9d48-37574e5c2ff5")
 			(effects
@@ -1877,7 +1878,7 @@
 				(justify left)
 			)
 		)
-		(pin "RFIN" input
+		(pin "RF_IN" input
 			(at 228.6 115.57 90)
 			(uuid "58415794-324e-44a1-a670-dc41b591c671")
 			(effects
@@ -2061,7 +2062,7 @@
 				(justify left)
 			)
 		)
-		(pin "RFIN" input
+		(pin "RF_IN" input
 			(at 187.96 115.57 90)
 			(uuid "afd6dbc5-7e3b-45fb-a0d6-a2a8f7904422")
 			(effects
@@ -2188,7 +2189,7 @@
 				(justify left)
 			)
 		)
-		(pin "VCRTL" input
+		(pin "VCTRL" input
 			(at 143.51 81.28 270)
 			(uuid "9124e5f8-dfab-457b-8d79-911dc1a81c35")
 			(effects
@@ -2412,7 +2413,7 @@
 				(justify left)
 			)
 		)
-		(pin "RF_OUT" input
+		(pin "RF_OUT" output
 			(at 127 73.66 0)
 			(uuid "e772bbcf-8252-48d4-86ca-8fe9912c3701")
 			(effects

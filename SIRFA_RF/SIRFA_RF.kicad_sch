@@ -7,7 +7,7 @@
 	(title_block
 		(title "System of Interrogation via RF for Authentication")
 		(date "2026-12-28")
-		(rev "0.22")
+		(rev "0.23")
 		(company "University of Leiria e Oeste - School of Technology and Management")
 		(comment 1 "BSc in Electrical and Computer Engineering")
 		(comment 2 "Jorge Santos")
@@ -35,7 +35,7 @@
 	)
 	(wire
 		(pts
-			(xy 238.76 64.77) (xy 236.22 64.77)
+			(xy 238.76 49.53) (xy 236.22 49.53)
 		)
 		(stroke
 			(width 0)
@@ -55,7 +55,7 @@
 	)
 	(wire
 		(pts
-			(xy 238.76 59.69) (xy 236.22 59.69)
+			(xy 238.76 44.45) (xy 236.22 44.45)
 		)
 		(stroke
 			(width 0)
@@ -65,7 +65,7 @@
 	)
 	(wire
 		(pts
-			(xy 238.76 135.89) (xy 236.22 135.89)
+			(xy 238.76 133.35) (xy 236.22 133.35)
 		)
 		(stroke
 			(width 0)
@@ -125,7 +125,7 @@
 	)
 	(wire
 		(pts
-			(xy 238.76 110.49) (xy 236.22 110.49)
+			(xy 238.76 107.95) (xy 236.22 107.95)
 		)
 		(stroke
 			(width 0)
@@ -155,7 +155,7 @@
 	)
 	(wire
 		(pts
-			(xy 238.76 143.51) (xy 236.22 143.51)
+			(xy 238.76 146.05) (xy 236.22 146.05)
 		)
 		(stroke
 			(width 0)
@@ -165,7 +165,7 @@
 	)
 	(wire
 		(pts
-			(xy 238.76 118.11) (xy 236.22 118.11)
+			(xy 238.76 115.57) (xy 236.22 115.57)
 		)
 		(stroke
 			(width 0)
@@ -175,7 +175,7 @@
 	)
 	(wire
 		(pts
-			(xy 238.76 67.31) (xy 236.22 67.31)
+			(xy 238.76 52.07) (xy 236.22 52.07)
 		)
 		(stroke
 			(width 0)
@@ -185,7 +185,7 @@
 	)
 	(wire
 		(pts
-			(xy 238.76 54.61) (xy 236.22 54.61)
+			(xy 238.76 39.37) (xy 236.22 39.37)
 		)
 		(stroke
 			(width 0)
@@ -195,7 +195,7 @@
 	)
 	(wire
 		(pts
-			(xy 238.76 69.85) (xy 236.22 69.85)
+			(xy 238.76 54.61) (xy 236.22 54.61)
 		)
 		(stroke
 			(width 0)
@@ -205,7 +205,7 @@
 	)
 	(wire
 		(pts
-			(xy 238.76 57.15) (xy 236.22 57.15)
+			(xy 238.76 41.91) (xy 236.22 41.91)
 		)
 		(stroke
 			(width 0)
@@ -215,7 +215,7 @@
 	)
 	(wire
 		(pts
-			(xy 238.76 72.39) (xy 236.22 72.39)
+			(xy 238.76 57.15) (xy 236.22 57.15)
 		)
 		(stroke
 			(width 0)
@@ -225,7 +225,7 @@
 	)
 	(wire
 		(pts
-			(xy 238.76 100.33) (xy 236.22 100.33)
+			(xy 238.76 85.09) (xy 236.22 85.09)
 		)
 		(stroke
 			(width 0)
@@ -235,7 +235,7 @@
 	)
 	(wire
 		(pts
-			(xy 238.76 123.19) (xy 236.22 123.19)
+			(xy 238.76 120.65) (xy 236.22 120.65)
 		)
 		(stroke
 			(width 0)
@@ -245,7 +245,7 @@
 	)
 	(wire
 		(pts
-			(xy 238.76 125.73) (xy 236.22 125.73)
+			(xy 238.76 123.19) (xy 236.22 123.19)
 		)
 		(stroke
 			(width 0)
@@ -255,7 +255,7 @@
 	)
 	(wire
 		(pts
-			(xy 238.76 130.81) (xy 236.22 130.81)
+			(xy 238.76 128.27) (xy 236.22 128.27)
 		)
 		(stroke
 			(width 0)
@@ -265,7 +265,7 @@
 	)
 	(wire
 		(pts
-			(xy 238.76 77.47) (xy 236.22 77.47)
+			(xy 238.76 62.23) (xy 236.22 62.23)
 		)
 		(stroke
 			(width 0)
@@ -275,7 +275,7 @@
 	)
 	(wire
 		(pts
-			(xy 238.76 146.05) (xy 236.22 146.05)
+			(xy 238.76 148.59) (xy 236.22 148.59)
 		)
 		(stroke
 			(width 0)
@@ -305,7 +305,7 @@
 	)
 	(wire
 		(pts
-			(xy 238.76 113.03) (xy 236.22 113.03)
+			(xy 238.76 110.49) (xy 236.22 110.49)
 		)
 		(stroke
 			(width 0)
@@ -315,7 +315,7 @@
 	)
 	(wire
 		(pts
-			(xy 238.76 128.27) (xy 236.22 128.27)
+			(xy 238.76 125.73) (xy 236.22 125.73)
 		)
 		(stroke
 			(width 0)
@@ -355,7 +355,7 @@
 	)
 	(wire
 		(pts
-			(xy 238.76 140.97) (xy 236.22 140.97)
+			(xy 238.76 143.51) (xy 236.22 143.51)
 		)
 		(stroke
 			(width 0)
@@ -365,7 +365,7 @@
 	)
 	(wire
 		(pts
-			(xy 238.76 105.41) (xy 236.22 105.41)
+			(xy 238.76 102.87) (xy 236.22 102.87)
 		)
 		(stroke
 			(width 0)
@@ -445,7 +445,7 @@
 	)
 	(wire
 		(pts
-			(xy 238.76 107.95) (xy 236.22 107.95)
+			(xy 238.76 105.41) (xy 236.22 105.41)
 		)
 		(stroke
 			(width 0)
@@ -465,7 +465,7 @@
 	)
 	(wire
 		(pts
-			(xy 238.76 92.71) (xy 236.22 92.71)
+			(xy 238.76 77.47) (xy 236.22 77.47)
 		)
 		(stroke
 			(width 0)
@@ -475,7 +475,7 @@
 	)
 	(wire
 		(pts
-			(xy 238.76 133.35) (xy 236.22 133.35)
+			(xy 238.76 130.81) (xy 236.22 130.81)
 		)
 		(stroke
 			(width 0)
@@ -485,7 +485,7 @@
 	)
 	(wire
 		(pts
-			(xy 238.76 82.55) (xy 236.22 82.55)
+			(xy 238.76 67.31) (xy 236.22 67.31)
 		)
 		(stroke
 			(width 0)
@@ -495,7 +495,7 @@
 	)
 	(wire
 		(pts
-			(xy 238.76 115.57) (xy 236.22 115.57)
+			(xy 238.76 113.03) (xy 236.22 113.03)
 		)
 		(stroke
 			(width 0)
@@ -525,7 +525,7 @@
 	)
 	(wire
 		(pts
-			(xy 238.76 97.79) (xy 236.22 97.79)
+			(xy 238.76 82.55) (xy 236.22 82.55)
 		)
 		(stroke
 			(width 0)
@@ -565,7 +565,7 @@
 	)
 	(wire
 		(pts
-			(xy 238.76 52.07) (xy 236.22 52.07)
+			(xy 238.76 36.83) (xy 236.22 36.83)
 		)
 		(stroke
 			(width 0)
@@ -585,7 +585,7 @@
 	)
 	(wire
 		(pts
-			(xy 238.76 87.63) (xy 236.22 87.63)
+			(xy 238.76 72.39) (xy 236.22 72.39)
 		)
 		(stroke
 			(width 0)
@@ -605,7 +605,7 @@
 	)
 	(wire
 		(pts
-			(xy 238.76 74.93) (xy 236.22 74.93)
+			(xy 238.76 59.69) (xy 236.22 59.69)
 		)
 		(stroke
 			(width 0)
@@ -615,7 +615,7 @@
 	)
 	(wire
 		(pts
-			(xy 238.76 49.53) (xy 236.22 49.53)
+			(xy 238.76 34.29) (xy 236.22 34.29)
 		)
 		(stroke
 			(width 0)
@@ -625,7 +625,7 @@
 	)
 	(wire
 		(pts
-			(xy 238.76 95.25) (xy 236.22 95.25)
+			(xy 238.76 80.01) (xy 236.22 80.01)
 		)
 		(stroke
 			(width 0)
@@ -675,7 +675,7 @@
 	)
 	(wire
 		(pts
-			(xy 238.76 90.17) (xy 236.22 90.17)
+			(xy 238.76 74.93) (xy 236.22 74.93)
 		)
 		(stroke
 			(width 0)
@@ -684,7 +684,7 @@
 		(uuid "ec655e98-d0be-4ce7-92b6-7ef1b1ea2e8e")
 	)
 	(label "DET_TXI_VOUT"
-		(at 236.22 95.25 180)
+		(at 236.22 80.01 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -704,7 +704,7 @@
 		(uuid "052e3d01-9c4b-4755-a28c-64d03aa18b01")
 	)
 	(label "RX1_ATT5"
-		(at 236.22 115.57 180)
+		(at 236.22 113.03 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -714,7 +714,7 @@
 		(uuid "074a4b0f-af63-4571-9bb1-853e7e966458")
 	)
 	(label "SYN_SDIO"
-		(at 236.22 52.07 180)
+		(at 236.22 36.83 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -744,7 +744,7 @@
 		(uuid "29f2fe08-da3a-48ec-88cf-5ac5daebace0")
 	)
 	(label "RX2_ATT4"
-		(at 236.22 130.81 180)
+		(at 236.22 128.27 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -754,7 +754,7 @@
 		(uuid "2ffa2420-1f74-4e55-ad75-e233abcf5406")
 	)
 	(label "SYN_CE"
-		(at 236.22 57.15 180)
+		(at 236.22 41.91 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -784,7 +784,7 @@
 		(uuid "3ef1e577-1cf7-4a17-a649-9dbc00c09923")
 	)
 	(label "RX2_ATT2"
-		(at 236.22 125.73 180)
+		(at 236.22 123.19 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -794,7 +794,7 @@
 		(uuid "497fcd59-ccab-409a-a3a0-42c871ea4e04")
 	)
 	(label "TX_ATT6"
-		(at 236.22 77.47 180)
+		(at 236.22 62.23 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -814,7 +814,7 @@
 		(uuid "54ef4299-4e55-41cf-b552-f40f370ebd48")
 	)
 	(label "DET_TXI_TEMP"
-		(at 236.22 97.79 180)
+		(at 236.22 82.55 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -844,7 +844,7 @@
 		(uuid "5ce7303a-ae00-468b-8f71-d6a675e52f43")
 	)
 	(label "RX1_ATT6"
-		(at 236.22 118.11 180)
+		(at 236.22 115.57 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -854,7 +854,7 @@
 		(uuid "60825709-e8fa-48ad-bf26-88a302bb175e")
 	)
 	(label "RX2_ATT5"
-		(at 236.22 133.35 180)
+		(at 236.22 130.81 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -864,7 +864,7 @@
 		(uuid "6291a2fc-ddac-47d8-be92-4de3b9fdd2c1")
 	)
 	(label "RX1_ATT2"
-		(at 236.22 107.95 180)
+		(at 236.22 105.41 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -914,7 +914,7 @@
 		(uuid "7a5711eb-50a5-4e0e-9735-d4aab438b86e")
 	)
 	(label "SYN_MUXOUT"
-		(at 236.22 59.69 180)
+		(at 236.22 44.45 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -924,7 +924,7 @@
 		(uuid "7c10bb8c-6b80-444f-9b79-8fd4f82a5be4")
 	)
 	(label "DET_RX_VOUT"
-		(at 236.22 140.97 180)
+		(at 236.22 143.51 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -934,7 +934,7 @@
 		(uuid "81b4289a-049d-4fc2-ab16-925c23e7aa54")
 	)
 	(label "FILT_SEL"
-		(at 236.22 82.55 180)
+		(at 236.22 67.31 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -954,7 +954,7 @@
 		(uuid "871d92e4-bdde-4418-9ffd-b8294e031fc9")
 	)
 	(label "TX_ATT1"
-		(at 236.22 64.77 180)
+		(at 236.22 49.53 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -964,7 +964,7 @@
 		(uuid "88eee038-fe6a-4f8f-87da-1844a26920be")
 	)
 	(label "DET_TXI_EN"
-		(at 236.22 100.33 180)
+		(at 236.22 85.09 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -974,7 +974,7 @@
 		(uuid "89f1bc0b-521b-420c-b870-fb4bea762b39")
 	)
 	(label "SYN_CS"
-		(at 236.22 54.61 180)
+		(at 236.22 39.37 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1014,7 +1014,7 @@
 		(uuid "92af7bfa-8ca7-4d79-8188-a248994acb8a")
 	)
 	(label "RX2_ATT1"
-		(at 236.22 123.19 180)
+		(at 236.22 120.65 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1024,7 +1024,7 @@
 		(uuid "9500401e-e19b-4c5a-afe1-c00f4a93978a")
 	)
 	(label "SYN_SCLK"
-		(at 236.22 49.53 180)
+		(at 236.22 34.29 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1044,7 +1044,7 @@
 		(uuid "a0bdf8ae-2157-4b25-ad62-8b3b85c75e05")
 	)
 	(label "DET_RX_TEMP"
-		(at 236.22 143.51 180)
+		(at 236.22 146.05 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1074,7 +1074,7 @@
 		(uuid "a5da0236-b2e5-40f4-8f51-b6a1308949c9")
 	)
 	(label "DET_TXC_EN"
-		(at 236.22 92.71 180)
+		(at 236.22 77.47 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1094,7 +1094,7 @@
 		(uuid "a6bec83a-aceb-4702-ba32-981bb80b430f")
 	)
 	(label "TX_ATT5"
-		(at 236.22 74.93 180)
+		(at 236.22 59.69 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1104,7 +1104,7 @@
 		(uuid "a9f21dd4-c75b-4aa3-b2a0-c331bd8e1654")
 	)
 	(label "RX2_ATT3"
-		(at 236.22 128.27 180)
+		(at 236.22 125.73 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1114,7 +1114,7 @@
 		(uuid "ade12302-d5e8-4c2d-9166-cb40958b47d9")
 	)
 	(label "RX1_ATT1"
-		(at 236.22 105.41 180)
+		(at 236.22 102.87 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1134,7 +1134,7 @@
 		(uuid "afe89a1a-683b-475b-833c-ccf2e065b73e")
 	)
 	(label "DET_RX_EN"
-		(at 236.22 146.05 180)
+		(at 236.22 148.59 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1184,7 +1184,7 @@
 		(uuid "c28a06b8-2ea4-428d-9786-0c027333f9c7")
 	)
 	(label "DET_TXC_TEMP"
-		(at 236.22 90.17 180)
+		(at 236.22 74.93 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1214,7 +1214,7 @@
 		(uuid "c4fcf47d-764a-4f0b-ac3a-44261bfbc5f6")
 	)
 	(label "TX_ATT3"
-		(at 236.22 69.85 180)
+		(at 236.22 54.61 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1224,7 +1224,7 @@
 		(uuid "d25805c3-b614-4741-8e3d-0ac3f6a816c6")
 	)
 	(label "RX2_ATT6"
-		(at 236.22 135.89 180)
+		(at 236.22 133.35 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1234,7 +1234,7 @@
 		(uuid "d331577f-a596-442c-ac78-a0ec7ef11164")
 	)
 	(label "TX_ATT2"
-		(at 236.22 67.31 180)
+		(at 236.22 52.07 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1254,7 +1254,7 @@
 		(uuid "db071476-d237-4869-9230-e9cafedfd2bc")
 	)
 	(label "RX1_ATT4"
-		(at 236.22 113.03 180)
+		(at 236.22 110.49 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1264,7 +1264,7 @@
 		(uuid "dbab414d-5780-49ba-b396-d8e2c1d39da0")
 	)
 	(label "RX1_ATT3"
-		(at 236.22 110.49 180)
+		(at 236.22 107.95 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1294,7 +1294,7 @@
 		(uuid "eef89063-2db0-454a-8ae3-bd7c5be72a70")
 	)
 	(label "TX_ATT4"
-		(at 236.22 72.39 180)
+		(at 236.22 57.15 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1324,7 +1324,7 @@
 		(uuid "f884b2d2-58cd-4a42-90f1-c0980352e1cc")
 	)
 	(label "DET_TXC_VOUT"
-		(at 236.22 87.63 180)
+		(at 236.22 72.39 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1788,8 +1788,8 @@
 		)
 	)
 	(sheet
-		(at 238.76 24.13)
-		(size 30.48 124.46)
+		(at 238.76 31.75)
+		(size 30.48 121.92)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -1804,7 +1804,7 @@
 		)
 		(uuid "ca5ad1e5-a899-4f36-8a96-d5105009a034")
 		(property "Sheetname" "Connectors"
-			(at 238.76 23.4184 0)
+			(at 238.76 31.0384 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1815,7 +1815,7 @@
 			)
 		)
 		(property "Sheetfile" "conectores.kicad_sch"
-			(at 238.76 149.1746 0)
+			(at 238.76 154.2546 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1827,7 +1827,7 @@
 			)
 		)
 		(pin "SYN_SCLK" output
-			(at 238.76 49.53 180)
+			(at 238.76 34.29 180)
 			(uuid "6d3f9c2b-6cdb-46e8-8f7a-7b3533c658c0")
 			(effects
 				(font
@@ -1837,7 +1837,7 @@
 			)
 		)
 		(pin "SYN_SDIO" bidirectional
-			(at 238.76 52.07 180)
+			(at 238.76 36.83 180)
 			(uuid "5bf1f093-8a2e-46f6-a37f-b4600676dea9")
 			(effects
 				(font
@@ -1847,7 +1847,7 @@
 			)
 		)
 		(pin "SYN_CS" output
-			(at 238.76 54.61 180)
+			(at 238.76 39.37 180)
 			(uuid "27f21ba6-9a5d-49bf-b123-cceab0858e0b")
 			(effects
 				(font
@@ -1857,7 +1857,7 @@
 			)
 		)
 		(pin "SYN_CE" output
-			(at 238.76 57.15 180)
+			(at 238.76 41.91 180)
 			(uuid "f00cca44-d7b6-408f-9c5b-31fcaea4cafd")
 			(effects
 				(font
@@ -1867,7 +1867,7 @@
 			)
 		)
 		(pin "SYN_MUXOUT" input
-			(at 238.76 59.69 180)
+			(at 238.76 44.45 180)
 			(uuid "480201f7-83da-40ba-ac02-2d665eb5745a")
 			(effects
 				(font
@@ -1877,7 +1877,7 @@
 			)
 		)
 		(pin "TX_ATT1" output
-			(at 238.76 64.77 180)
+			(at 238.76 49.53 180)
 			(uuid "7ad5f79f-67aa-40d6-88e3-dac33084e112")
 			(effects
 				(font
@@ -1887,7 +1887,7 @@
 			)
 		)
 		(pin "TX_ATT2" output
-			(at 238.76 67.31 180)
+			(at 238.76 52.07 180)
 			(uuid "88f47361-3e89-43de-8f0c-44340a80fd9c")
 			(effects
 				(font
@@ -1897,7 +1897,7 @@
 			)
 		)
 		(pin "TX_ATT3" output
-			(at 238.76 69.85 180)
+			(at 238.76 54.61 180)
 			(uuid "da083aa2-8cda-4044-a6fe-04ac68934420")
 			(effects
 				(font
@@ -1907,7 +1907,7 @@
 			)
 		)
 		(pin "TX_ATT4" output
-			(at 238.76 72.39 180)
+			(at 238.76 57.15 180)
 			(uuid "c9525659-ade8-483a-b4df-a59fb80d2c43")
 			(effects
 				(font
@@ -1917,7 +1917,7 @@
 			)
 		)
 		(pin "TX_ATT5" output
-			(at 238.76 74.93 180)
+			(at 238.76 59.69 180)
 			(uuid "7fab0d7a-122d-4689-9ad1-4df647893d36")
 			(effects
 				(font
@@ -1927,7 +1927,7 @@
 			)
 		)
 		(pin "TX_ATT6" output
-			(at 238.76 77.47 180)
+			(at 238.76 62.23 180)
 			(uuid "e11ed6c4-7094-4dc4-b744-f5d6967beb45")
 			(effects
 				(font
@@ -1937,7 +1937,7 @@
 			)
 		)
 		(pin "FILT_SEL" output
-			(at 238.76 82.55 180)
+			(at 238.76 67.31 180)
 			(uuid "27eb98ee-5920-4a13-b4f0-e087ad934d90")
 			(effects
 				(font
@@ -1947,7 +1947,7 @@
 			)
 		)
 		(pin "DET_TXC_VOUT" input
-			(at 238.76 87.63 180)
+			(at 238.76 72.39 180)
 			(uuid "7d301fac-72a7-400c-ab6d-bfa971ca88a2")
 			(effects
 				(font
@@ -1957,7 +1957,7 @@
 			)
 		)
 		(pin "DET_TXC_TEMP" input
-			(at 238.76 90.17 180)
+			(at 238.76 74.93 180)
 			(uuid "c5516f4f-2898-4141-a4ee-05d72578e4de")
 			(effects
 				(font
@@ -1967,7 +1967,7 @@
 			)
 		)
 		(pin "DET_TXC_EN" output
-			(at 238.76 92.71 180)
+			(at 238.76 77.47 180)
 			(uuid "198afb71-73b7-47bd-9689-ea9264c7990d")
 			(effects
 				(font
@@ -1977,7 +1977,7 @@
 			)
 		)
 		(pin "DET_TXI_VOUT" input
-			(at 238.76 95.25 180)
+			(at 238.76 80.01 180)
 			(uuid "10ad02f7-30f0-4ea4-90b6-c0ad6731c0f2")
 			(effects
 				(font
@@ -1987,7 +1987,7 @@
 			)
 		)
 		(pin "DET_TXI_TEMP" input
-			(at 238.76 97.79 180)
+			(at 238.76 82.55 180)
 			(uuid "ab884ad1-2479-4ea7-840b-6afffec5984c")
 			(effects
 				(font
@@ -1997,7 +1997,7 @@
 			)
 		)
 		(pin "DET_TXI_EN" output
-			(at 238.76 100.33 180)
+			(at 238.76 85.09 180)
 			(uuid "11cc169b-0e58-4069-b0e0-c2e267983e75")
 			(effects
 				(font
@@ -2007,7 +2007,7 @@
 			)
 		)
 		(pin "RX1_ATT1" output
-			(at 238.76 105.41 180)
+			(at 238.76 102.87 180)
 			(uuid "e546368a-1ae4-4dbc-ad6e-8454c9a20eb2")
 			(effects
 				(font
@@ -2017,7 +2017,7 @@
 			)
 		)
 		(pin "RX1_ATT2" output
-			(at 238.76 107.95 180)
+			(at 238.76 105.41 180)
 			(uuid "571c89f8-8b42-4265-b484-2069aea62bfb")
 			(effects
 				(font
@@ -2027,7 +2027,7 @@
 			)
 		)
 		(pin "RX1_ATT3" output
-			(at 238.76 110.49 180)
+			(at 238.76 107.95 180)
 			(uuid "af936101-c22a-4a3a-8df4-2d628f2d0c6a")
 			(effects
 				(font
@@ -2037,7 +2037,7 @@
 			)
 		)
 		(pin "RX1_ATT4" output
-			(at 238.76 113.03 180)
+			(at 238.76 110.49 180)
 			(uuid "fdc137b4-a9bd-4b7f-8284-8ea2231d2939")
 			(effects
 				(font
@@ -2047,7 +2047,7 @@
 			)
 		)
 		(pin "RX1_ATT5" output
-			(at 238.76 115.57 180)
+			(at 238.76 113.03 180)
 			(uuid "96c0a35a-e796-4e60-98f4-f5485b6378b3")
 			(effects
 				(font
@@ -2057,7 +2057,7 @@
 			)
 		)
 		(pin "RX1_ATT6" output
-			(at 238.76 118.11 180)
+			(at 238.76 115.57 180)
 			(uuid "e322cc17-8ce1-4fca-89fc-7409028130ef")
 			(effects
 				(font
@@ -2067,7 +2067,7 @@
 			)
 		)
 		(pin "RX2_ATT1" output
-			(at 238.76 123.19 180)
+			(at 238.76 120.65 180)
 			(uuid "a2afec5b-f337-447b-90d5-efca98720f6e")
 			(effects
 				(font
@@ -2077,7 +2077,7 @@
 			)
 		)
 		(pin "RX2_ATT2" output
-			(at 238.76 125.73 180)
+			(at 238.76 123.19 180)
 			(uuid "55bf4994-d9c6-48c5-af0b-995495dbc4de")
 			(effects
 				(font
@@ -2087,7 +2087,7 @@
 			)
 		)
 		(pin "RX2_ATT3" output
-			(at 238.76 128.27 180)
+			(at 238.76 125.73 180)
 			(uuid "0fddec33-e3e0-4204-aae0-9d4d6e96a60d")
 			(effects
 				(font
@@ -2097,7 +2097,7 @@
 			)
 		)
 		(pin "RX2_ATT4" output
-			(at 238.76 130.81 180)
+			(at 238.76 128.27 180)
 			(uuid "b5fbefdc-3425-45bb-9bf5-ce22459e1c09")
 			(effects
 				(font
@@ -2107,7 +2107,7 @@
 			)
 		)
 		(pin "RX2_ATT5" output
-			(at 238.76 133.35 180)
+			(at 238.76 130.81 180)
 			(uuid "253cd254-f5e1-4247-af64-d0045709ca39")
 			(effects
 				(font
@@ -2117,7 +2117,7 @@
 			)
 		)
 		(pin "RX2_ATT6" output
-			(at 238.76 135.89 180)
+			(at 238.76 133.35 180)
 			(uuid "cb334a5e-c8ec-4067-972b-64a9515e858c")
 			(effects
 				(font
@@ -2127,7 +2127,7 @@
 			)
 		)
 		(pin "DET_RX_VOUT" input
-			(at 238.76 140.97 180)
+			(at 238.76 143.51 180)
 			(uuid "3ceb7dcd-e53b-48c6-ad99-ff6ebe9827a6")
 			(effects
 				(font
@@ -2137,7 +2137,7 @@
 			)
 		)
 		(pin "DET_RX_TEMP" input
-			(at 238.76 143.51 180)
+			(at 238.76 146.05 180)
 			(uuid "f262ccd6-3e95-4403-a41f-425f58043173")
 			(effects
 				(font
@@ -2147,7 +2147,7 @@
 			)
 		)
 		(pin "DET_RX_EN" output
-			(at 238.76 146.05 180)
+			(at 238.76 148.59 180)
 			(uuid "d56c72f6-185b-4ee5-8296-ea7dff001cb2")
 			(effects
 				(font

@@ -2682,7 +2682,7 @@
 				(pin input line
 					(at 0 -2.54 0)
 					(length 7.62)
-					(name "VCRTL"
+					(name "VCTRL"
 						(effects
 							(font
 								(size 1.27 1.27)

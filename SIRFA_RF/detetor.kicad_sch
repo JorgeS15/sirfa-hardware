@@ -7,7 +7,7 @@
 	(title_block
 		(title "System of Interrogation via RF for Authentication")
 		(date "2026-12-28")
-		(rev "0.22")
+		(rev "0.23")
 		(company "University of Leiria e Oeste - School of Technology and Management")
 		(comment 1 "BSc in Electrical and Computer Engineering")
 		(comment 2 "Jorge Santos")
@@ -1044,13 +1044,13 @@
 			(embedded_fonts no)
 		)
 	)
-	(text "50 Ohm RF line"
+	(text "50 Ω RF line"
 		(exclude_from_sim no)
 		(at 104.14 95.25 0)
 		(effects
 			(font
 				(size 1.27 1.27)
-				(color 255 0 0 1)
+				(color 0 0 255 1)
 			)
 			(justify right)
 		)
@@ -1062,7 +1062,7 @@
 		(effects
 			(font
 				(size 1.27 1.27)
-				(color 255 0 0 1)
+				(color 0 0 255 1)
 			)
 			(justify right)
 		)
@@ -1743,7 +1743,7 @@
 		)
 		(uuid "079a96ae-d1b2-47c6-a7b7-4c38e3b61b2a")
 	)
-	(hierarchical_label "RFIN"
+	(hierarchical_label "RF_IN"
 		(shape input)
 		(at 81.28 96.52 180)
 		(effects
