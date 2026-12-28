@@ -7,7 +7,7 @@
 	(title_block
 		(title "System of Interrogation via RF for Authentication")
 		(date "2026-12-28")
-		(rev "0.17")
+		(rev "0.18")
 		(company "University of Leiria e Oeste - School of Technology and Management")
 		(comment 1 "BSc in Electrical and Computer Engineering")
 		(comment 2 "Jorge Santos")
@@ -4877,7 +4877,7 @@
 	)
 	(text "Supplies generated on the SIRFA_MB (LDOs on the motherboard). Pin n mates with pin n of the MB."
 		(exclude_from_sim no)
-		(at 40.64 160.02 0)
+		(at 40.64 138.43 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4941,9 +4941,9 @@
 		)
 		(uuid "be1f8e12-2bd8-42b8-839e-6dea5905d652")
 	)
-	(text "Support headers: J16 GND, J17 GND and 3V3_CTRL"
+	(text "Support headers:\nJ16 GND, J17 GND and 3V3_CTRL"
 		(exclude_from_sim no)
-		(at 236.22 45.72 0)
+		(at 236.22 49.53 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5016,7 +5016,7 @@
 	)
 	(wire
 		(pts
-			(xy 129.54 187.96) (xy 129.54 190.5)
+			(xy 129.54 177.8) (xy 129.54 180.34)
 		)
 		(stroke
 			(width 0)
@@ -5026,7 +5026,7 @@
 	)
 	(wire
 		(pts
-			(xy 147.32 187.96) (xy 147.32 190.5)
+			(xy 147.32 177.8) (xy 147.32 180.34)
 		)
 		(stroke
 			(width 0)
@@ -5086,7 +5086,7 @@
 	)
 	(wire
 		(pts
-			(xy 76.2 170.18) (xy 76.2 172.72)
+			(xy 76.2 149.86) (xy 76.2 152.4)
 		)
 		(stroke
 			(width 0)
@@ -5116,7 +5116,7 @@
 	)
 	(wire
 		(pts
-			(xy 76.2 187.96) (xy 76.2 190.5)
+			(xy 76.2 177.8) (xy 76.2 180.34)
 		)
 		(stroke
 			(width 0)
@@ -5146,7 +5146,7 @@
 	)
 	(wire
 		(pts
-			(xy 147.32 170.18) (xy 147.32 172.72)
+			(xy 147.32 149.86) (xy 147.32 152.4)
 		)
 		(stroke
 			(width 0)
@@ -5256,7 +5256,7 @@
 	)
 	(wire
 		(pts
-			(xy 111.76 170.18) (xy 111.76 172.72)
+			(xy 111.76 149.86) (xy 111.76 152.4)
 		)
 		(stroke
 			(width 0)
@@ -5286,7 +5286,7 @@
 	)
 	(wire
 		(pts
-			(xy 93.98 170.18) (xy 93.98 172.72)
+			(xy 93.98 149.86) (xy 93.98 152.4)
 		)
 		(stroke
 			(width 0)
@@ -5366,7 +5366,7 @@
 	)
 	(wire
 		(pts
-			(xy 40.64 170.18) (xy 40.64 172.72)
+			(xy 40.64 149.86) (xy 40.64 152.4)
 		)
 		(stroke
 			(width 0)
@@ -5426,7 +5426,7 @@
 	)
 	(wire
 		(pts
-			(xy 111.76 187.96) (xy 111.76 190.5)
+			(xy 111.76 177.8) (xy 111.76 180.34)
 		)
 		(stroke
 			(width 0)
@@ -5576,7 +5576,7 @@
 	)
 	(wire
 		(pts
-			(xy 165.1 187.96) (xy 165.1 190.5)
+			(xy 165.1 177.8) (xy 165.1 180.34)
 		)
 		(stroke
 			(width 0)
@@ -5586,7 +5586,7 @@
 	)
 	(wire
 		(pts
-			(xy 129.54 170.18) (xy 129.54 172.72)
+			(xy 129.54 149.86) (xy 129.54 152.4)
 		)
 		(stroke
 			(width 0)
@@ -5696,7 +5696,7 @@
 	)
 	(wire
 		(pts
-			(xy 58.42 187.96) (xy 58.42 190.5)
+			(xy 58.42 177.8) (xy 58.42 180.34)
 		)
 		(stroke
 			(width 0)
@@ -5706,7 +5706,7 @@
 	)
 	(wire
 		(pts
-			(xy 182.88 187.96) (xy 182.88 190.5)
+			(xy 165.1 149.86) (xy 165.1 152.4)
 		)
 		(stroke
 			(width 0)
@@ -5716,7 +5716,7 @@
 	)
 	(wire
 		(pts
-			(xy 58.42 170.18) (xy 58.42 172.72)
+			(xy 58.42 149.86) (xy 58.42 152.4)
 		)
 		(stroke
 			(width 0)
@@ -5736,7 +5736,7 @@
 	)
 	(wire
 		(pts
-			(xy 93.98 187.96) (xy 93.98 190.5)
+			(xy 93.98 177.8) (xy 93.98 180.34)
 		)
 		(stroke
 			(width 0)
@@ -5796,7 +5796,7 @@
 	)
 	(wire
 		(pts
-			(xy 40.64 187.96) (xy 40.64 190.5)
+			(xy 40.64 177.8) (xy 40.64 180.34)
 		)
 		(stroke
 			(width 0)
@@ -5948,17 +5948,17 @@
 	)
 	(global_label "3V3_SYN_T"
 		(shape passive)
-		(at 40.64 190.5 90)
+		(at 40.64 180.34 270)
 		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left)
+			(justify right)
 		)
 		(uuid "233a97f7-25f6-4c0b-9145-82d8c1957840")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 40.64 190.5 0)
+			(at 40.64 180.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5966,7 +5966,7 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
 	)
@@ -5996,17 +5996,17 @@
 	)
 	(global_label "3V3_SYN_D"
 		(shape passive)
-		(at 76.2 190.5 90)
+		(at 76.2 180.34 270)
 		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left)
+			(justify right)
 		)
 		(uuid "2b78b1d4-6c9f-4b8a-81e6-7a23f686ee4c")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 76.2 190.5 0)
+			(at 76.2 180.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6014,23 +6014,23 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
 	)
 	(global_label "5V_D"
 		(shape passive)
-		(at 165.1 190.5 90)
+		(at 165.1 180.34 270)
 		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left)
+			(justify right)
 		)
 		(uuid "2deb2d50-451d-4d3d-bd71-60ab6e408a33")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 165.1 190.5 0)
+			(at 165.1 180.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6038,23 +6038,23 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
 	)
 	(global_label "3V3_SYN_B"
 		(shape passive)
-		(at 58.42 190.5 90)
+		(at 58.42 180.34 270)
 		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left)
+			(justify right)
 		)
 		(uuid "3464eebd-dcd0-456b-b804-de2eba8a3a7c")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 58.42 190.5 0)
+			(at 58.42 180.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6062,23 +6062,23 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
 	)
 	(global_label "5V_DET"
 		(shape passive)
-		(at 93.98 172.72 90)
+		(at 93.98 152.4 270)
 		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left)
+			(justify right)
 		)
 		(uuid "346f5756-0d24-4748-abeb-d2d7ae224a8d")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 93.98 172.72 0)
+			(at 93.98 152.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6086,7 +6086,7 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
 	)
@@ -6188,17 +6188,17 @@
 	)
 	(global_label "5V_DET_S"
 		(shape passive)
-		(at 182.88 190.5 90)
+		(at 165.1 152.4 270)
 		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left)
+			(justify right)
 		)
 		(uuid "4939e05a-87fa-475b-9274-5ed93e3448ad")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 182.88 190.5 0)
+			(at 165.1 152.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6206,7 +6206,7 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
 	)
@@ -6236,17 +6236,17 @@
 	)
 	(global_label "5V_B"
 		(shape passive)
-		(at 129.54 190.5 90)
+		(at 129.54 180.34 270)
 		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left)
+			(justify right)
 		)
 		(uuid "4fd5d0b1-98dc-4614-bf44-da516c85e43f")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 129.54 190.5 0)
+			(at 129.54 180.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6254,23 +6254,23 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
 	)
 	(global_label "3V3_CTRL"
 		(shape passive)
-		(at 58.42 172.72 90)
+		(at 58.42 152.4 270)
 		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left)
+			(justify right)
 		)
 		(uuid "54cabde9-f18b-41eb-9931-62bb42003dca")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 58.42 172.72 0)
+			(at 58.42 152.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6278,7 +6278,7 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
 	)
@@ -6356,17 +6356,17 @@
 	)
 	(global_label "-2V5"
 		(shape passive)
-		(at 40.64 172.72 90)
+		(at 40.64 152.4 270)
 		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left)
+			(justify right)
 		)
 		(uuid "72313731-50da-40b6-81bf-e7867c21f085")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 40.64 172.72 0)
+			(at 40.64 152.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6374,7 +6374,7 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
 	)
@@ -6428,17 +6428,17 @@
 	)
 	(global_label "5V_A"
 		(shape passive)
-		(at 111.76 190.5 90)
+		(at 111.76 180.34 270)
 		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left)
+			(justify right)
 		)
 		(uuid "87d27297-43af-43ae-b82c-c112e80a52c7")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 111.76 190.5 0)
+			(at 111.76 180.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6446,7 +6446,7 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
 	)
@@ -6476,17 +6476,17 @@
 	)
 	(global_label "6V_AMP"
 		(shape passive)
-		(at 129.54 172.72 90)
+		(at 129.54 152.4 270)
 		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left)
+			(justify right)
 		)
 		(uuid "8ef22d8f-65aa-4c89-8bff-6e45e58699e3")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 129.54 172.72 0)
+			(at 129.54 152.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6494,23 +6494,23 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
 	)
 	(global_label "5V_C"
 		(shape passive)
-		(at 147.32 190.5 90)
+		(at 147.32 180.34 270)
 		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left)
+			(justify right)
 		)
 		(uuid "906fcfb8-5df5-496d-bc74-281c7aa797a0")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 147.32 190.5 0)
+			(at 147.32 180.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6518,7 +6518,7 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
 	)
@@ -6596,17 +6596,17 @@
 	)
 	(global_label "3V3_SYN_G"
 		(shape passive)
-		(at 93.98 190.5 90)
+		(at 93.98 180.34 270)
 		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left)
+			(justify right)
 		)
 		(uuid "9d83ad76-c8d9-4f66-b894-ac87c6db17f0")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 93.98 190.5 0)
+			(at 93.98 180.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6614,23 +6614,23 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
 	)
 	(global_label "3V3_SYN"
 		(shape passive)
-		(at 76.2 172.72 90)
+		(at 76.2 152.4 270)
 		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left)
+			(justify right)
 		)
 		(uuid "9ef08e14-78de-4326-ac29-a88d93a40628")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 76.2 172.72 0)
+			(at 76.2 152.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6638,7 +6638,7 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
 	)
@@ -6884,17 +6884,17 @@
 	)
 	(global_label "5V_VCO"
 		(shape passive)
-		(at 111.76 172.72 90)
+		(at 111.76 152.4 270)
 		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left)
+			(justify right)
 		)
 		(uuid "e5544868-cc3e-4ba8-b18d-3140113e25ec")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 111.76 172.72 0)
+			(at 111.76 152.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6902,7 +6902,7 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
 	)
@@ -7557,7 +7557,7 @@
 	)
 	(symbol
 		(lib_id "power:PWR_FLAG")
-		(at 111.76 187.96 0)
+		(at 111.76 177.8 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7567,7 +7567,7 @@
 		(dnp no)
 		(uuid "130f92ee-4954-4ef6-9f16-fdf8fd4e572f")
 		(property "Reference" "#FLG032"
-			(at 113.03 185.96 0)
+			(at 113.03 175.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7578,7 +7578,7 @@
 			)
 		)
 		(property "Value" "PWR_FLAG"
-			(at 113.03 191.46 0)
+			(at 111.76 173.482 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7588,7 +7588,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 111.76 187.96 0)
+			(at 111.76 177.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7599,7 +7599,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 111.76 187.96 0)
+			(at 111.76 177.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7610,7 +7610,7 @@
 			)
 		)
 		(property "Description" "Special symbol for telling ERC where power comes from"
-			(at 111.76 187.96 0)
+			(at 111.76 177.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7634,7 +7634,7 @@
 	)
 	(symbol
 		(lib_id "power:PWR_FLAG")
-		(at 147.32 187.96 0)
+		(at 147.32 177.8 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7644,7 +7644,7 @@
 		(dnp no)
 		(uuid "134c53d2-3695-4deb-93a3-04be56768386")
 		(property "Reference" "#FLG034"
-			(at 148.59 185.96 0)
+			(at 148.59 175.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7655,7 +7655,7 @@
 			)
 		)
 		(property "Value" "PWR_FLAG"
-			(at 148.59 191.46 0)
+			(at 147.32 173.482 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7665,7 +7665,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 147.32 187.96 0)
+			(at 147.32 177.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7676,7 +7676,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 147.32 187.96 0)
+			(at 147.32 177.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7687,7 +7687,7 @@
 			)
 		)
 		(property "Description" "Special symbol for telling ERC where power comes from"
-			(at 147.32 187.96 0)
+			(at 147.32 177.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7903,7 +7903,7 @@
 	)
 	(symbol
 		(lib_id "power:PWR_FLAG")
-		(at 182.88 187.96 0)
+		(at 165.1 149.86 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7913,7 +7913,7 @@
 		(dnp no)
 		(uuid "1fe3ce50-f9dc-4f7c-a5b5-e0b6f23770cf")
 		(property "Reference" "#FLG036"
-			(at 184.15 185.96 0)
+			(at 166.37 147.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7924,7 +7924,7 @@
 			)
 		)
 		(property "Value" "PWR_FLAG"
-			(at 184.15 191.46 0)
+			(at 165.1 145.542 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7934,7 +7934,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 182.88 187.96 0)
+			(at 165.1 149.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7945,7 +7945,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 182.88 187.96 0)
+			(at 165.1 149.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7956,7 +7956,7 @@
 			)
 		)
 		(property "Description" "Special symbol for telling ERC where power comes from"
-			(at 182.88 187.96 0)
+			(at 165.1 149.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7980,7 +7980,7 @@
 	)
 	(symbol
 		(lib_id "power:PWR_FLAG")
-		(at 129.54 187.96 0)
+		(at 129.54 177.8 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7990,7 +7990,7 @@
 		(dnp no)
 		(uuid "2472a7e1-e475-4799-a481-964bf8d428d9")
 		(property "Reference" "#FLG033"
-			(at 130.81 185.96 0)
+			(at 130.81 175.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8001,7 +8001,7 @@
 			)
 		)
 		(property "Value" "PWR_FLAG"
-			(at 130.81 191.46 0)
+			(at 129.54 173.482 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8011,7 +8011,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 129.54 187.96 0)
+			(at 129.54 177.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8022,7 +8022,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 129.54 187.96 0)
+			(at 129.54 177.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8033,7 +8033,7 @@
 			)
 		)
 		(property "Description" "Special symbol for telling ERC where power comes from"
-			(at 129.54 187.96 0)
+			(at 129.54 177.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8310,7 +8310,7 @@
 			)
 		)
 		(property "Value" "3V3_CTRL + GND support"
-			(at 247.65 91.44 0)
+			(at 247.65 100.33 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8701,7 +8701,7 @@
 	)
 	(symbol
 		(lib_id "power:PWR_FLAG")
-		(at 93.98 170.18 0)
+		(at 93.98 149.86 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8711,7 +8711,7 @@
 		(dnp no)
 		(uuid "5ad85371-df24-407a-8be0-f6d30664673d")
 		(property "Reference" "#FLG024"
-			(at 95.25 168.18 0)
+			(at 95.25 147.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8722,7 +8722,7 @@
 			)
 		)
 		(property "Value" "PWR_FLAG"
-			(at 95.25 173.68 0)
+			(at 93.98 145.542 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8732,7 +8732,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 93.98 170.18 0)
+			(at 93.98 149.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8743,7 +8743,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 93.98 170.18 0)
+			(at 93.98 149.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8754,7 +8754,7 @@
 			)
 		)
 		(property "Description" "Special symbol for telling ERC where power comes from"
-			(at 93.98 170.18 0)
+			(at 93.98 149.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8778,7 +8778,7 @@
 	)
 	(symbol
 		(lib_id "power:PWR_FLAG")
-		(at 93.98 187.96 0)
+		(at 93.98 177.8 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8788,7 +8788,7 @@
 		(dnp no)
 		(uuid "5d9c91fc-7e9e-4c27-9d79-27386be06de1")
 		(property "Reference" "#FLG031"
-			(at 95.25 185.96 0)
+			(at 95.25 175.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8799,7 +8799,7 @@
 			)
 		)
 		(property "Value" "PWR_FLAG"
-			(at 95.25 191.46 0)
+			(at 93.98 173.482 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8809,7 +8809,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 93.98 187.96 0)
+			(at 93.98 177.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8820,7 +8820,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 93.98 187.96 0)
+			(at 93.98 177.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8831,7 +8831,7 @@
 			)
 		)
 		(property "Description" "Special symbol for telling ERC where power comes from"
-			(at 93.98 187.96 0)
+			(at 93.98 177.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8855,7 +8855,7 @@
 	)
 	(symbol
 		(lib_id "power:PWR_FLAG")
-		(at 147.32 170.18 0)
+		(at 147.32 149.86 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8865,7 +8865,7 @@
 		(dnp no)
 		(uuid "60b178a7-b704-4216-bec6-eb2ea00b05da")
 		(property "Reference" "#FLG027"
-			(at 148.59 168.18 0)
+			(at 148.59 147.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8876,7 +8876,7 @@
 			)
 		)
 		(property "Value" "PWR_FLAG"
-			(at 148.59 173.68 0)
+			(at 147.32 145.542 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8886,7 +8886,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 147.32 170.18 0)
+			(at 147.32 149.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8897,7 +8897,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 147.32 170.18 0)
+			(at 147.32 149.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8908,7 +8908,7 @@
 			)
 		)
 		(property "Description" "Special symbol for telling ERC where power comes from"
-			(at 147.32 170.18 0)
+			(at 147.32 149.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8932,7 +8932,7 @@
 	)
 	(symbol
 		(lib_id "power:PWR_FLAG")
-		(at 76.2 170.18 0)
+		(at 76.2 149.86 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8942,7 +8942,7 @@
 		(dnp no)
 		(uuid "628752c0-3138-49f7-963a-405d3a6e65bf")
 		(property "Reference" "#FLG023"
-			(at 77.47 168.18 0)
+			(at 77.47 147.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8953,7 +8953,7 @@
 			)
 		)
 		(property "Value" "PWR_FLAG"
-			(at 77.47 173.68 0)
+			(at 76.2 145.542 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8963,7 +8963,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 76.2 170.18 0)
+			(at 76.2 149.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8974,7 +8974,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 76.2 170.18 0)
+			(at 76.2 149.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8985,7 +8985,7 @@
 			)
 		)
 		(property "Description" "Special symbol for telling ERC where power comes from"
-			(at 76.2 170.18 0)
+			(at 76.2 149.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9009,7 +9009,7 @@
 	)
 	(symbol
 		(lib_id "power:PWR_FLAG")
-		(at 165.1 187.96 0)
+		(at 165.1 177.8 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9019,7 +9019,7 @@
 		(dnp no)
 		(uuid "632a7e0d-dcca-4d81-b83b-e2a0d28b9119")
 		(property "Reference" "#FLG035"
-			(at 166.37 185.96 0)
+			(at 166.37 175.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9030,7 +9030,7 @@
 			)
 		)
 		(property "Value" "PWR_FLAG"
-			(at 166.37 191.46 0)
+			(at 165.1 173.482 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9040,7 +9040,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 165.1 187.96 0)
+			(at 165.1 177.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9051,7 +9051,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 165.1 187.96 0)
+			(at 165.1 177.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9062,7 +9062,7 @@
 			)
 		)
 		(property "Description" "Special symbol for telling ERC where power comes from"
-			(at 165.1 187.96 0)
+			(at 165.1 177.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9291,7 +9291,7 @@
 	)
 	(symbol
 		(lib_id "power:PWR_FLAG")
-		(at 58.42 187.96 0)
+		(at 58.42 177.8 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9301,7 +9301,7 @@
 		(dnp no)
 		(uuid "7a90a5ad-ff23-4e2b-90bc-118873bba529")
 		(property "Reference" "#FLG029"
-			(at 59.69 185.96 0)
+			(at 59.69 175.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9312,7 +9312,7 @@
 			)
 		)
 		(property "Value" "PWR_FLAG"
-			(at 59.69 191.46 0)
+			(at 58.42 173.482 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9322,7 +9322,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 58.42 187.96 0)
+			(at 58.42 177.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9333,7 +9333,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 58.42 187.96 0)
+			(at 58.42 177.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9344,7 +9344,7 @@
 			)
 		)
 		(property "Description" "Special symbol for telling ERC where power comes from"
-			(at 58.42 187.96 0)
+			(at 58.42 177.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9710,7 +9710,7 @@
 	)
 	(symbol
 		(lib_id "power:PWR_FLAG")
-		(at 40.64 170.18 0)
+		(at 40.64 149.86 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9720,7 +9720,7 @@
 		(dnp no)
 		(uuid "9e336123-f477-4823-ab55-c3fce2de521d")
 		(property "Reference" "#FLG021"
-			(at 41.91 168.18 0)
+			(at 41.91 147.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9731,7 +9731,7 @@
 			)
 		)
 		(property "Value" "PWR_FLAG"
-			(at 41.91 173.68 0)
+			(at 40.64 145.542 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9741,7 +9741,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 40.64 170.18 0)
+			(at 40.64 149.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9752,7 +9752,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 40.64 170.18 0)
+			(at 40.64 149.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9763,7 +9763,7 @@
 			)
 		)
 		(property "Description" "Special symbol for telling ERC where power comes from"
-			(at 40.64 170.18 0)
+			(at 40.64 149.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9863,7 +9863,7 @@
 	)
 	(symbol
 		(lib_id "power:PWR_FLAG")
-		(at 58.42 170.18 0)
+		(at 58.42 149.86 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9873,7 +9873,7 @@
 		(dnp no)
 		(uuid "a207d8fd-faab-48c6-af90-7a9b10af3ab7")
 		(property "Reference" "#FLG022"
-			(at 59.69 168.18 0)
+			(at 59.69 147.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9884,7 +9884,7 @@
 			)
 		)
 		(property "Value" "PWR_FLAG"
-			(at 59.69 173.68 0)
+			(at 58.42 145.542 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9894,7 +9894,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 58.42 170.18 0)
+			(at 58.42 149.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9905,7 +9905,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 58.42 170.18 0)
+			(at 58.42 149.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9916,7 +9916,7 @@
 			)
 		)
 		(property "Description" "Special symbol for telling ERC where power comes from"
-			(at 58.42 170.18 0)
+			(at 58.42 149.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9940,7 +9940,7 @@
 	)
 	(symbol
 		(lib_id "power:PWR_FLAG")
-		(at 40.64 187.96 0)
+		(at 40.64 177.8 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9950,7 +9950,7 @@
 		(dnp no)
 		(uuid "a4da0426-6df6-4a7f-b98b-323bf7f26ab8")
 		(property "Reference" "#FLG028"
-			(at 41.91 185.96 0)
+			(at 41.91 175.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9961,7 +9961,7 @@
 			)
 		)
 		(property "Value" "PWR_FLAG"
-			(at 41.91 191.46 0)
+			(at 40.64 173.482 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9971,7 +9971,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 40.64 187.96 0)
+			(at 40.64 177.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9982,7 +9982,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 40.64 187.96 0)
+			(at 40.64 177.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9993,7 +9993,7 @@
 			)
 		)
 		(property "Description" "Special symbol for telling ERC where power comes from"
-			(at 40.64 187.96 0)
+			(at 40.64 177.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10017,7 +10017,7 @@
 	)
 	(symbol
 		(lib_id "power:PWR_FLAG")
-		(at 111.76 170.18 0)
+		(at 111.76 149.86 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10027,7 +10027,7 @@
 		(dnp no)
 		(uuid "ae1e46fe-d9ea-41af-9401-d8a98038e84f")
 		(property "Reference" "#FLG025"
-			(at 113.03 168.18 0)
+			(at 113.03 147.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10038,7 +10038,7 @@
 			)
 		)
 		(property "Value" "PWR_FLAG"
-			(at 113.03 173.68 0)
+			(at 111.76 145.542 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10048,7 +10048,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 111.76 170.18 0)
+			(at 111.76 149.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10059,7 +10059,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 111.76 170.18 0)
+			(at 111.76 149.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10070,7 +10070,7 @@
 			)
 		)
 		(property "Description" "Special symbol for telling ERC where power comes from"
-			(at 111.76 170.18 0)
+			(at 111.76 149.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10170,7 +10170,7 @@
 	)
 	(symbol
 		(lib_id "power:GNDREF")
-		(at 147.32 172.72 0)
+		(at 147.32 152.4 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10180,7 +10180,7 @@
 		(dnp no)
 		(uuid "b201dbaa-368b-4005-baa9-9667cf55564f")
 		(property "Reference" "#PWR0221"
-			(at 148.59 170.72 0)
+			(at 148.59 150.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10191,7 +10191,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 148.59 176.22 0)
+			(at 147.32 156.718 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10202,7 +10202,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 147.32 172.72 0)
+			(at 147.32 152.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10213,7 +10213,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 147.32 172.72 0)
+			(at 147.32 152.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10224,7 +10224,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GNDREF\" , reference supply ground"
-			(at 147.32 172.72 0)
+			(at 147.32 152.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10268,7 +10268,7 @@
 			)
 		)
 		(property "Value" "GND support"
-			(at 247.65 66.04 0)
+			(at 264.16 62.23 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10514,7 +10514,7 @@
 	)
 	(symbol
 		(lib_id "power:PWR_FLAG")
-		(at 76.2 187.96 0)
+		(at 76.2 177.8 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10524,7 +10524,7 @@
 		(dnp no)
 		(uuid "c0ee4a62-36e1-42b6-8c7b-746535205c8e")
 		(property "Reference" "#FLG030"
-			(at 77.47 185.96 0)
+			(at 77.47 175.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10535,7 +10535,7 @@
 			)
 		)
 		(property "Value" "PWR_FLAG"
-			(at 77.47 191.46 0)
+			(at 76.2 173.482 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10545,7 +10545,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 76.2 187.96 0)
+			(at 76.2 177.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10556,7 +10556,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 76.2 187.96 0)
+			(at 76.2 177.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10567,7 +10567,7 @@
 			)
 		)
 		(property "Description" "Special symbol for telling ERC where power comes from"
-			(at 76.2 187.96 0)
+			(at 76.2 177.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10669,7 +10669,7 @@
 	)
 	(symbol
 		(lib_id "power:PWR_FLAG")
-		(at 129.54 170.18 0)
+		(at 129.54 149.86 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10679,7 +10679,7 @@
 		(dnp no)
 		(uuid "c3c23e09-a311-4e0f-a93a-a3d054aac644")
 		(property "Reference" "#FLG026"
-			(at 130.81 168.18 0)
+			(at 130.81 147.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10690,7 +10690,7 @@
 			)
 		)
 		(property "Value" "PWR_FLAG"
-			(at 130.81 173.68 0)
+			(at 129.54 145.542 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10700,7 +10700,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 129.54 170.18 0)
+			(at 129.54 149.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10711,7 +10711,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 129.54 170.18 0)
+			(at 129.54 149.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10722,7 +10722,7 @@
 			)
 		)
 		(property "Description" "Special symbol for telling ERC where power comes from"
-			(at 129.54 170.18 0)
+			(at 129.54 149.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

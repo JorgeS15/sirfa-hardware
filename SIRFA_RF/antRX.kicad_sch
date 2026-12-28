@@ -7,7 +7,7 @@
 	(title_block
 		(title "System of Interrogation via RF for Authentication")
 		(date "2026-12-28")
-		(rev "0.17")
+		(rev "0.18")
 		(company "University of Leiria e Oeste - School of Technology and Management")
 		(comment 1 "BSc in Electrical and Computer Engineering")
 		(comment 2 "Jorge Santos")
@@ -531,7 +531,7 @@
 	)
 	(text "Littelfuse PGB1010402 (0402)"
 		(exclude_from_sim no)
-		(at 145.542 109.474 0)
+		(at 133.35 120.65 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -606,6 +606,18 @@
 			(justify right)
 		)
 		(uuid "78c60e31-c0fb-4ab5-98be-f17056971800")
+	)
+	(text "DC block: C72, at the input of the next block (AmplifierRX)"
+		(exclude_from_sim no)
+		(at 118.62 125.73 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 0 0 255 1)
+			)
+			(justify left)
+		)
+		(uuid "606252cf-e52d-4afd-beff-806d5c1fa74c")
 	)
 	(symbol
 		(lib_id "Connector:Conn_Coaxial")

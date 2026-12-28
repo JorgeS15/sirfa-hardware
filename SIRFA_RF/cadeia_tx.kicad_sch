@@ -7,7 +7,7 @@
 	(title_block
 		(title "System of Interrogation via RF for Authentication")
 		(date "2026-12-28")
-		(rev "0.17")
+		(rev "0.18")
 		(company "University of Leiria e Oeste - School of Technology and Management")
 		(comment 1 "BSc in Electrical and Computer Engineering")
 		(comment 2 "Jorge Santos")
@@ -189,7 +189,7 @@
 	)
 	(wire
 		(pts
-			(xy 217.17 123.19) (xy 214.63 123.19)
+			(xy 217.17 118.11) (xy 214.63 118.11)
 		)
 		(stroke
 			(width 0)
@@ -199,7 +199,7 @@
 	)
 	(wire
 		(pts
-			(xy 223.52 81.28) (xy 223.52 99.06)
+			(xy 223.52 86.36) (xy 223.52 99.06)
 		)
 		(stroke
 			(width 0)
@@ -259,7 +259,7 @@
 	)
 	(wire
 		(pts
-			(xy 40.64 60.96) (xy 40.64 58.42)
+			(xy 40.64 58.42) (xy 40.64 55.88)
 		)
 		(stroke
 			(width 0)
@@ -299,7 +299,7 @@
 	)
 	(wire
 		(pts
-			(xy 45.72 60.96) (xy 45.72 58.42)
+			(xy 45.72 58.42) (xy 45.72 55.88)
 		)
 		(stroke
 			(width 0)
@@ -339,7 +339,7 @@
 	)
 	(wire
 		(pts
-			(xy 35.56 60.96) (xy 35.56 58.42)
+			(xy 35.56 58.42) (xy 35.56 55.88)
 		)
 		(stroke
 			(width 0)
@@ -419,7 +419,7 @@
 	)
 	(wire
 		(pts
-			(xy 176.53 125.73) (xy 173.99 125.73)
+			(xy 176.53 120.65) (xy 173.99 120.65)
 		)
 		(stroke
 			(width 0)
@@ -459,7 +459,7 @@
 	)
 	(wire
 		(pts
-			(xy 176.53 123.19) (xy 173.99 123.19)
+			(xy 176.53 118.11) (xy 173.99 118.11)
 		)
 		(stroke
 			(width 0)
@@ -479,7 +479,7 @@
 	)
 	(wire
 		(pts
-			(xy 217.17 125.73) (xy 214.63 125.73)
+			(xy 217.17 120.65) (xy 214.63 120.65)
 		)
 		(stroke
 			(width 0)
@@ -579,7 +579,7 @@
 	)
 	(wire
 		(pts
-			(xy 228.6 81.28) (xy 228.6 115.57)
+			(xy 228.6 86.36) (xy 228.6 115.57)
 		)
 		(stroke
 			(width 0)
@@ -698,7 +698,7 @@
 		(uuid "ff9138b5-074a-4bbf-be57-2005d7ef5534")
 	)
 	(label "RF_TX_SYN_ATT"
-		(at 49.53 73.66 0)
+		(at 52.07 73.66 90)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -708,7 +708,7 @@
 		(uuid "0cbce5b4-dbf4-47a9-ba2e-9ddbb38579a4")
 	)
 	(label "RF_TX_LPF8_SW1"
-		(at 128.27 73.66 0)
+		(at 130.81 73.66 90)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -718,7 +718,7 @@
 		(uuid "19bd70e6-01c5-48e4-872e-e5f2a6f1f3d7")
 	)
 	(label "RF_TX_SW1_LPF6"
-		(at 158.75 73.66 0)
+		(at 161.29 73.66 90)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -728,7 +728,7 @@
 		(uuid "3daf7672-b1ec-4b75-be6c-5738e950e5ac")
 	)
 	(label "RF_TX_AMP_LPF8"
-		(at 106.68 73.66 0)
+		(at 107.95 73.66 90)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -738,7 +738,7 @@
 		(uuid "3e698561-dd5e-42aa-996b-4cb99d861b8e")
 	)
 	(label "RF_TX_SW2_CPL"
-		(at 213.36 73.66 0)
+		(at 214.63 73.66 90)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -748,7 +748,7 @@
 		(uuid "4f7ef6a7-54dd-4bdc-8c26-c519736ae42e")
 	)
 	(label "RF_TX_CPL_DET"
-		(at 228.6 88.9 0)
+		(at 228.6 95.25 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -768,7 +768,7 @@
 		(uuid "923c0fc3-70a4-4283-a6cf-95041fedb90e")
 	)
 	(label "RF_TX_LPF6_SW2"
-		(at 181.61 73.66 0)
+		(at 184.15 73.66 90)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -778,7 +778,7 @@
 		(uuid "a211f1da-f8b5-44a8-b605-d4f6c7aed369")
 	)
 	(label "RF_TX_ATT_AMP"
-		(at 78.74 73.66 0)
+		(at 80.01 73.66 90)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -809,7 +809,7 @@
 	)
 	(global_label "3V3_SYN"
 		(shape input)
-		(at 40.64 58.42 90)
+		(at 40.64 55.88 90)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -819,7 +819,7 @@
 		)
 		(uuid "034a84a4-b712-4f74-87e6-681efecb69eb")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 40.64 47.331 90)
+			(at 40.64 44.791 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -857,7 +857,7 @@
 	)
 	(global_label "5V_D"
 		(shape input)
-		(at 173.99 125.73 180)
+		(at 173.99 120.65 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -867,7 +867,7 @@
 		)
 		(uuid "4f52b541-c231-4549-a944-6f01e2835faf")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 162.99 125.73 180)
+			(at 162.99 120.65 180)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -881,7 +881,7 @@
 	)
 	(global_label "5V_B"
 		(shape input)
-		(at 214.63 125.73 180)
+		(at 214.63 120.65 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -891,7 +891,7 @@
 		)
 		(uuid "57de7fea-49ad-4bc3-a2be-082c663b54ef")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 203.63 125.73 180)
+			(at 203.63 120.65 180)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -905,7 +905,7 @@
 	)
 	(global_label "3V3_SYN"
 		(shape input)
-		(at 45.72 58.42 90)
+		(at 45.72 55.88 90)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -915,7 +915,7 @@
 		)
 		(uuid "5b099dbf-30df-4602-8b9d-ac67d22c1f66")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 45.72 47.331 90)
+			(at 45.72 44.791 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1001,7 +1001,7 @@
 	)
 	(global_label "5V_VCO"
 		(shape input)
-		(at 35.56 58.42 90)
+		(at 35.56 55.88 90)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -1011,7 +1011,7 @@
 		)
 		(uuid "8f71c039-2f1d-4b3f-b55c-a21b2ff5896e")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 35.56 48.48 90)
+			(at 35.56 45.94 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1025,7 +1025,7 @@
 	)
 	(global_label "5V_C"
 		(shape input)
-		(at 173.99 123.19 180)
+		(at 173.99 118.11 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -1035,7 +1035,7 @@
 		)
 		(uuid "95caa3e8-d149-4d9f-b629-e617f341ffca")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 164.3525 123.19 0)
+			(at 164.3525 118.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1049,7 +1049,7 @@
 	)
 	(global_label "5V_A"
 		(shape input)
-		(at 214.63 123.19 180)
+		(at 214.63 118.11 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -1059,7 +1059,7 @@
 		)
 		(uuid "b8d91af4-ee99-4048-819b-113ab0faa092")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 204.9925 123.19 0)
+			(at 204.9925 118.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1352,6 +1352,19 @@
 		)
 		(uuid "fd6cc664-feba-4133-83c9-c5cfb5d45e7f")
 	)
+	(text "Filter path (ADRF5019 truth table, Table 5):\nFILT_SEL = 0: bypass, only the 8 GHz filter in the path\nFILT_SEL = 1: 6 GHz low-pass filter in the path"
+		(exclude_from_sim no)
+		(at 118.11 109.22 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(bold yes)
+				(color 0 0 255 1)
+			)
+			(justify left)
+		)
+		(uuid "ace4312f-e6ca-45fc-9972-4b5892cc8dd8")
+	)
 	(symbol
 		(lib_id "power:GNDREF")
 		(at 148.59 83.82 0)
@@ -1501,7 +1514,7 @@
 		(instances
 			(project "SIRFA_RF"
 				(path "/d919106d-9758-4d74-9133-dc92fb12733b/b6a8fbbb-1b49-4415-9369-9b4436f8291d"
-					(page "13")
+					(page "5")
 				)
 			)
 		)
@@ -1618,7 +1631,7 @@
 		(instances
 			(project "SIRFA_RF"
 				(path "/d919106d-9758-4d74-9133-dc92fb12733b/b6a8fbbb-1b49-4415-9369-9b4436f8291d"
-					(page "17")
+					(page "9")
 				)
 			)
 		)
@@ -1685,14 +1698,14 @@
 		(instances
 			(project "SIRFA_RF"
 				(path "/d919106d-9758-4d74-9133-dc92fb12733b/b6a8fbbb-1b49-4415-9369-9b4436f8291d"
-					(page "16")
+					(page "8")
 				)
 			)
 		)
 	)
 	(sheet
-		(at 20.32 60.96)
-		(size 27.94 20.32)
+		(at 20.32 58.42)
+		(size 27.94 22.86)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -1706,7 +1719,7 @@
 		)
 		(uuid "4223e6c2-1092-4c7f-a736-2e70bdffac65")
 		(property "Sheetname" "Synthesizer"
-			(at 20.32 44.45 0)
+			(at 20.32 41.91 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1729,7 +1742,7 @@
 			)
 		)
 		(pin "VCC_3V3" input
-			(at 40.64 60.96 90)
+			(at 40.64 58.42 90)
 			(uuid "5ea1eae6-f3af-413a-953f-c9fbdb2163c7")
 			(effects
 				(font
@@ -1739,7 +1752,7 @@
 			)
 		)
 		(pin "3V3_SYN_T" input
-			(at 22.86 60.96 90)
+			(at 22.86 58.42 90)
 			(uuid "ce193dea-90e5-43b3-91cd-b8dc0624881a")
 			(effects
 				(font
@@ -1749,7 +1762,7 @@
 			)
 		)
 		(pin "3V3_SYN_G" input
-			(at 25.4 60.96 90)
+			(at 25.4 58.42 90)
 			(uuid "ca33ce1d-6f6a-4f19-8536-fa1ed0735f5c")
 			(effects
 				(font
@@ -1759,7 +1772,7 @@
 			)
 		)
 		(pin "3V3_SYN_D" input
-			(at 27.94 60.96 90)
+			(at 27.94 58.42 90)
 			(uuid "89c97563-da70-45b3-a536-29f8036656b9")
 			(effects
 				(font
@@ -1769,7 +1782,7 @@
 			)
 		)
 		(pin "3V3_SYN_B" input
-			(at 30.48 60.96 90)
+			(at 30.48 58.42 90)
 			(uuid "26c55f5a-252f-4619-b9b2-4d77b7677536")
 			(effects
 				(font
@@ -1779,7 +1792,7 @@
 			)
 		)
 		(pin "VCC_5V" input
-			(at 35.56 60.96 90)
+			(at 35.56 58.42 90)
 			(uuid "8498f828-bd6a-4561-88c8-a811fc6d75d3")
 			(effects
 				(font
@@ -1789,7 +1802,7 @@
 			)
 		)
 		(pin "VDD_3V3" input
-			(at 45.72 60.96 90)
+			(at 45.72 58.42 90)
 			(uuid "77457e6c-a95d-4ab4-b8f0-6d823788b30b")
 			(effects
 				(font
@@ -1861,14 +1874,14 @@
 		(instances
 			(project "SIRFA_RF"
 				(path "/d919106d-9758-4d74-9133-dc92fb12733b/b6a8fbbb-1b49-4415-9369-9b4436f8291d"
-					(page "11")
+					(page "3")
 				)
 			)
 		)
 	)
 	(wire
 		(pts
-			(xy 22.86 60.96) (xy 22.86 58.42)
+			(xy 22.86 58.42) (xy 22.86 55.88)
 		)
 		(stroke
 			(width 0)
@@ -1878,7 +1891,7 @@
 	)
 	(global_label "3V3_SYN_T"
 		(shape input)
-		(at 22.86 58.42 90)
+		(at 22.86 55.88 90)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -1888,7 +1901,7 @@
 		)
 		(uuid "cf51df1a-e9fa-4152-b928-c9c6649b1b35")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 22.86 47.331 90)
+			(at 22.86 44.791 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1902,7 +1915,7 @@
 	)
 	(wire
 		(pts
-			(xy 25.4 60.96) (xy 25.4 58.42)
+			(xy 25.4 58.42) (xy 25.4 55.88)
 		)
 		(stroke
 			(width 0)
@@ -1912,7 +1925,7 @@
 	)
 	(global_label "3V3_SYN_G"
 		(shape input)
-		(at 25.4 58.42 90)
+		(at 25.4 55.88 90)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -1922,7 +1935,7 @@
 		)
 		(uuid "ced58cd6-6680-42aa-9b79-d73f931892e1")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 25.4 47.331 90)
+			(at 25.4 44.791 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1936,7 +1949,7 @@
 	)
 	(wire
 		(pts
-			(xy 27.94 60.96) (xy 27.94 58.42)
+			(xy 27.94 58.42) (xy 27.94 55.88)
 		)
 		(stroke
 			(width 0)
@@ -1946,7 +1959,7 @@
 	)
 	(global_label "3V3_SYN_D"
 		(shape input)
-		(at 27.94 58.42 90)
+		(at 27.94 55.88 90)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -1956,7 +1969,7 @@
 		)
 		(uuid "4a7db4cd-5509-4ee7-9c44-511ad9e2a539")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 27.94 47.331 90)
+			(at 27.94 44.791 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1970,7 +1983,7 @@
 	)
 	(wire
 		(pts
-			(xy 30.48 60.96) (xy 30.48 58.42)
+			(xy 30.48 58.42) (xy 30.48 55.88)
 		)
 		(stroke
 			(width 0)
@@ -1980,7 +1993,7 @@
 	)
 	(global_label "3V3_SYN_B"
 		(shape input)
-		(at 30.48 58.42 90)
+		(at 30.48 55.88 90)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -1990,7 +2003,7 @@
 		)
 		(uuid "604fa9d4-44a5-4aa9-8abe-e99e61768a78")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 30.48 47.331 90)
+			(at 30.48 44.791 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2054,7 +2067,7 @@
 		(instances
 			(project "SIRFA_RF"
 				(path "/d919106d-9758-4d74-9133-dc92fb12733b/b6a8fbbb-1b49-4415-9369-9b4436f8291d"
-					(page "21")
+					(page "13")
 				)
 			)
 		)
@@ -2129,7 +2142,7 @@
 			)
 		)
 		(pin "VDD_S" input
-			(at 217.17 123.19 180)
+			(at 217.17 118.11 180)
 			(uuid "cb8837db-ff5b-4196-b6df-901a5df4e326")
 			(effects
 				(font
@@ -2139,7 +2152,7 @@
 			)
 		)
 		(pin "VDD_P" input
-			(at 217.17 125.73 180)
+			(at 217.17 120.65 180)
 			(uuid "0671dbd4-1781-4c6e-a577-382c72b76877")
 			(effects
 				(font
@@ -2161,14 +2174,14 @@
 		(instances
 			(project "SIRFA_RF"
 				(path "/d919106d-9758-4d74-9133-dc92fb12733b/b6a8fbbb-1b49-4415-9369-9b4436f8291d"
-					(page "19")
+					(page "11")
 				)
 			)
 		)
 	)
 	(sheet
 		(at 218.44 66.04)
-		(size 15.24 15.24)
+		(size 15.24 20.32)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -2226,7 +2239,7 @@
 			)
 		)
 		(pin "RF_CPL" output
-			(at 228.6 81.28 270)
+			(at 228.6 86.36 270)
 			(uuid "8a4eabe2-9cd8-42a5-9667-99ae3639ba36")
 			(effects
 				(font
@@ -2236,7 +2249,7 @@
 			)
 		)
 		(pin "RF_ISO" output
-			(at 223.52 81.28 270)
+			(at 223.52 86.36 270)
 			(uuid "c243c457-edbb-4c14-98cc-56e2ade1151e")
 			(effects
 				(font
@@ -2248,7 +2261,7 @@
 		(instances
 			(project "SIRFA_RF"
 				(path "/d919106d-9758-4d74-9133-dc92fb12733b/b6a8fbbb-1b49-4415-9369-9b4436f8291d"
-					(page "18")
+					(page "10")
 				)
 			)
 		)
@@ -2323,7 +2336,7 @@
 			)
 		)
 		(pin "VDD_S" input
-			(at 176.53 123.19 180)
+			(at 176.53 118.11 180)
 			(uuid "f9b49ff9-b892-4a14-a117-8fea89c70ab5")
 			(effects
 				(font
@@ -2333,7 +2346,7 @@
 			)
 		)
 		(pin "VDD_P" input
-			(at 176.53 125.73 180)
+			(at 176.53 120.65 180)
 			(uuid "f93f0780-1900-41e9-8853-896c15c3a1f3")
 			(effects
 				(font
@@ -2355,7 +2368,7 @@
 		(instances
 			(project "SIRFA_RF"
 				(path "/d919106d-9758-4d74-9133-dc92fb12733b/b6a8fbbb-1b49-4415-9369-9b4436f8291d"
-					(page "20")
+					(page "12")
 				)
 			)
 		)
@@ -2472,7 +2485,7 @@
 		(instances
 			(project "SIRFA_RF"
 				(path "/d919106d-9758-4d74-9133-dc92fb12733b/b6a8fbbb-1b49-4415-9369-9b4436f8291d"
-					(page "15")
+					(page "7")
 				)
 			)
 		)
@@ -2609,7 +2622,7 @@
 		(instances
 			(project "SIRFA_RF"
 				(path "/d919106d-9758-4d74-9133-dc92fb12733b/b6a8fbbb-1b49-4415-9369-9b4436f8291d"
-					(page "12")
+					(page "4")
 				)
 			)
 		)
@@ -2676,7 +2689,7 @@
 		(instances
 			(project "SIRFA_RF"
 				(path "/d919106d-9758-4d74-9133-dc92fb12733b/b6a8fbbb-1b49-4415-9369-9b4436f8291d"
-					(page "14")
+					(page "6")
 				)
 			)
 		)

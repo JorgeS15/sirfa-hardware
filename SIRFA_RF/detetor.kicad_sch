@@ -7,7 +7,7 @@
 	(title_block
 		(title "System of Interrogation via RF for Authentication")
 		(date "2026-12-28")
-		(rev "0.17")
+		(rev "0.18")
 		(company "University of Leiria e Oeste - School of Technology and Management")
 		(comment 1 "BSc in Electrical and Computer Engineering")
 		(comment 2 "Jorge Santos")
@@ -2850,7 +2850,7 @@
 		(fields_autoplaced yes)
 		(uuid "627b90ae-1030-4813-9580-52f7ae5b8151")
 		(property "Reference" "C110"
-			(at 119.38 92.71 90)
+			(at 119.38 102.108 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2860,7 +2860,7 @@
 			)
 		)
 		(property "Value" "1nF"
-			(at 119.38 95.25 90)
+			(at 119.38 104.394 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2938,7 +2938,7 @@
 		(fields_autoplaced yes)
 		(uuid "6894ed27-19e9-4f63-b3dc-c97d2814f713")
 		(property "Reference" "R66"
-			(at 118.11 82.55 90)
+			(at 110.49 87.884 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2948,7 +2948,7 @@
 			)
 		)
 		(property "Value" "1k"
-			(at 118.11 85.09 90)
+			(at 123.19 87.884 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects

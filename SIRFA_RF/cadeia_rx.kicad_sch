@@ -7,7 +7,7 @@
 	(title_block
 		(title "System of Interrogation via RF for Authentication")
 		(date "2026-12-28")
-		(rev "0.17")
+		(rev "0.18")
 		(company "University of Leiria e Oeste - School of Technology and Management")
 		(comment 1 "BSc in Electrical and Computer Engineering")
 		(comment 2 "Jorge Santos")
@@ -767,16 +767,6 @@
 	)
 	(wire
 		(pts
-			(xy 232.41 142.24) (xy 232.41 143.51)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "30065223-5303-4927-a13c-387f63f624dd")
-	)
-	(wire
-		(pts
 			(xy 71.12 66.04) (xy 71.12 63.5)
 		)
 		(stroke
@@ -847,7 +837,7 @@
 	)
 	(wire
 		(pts
-			(xy 35.56 66.04) (xy 35.56 63.5)
+			(xy 33.02 66.04) (xy 33.02 63.5)
 		)
 		(stroke
 			(width 0)
@@ -877,16 +867,6 @@
 	)
 	(wire
 		(pts
-			(xy 220.98 81.28) (xy 220.98 83.82)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5d89021b-29e8-4bb4-a505-a52da6f449a9")
-	)
-	(wire
-		(pts
 			(xy 101.6 78.74) (xy 104.14 78.74)
 		)
 		(stroke
@@ -904,16 +884,6 @@
 			(type default)
 		)
 		(uuid "67d6a5cf-3ede-486f-8bb4-cc24d8bee4e8")
-	)
-	(wire
-		(pts
-			(xy 224.79 132.08) (xy 232.41 132.08)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6aba042b-4435-4e88-b6bd-b2005da99a97")
 	)
 	(wire
 		(pts
@@ -1007,23 +977,13 @@
 	)
 	(wire
 		(pts
-			(xy 38.1 66.04) (xy 38.1 63.5)
+			(xy 35.56 66.04) (xy 35.56 63.5)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "aaccbbd0-80eb-4139-98fa-6f3ff8fd4537")
-	)
-	(wire
-		(pts
-			(xy 232.41 132.08) (xy 232.41 134.62)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ab1fdcbe-ffd0-4c53-aa4f-c4a2216529d7")
 	)
 	(wire
 		(pts
@@ -1097,16 +1057,6 @@
 	)
 	(wire
 		(pts
-			(xy 201.93 132.08) (xy 219.71 132.08)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d219ea7e-d9a3-4235-9080-01e4dc0da675")
-	)
-	(wire
-		(pts
 			(xy 173.99 81.28) (xy 173.99 83.82)
 		)
 		(stroke
@@ -1156,7 +1106,7 @@
 		(uuid "f6041296-b796-4b2d-8d8d-2de9733d3756")
 	)
 	(label "RF_RX_ANT_LNA"
-		(at 259.08 73.66 0)
+		(at 260.35 73.66 90)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1166,7 +1116,7 @@
 		(uuid "1a23a461-75f0-4761-a60b-cf7fa7f40065")
 	)
 	(label "P5"
-		(at 220.98 86.36 90)
+		(at 232.41 106.68 90)
 		(effects
 			(font
 				(size 1 1)
@@ -1176,7 +1126,7 @@
 		(uuid "26c29e7a-6208-4552-b023-3fd6416b0d5f")
 	)
 	(label "RF_RX_LPF8_SW1"
-		(at 129.54 73.66 0)
+		(at 130.81 73.66 90)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1186,7 +1136,7 @@
 		(uuid "2b1a0aaf-ba28-4d49-84d0-5dc7eedffe9e")
 	)
 	(label "RF_RX_SW2_DET"
-		(at 45.72 73.66 0)
+		(at 46.99 73.66 90)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1195,18 +1145,8 @@
 		)
 		(uuid "3d899d15-0872-4d19-b993-d42ba9ab4c8b")
 	)
-	(label "P5"
-		(at 232.41 132.08 0)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify left bottom)
-		)
-		(uuid "3f7be520-0681-4b51-803d-645f1294728b")
-	)
 	(label "RF_RX_ATT2_LPF8"
-		(at 152.4 73.66 0)
+		(at 153.67 73.66 90)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1216,7 +1156,7 @@
 		(uuid "551ac9ef-6821-447d-a898-20521bbfeb6e")
 	)
 	(label "RF_RX_LNA_DIV"
-		(at 231.14 73.66 0)
+		(at 232.41 73.66 90)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1226,7 +1166,7 @@
 		(uuid "555997b0-6843-4ad0-8906-fa4176f6d306")
 	)
 	(label "RF_RX_DIV_J5"
-		(at 220.98 83.82 90)
+		(at 220.98 101.6 90)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1236,7 +1176,7 @@
 		(uuid "67a604c4-c4a7-4fe9-9062-676339fb0d00")
 	)
 	(label "RF_RX_SW1_LPF6"
-		(at 99.06 73.66 0)
+		(at 100.33 73.66 90)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1245,18 +1185,8 @@
 		)
 		(uuid "991d4eaf-b05a-4128-8535-f84493013feb")
 	)
-	(label "RF_RX_DIV_J5"
-		(at 201.93 132.08 0)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify left bottom)
-		)
-		(uuid "9a5142be-b289-4ad0-9dbc-a6a7517986da")
-	)
 	(label "RF_RX_LPF6_SW2"
-		(at 76.2 73.66 0)
+		(at 77.47 73.66 90)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1266,7 +1196,7 @@
 		(uuid "a1346c9f-b9bc-4fdb-b2ae-6da26a2e0bdd")
 	)
 	(label "RF_RX_DIV_ATT1"
-		(at 208.28 73.66 0)
+		(at 209.55 73.66 90)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1286,7 +1216,7 @@
 		(uuid "d31bcaa2-e4be-466d-857d-82231361e015")
 	)
 	(label "RF_RX_ATT1_ATT2"
-		(at 180.34 73.66 0)
+		(at 181.61 73.66 90)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1393,7 +1323,7 @@
 	)
 	(global_label "5V_DET_S"
 		(shape input)
-		(at 38.1 63.5 90)
+		(at 35.56 63.5 90)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -1403,7 +1333,7 @@
 		)
 		(uuid "45cf8cf1-2c3e-43ae-924c-649194036cb2")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 38.1 53.8625 90)
+			(at 35.56 53.8625 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1417,7 +1347,7 @@
 	)
 	(global_label "5V_DET"
 		(shape input)
-		(at 35.56 63.5 90)
+		(at 33.02 63.5 90)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -1427,7 +1357,7 @@
 		)
 		(uuid "4a87fd00-f27a-4e3d-9de5-46e89a727307")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 35.56 52.5 90)
+			(at 33.02 52.5 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1800,10 +1730,88 @@
 		)
 		(uuid "f6ff16db-ddb9-44c3-a701-0c888d63e130")
 	)
+	(text "Filter path (ADRF5019 truth table, Table 5):\nFILT_SEL = 0: bypass, only the 8 GHz filter in the path\nFILT_SEL = 1: 6 GHz low-pass filter in the path"
+		(exclude_from_sim no)
+		(at 60.96 109.22 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(bold yes)
+				(color 0 0 255 1)
+			)
+			(justify left)
+		)
+		(uuid "f01b5d2e-6c5a-4802-ac00-0149200ba821")
+	)
+	(wire
+		(pts
+			(xy 220.98 81.28) (xy 220.98 106.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f414f6d6-e5b9-4e5b-a9a2-19043534723d")
+	)
+	(wire
+		(pts
+			(xy 220.98 106.68) (xy 223.52 106.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7e61bd28-cd59-4e1c-8287-4c59c3265eb0")
+	)
+	(wire
+		(pts
+			(xy 228.6 106.68) (xy 237.49 106.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "540eace5-b42b-4661-b2e1-700217a29f9d")
+	)
+	(wire
+		(pts
+			(xy 237.49 106.68) (xy 251.46 106.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d5825c5b-401b-4045-801a-9e7838ab4d06")
+	)
+	(wire
+		(pts
+			(xy 237.49 106.68) (xy 237.49 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2625c908-ccdb-41af-909e-379d6bf17a54")
+	)
+	(wire
+		(pts
+			(xy 237.49 116.84) (xy 237.49 118.11)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2b5d17e8-7853-489b-bf15-742230f7cdf5")
+	)
+	(junction
+		(at 237.49 106.68)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "5e897207-3ec8-4bcc-a38e-9c7056886a23")
+	)
 	(symbol
 		(lib_id "Connector:Conn_Coaxial")
-		(at 215.9 86.36 0)
-		(mirror y)
+		(at 256.54 106.68 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1813,7 +1821,7 @@
 		(dnp no)
 		(uuid "517a8641-da92-4155-a0b3-52b6f9d5d717")
 		(property "Reference" "J5"
-			(at 212.09 85.3831 0)
+			(at 259.08 105.41 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1824,7 +1832,7 @@
 			)
 		)
 		(property "Value" "RX_OUT"
-			(at 212.09 87.9231 0)
+			(at 259.08 107.95 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1835,7 +1843,7 @@
 			)
 		)
 		(property "Footprint" "Connector_Coaxial:SMA_Amphenol_132289_EdgeMount"
-			(at 215.9 86.36 0)
+			(at 256.54 106.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1846,7 +1854,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 215.9 86.36 0)
+			(at 256.54 106.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1857,7 +1865,7 @@
 			)
 		)
 		(property "Description" "coaxial connector (BNC, SMA, SMB, SMC, Cinch/RCA, LEMO, ...)"
-			(at 215.9 86.36 0)
+			(at 256.54 106.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1884,7 +1892,7 @@
 	)
 	(symbol
 		(lib_id "power:GNDREF")
-		(at 215.9 91.44 0)
+		(at 256.54 111.76 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1895,7 +1903,7 @@
 		(fields_autoplaced yes)
 		(uuid "55b1b993-5fd4-48ee-b64e-6e7406c927af")
 		(property "Reference" "#PWR0127"
-			(at 215.9 97.79 0)
+			(at 256.54 118.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1906,7 +1914,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 215.9 96.52 0)
+			(at 256.54 116.84 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1916,7 +1924,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 215.9 91.44 0)
+			(at 256.54 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1927,7 +1935,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 215.9 91.44 0)
+			(at 256.54 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1938,7 +1946,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GNDREF\" , reference supply ground"
-			(at 215.9 91.44 0)
+			(at 256.54 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1962,7 +1970,7 @@
 	)
 	(symbol
 		(lib_id "Diode:ESD131-B1-W0201")
-		(at 232.41 138.43 270)
+		(at 237.49 113.03 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1973,7 +1981,7 @@
 		(fields_autoplaced yes)
 		(uuid "59f0c8d1-4f58-47ea-a4c4-07e8c574789e")
 		(property "Reference" "D15"
-			(at 234.95 137.1599 90)
+			(at 240.03 111.76 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1984,7 +1992,7 @@
 			)
 		)
 		(property "Value" "PGB1010402"
-			(at 234.95 139.6999 90)
+			(at 240.03 114.3 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1995,7 +2003,7 @@
 			)
 		)
 		(property "Footprint" "Diode_SMD:D_0402_1005Metric"
-			(at 232.41 138.43 0)
+			(at 237.49 113.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2006,7 +2014,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.littelfuse.com/~/media/electronics/datasheets/pulseguard_esd_suppressors/littelfuse_pulseguard_pgb1_datasheet.pdf.pdf"
-			(at 232.41 138.43 0)
+			(at 237.49 113.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2017,7 +2025,7 @@
 			)
 		)
 		(property "Description" "Littelfuse PULSE-GUARD PGB1010402, 0402, 0.06 pF typ."
-			(at 232.41 138.43 0)
+			(at 237.49 113.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2044,7 +2052,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Small")
-		(at 222.25 132.08 270)
+		(at 226.06 106.68 270)
 		(mirror x)
 		(unit 1)
 		(body_style 1)
@@ -2055,7 +2063,7 @@
 		(dnp no)
 		(uuid "92b25ae0-ef42-4664-ad45-051b54477b7f")
 		(property "Reference" "C123"
-			(at 222.25 127 90)
+			(at 226.06 101.6 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2065,7 +2073,7 @@
 			)
 		)
 		(property "Value" "100pF"
-			(at 222.25 129.286 90)
+			(at 226.06 103.886 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2075,7 +2083,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric_Pad0.74x0.62mm_HandSolder"
-			(at 222.25 132.08 0)
+			(at 226.06 106.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2086,7 +2094,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 222.25 132.08 0)
+			(at 226.06 106.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2097,7 +2105,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 212.09 132.08 0)
+			(at 215.9 106.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2201,7 +2209,7 @@
 	)
 	(symbol
 		(lib_id "power:GNDREF")
-		(at 232.41 143.51 0)
+		(at 237.49 118.11 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2212,7 +2220,7 @@
 		(fields_autoplaced yes)
 		(uuid "ee00ae2e-6abb-471e-9c80-84c1b8cce182")
 		(property "Reference" "#PWR0905"
-			(at 232.41 149.86 0)
+			(at 237.49 124.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2223,7 +2231,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 232.41 148.59 0)
+			(at 237.49 122.428 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2233,7 +2241,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 232.41 143.51 0)
+			(at 237.49 118.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2244,7 +2252,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 232.41 143.51 0)
+			(at 237.49 118.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2255,7 +2263,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GNDREF\" , reference supply ground"
-			(at 232.41 143.51 0)
+			(at 237.49 118.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2339,7 +2347,7 @@
 		(instances
 			(project "SIRFA_RF"
 				(path "/d919106d-9758-4d74-9133-dc92fb12733b/5ad4870f-0167-4b81-9d08-991e153d652c"
-					(page "30")
+					(page "22")
 				)
 			)
 		)
@@ -2476,7 +2484,7 @@
 		(instances
 			(project "SIRFA_RF"
 				(path "/d919106d-9758-4d74-9133-dc92fb12733b/5ad4870f-0167-4b81-9d08-991e153d652c"
-					(page "26")
+					(page "18")
 				)
 			)
 		)
@@ -2551,7 +2559,7 @@
 			)
 		)
 		(pin "VDD_S" input
-			(at 38.1 66.04 90)
+			(at 35.56 66.04 90)
 			(uuid "e9ec35b2-a718-403a-ac1e-b57752035abf")
 			(effects
 				(font
@@ -2561,7 +2569,7 @@
 			)
 		)
 		(pin "VDD_P" input
-			(at 35.56 66.04 90)
+			(at 33.02 66.04 90)
 			(uuid "6af427e4-ed86-45ff-a837-4cb9e5927017")
 			(effects
 				(font
@@ -2583,7 +2591,7 @@
 		(instances
 			(project "SIRFA_RF"
 				(path "/d919106d-9758-4d74-9133-dc92fb12733b/5ad4870f-0167-4b81-9d08-991e153d652c"
-					(page "32")
+					(page "24")
 				)
 			)
 		)
@@ -2699,7 +2707,7 @@
 		(instances
 			(project "SIRFA_RF"
 				(path "/d919106d-9758-4d74-9133-dc92fb12733b/5ad4870f-0167-4b81-9d08-991e153d652c"
-					(page "29")
+					(page "21")
 				)
 			)
 		)
@@ -2766,7 +2774,7 @@
 		(instances
 			(project "SIRFA_RF"
 				(path "/d919106d-9758-4d74-9133-dc92fb12733b/5ad4870f-0167-4b81-9d08-991e153d652c"
-					(page "28")
+					(page "20")
 				)
 			)
 		)
@@ -2903,7 +2911,7 @@
 		(instances
 			(project "SIRFA_RF"
 				(path "/d919106d-9758-4d74-9133-dc92fb12733b/5ad4870f-0167-4b81-9d08-991e153d652c"
-					(page "27")
+					(page "19")
 				)
 			)
 		)
@@ -2980,7 +2988,7 @@
 		(instances
 			(project "SIRFA_RF"
 				(path "/d919106d-9758-4d74-9133-dc92fb12733b/5ad4870f-0167-4b81-9d08-991e153d652c"
-					(page "24")
+					(page "16")
 				)
 			)
 		)
@@ -3037,7 +3045,7 @@
 		(instances
 			(project "SIRFA_RF"
 				(path "/d919106d-9758-4d74-9133-dc92fb12733b/5ad4870f-0167-4b81-9d08-991e153d652c"
-					(page "23")
+					(page "15")
 				)
 			)
 		)
@@ -3154,7 +3162,7 @@
 		(instances
 			(project "SIRFA_RF"
 				(path "/d919106d-9758-4d74-9133-dc92fb12733b/5ad4870f-0167-4b81-9d08-991e153d652c"
-					(page "31")
+					(page "23")
 				)
 			)
 		)
@@ -3231,7 +3239,7 @@
 		(instances
 			(project "SIRFA_RF"
 				(path "/d919106d-9758-4d74-9133-dc92fb12733b/5ad4870f-0167-4b81-9d08-991e153d652c"
-					(page "25")
+					(page "17")
 				)
 			)
 		)
