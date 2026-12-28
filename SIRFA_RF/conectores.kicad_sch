@@ -9225,7 +9225,7 @@
 		)
 		(uuid "2554aaf7-8161-470a-a45d-546bd9fe8283")
 	)
-	(global_label "-2V5"
+	(global_label "3V3_CTRL"
 		(shape passive)
 		(at 124.46 110.49 180)
 		(fields_autoplaced yes)
@@ -9259,7 +9259,7 @@
 		)
 		(uuid "456154da-ea90-4c5f-a6ef-fb1ae01e0eab")
 	)
-	(global_label "3V3_CTRL"
+	(global_label "-2V5"
 		(shape passive)
 		(at 142.24 110.49 0)
 		(fields_autoplaced yes)
@@ -9335,7 +9335,7 @@
 		)
 		(uuid "6789de27-6200-4de0-a8ef-5f66df9b97f0")
 	)
-	(global_label "3V3_CTRL"
+	(global_label "-2V5"
 		(shape passive)
 		(at 124.46 115.57 180)
 		(fields_autoplaced yes)
@@ -9369,7 +9369,7 @@
 		)
 		(uuid "d1391715-e381-4ebc-8029-8aa5583344f7")
 	)
-	(global_label "-2V5"
+	(global_label "3V3_CTRL"
 		(shape passive)
 		(at 142.24 115.57 0)
 		(fields_autoplaced yes)
