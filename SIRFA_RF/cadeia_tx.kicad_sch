@@ -7,7 +7,7 @@
 	(title_block
 		(title "System of Interrogation via RF for Authentication")
 		(date "2026-12-28")
-		(rev "0.19")
+		(rev "0.20")
 		(company "University of Leiria e Oeste - School of Technology and Management")
 		(comment 1 "BSc in Electrical and Computer Engineering")
 		(comment 2 "Jorge Santos")
@@ -292,16 +292,6 @@
 	)
 	(wire
 		(pts
-			(xy 22.86 58.42) (xy 22.86 55.88)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "33a8461b-fa39-4c95-8ae6-96e94184d9ea")
-	)
-	(wire
-		(pts
 			(xy 127 73.66) (xy 134.62 73.66)
 		)
 		(stroke
@@ -442,16 +432,6 @@
 	)
 	(wire
 		(pts
-			(xy 27.94 58.42) (xy 27.94 55.88)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "86c15848-20fa-4818-adc2-3a4e6d330eae")
-	)
-	(wire
-		(pts
 			(xy 176.53 120.65) (xy 173.99 120.65)
 		)
 		(stroke
@@ -559,16 +539,6 @@
 			(type default)
 		)
 		(uuid "c04461b4-dc92-4727-92e6-661a41db232d")
-	)
-	(wire
-		(pts
-			(xy 30.48 58.42) (xy 30.48 55.88)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c1e9901f-1ae2-4b51-9896-6b9840ee4f4f")
 	)
 	(wire
 		(pts
@@ -729,16 +699,6 @@
 			(type default)
 		)
 		(uuid "fe9f7d24-47e9-4400-b177-c1bfa3cdeb95")
-	)
-	(wire
-		(pts
-			(xy 25.4 58.42) (xy 25.4 55.88)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ff389f0e-a977-47e1-a02b-342b03582560")
 	)
 	(wire
 		(pts
@@ -908,30 +868,6 @@
 			)
 		)
 	)
-	(global_label "3V3_SYN_D"
-		(shape input)
-		(at 27.94 55.88 90)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "4a7db4cd-5509-4ee7-9c44-511ad9e2a539")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 27.94 44.791 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
 	(global_label "5V_D"
 		(shape input)
 		(at 173.99 120.65 180)
@@ -993,30 +929,6 @@
 		(uuid "5b099dbf-30df-4602-8b9d-ac67d22c1f66")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 45.72 44.791 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
-	(global_label "3V3_SYN_B"
-		(shape input)
-		(at 30.48 55.88 90)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "604fa9d4-44a5-4aa9-8abe-e99e61768a78")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 30.48 44.791 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1209,54 +1121,6 @@
 		(uuid "ba6bf347-4b1f-4136-bb4a-b92c5c93f1ce")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 208.28 55.4348 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
-	(global_label "3V3_SYN_G"
-		(shape input)
-		(at 25.4 55.88 90)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "ced58cd6-6680-42aa-9b79-d73f931892e1")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 25.4 44.791 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
-	(global_label "3V3_SYN_T"
-		(shape input)
-		(at 22.86 55.88 90)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "cf51df1a-e9fa-4152-b928-c9c6649b1b35")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 22.86 44.791 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1855,7 +1719,7 @@
 		)
 		(uuid "4223e6c2-1092-4c7f-a736-2e70bdffac65")
 		(property "Sheetname" "Synthesizer"
-			(at 20.32 41.91 0)
+			(at 20.32 57.7084 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1880,46 +1744,6 @@
 		(pin "VCC_3V3" input
 			(at 40.64 58.42 90)
 			(uuid "5ea1eae6-f3af-413a-953f-c9fbdb2163c7")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "3V3_SYN_T" input
-			(at 22.86 58.42 90)
-			(uuid "ce193dea-90e5-43b3-91cd-b8dc0624881a")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "3V3_SYN_G" input
-			(at 25.4 58.42 90)
-			(uuid "ca33ce1d-6f6a-4f19-8536-fa1ed0735f5c")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "3V3_SYN_D" input
-			(at 27.94 58.42 90)
-			(uuid "89c97563-da70-45b3-a536-29f8036656b9")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "3V3_SYN_B" input
-			(at 30.48 58.42 90)
-			(uuid "26c55f5a-252f-4619-b9b2-4d77b7677536")
 			(effects
 				(font
 					(size 1.27 1.27)

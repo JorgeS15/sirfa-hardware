@@ -66,7 +66,7 @@
 # Exceptions, only around U1: three short supply links and 5V_VCO (19 mm), kept away from the RF lines.
 (rule "B.Cu GND only"
  (layer "B.Cu")
- (condition "A.NetName != 'GND' && A.NetName != '3V3_SYN' && A.NetName != '3V3_SYN_G' && A.NetName != '5V_VCO' && A.NetName != 'Net-(U1-VCC_REF)'")
+ (condition "A.NetName != 'GND' && A.NetName != '3V3_SYN' && A.NetName != '3V3_SYN_G' && A.NetName != '5V_VCO' && A.NetName != 'Net-(U1-VCC_REF)' && A.NetName != 'Net-(U1-VCC_LDO_3V)'")
  (constraint disallow track via zone))
 (rule "Loop filter - signal clearance"
  (layer "F.Cu")
