@@ -7,12 +7,198 @@
 	(title_block
 		(title "System of Interrogation via RF for Authentication")
 		(date "2026-12-28")
-		(rev "0.16")
+		(rev "0.17")
 		(company "University of Leiria e Oeste - School of Technology and Management")
 		(comment 1 "BSc in Electrical and Computer Engineering")
 		(comment 2 "Jorge Santos")
 	)
 	(lib_symbols
+		(symbol "Connector:Conn_Coaxial"
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "J"
+				(at 0.254 3.048 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Conn_Coaxial"
+				(at 2.921 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "coaxial connector (BNC, SMA, SMB, SMC, Cinch/RCA, LEMO, ...)"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "BNC SMA SMB SMC LEMO coaxial connector CINCH RCA MCX MMCX U.FL UMRF"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "*BNC* *SMA* *SMB* *SMC* *Cinch* *LEMO* *UMRF* *MCX* *U.FL*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Conn_Coaxial_0_1"
+				(polyline
+					(pts
+						(xy -2.54 0) (xy -0.508 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 1.778 0)
+					(mid 0.222 -1.8079)
+					(end -1.778 -0.508)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start -1.778 0.508)
+					(mid 0.2221 1.8084)
+					(end 1.778 0)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 0 0)
+					(radius 0.508)
+					(stroke
+						(width 0.2032)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -2.54) (xy 0 -1.778)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "Conn_Coaxial_1_1"
+				(pin passive line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "In"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -5.08 90)
+					(length 2.54)
+					(name "Ext"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Device:C_Small"
 			(pin_numbers
 				(hide yes)
@@ -347,192 +533,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Connector:Conn_Coaxial"
-			(pin_names
-				(offset 1.016)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "J"
-				(at 0.254 3.048 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "Conn_Coaxial"
-				(at 2.921 0 90)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "coaxial connector (BNC, SMA, SMB, SMC, Cinch/RCA, LEMO, ...)"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "BNC SMA SMB SMC LEMO coaxial connector CINCH RCA MCX MMCX U.FL UMRF"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "*BNC* *SMA* *SMB* *SMC* *Cinch* *LEMO* *UMRF* *MCX* *U.FL*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "Conn_Coaxial_0_1"
-				(polyline
-					(pts
-						(xy -2.54 0) (xy -0.508 0)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(arc
-					(start 1.778 0)
-					(mid 0.222 -1.8079)
-					(end -1.778 -0.508)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(arc
-					(start -1.778 0.508)
-					(mid 0.2221 1.8084)
-					(end 1.778 0)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center 0 0)
-					(radius 0.508)
-					(stroke
-						(width 0.2032)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 -2.54) (xy 0 -1.778)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "Conn_Coaxial_1_1"
-				(pin passive line
-					(at -5.08 0 0)
-					(length 2.54)
-					(name "In"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 -5.08 90)
-					(length 2.54)
-					(name "Ext"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "power:GNDREF"
 			(power global)
 			(pin_numbers
@@ -767,6 +767,16 @@
 	)
 	(wire
 		(pts
+			(xy 232.41 142.24) (xy 232.41 143.51)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "30065223-5303-4927-a13c-387f63f624dd")
+	)
+	(wire
+		(pts
 			(xy 71.12 66.04) (xy 71.12 63.5)
 		)
 		(stroke
@@ -837,6 +847,16 @@
 	)
 	(wire
 		(pts
+			(xy 35.56 66.04) (xy 35.56 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "50bc91ed-f313-4452-9d38-72ef98cf9883")
+	)
+	(wire
+		(pts
 			(xy 161.29 81.28) (xy 161.29 83.82)
 		)
 		(stroke
@@ -884,6 +904,16 @@
 			(type default)
 		)
 		(uuid "67d6a5cf-3ede-486f-8bb4-cc24d8bee4e8")
+	)
+	(wire
+		(pts
+			(xy 224.79 132.08) (xy 232.41 132.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6aba042b-4435-4e88-b6bd-b2005da99a97")
 	)
 	(wire
 		(pts
@@ -987,6 +1017,16 @@
 	)
 	(wire
 		(pts
+			(xy 232.41 132.08) (xy 232.41 134.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ab1fdcbe-ffd0-4c53-aa4f-c4a2216529d7")
+	)
+	(wire
+		(pts
 			(xy 201.93 81.28) (xy 201.93 83.82)
 		)
 		(stroke
@@ -1057,6 +1097,16 @@
 	)
 	(wire
 		(pts
+			(xy 201.93 132.08) (xy 219.71 132.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d219ea7e-d9a3-4235-9080-01e4dc0da675")
+	)
+	(wire
+		(pts
 			(xy 173.99 81.28) (xy 173.99 83.82)
 		)
 		(stroke
@@ -1115,6 +1165,16 @@
 		)
 		(uuid "1a23a461-75f0-4761-a60b-cf7fa7f40065")
 	)
+	(label "P5"
+		(at 220.98 86.36 90)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "26c29e7a-6208-4552-b023-3fd6416b0d5f")
+	)
 	(label "RF_RX_LPF8_SW1"
 		(at 129.54 73.66 0)
 		(effects
@@ -1134,6 +1194,16 @@
 			(justify left bottom)
 		)
 		(uuid "3d899d15-0872-4d19-b993-d42ba9ab4c8b")
+	)
+	(label "P5"
+		(at 232.41 132.08 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "3f7be520-0681-4b51-803d-645f1294728b")
 	)
 	(label "RF_RX_ATT2_LPF8"
 		(at 152.4 73.66 0)
@@ -1174,6 +1244,16 @@
 			(justify left bottom)
 		)
 		(uuid "991d4eaf-b05a-4128-8535-f84493013feb")
+	)
+	(label "RF_RX_DIV_J5"
+		(at 201.93 132.08 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "9a5142be-b289-4ad0-9dbc-a6a7517986da")
 	)
 	(label "RF_RX_LPF6_SW2"
 		(at 76.2 73.66 0)
@@ -1236,6 +1316,30 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
+			)
+		)
+	)
+	(global_label "RX1_ATT6"
+		(shape input)
+		(at 189.23 83.82 270)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "185b2e60-d397-433c-8e76-db289fb5300a")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 189.23 94.82 270)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
 			)
 		)
 	)
@@ -1311,6 +1415,54 @@
 			)
 		)
 	)
+	(global_label "5V_DET"
+		(shape input)
+		(at 35.56 63.5 90)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "4a87fd00-f27a-4e3d-9de5-46e89a727307")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 35.56 52.5 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "RX1_ATT3"
+		(shape input)
+		(at 196.85 83.82 270)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "4f1355b3-e94c-49bd-9fb8-d1c662780d72")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 196.85 94.82 270)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
 	(global_label "6V_AMP"
 		(shape input)
 		(at 254 63.5 90)
@@ -1359,6 +1511,30 @@
 			)
 		)
 	)
+	(global_label "RX1_ATT5"
+		(shape input)
+		(at 191.77 83.82 270)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "9d23d1c5-829b-44df-8390-645dc32b328c")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 191.77 94.82 270)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
 	(global_label "-2V5"
 		(shape input)
 		(at 124.46 63.5 90)
@@ -1385,6 +1561,78 @@
 	)
 	(global_label "3V3_CTRL"
 		(shape input)
+		(at 64.77 83.82 270)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "ace11875-9c62-4c1e-bf1b-85838cee5f83")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 64.77 90 270)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "RX1_ATT1"
+		(shape input)
+		(at 201.93 83.82 270)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "b1626897-7d8b-4786-899f-3ee30edb1ba4")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 201.93 94.82 270)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "RX1_ATT4"
+		(shape input)
+		(at 194.31 83.82 270)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "c9bf46cf-ab77-40ae-8d65-70eb79e1f400")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 194.31 94.82 270)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "3V3_CTRL"
+		(shape input)
 		(at 175.26 63.5 90)
 		(fields_autoplaced yes)
 		(effects
@@ -1404,6 +1652,30 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
+			)
+		)
+	)
+	(global_label "RX1_ATT2"
+		(shape input)
+		(at 199.39 83.82 270)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "fdd9c86c-fc5b-4c56-b4d9-ede65169865c")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 199.39 94.82 270)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
 			)
 		)
 	)
@@ -1440,30 +1712,6 @@
 		)
 		(uuid "16aa184d-5f76-455c-a8f8-80d1f45946f0")
 	)
-	(global_label "RX1_ATT4"
-		(shape input)
-		(at 194.31 83.82 270)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "c9bf46cf-ab77-40ae-8d65-70eb79e1f400")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 194.31 94.82 270)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
 	(hierarchical_label "RX_ATT4"
 		(shape input)
 		(at 166.37 83.82 270)
@@ -1474,30 +1722,6 @@
 			(justify right)
 		)
 		(uuid "3ff784fb-bc03-4279-9332-65c301f48c21")
-	)
-	(global_label "RX1_ATT2"
-		(shape input)
-		(at 199.39 83.82 270)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "fdd9c86c-fc5b-4c56-b4d9-ede65169865c")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 199.39 94.82 270)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
 	)
 	(hierarchical_label "DET_RX_VOUT"
 		(shape output)
@@ -1532,30 +1756,6 @@
 		)
 		(uuid "7b8fc89d-e0ec-4c8b-8156-f88aefb90a32")
 	)
-	(global_label "RX1_ATT5"
-		(shape input)
-		(at 191.77 83.82 270)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "9d23d1c5-829b-44df-8390-645dc32b328c")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 191.77 94.82 270)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
 	(hierarchical_label "DET_RX_TEMP"
 		(shape output)
 		(at 31.75 83.82 270)
@@ -1566,30 +1766,6 @@
 			(justify right)
 		)
 		(uuid "bd540ec3-6835-424b-823c-f21b65acec48")
-	)
-	(global_label "RX1_ATT1"
-		(shape input)
-		(at 201.93 83.82 270)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "b1626897-7d8b-4786-899f-3ee30edb1ba4")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 201.93 94.82 270)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
 	)
 	(hierarchical_label "RX_ATT2"
 		(shape input)
@@ -1613,30 +1789,6 @@
 		)
 		(uuid "d378d870-df4f-4aad-85f4-db898a719cfa")
 	)
-	(global_label "RX1_ATT6"
-		(shape input)
-		(at 189.23 83.82 270)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "185b2e60-d397-433c-8e76-db289fb5300a")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 189.23 94.82 270)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
 	(hierarchical_label "DET_RX_EN"
 		(shape input)
 		(at 36.83 83.82 270)
@@ -1647,30 +1799,6 @@
 			(justify right)
 		)
 		(uuid "f6ff16db-ddb9-44c3-a701-0c888d63e130")
-	)
-	(global_label "RX1_ATT3"
-		(shape input)
-		(at 196.85 83.82 270)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "4f1355b3-e94c-49bd-9fb8-d1c662780d72")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 196.85 94.82 270)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
 	)
 	(symbol
 		(lib_id "Connector:Conn_Coaxial")
@@ -1832,19 +1960,42 @@
 			)
 		)
 	)
-	(global_label "3V3_CTRL"
-		(shape input)
-		(at 64.77 83.82 270)
+	(symbol
+		(lib_id "Diode:ESD131-B1-W0201")
+		(at 232.41 138.43 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
 		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
+		(uuid "59f0c8d1-4f58-47ea-a4c4-07e8c574789e")
+		(property "Reference" "D15"
+			(at 234.95 137.1599 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
 			)
-			(justify right)
 		)
-		(uuid "ace11875-9c62-4c1e-bf1b-85838cee5f83")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 64.77 90 270)
+		(property "Value" "PGB1010402"
+			(at 234.95 139.6999 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Diode_SMD:D_0402_1005Metric"
+			(at 232.41 138.43 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1852,7 +2003,122 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
+			)
+		)
+		(property "Datasheet" "https://www.littelfuse.com/~/media/electronics/datasheets/pulseguard_esd_suppressors/littelfuse_pulseguard_pgb1_datasheet.pdf.pdf"
+			(at 232.41 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Littelfuse PULSE-GUARD PGB1010402, 0402, 0.06 pF typ."
+			(at 232.41 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "32d300ec-67df-4761-bc56-861b4b8bca84")
+		)
+		(pin "1"
+			(uuid "7c980504-1f40-4894-989a-f71333a814f3")
+		)
+		(instances
+			(project "SIRFA_RF"
+				(path "/d919106d-9758-4d74-9133-dc92fb12733b/5ad4870f-0167-4b81-9d08-991e153d652c"
+					(reference "D15")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Small")
+		(at 222.25 132.08 270)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "92b25ae0-ef42-4664-ad45-051b54477b7f")
+		(property "Reference" "C123"
+			(at 222.25 127 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "100pF"
+			(at 222.25 129.286 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric_Pad0.74x0.62mm_HandSolder"
+			(at 222.25 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 222.25 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 212.09 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a3da976d-33c6-4159-8ab9-750239723b0b")
+		)
+		(pin "2"
+			(uuid "f5db7d3c-27ad-4a47-9593-e4ad9e6e2241")
+		)
+		(instances
+			(project "SIRFA_RF"
+				(path "/d919106d-9758-4d74-9133-dc92fb12733b/5ad4870f-0167-4b81-9d08-991e153d652c"
+					(reference "C123")
+					(unit 1)
+				)
 			)
 		)
 	)
@@ -1928,6 +2194,84 @@
 			(project "SIRFA_RF"
 				(path "/d919106d-9758-4d74-9133-dc92fb12733b/5ad4870f-0167-4b81-9d08-991e153d652c"
 					(reference "#PWR0141")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GNDREF")
+		(at 232.41 143.51 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "ee00ae2e-6abb-471e-9c80-84c1b8cce182")
+		(property "Reference" "#PWR0905"
+			(at 232.41 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 232.41 148.59 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 232.41 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 232.41 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GNDREF\" , reference supply ground"
+			(at 232.41 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d661a841-1073-4200-84bb-d5886ca48833")
+		)
+		(instances
+			(project "SIRFA_RF"
+				(path "/d919106d-9758-4d74-9133-dc92fb12733b/5ad4870f-0167-4b81-9d08-991e153d652c"
+					(reference "#PWR0905")
 					(unit 1)
 				)
 			)
@@ -2219,16 +2563,6 @@
 		(pin "VDD_P" input
 			(at 35.56 66.04 90)
 			(uuid "6af427e4-ed86-45ff-a837-4cb9e5927017")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "VDD_TP" input
-			(at 33.02 66.04 90)
-			(uuid "602b9c4b-4c9b-49ea-9c25-4d138b543b94")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2899,321 +3233,6 @@
 				(path "/d919106d-9758-4d74-9133-dc92fb12733b/5ad4870f-0167-4b81-9d08-991e153d652c"
 					(page "25")
 				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C_Small")
-		(at 222.25000 132.08000 270)
-		(mirror x)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "92b25ae0-ef42-4664-ad45-051b54477b7f")
-		(property "Reference" "C123"
-			(at 222.25000 127.00000 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "100pF"
-			(at 222.25000 129.28600 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric_Pad0.74x0.62mm_HandSolder"
-			(at 222.25000 132.08000 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 222.25000 132.08000 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 212.09000 132.08000 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "a3da976d-33c6-4159-8ab9-750239723b0b")
-		)
-		(pin "2"
-			(uuid "f5db7d3c-27ad-4a47-9593-e4ad9e6e2241")
-		)
-		(instances
-			(project "SIRFA_RF"
-				(path "/d919106d-9758-4d74-9133-dc92fb12733b/5ad4870f-0167-4b81-9d08-991e153d652c"
-					(reference "C123")
-					(unit 1)
-				)
-			)
-		)
-	)
-(wire (pts(xy 201.93 132.08)(xy 219.71 132.08))(stroke(width 0)(type default))(uuid "d219ea7e-d9a3-4235-9080-01e4dc0da675"))
-(label "RF_RX_DIV_J5" (at 201.93 132.08 0)(effects(font(size 1 1))(justify left bottom))(uuid "9a5142be-b289-4ad0-9dbc-a6a7517986da"))
-(wire (pts(xy 224.79 132.08)(xy 232.41 132.08))(stroke(width 0)(type default))(uuid "6aba042b-4435-4e88-b6bd-b2005da99a97"))
-(label "P5" (at 220.98 86.36 90)(effects(font(size 1 1))(justify left bottom))(uuid "26c29e7a-6208-4552-b023-3fd6416b0d5f"))
-(label "P5" (at 232.41 132.08 0)(effects(font(size 1 1))(justify left bottom))(uuid "3f7be520-0681-4b51-803d-645f1294728b"))
-(wire (pts(xy 232.41 132.08)(xy 232.41 134.62))(stroke(width 0)(type default))(uuid "ab1fdcbe-ffd0-4c53-aa4f-c4a2216529d7"))
-	(symbol
-		(lib_id "Diode:ESD131-B1-W0201")
-		(at 232.41000 138.43000 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "59f0c8d1-4f58-47ea-a4c4-07e8c574789e")
-		(property "Reference" "D15"
-			(at 234.95000 137.15990 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "PGB1010402"
-			(at 234.95000 139.69990 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Diode_SMD:D_0402_1005Metric"
-			(at 232.41000 138.43000 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.littelfuse.com/~/media/electronics/datasheets/pulseguard_esd_suppressors/littelfuse_pulseguard_pgb1_datasheet.pdf.pdf"
-			(at 232.41000 138.43000 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Littelfuse PULSE-GUARD PGB1010402, 0402, 0.06 pF typ."
-			(at 232.41000 138.43000 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "32d300ec-67df-4761-bc56-861b4b8bca84")
-		)
-		(pin "1"
-			(uuid "7c980504-1f40-4894-989a-f71333a814f3")
-		)
-		(instances
-			(project "SIRFA_RF"
-				(path "/d919106d-9758-4d74-9133-dc92fb12733b/5ad4870f-0167-4b81-9d08-991e153d652c"
-					(reference "D15")
-					(unit 1)
-				)
-			)
-		)
-	)
-(wire (pts(xy 232.41 142.24)(xy 232.41 143.51))(stroke(width 0)(type default))(uuid "30065223-5303-4927-a13c-387f63f624dd"))
-	(symbol
-		(lib_id "power:GNDREF")
-		(at 232.41000 143.51000 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "ee00ae2e-6abb-471e-9c80-84c1b8cce182")
-		(property "Reference" "#PWR0905"
-			(at 232.41000 149.86000 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 232.41000 148.59000 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 232.41000 143.51000 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 232.41000 143.51000 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GNDREF\" , reference supply ground"
-			(at 232.41000 143.51000 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "d661a841-1073-4200-84bb-d5886ca48833")
-		)
-		(instances
-			(project "SIRFA_RF"
-				(path "/d919106d-9758-4d74-9133-dc92fb12733b/5ad4870f-0167-4b81-9d08-991e153d652c"
-					(reference "#PWR0905")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(wire
-		(pts
-			(xy 35.56 66.04) (xy 35.56 63.5)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "50bc91ed-f313-4452-9d38-72ef98cf9883")
-	)
-	(global_label "5V_DET"
-		(shape input)
-		(at 35.56 63.5 90)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "4a87fd00-f27a-4e3d-9de5-46e89a727307")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 35.56 52.5 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
-	(wire
-		(pts
-			(xy 33.02 66.04) (xy 33.02 63.5)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0d1169a2-a3f2-44bf-b24f-bde7203dd0a1")
-	)
-	(global_label "5V_DET_S"
-		(shape input)
-		(at 33.02 63.5 90)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "ad694865-b31c-40d7-8445-91b73cebdba3")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 33.02 52.5 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
 			)
 		)
 	)

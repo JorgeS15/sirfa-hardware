@@ -7,7 +7,7 @@
 	(title_block
 		(title "System of Interrogation via RF for Authentication")
 		(date "2026-12-28")
-		(rev "0.16")
+		(rev "0.17")
 		(company "University of Leiria e Oeste - School of Technology and Management")
 		(comment 1 "BSc in Electrical and Computer Engineering")
 		(comment 2 "Jorge Santos")
@@ -549,6 +549,16 @@
 	)
 	(wire
 		(pts
+			(xy 91.44 92.71) (xy 111.76 92.71)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "482a1e81-0a37-4930-b46e-ada495f46ae4")
+	)
+	(wire
+		(pts
 			(xy 111.76 107.95) (xy 111.76 110.49)
 		)
 		(stroke
@@ -569,26 +579,6 @@
 	)
 	(wire
 		(pts
-			(xy 91.44 92.71) (xy 111.76 92.71)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "482a1e81-0a37-4930-b46e-ada495f46ae4")
-	)
-	(label "RF_LPF8_IN_INT"
-		(at 92.71 92.71 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "77c9aa60-5d37-46d5-a3a7-f3ff75db0b06")
-	)
-	(wire
-		(pts
 			(xy 111.76 110.49) (xy 111.76 115.57)
 		)
 		(stroke
@@ -606,6 +596,16 @@
 			(type default)
 		)
 		(uuid "a2f95c97-6b36-452e-8bcc-124a5c3439ab")
+	)
+	(label "RF_LPF8_IN_INT"
+		(at 92.71 92.71 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "77c9aa60-5d37-46d5-a3a7-f3ff75db0b06")
 	)
 	(hierarchical_label "RF_OUT"
 		(shape input)
@@ -628,91 +628,6 @@
 			(justify right)
 		)
 		(uuid "fdc8e432-4b2a-4189-b169-ee5a37da0460")
-	)
-	(symbol
-		(lib_id "Device:C_Small")
-		(at 88.9 92.71 90)
-		(mirror x)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "cf64ff49-f0a8-4221-a8a3-c7047acf3a9d")
-		(property "Reference" "C88"
-			(at 88.9 86.36 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "100pF"
-			(at 88.9 88.9 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric_Pad0.74x0.62mm_HandSolder"
-			(at 88.9 92.71 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 88.9 92.71 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 99.06 92.71 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "940bc4a8-2f59-412c-ad76-7694a57ca67d")
-		)
-		(pin "2"
-			(uuid "ba2385cb-5b18-405b-bdf3-8468455b2e97")
-		)
-		(instances
-			(project "SIRFA_RF"
-				(path "/d919106d-9758-4d74-9133-dc92fb12733b/5ad4870f-0167-4b81-9d08-991e153d652c/507ac093-4f40-4cbd-aaa0-8476712b8187"
-					(reference "C88")
-					(unit 1)
-				)
-				(path "/d919106d-9758-4d74-9133-dc92fb12733b/b6a8fbbb-1b49-4415-9369-9b4436f8291d/fe0115bf-1325-4d06-b710-520bab95a138"
-					(reference "C35")
-					(unit 1)
-				)
-			)
-		)
 	)
 	(symbol
 		(lib_id "SIRFA:LFCW-8000+")
@@ -883,6 +798,91 @@
 				)
 				(path "/d919106d-9758-4d74-9133-dc92fb12733b/b6a8fbbb-1b49-4415-9369-9b4436f8291d/fe0115bf-1325-4d06-b710-520bab95a138"
 					(reference "#PWR0134")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Small")
+		(at 88.9 92.71 90)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "cf64ff49-f0a8-4221-a8a3-c7047acf3a9d")
+		(property "Reference" "C35"
+			(at 88.9 86.36 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "100pF"
+			(at 88.9 88.9 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric_Pad0.74x0.62mm_HandSolder"
+			(at 88.9 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 88.9 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 99.06 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "940bc4a8-2f59-412c-ad76-7694a57ca67d")
+		)
+		(pin "2"
+			(uuid "ba2385cb-5b18-405b-bdf3-8468455b2e97")
+		)
+		(instances
+			(project "SIRFA_RF"
+				(path "/d919106d-9758-4d74-9133-dc92fb12733b/5ad4870f-0167-4b81-9d08-991e153d652c/507ac093-4f40-4cbd-aaa0-8476712b8187"
+					(reference "C88")
+					(unit 1)
+				)
+				(path "/d919106d-9758-4d74-9133-dc92fb12733b/b6a8fbbb-1b49-4415-9369-9b4436f8291d/fe0115bf-1325-4d06-b710-520bab95a138"
+					(reference "C35")
 					(unit 1)
 				)
 			)

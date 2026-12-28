@@ -7,190 +7,12 @@
 	(title_block
 		(title "System of Interrogation via RF for Authentication")
 		(date "2026-12-28")
-		(rev "0.16")
+		(rev "0.17")
 		(company "University of Leiria e Oeste - School of Technology and Management")
 		(comment 1 "BSc in Electrical and Computer Engineering")
 		(comment 2 "Jorge Santos")
 	)
 	(lib_symbols
-		(symbol "Diode:ESD131-B1-W0201"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 1.016)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "D"
-				(at 0 2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "ESD131-B1-W0201"
-				(at 0 -2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" "Diode_SMD:Infineon_SG-WLL-2-3_0.58x0.28_P0.36mm"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" "https://www.infineon.com/dgdl/Infineon-ESD131-B1-W0201-DataSheet-v02_00-EN.pdf?fileId=5546d4625cc9456a015ce94850964889"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Bidirectional ESD protection diode, ±5.5Vrwm, 0.23pF, SG-WLL-2-3"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "diode TVS ESD"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "*SG?WLL?2?3*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "ESD131-B1-W0201_0_1"
-				(polyline
-					(pts
-						(xy -2.54 -1.27) (xy 0 0) (xy -2.54 1.27) (xy -2.54 -1.27)
-					)
-					(stroke
-						(width 0.2032)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0.508 1.27) (xy 0 1.27) (xy 0 -1.27) (xy -0.508 -1.27)
-					)
-					(stroke
-						(width 0.2032)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.27 0) (xy -1.27 0)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.54 1.27) (xy 2.54 -1.27) (xy 0 0) (xy 2.54 1.27)
-					)
-					(stroke
-						(width 0.2032)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "ESD131-B1-W0201_1_1"
-				(pin passive line
-					(at -3.81 0 0)
-					(length 2.54)
-					(name "A1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 3.81 0 180)
-					(length 2.54)
-					(name "A2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "Connector:Conn_Coaxial"
 			(pin_names
 				(offset 1.016)
@@ -837,6 +659,184 @@
 					(at 0 -2.54 90)
 					(length 1.016)
 					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Diode:ESD131-B1-W0201"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "D"
+				(at 0 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "ESD131-B1-W0201"
+				(at 0 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "Diode_SMD:Infineon_SG-WLL-2-3_0.58x0.28_P0.36mm"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://www.infineon.com/dgdl/Infineon-ESD131-B1-W0201-DataSheet-v02_00-EN.pdf?fileId=5546d4625cc9456a015ce94850964889"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Bidirectional ESD protection diode, ±5.5Vrwm, 0.23pF, SG-WLL-2-3"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "diode TVS ESD"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "*SG?WLL?2?3*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "ESD131-B1-W0201_0_1"
+				(polyline
+					(pts
+						(xy -2.54 -1.27) (xy 0 0) (xy -2.54 1.27) (xy -2.54 -1.27)
+					)
+					(stroke
+						(width 0.2032)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.508 1.27) (xy 0 1.27) (xy 0 -1.27) (xy -0.508 -1.27)
+					)
+					(stroke
+						(width 0.2032)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 0) (xy -1.27 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 1.27) (xy 2.54 -1.27) (xy 0 0) (xy 2.54 1.27)
+					)
+					(stroke
+						(width 0.2032)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "ESD131-B1-W0201_1_1"
+				(pin passive line
+					(at -3.81 0 0)
+					(length 2.54)
+					(name "A1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 3.81 0 180)
+					(length 2.54)
+					(name "A2"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2762,7 +2762,7 @@
 	)
 	(text "*(3)\n"
 		(exclude_from_sim no)
-		(at 156.972 38.862 0)
+		(at 162.052 38.862 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2902,6 +2902,20 @@
 			(justify left)
 		)
 		(uuid "74f44535-8038-4da6-9671-b7ff01b12891")
+	)
+	(text "16 GHz - 32 GHz\noutputs"
+		(exclude_from_sim no)
+		(at 190.5 115.316 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+				(bold yes)
+				(color 0 0 255 1)
+			)
+			(justify left)
+		)
+		(uuid "8298e6ed-cb2a-47e6-85ed-c10b74f4ba8d")
 	)
 	(text "*(1)\n"
 		(exclude_from_sim no)
@@ -3063,7 +3077,7 @@
 	)
 	(text "(AVDD)"
 		(exclude_from_sim no)
-		(at 157.48 41.91 0)
+		(at 162.56 41.91 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3103,7 +3117,7 @@
 		(uuid "3960ef1b-23e1-47e4-9c66-567bb461a021")
 	)
 	(junction
-		(at 127 22.86)
+		(at 137.16 22.86)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "54869783-88a3-4c35-a062-453e252d8e98")
@@ -3113,12 +3127,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "5b145ed2-faef-42da-bf9e-c016233f9abc")
-	)
-	(junction
-		(at 106.68 22.86)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "60c9c5d2-c1af-41f9-a8fb-a714c1785cd5")
 	)
 	(junction
 		(at 58.42 66.04)
@@ -3234,598 +3242,6 @@
 		(at 30.48 66.04)
 		(uuid "8a52cbe8-7268-4af5-ac69-cc26c351b096")
 	)
-	(symbol
-		(lib_id "Device:C_Small")
-		(at 171.45 113.03 270)
-		(mirror x)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "ab321674-3ee4-4b8f-95f7-722bac18a101")
-		(property "Reference" "C120"
-			(at 171.45 107.95 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "1pF"
-			(at 171.45 110.236 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric_Pad0.74x0.62mm_HandSolder"
-			(at 171.45 113.03 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 171.45 113.03 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 161.29 113.03 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "fb01493d-e976-4a3c-8c8f-85c6e5281868")
-		)
-		(pin "2"
-			(uuid "2ebbad0c-9129-4126-aafb-6eea49020de2")
-		)
-		(instances
-			(project "SIRFA_RF"
-				(path "/d919106d-9758-4d74-9133-dc92fb12733b/b6a8fbbb-1b49-4415-9369-9b4436f8291d/4223e6c2-1092-4c7f-a736-2e70bdffac65"
-					(reference "C120")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C_Small")
-		(at 171.45 118.11 270)
-		(mirror x)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "cd9a4396-d26b-49ad-8807-bae917f8d731")
-		(property "Reference" "C121"
-			(at 171.45 121.158 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "1pF"
-			(at 171.45 123.19 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric_Pad0.74x0.62mm_HandSolder"
-			(at 171.45 118.11 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 171.45 118.11 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 161.29 118.11 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "c9821bd1-8e1d-43b6-9992-3ac5f46e925f")
-		)
-		(pin "2"
-			(uuid "4e7c6cc4-4781-4f61-85d1-7561f178504e")
-		)
-		(instances
-			(project "SIRFA_RF"
-				(path "/d919106d-9758-4d74-9133-dc92fb12733b/b6a8fbbb-1b49-4415-9369-9b4436f8291d/4223e6c2-1092-4c7f-a736-2e70bdffac65"
-					(reference "C121")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector:Conn_Coaxial")
-		(at 182.88 113.03 0)
-		(mirror x)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "bb1c0149-665b-4a66-947a-25cab84073d6")
-		(property "Reference" "J11"
-			(at 185.42 114.3 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "RF32N"
-			(at 185.42 111.76 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "SIRFA:Amphenol_TMB-E9F2-1L1-01_EdgeLaunch"
-			(at 182.88 113.03 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/5341/TMB-E9F2-1L1-01.PDF"
-			(at 182.88 113.03 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "coaxial connector (BNC, SMA, SMB, SMC, Cinch/RCA, LEMO, ...)"
-			(at 182.88 113.03 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "51de4414-df74-41b1-8356-24bc9929f49b")
-		)
-		(pin "1"
-			(uuid "d8dfb898-5909-43d8-9350-e156ac90f360")
-		)
-		(instances
-			(project "SIRFA_RF"
-				(path "/d919106d-9758-4d74-9133-dc92fb12733b/b6a8fbbb-1b49-4415-9369-9b4436f8291d/4223e6c2-1092-4c7f-a736-2e70bdffac65"
-					(reference "J11")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector:Conn_Coaxial")
-		(at 182.88 118.11 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "94bd0fbe-c85b-43d4-a685-b90fd6d755cb")
-		(property "Reference" "J12"
-			(at 185.42 116.84 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "RF32P"
-			(at 185.42 119.38 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "SIRFA:Amphenol_TMB-E9F2-1L1-01_EdgeLaunch"
-			(at 182.88 118.11 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/5341/TMB-E9F2-1L1-01.PDF"
-			(at 182.88 118.11 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "coaxial connector (BNC, SMA, SMB, SMC, Cinch/RCA, LEMO, ...)"
-			(at 182.88 118.11 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "6249b240-b714-4a3a-bae9-3e9bb14ee240")
-		)
-		(pin "1"
-			(uuid "1b625b42-b580-4ac5-ae3a-b50ca005776d")
-		)
-		(instances
-			(project "SIRFA_RF"
-				(path "/d919106d-9758-4d74-9133-dc92fb12733b/b6a8fbbb-1b49-4415-9369-9b4436f8291d/4223e6c2-1092-4c7f-a736-2e70bdffac65"
-					(reference "J12")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GNDREF")
-		(at 182.88 107.95 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "440406ce-4f9f-41ee-bef4-34b6164c54b4")
-		(property "Reference" "#PWR0190"
-			(at 182.88 101.6 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 182.88 103.632 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 182.88 107.95 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 182.88 107.95 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GNDREF\" , reference supply ground"
-			(at 182.88 107.95 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "0e47639f-4a41-4cb5-9869-d6eb4fab4f28")
-		)
-		(instances
-			(project "SIRFA_RF"
-				(path "/d919106d-9758-4d74-9133-dc92fb12733b/b6a8fbbb-1b49-4415-9369-9b4436f8291d/4223e6c2-1092-4c7f-a736-2e70bdffac65"
-					(reference "#PWR0190")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GNDREF")
-		(at 182.88 123.19 0)
-		(mirror y)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "ca4268d5-a8e9-42fe-9749-a709d75cb17d")
-		(property "Reference" "#PWR0191"
-			(at 182.88 129.54 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 182.88 127.508 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 182.88 123.19 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 182.88 123.19 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GNDREF\" , reference supply ground"
-			(at 182.88 123.19 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "e848c0ea-795b-472a-97be-39b900bff7cb")
-		)
-		(instances
-			(project "SIRFA_RF"
-				(path "/d919106d-9758-4d74-9133-dc92fb12733b/b6a8fbbb-1b49-4415-9369-9b4436f8291d/4223e6c2-1092-4c7f-a736-2e70bdffac65"
-					(reference "#PWR0191")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(wire
-		(pts
-			(xy 138.43 93.98) (xy 157.48 93.98)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "618e6c81-e9a5-4e4f-950b-fe4e508415cb")
-	)
-	(wire
-		(pts
-			(xy 157.48 93.98) (xy 157.48 113.03)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "db22cb95-2fcf-46b2-981c-54d8423ae384")
-	)
-	(wire
-		(pts
-			(xy 157.48 113.03) (xy 168.91 113.03)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "388f7b26-e3ea-4fb7-b440-ef8df01514c5")
-	)
-	(wire
-		(pts
-			(xy 138.43 96.52) (xy 154.94 96.52)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8eae927c-b7cb-471a-9ef7-afbedc827d52")
-	)
-	(wire
-		(pts
-			(xy 154.94 96.52) (xy 154.94 118.11)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1e08bcae-e25d-422d-84b7-6a66fe00c446")
-	)
-	(wire
-		(pts
-			(xy 154.94 118.11) (xy 168.91 118.11)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9a067b9b-ca5a-471f-abb3-a48bd2b506cc")
-	)
-	(wire
-		(pts
-			(xy 173.99 113.03) (xy 177.8 113.03)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "eaf1d213-94f7-48dd-8383-2e97d75d778e")
-	)
-	(wire
-		(pts
-			(xy 173.99 118.11) (xy 177.8 118.11)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ff49ac44-d07e-468a-91e6-3ca4a1515641")
-	)
-	(label "RF_DIFF_32N"
-		(at 140.97 93.98 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "8ddbf8e9-ef7d-45a4-ace4-cb1e1eb7cabd")
-	)
-	(label "RF_DIFF_32P"
-		(at 140.97 96.52 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "e363348d-3c46-4701-8790-b82a20c9f7a7")
-	)
-	(text "16 GHz - 32 GHz\noutputs"
-		(exclude_from_sim no)
-		(at 190.5 115.316 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-				(thickness 0.254)
-				(bold yes)
-				(color 0 0 255 1)
-			)
-			(justify left)
-		)
-		(uuid "8298e6ed-cb2a-47e6-85ed-c10b74f4ba8d")
-	)
 	(wire
 		(pts
 			(xy 102.87 20.32) (xy 102.87 22.86)
@@ -3888,7 +3304,7 @@
 	)
 	(wire
 		(pts
-			(xy 127 22.86) (xy 127 25.4)
+			(xy 137.16 22.86) (xy 137.16 25.4)
 		)
 		(stroke
 			(width 0)
@@ -3988,16 +3404,6 @@
 	)
 	(wire
 		(pts
-			(xy 115.57 22.86) (xy 106.68 22.86)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "17907bcf-123f-465e-a4a4-ab7c00b6b46b")
-	)
-	(wire
-		(pts
 			(xy 113.03 110.49) (xy 113.03 109.22)
 		)
 		(stroke
@@ -4028,6 +3434,16 @@
 	)
 	(wire
 		(pts
+			(xy 186.69 72.39) (xy 191.77 77.47)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1c204b11-b2f0-4718-8626-6dded7128ead")
+	)
+	(wire
+		(pts
 			(xy 113.03 109.22) (xy 113.03 106.68)
 		)
 		(stroke
@@ -4035,6 +3451,16 @@
 			(type default)
 		)
 		(uuid "1cdd3275-0f92-425f-974e-e21e6d5c0b40")
+	)
+	(wire
+		(pts
+			(xy 154.94 96.52) (xy 154.94 118.11)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1e08bcae-e25d-422d-84b7-6a66fe00c446")
 	)
 	(wire
 		(pts
@@ -4068,13 +3494,13 @@
 	)
 	(wire
 		(pts
-			(xy 127 22.86) (xy 134.62 22.86)
+			(xy 186.69 77.47) (xy 191.77 72.39)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "2bd35d50-9722-4059-806d-1fc393a50d00")
+		(uuid "27d5cd18-f287-4cc7-b284-59186bc2417a")
 	)
 	(wire
 		(pts
@@ -4085,6 +3511,16 @@
 			(type default)
 		)
 		(uuid "2c3d62e9-b347-4beb-ac62-3e03f6fab567")
+	)
+	(wire
+		(pts
+			(xy 227.33 151.13) (xy 227.33 153.67)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2cdf2cb4-7966-4ace-ad5d-88bf1f25794b")
 	)
 	(wire
 		(pts
@@ -4198,6 +3634,16 @@
 	)
 	(wire
 		(pts
+			(xy 157.48 113.03) (xy 168.91 113.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "388f7b26-e3ea-4fb7-b440-ef8df01514c5")
+	)
+	(wire
+		(pts
 			(xy 58.42 78.74) (xy 58.42 76.2)
 		)
 		(stroke
@@ -4248,6 +3694,16 @@
 	)
 	(wire
 		(pts
+			(xy 227.33 138.43) (xy 227.33 139.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "42993649-fdf3-49da-be74-cf952d6fda4d")
+	)
+	(wire
+		(pts
 			(xy 125.73 109.22) (xy 125.73 106.68)
 		)
 		(stroke
@@ -4258,43 +3714,23 @@
 	)
 	(wire
 		(pts
-			(xy 186.69 72.39) (xy 191.77 77.47)
+			(xy 227.33 161.29) (xy 227.33 162.56)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "1c204b11-b2f0-4718-8626-6dded7128ead")
+		(uuid "43a6a58c-7722-4653-a3e6-82c3e86992ea")
 	)
 	(wire
 		(pts
-			(xy 191.77 77.47) (xy 204.47 77.47)
+			(xy 200.66 151.13) (xy 200.66 153.67)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "ed67116f-989f-42fe-b039-73dafa1de1b8")
-	)
-	(wire
-		(pts
-			(xy 186.69 77.47) (xy 191.77 72.39)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "27d5cd18-f287-4cc7-b284-59186bc2417a")
-	)
-	(wire
-		(pts
-			(xy 191.77 72.39) (xy 204.47 72.39)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "52ed4dbd-089e-4510-83dc-0af49a2ed493")
+		(uuid "47a26166-8704-4d70-a15b-4fa622761883")
 	)
 	(wire
 		(pts
@@ -4308,17 +3744,7 @@
 	)
 	(wire
 		(pts
-			(xy 118.11 22.86) (xy 115.57 22.86)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4940751e-e54e-4c6d-8f68-b2c1dcd326cc")
-	)
-	(wire
-		(pts
-			(xy 139.7 44.45) (xy 139.7 41.91)
+			(xy 142.24 44.45) (xy 142.24 41.91)
 		)
 		(stroke
 			(width 0)
@@ -4335,6 +3761,16 @@
 			(type default)
 		)
 		(uuid "5224d6a1-7ce3-41a2-bba3-f65146dc3141")
+	)
+	(wire
+		(pts
+			(xy 191.77 72.39) (xy 204.47 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "52ed4dbd-089e-4510-83dc-0af49a2ed493")
 	)
 	(wire
 		(pts
@@ -4428,6 +3864,16 @@
 	)
 	(wire
 		(pts
+			(xy 254 128.27) (xy 254 130.81)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "60d973fd-f721-4753-bb80-096b4ecf2bc0")
+	)
+	(wire
+		(pts
 			(xy 115.57 109.22) (xy 118.11 109.22)
 		)
 		(stroke
@@ -4435,6 +3881,16 @@
 			(type default)
 		)
 		(uuid "60f4c184-95d8-41a6-81a2-70e23d8c6a13")
+	)
+	(wire
+		(pts
+			(xy 138.43 93.98) (xy 157.48 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "618e6c81-e9a5-4e4f-950b-fe4e508415cb")
 	)
 	(wire
 		(pts
@@ -4458,7 +3914,7 @@
 	)
 	(wire
 		(pts
-			(xy 115.57 30.48) (xy 115.57 31.75)
+			(xy 152.4 49.53) (xy 152.4 50.8)
 		)
 		(stroke
 			(width 0)
@@ -4475,6 +3931,16 @@
 			(type default)
 		)
 		(uuid "6de427ea-c85c-4434-aa18-b5c4d6a86300")
+	)
+	(wire
+		(pts
+			(xy 200.66 138.43) (xy 200.66 139.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "74f8cf52-6b21-4c6e-bde4-c37035253f35")
 	)
 	(wire
 		(pts
@@ -4598,13 +4064,23 @@
 	)
 	(wire
 		(pts
-			(xy 123.19 22.86) (xy 127 22.86)
+			(xy 123.19 22.86) (xy 137.16 22.86)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "85a02c23-4517-48cc-9fa9-5da0550b46a2")
+		(uuid "07652ef8-3f40-4e00-908c-7c78773551db")
+	)
+	(wire
+		(pts
+			(xy 137.16 22.86) (xy 144.78 22.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ce9717a1-f0e5-43cb-abd9-224b7390ee0f")
 	)
 	(wire
 		(pts
@@ -4638,7 +4114,7 @@
 	)
 	(wire
 		(pts
-			(xy 106.68 25.4) (xy 106.68 22.86)
+			(xy 95.25 25.4) (xy 95.25 22.86)
 		)
 		(stroke
 			(width 0)
@@ -4658,6 +4134,16 @@
 	)
 	(wire
 		(pts
+			(xy 138.43 96.52) (xy 154.94 96.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8eae927c-b7cb-471a-9ef7-afbedc827d52")
+	)
+	(wire
+		(pts
 			(xy 63.5 118.11) (xy 59.69 118.11)
 		)
 		(stroke
@@ -4668,13 +4154,23 @@
 	)
 	(wire
 		(pts
-			(xy 127 30.48) (xy 127 31.75)
+			(xy 137.16 30.48) (xy 137.16 31.75)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "92a9297e-0749-428f-9a3a-f55a6523468d")
+	)
+	(wire
+		(pts
+			(xy 200.66 128.27) (xy 200.66 130.81)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9304d434-4339-46e1-8272-f1fcf390b3ce")
 	)
 	(wire
 		(pts
@@ -4688,7 +4184,7 @@
 	)
 	(wire
 		(pts
-			(xy 106.68 30.48) (xy 106.68 31.75)
+			(xy 95.25 30.48) (xy 95.25 31.75)
 		)
 		(stroke
 			(width 0)
@@ -4715,6 +4211,16 @@
 			(type default)
 		)
 		(uuid "98e2af1f-1065-47c2-8b65-200bb79d2ed9")
+	)
+	(wire
+		(pts
+			(xy 154.94 118.11) (xy 168.91 118.11)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9a067b9b-ca5a-471f-abb3-a48bd2b506cc")
 	)
 	(wire
 		(pts
@@ -4808,6 +4314,16 @@
 	)
 	(wire
 		(pts
+			(xy 227.33 128.27) (xy 227.33 130.81)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b22140cb-0fa2-436b-bbe1-28b7f311079e")
+	)
+	(wire
+		(pts
 			(xy 100.33 48.26) (xy 100.33 41.91)
 		)
 		(stroke
@@ -4878,16 +4394,6 @@
 	)
 	(wire
 		(pts
-			(xy 118.11 44.45) (xy 120.65 44.45)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c5445079-416b-4bb3-88ae-024d3d409256")
-	)
-	(wire
-		(pts
 			(xy 125.73 41.91) (xy 125.73 48.26)
 		)
 		(stroke
@@ -4918,6 +4424,16 @@
 	)
 	(wire
 		(pts
+			(xy 254 161.29) (xy 254 162.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d0d173d8-9605-4830-af6f-eb195057f67b")
+	)
+	(wire
+		(pts
 			(xy 68.58 86.36) (xy 87.63 86.36)
 		)
 		(stroke
@@ -4928,7 +4444,7 @@
 	)
 	(wire
 		(pts
-			(xy 102.87 44.45) (xy 118.11 44.45)
+			(xy 102.87 44.45) (xy 120.65 44.45)
 		)
 		(stroke
 			(width 0)
@@ -4948,13 +4464,23 @@
 	)
 	(wire
 		(pts
-			(xy 102.87 22.86) (xy 106.68 22.86)
+			(xy 95.25 22.86) (xy 102.87 22.86)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "d9b8887a-c98f-413e-82b2-7049f3769345")
+		(uuid "b207e7b2-8234-4259-90d7-b5424f2704d7")
+	)
+	(wire
+		(pts
+			(xy 102.87 22.86) (xy 118.11 22.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a9c703a8-350f-404f-ab37-c54150cfaaf3")
 	)
 	(wire
 		(pts
@@ -4965,6 +4491,16 @@
 			(type default)
 		)
 		(uuid "da0b5ec4-1430-4f83-9ea4-2d93716c0b97")
+	)
+	(wire
+		(pts
+			(xy 157.48 93.98) (xy 157.48 113.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "db22cb95-2fcf-46b2-981c-54d8423ae384")
 	)
 	(wire
 		(pts
@@ -5038,6 +4574,16 @@
 	)
 	(wire
 		(pts
+			(xy 200.66 161.29) (xy 200.66 162.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e51f6e70-ed2e-4a8a-ab92-90104188c734")
+	)
+	(wire
+		(pts
 			(xy 120.65 48.26) (xy 120.65 44.45)
 		)
 		(stroke
@@ -5068,6 +4614,16 @@
 	)
 	(wire
 		(pts
+			(xy 173.99 113.03) (xy 177.8 113.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "eaf1d213-94f7-48dd-8383-2e97d75d778e")
+	)
+	(wire
+		(pts
 			(xy 120.65 109.22) (xy 123.19 109.22)
 		)
 		(stroke
@@ -5075,6 +4631,16 @@
 			(type default)
 		)
 		(uuid "eb10cf12-9d8c-448e-9fc7-6099b3835eb6")
+	)
+	(wire
+		(pts
+			(xy 191.77 77.47) (xy 204.47 77.47)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ed67116f-989f-42fe-b039-73dafa1de1b8")
 	)
 	(wire
 		(pts
@@ -5158,6 +4724,16 @@
 	)
 	(wire
 		(pts
+			(xy 254 138.43) (xy 254 139.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f701f3ee-d85b-424d-82d3-7b36e57e4364")
+	)
+	(wire
+		(pts
 			(xy 167.64 72.39) (xy 168.91 72.39)
 		)
 		(stroke
@@ -5195,6 +4771,26 @@
 			(type default)
 		)
 		(uuid "fe7f09ed-35de-4232-a0d2-5938fc98f46a")
+	)
+	(wire
+		(pts
+			(xy 173.99 118.11) (xy 177.8 118.11)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ff49ac44-d07e-468a-91e6-3ca4a1515641")
+	)
+	(wire
+		(pts
+			(xy 254 151.13) (xy 254 153.67)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ff5fbe55-3e3f-404a-9796-b1dcf00db93d")
 	)
 	(image
 		(at -40.132 84.074)
@@ -10993,6 +10589,26 @@
 			"QPhPOT091ev1bHl0AuH7QDyiBAKBQPi+/APBFTHpE9uzLgAAAABJRU5ErkJggg=="
 		)
 	)
+	(label "P11"
+		(at 227.33 151.13 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "0016c9e9-0354-4eee-9b77-54a7c442f02e")
+	)
+	(label "P2"
+		(at 177.8 97.79 90)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "10363b1b-abd7-4fb2-a9d9-6933165bd2e6")
+	)
 	(label "RF_DIFF_BAL_P"
 		(at 185.42 72.39 0)
 		(effects
@@ -11002,6 +10618,16 @@
 			(justify left bottom)
 		)
 		(uuid "20dc7732-652f-4bf1-bbd8-e141f1f91ec6")
+	)
+	(label "P6"
+		(at 254 128.27 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "3910d7a6-116f-48e1-b5be-776dea7db898")
 	)
 	(label "RF_DIFF_8N"
 		(at 142.24 68.58 0)
@@ -11013,6 +10639,36 @@
 		)
 		(uuid "4b889b3e-90b8-4b80-b030-89d990e5467a")
 	)
+	(label "P11"
+		(at 177.8 113.03 90)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "65d4a381-822a-44c2-99fc-f4d6df4c54ad")
+	)
+	(label "P1"
+		(at 177.8 92.71 90)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "679426d3-d2c7-494a-b866-508d86b365b4")
+	)
+	(label "RF_DIFF_32N"
+		(at 140.97 93.98 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "8ddbf8e9-ef7d-45a4-ace4-cb1e1eb7cabd")
+	)
 	(label "RF_DIFF_8P"
 		(at 142.24 66.04 0)
 		(effects
@@ -11022,6 +10678,46 @@
 			(justify left bottom)
 		)
 		(uuid "9dbe63b9-c6cb-4731-873d-2242ab279462")
+	)
+	(label "P12"
+		(at 177.8 118.11 90)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "b71cf15f-272d-4a15-bc49-819a486e43a0")
+	)
+	(label "P7"
+		(at 177.8 50.8 90)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "bd16cdab-89a6-45df-90e0-cf58719d4152")
+	)
+	(label "P12"
+		(at 254 151.13 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "c778e3a2-74c9-419f-8473-f8e2904b752d")
+	)
+	(label "P7"
+		(at 200.66 151.13 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "cbe028bd-dfdb-4e62-a338-8044d4764fff")
 	)
 	(label "RF_DIFF_BAL_N"
 		(at 185.42 77.47 0)
@@ -11033,6 +10729,26 @@
 		)
 		(uuid "d0991c0c-d88e-4b58-a6d3-43f9d08ccb2a")
 	)
+	(label "RF_DIFF_32P"
+		(at 140.97 96.52 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "e363348d-3c46-4701-8790-b82a20c9f7a7")
+	)
+	(label "P6"
+		(at 177.8 55.88 90)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "e5dfe9b7-0cc3-4330-bb67-a472ad59a4e0")
+	)
 	(label "RF_DIFF_16P"
 		(at 140.97 81.28 0)
 		(effects
@@ -11043,6 +10759,26 @@
 		)
 		(uuid "ea76559a-6824-43cf-bb35-ea32beb277cd")
 	)
+	(label "P1"
+		(at 200.66 128.27 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "ed53c385-51a6-40fb-b36c-4310d6642d67")
+	)
+	(label "P2"
+		(at 227.33 128.27 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "ed634183-1c6e-4762-88bc-cb5c3d4a6beb")
+	)
 	(label "RF_DIFF_16N"
 		(at 140.97 83.82 0)
 		(effects
@@ -11052,6 +10788,158 @@
 			(justify left bottom)
 		)
 		(uuid "f4192be7-372c-48c5-bb03-4a8b7f40e31c")
+	)
+	(hierarchical_label "3V3_SYN_T"
+		(shape input)
+		(at 107.95 41.91 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "0b0107cc-0fe8-4856-9524-3e76356dee32")
+	)
+	(hierarchical_label "3V3_SYN_G"
+		(shape input)
+		(at 133.35 41.91 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "1aef3e1b-c44a-42f8-97a8-b8d87e690b51")
+	)
+	(hierarchical_label "3V3_SYN_T"
+		(shape input)
+		(at 125.73 41.91 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "2d4ff2c8-1dc0-463f-9f65-ee075996c8ac")
+	)
+	(hierarchical_label "3V3_SYN_G"
+		(shape input)
+		(at 130.81 41.91 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "3efa5684-d896-4e7e-b8c6-10d568386625")
+	)
+	(hierarchical_label "3V3_SYN_B"
+		(shape input)
+		(at 152.4 41.91 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "501f3e10-f1dc-4eb9-9c2a-285b82e5b5ef")
+	)
+	(wire
+		(pts
+			(xy 152.4 41.91) (xy 152.4 44.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3e50b247-108f-47e2-8452-ffed50edb886")
+	)
+	(hierarchical_label "3V3_SYN_T"
+		(shape input)
+		(at 105.41 41.91 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "760545e7-05ac-42b5-a239-6853ca5004c0")
+	)
+	(hierarchical_label "3V3_SYN_B"
+		(shape input)
+		(at 118.11 41.91 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "86a498b5-9636-4e67-8a41-1800200a1ed8")
+	)
+	(wire
+		(pts
+			(xy 118.11 41.91) (xy 118.11 48.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "966388a5-93b5-4196-b46b-e8eb85bf5c5d")
+	)
+	(hierarchical_label "3V3_SYN_T"
+		(shape input)
+		(at 128.27 41.91 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "86a9e3f1-8cbf-41ae-985f-cf01fe7f8911")
+	)
+	(hierarchical_label "3V3_SYN_G"
+		(shape input)
+		(at 113.03 41.91 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "9391f60f-eb5a-441c-895e-e1ee40ce9f53")
+	)
+	(hierarchical_label "3V3_SYN_G"
+		(shape input)
+		(at 142.24 41.91 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "ac9b42d6-f2b4-42f6-ad8c-cdf04e34cde1")
+	)
+	(hierarchical_label "3V3_SYN_G"
+		(shape input)
+		(at 110.49 41.91 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "c1712418-2fd0-4b79-b31c-1b2b95da83dc")
+	)
+	(hierarchical_label "3V3_SYN_D"
+		(shape input)
+		(at 115.57 41.91 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "cf55dadc-851c-44df-91e6-330b23ac7d80")
 	)
 	(hierarchical_label "MUXOUT"
 		(shape output)
@@ -11119,6 +11007,17 @@
 		)
 		(uuid "55182932-10c7-4cd5-bdc2-d7e317ec8be3")
 	)
+	(hierarchical_label "VDD_3V3"
+		(shape input)
+		(at 100.33 41.91 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "793d93d6-20c2-4aaf-9090-6c8ee013794f")
+	)
 	(hierarchical_label "CE"
 		(shape input)
 		(at 82.55 81.28 180)
@@ -11143,7 +11042,7 @@
 	)
 	(hierarchical_label "VCC_3V3"
 		(shape input)
-		(at 134.62 22.86 0)
+		(at 144.78 22.86 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11333,7 +11232,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Small")
-		(at 127 27.94 180)
+		(at 137.16 27.94 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11344,7 +11243,7 @@
 		(fields_autoplaced yes)
 		(uuid "17d2ec17-e868-42e0-b271-298860b0b991")
 		(property "Reference" "C62"
-			(at 129.54 26.6699 0)
+			(at 139.7 26.6699 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11355,7 +11254,7 @@
 			)
 		)
 		(property "Value" "0.01uF"
-			(at 129.54 29.2099 0)
+			(at 139.7 29.2099 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11366,7 +11265,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
-			(at 127 27.94 0)
+			(at 137.16 27.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11377,7 +11276,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 127 27.94 0)
+			(at 137.16 27.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11388,7 +11287,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 127 17.78 0)
+			(at 137.16 17.78 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11973,6 +11872,317 @@
 	)
 	(symbol
 		(lib_id "power:GNDREF")
+		(at 200.66 162.56 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "408e24ff-47c7-42f8-b158-96ea4fd39378")
+		(property "Reference" "#PWR0907"
+			(at 200.66 168.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 200.66 167.64 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 200.66 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 200.66 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GNDREF\" , reference supply ground"
+			(at 200.66 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f5da1225-44bb-404e-bff4-69cbcfba86e5")
+		)
+		(instances
+			(project "SIRFA_RF"
+				(path "/d919106d-9758-4d74-9133-dc92fb12733b/b6a8fbbb-1b49-4415-9369-9b4436f8291d/4223e6c2-1092-4c7f-a736-2e70bdffac65"
+					(reference "#PWR0907")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GNDREF")
+		(at 254 162.56 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "435306d8-9348-4103-9423-7646bc1a64c6")
+		(property "Reference" "#PWR0912"
+			(at 254 168.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 254 167.64 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 254 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 254 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GNDREF\" , reference supply ground"
+			(at 254 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c9029d7e-3e0a-495d-b7cc-fa82716b312f")
+		)
+		(instances
+			(project "SIRFA_RF"
+				(path "/d919106d-9758-4d74-9133-dc92fb12733b/b6a8fbbb-1b49-4415-9369-9b4436f8291d/4223e6c2-1092-4c7f-a736-2e70bdffac65"
+					(reference "#PWR0912")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GNDREF")
+		(at 254 139.7 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "435d153f-23e9-4618-a054-5851d9b24316")
+		(property "Reference" "#PWR0906"
+			(at 254 146.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 254 144.78 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 254 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 254 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GNDREF\" , reference supply ground"
+			(at 254 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "6187c740-0e55-419b-8708-a957f991e9e8")
+		)
+		(instances
+			(project "SIRFA_RF"
+				(path "/d919106d-9758-4d74-9133-dc92fb12733b/b6a8fbbb-1b49-4415-9369-9b4436f8291d/4223e6c2-1092-4c7f-a736-2e70bdffac65"
+					(reference "#PWR0906")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GNDREF")
+		(at 182.88 107.95 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "440406ce-4f9f-41ee-bef4-34b6164c54b4")
+		(property "Reference" "#PWR0190"
+			(at 182.88 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 182.88 103.632 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 182.88 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 182.88 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GNDREF\" , reference supply ground"
+			(at 182.88 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "0e47639f-4a41-4cb5-9869-d6eb4fab4f28")
+		)
+		(instances
+			(project "SIRFA_RF"
+				(path "/d919106d-9758-4d74-9133-dc92fb12733b/b6a8fbbb-1b49-4415-9369-9b4436f8291d/4223e6c2-1092-4c7f-a736-2e70bdffac65"
+					(reference "#PWR0190")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GNDREF")
 		(at 85.09 49.53 0)
 		(unit 1)
 		(body_style 1)
@@ -12050,7 +12260,7 @@
 	)
 	(symbol
 		(lib_id "power:GNDREF")
-		(at 127 31.75 0)
+		(at 137.16 31.75 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12060,7 +12270,7 @@
 		(dnp no)
 		(uuid "4f312ff5-cd72-4f17-8959-2fdc9c085645")
 		(property "Reference" "#PWR039"
-			(at 127 38.1 0)
+			(at 137.16 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12071,7 +12281,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 127 36.068 0)
+			(at 137.16 36.068 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12081,7 +12291,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 127 31.75 0)
+			(at 137.16 31.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12092,7 +12302,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 127 31.75 0)
+			(at 137.16 31.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12103,7 +12313,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GNDREF\" , reference supply ground"
-			(at 127 31.75 0)
+			(at 137.16 31.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12205,7 +12415,7 @@
 	)
 	(symbol
 		(lib_id "power:GNDREF")
-		(at 106.68 31.75 0)
+		(at 227.33 162.56 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12213,9 +12423,10 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "59afec1c-a555-49b3-9ebf-9164a3b08dae")
-		(property "Reference" "#PWR037"
-			(at 106.68 38.1 0)
+		(fields_autoplaced yes)
+		(uuid "576f5e78-e7e3-4377-8a9c-fa5baac20533")
+		(property "Reference" "#PWR0911"
+			(at 227.33 168.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12226,7 +12437,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 106.68 36.068 0)
+			(at 227.33 167.64 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12236,7 +12447,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 106.68 31.75 0)
+			(at 227.33 162.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12247,7 +12458,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 106.68 31.75 0)
+			(at 227.33 162.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12258,7 +12469,84 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GNDREF\" , reference supply ground"
-			(at 106.68 31.75 0)
+			(at 227.33 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e1689e4a-a92d-411d-870f-a4f799a346b0")
+		)
+		(instances
+			(project "SIRFA_RF"
+				(path "/d919106d-9758-4d74-9133-dc92fb12733b/b6a8fbbb-1b49-4415-9369-9b4436f8291d/4223e6c2-1092-4c7f-a736-2e70bdffac65"
+					(reference "#PWR0911")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GNDREF")
+		(at 95.25 31.75 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "59afec1c-a555-49b3-9ebf-9164a3b08dae")
+		(property "Reference" "#PWR037"
+			(at 95.25 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 95.25 36.068 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 95.25 31.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 95.25 31.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GNDREF\" , reference supply ground"
+			(at 95.25 31.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12754,6 +13042,88 @@
 		)
 	)
 	(symbol
+		(lib_id "Diode:ESD131-B1-W0201")
+		(at 200.66 134.62 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "75a4e91a-cfba-42b9-99ce-01f41864a1fa")
+		(property "Reference" "D11"
+			(at 203.2 133.3499 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "PGB1010402"
+			(at 203.2 135.8899 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Diode_SMD:D_0402_1005Metric"
+			(at 200.66 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.littelfuse.com/~/media/electronics/datasheets/pulseguard_esd_suppressors/littelfuse_pulseguard_pgb1_datasheet.pdf.pdf"
+			(at 200.66 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Littelfuse PULSE-GUARD PGB1010402, 0402, 0.06 pF typ."
+			(at 200.66 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "fa47bd66-5669-457b-8e29-e111aacfc52d")
+		)
+		(pin "1"
+			(uuid "6a0678b6-ea1d-420a-9c1a-cd7adf91fc1e")
+		)
+		(instances
+			(project "SIRFA_RF"
+				(path "/d919106d-9758-4d74-9133-dc92fb12733b/b6a8fbbb-1b49-4415-9369-9b4436f8291d/4223e6c2-1092-4c7f-a736-2e70bdffac65"
+					(reference "D11")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C_Small")
 		(at 24.13 66.04 0)
 		(mirror x)
@@ -12915,7 +13285,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Small")
-		(at 106.68 27.94 180)
+		(at 95.25 27.94 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12926,7 +13296,7 @@
 		(fields_autoplaced yes)
 		(uuid "852316c3-e1d9-41b1-b4f7-4ba9120de5df")
 		(property "Reference" "C60"
-			(at 109.22 26.6699 0)
+			(at 97.79 26.6699 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12937,7 +13307,7 @@
 			)
 		)
 		(property "Value" "10uF"
-			(at 109.22 29.2099 0)
+			(at 97.79 29.2099 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12948,7 +13318,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
-			(at 106.68 27.94 0)
+			(at 95.25 27.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12959,7 +13329,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 106.68 27.94 0)
+			(at 95.25 27.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12970,7 +13340,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 106.68 17.78 0)
+			(at 95.25 17.78 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12990,6 +13360,88 @@
 			(project "SIRFA_RF"
 				(path "/d919106d-9758-4d74-9133-dc92fb12733b/b6a8fbbb-1b49-4415-9369-9b4436f8291d/4223e6c2-1092-4c7f-a736-2e70bdffac65"
 					(reference "C60")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Diode:ESD131-B1-W0201")
+		(at 227.33 134.62 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "8a4902da-19ff-4e7b-aa5c-6cd1f3dfee02")
+		(property "Reference" "D12"
+			(at 229.87 133.3499 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "PGB1010402"
+			(at 229.87 135.8899 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Diode_SMD:D_0402_1005Metric"
+			(at 227.33 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.littelfuse.com/~/media/electronics/datasheets/pulseguard_esd_suppressors/littelfuse_pulseguard_pgb1_datasheet.pdf.pdf"
+			(at 227.33 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Littelfuse PULSE-GUARD PGB1010402, 0402, 0.06 pF typ."
+			(at 227.33 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "aca0c3f3-b754-47b2-bab7-2351ed14db41")
+		)
+		(pin "1"
+			(uuid "fb3a069d-5db5-4817-9b02-00cc964cef30")
+		)
+		(instances
+			(project "SIRFA_RF"
+				(path "/d919106d-9758-4d74-9133-dc92fb12733b/b6a8fbbb-1b49-4415-9369-9b4436f8291d/4223e6c2-1092-4c7f-a736-2e70bdffac65"
+					(reference "D12")
 					(unit 1)
 				)
 			)
@@ -13067,6 +13519,87 @@
 			(project "SIRFA_RF"
 				(path "/d919106d-9758-4d74-9133-dc92fb12733b/b6a8fbbb-1b49-4415-9369-9b4436f8291d/4223e6c2-1092-4c7f-a736-2e70bdffac65"
 					(reference "#PWR05")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:Conn_Coaxial")
+		(at 182.88 118.11 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "94bd0fbe-c85b-43d4-a685-b90fd6d755cb")
+		(property "Reference" "J12"
+			(at 185.42 116.84 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "RF32P"
+			(at 185.42 119.38 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "SIRFA:Amphenol_TMB-E9F2-1L1-01_EdgeLaunch"
+			(at 182.88 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/5341/TMB-E9F2-1L1-01.PDF"
+			(at 182.88 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "coaxial connector (BNC, SMA, SMB, SMC, Cinch/RCA, LEMO, ...)"
+			(at 182.88 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "6249b240-b714-4a3a-bae9-3e9bb14ee240")
+		)
+		(pin "1"
+			(uuid "1b625b42-b580-4ac5-ae3a-b50ca005776d")
+		)
+		(instances
+			(project "SIRFA_RF"
+				(path "/d919106d-9758-4d74-9133-dc92fb12733b/b6a8fbbb-1b49-4415-9369-9b4436f8291d/4223e6c2-1092-4c7f-a736-2e70bdffac65"
+					(reference "J12")
 					(unit 1)
 				)
 			)
@@ -13378,7 +13911,7 @@
 	)
 	(symbol
 		(lib_id "power:GNDREF")
-		(at 115.57 31.75 0)
+		(at 152.4 50.8 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -13388,7 +13921,7 @@
 		(dnp no)
 		(uuid "9d474f2c-518e-42ef-b7c3-8c563d025b74")
 		(property "Reference" "#PWR038"
-			(at 115.57 38.1 0)
+			(at 152.4 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13399,7 +13932,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 115.57 36.068 0)
+			(at 152.4 55.118 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13409,7 +13942,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 115.57 31.75 0)
+			(at 152.4 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13420,7 +13953,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 115.57 31.75 0)
+			(at 152.4 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13431,7 +13964,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GNDREF\" , reference supply ground"
-			(at 115.57 31.75 0)
+			(at 152.4 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13617,6 +14150,86 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:C_Small")
+		(at 171.45 113.03 270)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "ab321674-3ee4-4b8f-95f7-722bac18a101")
+		(property "Reference" "C120"
+			(at 171.45 107.95 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "1pF"
+			(at 171.45 110.236 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric_Pad0.74x0.62mm_HandSolder"
+			(at 171.45 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 171.45 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 161.29 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "fb01493d-e976-4a3c-8c8f-85c6e5281868")
+		)
+		(pin "2"
+			(uuid "2ebbad0c-9129-4126-aafb-6eea49020de2")
+		)
+		(instances
+			(project "SIRFA_RF"
+				(path "/d919106d-9758-4d74-9133-dc92fb12733b/b6a8fbbb-1b49-4415-9369-9b4436f8291d/4223e6c2-1092-4c7f-a736-2e70bdffac65"
+					(reference "C120")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "SIRFA:CCHD-575-50-100.000")
 		(at 33.02 73.66 0)
 		(unit 1)
@@ -13706,7 +14319,7 @@
 	)
 	(symbol
 		(lib_id "power:GNDREF")
-		(at 139.7 49.53 0)
+		(at 142.24 49.53 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -13716,7 +14329,7 @@
 		(dnp no)
 		(uuid "b33bfb46-1ebb-4c85-854a-82a14355ac35")
 		(property "Reference" "#PWR0129"
-			(at 139.7 55.88 0)
+			(at 142.24 55.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13727,7 +14340,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 139.7 53.848 0)
+			(at 142.24 53.848 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13737,7 +14350,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 139.7 49.53 0)
+			(at 142.24 49.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13748,7 +14361,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 139.7 49.53 0)
+			(at 142.24 49.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13759,7 +14372,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GNDREF\" , reference supply ground"
-			(at 139.7 49.53 0)
+			(at 142.24 49.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13783,7 +14396,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Small")
-		(at 115.57 27.94 180)
+		(at 152.4 46.99 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -13794,7 +14407,7 @@
 		(fields_autoplaced yes)
 		(uuid "b6614e00-376a-4d24-88f1-096862d708e1")
 		(property "Reference" "C61"
-			(at 118.11 26.6699 0)
+			(at 154.94 45.7199 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13805,7 +14418,7 @@
 			)
 		)
 		(property "Value" "0.01uF"
-			(at 118.11 29.2099 0)
+			(at 154.94 48.2599 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13816,7 +14429,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
-			(at 115.57 27.94 0)
+			(at 152.4 46.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13827,7 +14440,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 115.57 27.94 0)
+			(at 152.4 46.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13838,7 +14451,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 115.57 17.78 0)
+			(at 152.4 36.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13858,6 +14471,88 @@
 			(project "SIRFA_RF"
 				(path "/d919106d-9758-4d74-9133-dc92fb12733b/b6a8fbbb-1b49-4415-9369-9b4436f8291d/4223e6c2-1092-4c7f-a736-2e70bdffac65"
 					(reference "C61")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Diode:ESD131-B1-W0201")
+		(at 254 134.62 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "b842a935-6e5b-4a18-934c-af2e2c07a911")
+		(property "Reference" "D16"
+			(at 256.54 133.3499 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "PGB1010402"
+			(at 256.54 135.8899 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Diode_SMD:D_0402_1005Metric"
+			(at 254 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.littelfuse.com/~/media/electronics/datasheets/pulseguard_esd_suppressors/littelfuse_pulseguard_pgb1_datasheet.pdf.pdf"
+			(at 254 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Littelfuse PULSE-GUARD PGB1010402, 0402, 0.06 pF typ."
+			(at 254 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "3eccc711-69bc-449d-8e6f-312f83a662cd")
+		)
+		(pin "1"
+			(uuid "04bf5415-1520-4304-951e-607c50876038")
+		)
+		(instances
+			(project "SIRFA_RF"
+				(path "/d919106d-9758-4d74-9133-dc92fb12733b/b6a8fbbb-1b49-4415-9369-9b4436f8291d/4223e6c2-1092-4c7f-a736-2e70bdffac65"
+					(reference "D16")
 					(unit 1)
 				)
 			)
@@ -14027,6 +14722,88 @@
 		)
 	)
 	(symbol
+		(lib_id "Connector:Conn_Coaxial")
+		(at 182.88 113.03 0)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "bb1c0149-665b-4a66-947a-25cab84073d6")
+		(property "Reference" "J11"
+			(at 185.42 114.3 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "RF32N"
+			(at 185.42 111.76 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "SIRFA:Amphenol_TMB-E9F2-1L1-01_EdgeLaunch"
+			(at 182.88 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/5341/TMB-E9F2-1L1-01.PDF"
+			(at 182.88 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "coaxial connector (BNC, SMA, SMB, SMC, Cinch/RCA, LEMO, ...)"
+			(at 182.88 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "51de4414-df74-41b1-8356-24bc9929f49b")
+		)
+		(pin "1"
+			(uuid "d8dfb898-5909-43d8-9350-e156ac90f360")
+		)
+		(instances
+			(project "SIRFA_RF"
+				(path "/d919106d-9758-4d74-9133-dc92fb12733b/b6a8fbbb-1b49-4415-9369-9b4436f8291d/4223e6c2-1092-4c7f-a736-2e70bdffac65"
+					(reference "J11")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "SIRFA:NCR2-113+")
 		(at 232.41 87.63 0)
 		(mirror y)
@@ -14115,6 +14892,88 @@
 			(project "SIRFA_RF"
 				(path "/d919106d-9758-4d74-9133-dc92fb12733b/b6a8fbbb-1b49-4415-9369-9b4436f8291d/4223e6c2-1092-4c7f-a736-2e70bdffac65"
 					(reference "U25")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Diode:ESD131-B1-W0201")
+		(at 254 157.48 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "c629575e-9cf7-4d16-a94a-193d26289636")
+		(property "Reference" "D22"
+			(at 256.54 156.2099 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "PGB1010402"
+			(at 256.54 158.7499 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Diode_SMD:D_0402_1005Metric"
+			(at 254 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.littelfuse.com/~/media/electronics/datasheets/pulseguard_esd_suppressors/littelfuse_pulseguard_pgb1_datasheet.pdf.pdf"
+			(at 254 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Littelfuse PULSE-GUARD PGB1010402, 0402, 0.06 pF typ."
+			(at 254 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "9427cac9-b871-4381-bd96-4fa2cda56722")
+		)
+		(pin "1"
+			(uuid "795b3422-f7be-4578-8bb3-f414b0454218")
+		)
+		(instances
+			(project "SIRFA_RF"
+				(path "/d919106d-9758-4d74-9133-dc92fb12733b/b6a8fbbb-1b49-4415-9369-9b4436f8291d/4223e6c2-1092-4c7f-a736-2e70bdffac65"
+					(reference "D22")
 					(unit 1)
 				)
 			)
@@ -14272,6 +15131,164 @@
 			(project "SIRFA_RF"
 				(path "/d919106d-9758-4d74-9133-dc92fb12733b/b6a8fbbb-1b49-4415-9369-9b4436f8291d/4223e6c2-1092-4c7f-a736-2e70bdffac65"
 					(reference "#PWR095")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GNDREF")
+		(at 182.88 123.19 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "ca4268d5-a8e9-42fe-9749-a709d75cb17d")
+		(property "Reference" "#PWR0191"
+			(at 182.88 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 182.88 127.508 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 182.88 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 182.88 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GNDREF\" , reference supply ground"
+			(at 182.88 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e848c0ea-795b-472a-97be-39b900bff7cb")
+		)
+		(instances
+			(project "SIRFA_RF"
+				(path "/d919106d-9758-4d74-9133-dc92fb12733b/b6a8fbbb-1b49-4415-9369-9b4436f8291d/4223e6c2-1092-4c7f-a736-2e70bdffac65"
+					(reference "#PWR0191")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Small")
+		(at 171.45 118.11 270)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "cd9a4396-d26b-49ad-8807-bae917f8d731")
+		(property "Reference" "C121"
+			(at 171.45 121.158 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "1pF"
+			(at 171.45 123.19 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric_Pad0.74x0.62mm_HandSolder"
+			(at 171.45 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 171.45 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 161.29 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c9821bd1-8e1d-43b6-9992-3ac5f46e925f")
+		)
+		(pin "2"
+			(uuid "4e7c6cc4-4781-4f61-85d1-7561f178504e")
+		)
+		(instances
+			(project "SIRFA_RF"
+				(path "/d919106d-9758-4d74-9133-dc92fb12733b/b6a8fbbb-1b49-4415-9369-9b4436f8291d/4223e6c2-1092-4c7f-a736-2e70bdffac65"
+					(reference "C121")
 					(unit 1)
 				)
 			)
@@ -14765,6 +15782,88 @@
 		)
 	)
 	(symbol
+		(lib_id "Diode:ESD131-B1-W0201")
+		(at 227.33 157.48 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "e7a8382c-1d33-4715-b6e2-fc2736ee282a")
+		(property "Reference" "D21"
+			(at 229.87 156.2099 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "PGB1010402"
+			(at 229.87 158.7499 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Diode_SMD:D_0402_1005Metric"
+			(at 227.33 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.littelfuse.com/~/media/electronics/datasheets/pulseguard_esd_suppressors/littelfuse_pulseguard_pgb1_datasheet.pdf.pdf"
+			(at 227.33 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Littelfuse PULSE-GUARD PGB1010402, 0402, 0.06 pF typ."
+			(at 227.33 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "d02ad798-6d83-4cce-8c66-fa9726b6f5a3")
+		)
+		(pin "1"
+			(uuid "d637a589-247b-438e-b4c6-adb4b30a55f1")
+		)
+		(instances
+			(project "SIRFA_RF"
+				(path "/d919106d-9758-4d74-9133-dc92fb12733b/b6a8fbbb-1b49-4415-9369-9b4436f8291d/4223e6c2-1092-4c7f-a736-2e70bdffac65"
+					(reference "D21")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GNDREF")
 		(at 24.13 74.93 0)
 		(unit 1)
@@ -14922,6 +16021,88 @@
 		)
 	)
 	(symbol
+		(lib_id "Diode:ESD131-B1-W0201")
+		(at 200.66 157.48 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "f02e3804-2a2b-482c-946e-3be4f24ba93b")
+		(property "Reference" "D17"
+			(at 203.2 156.2099 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "PGB1010402"
+			(at 203.2 158.7499 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Diode_SMD:D_0402_1005Metric"
+			(at 200.66 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.littelfuse.com/~/media/electronics/datasheets/pulseguard_esd_suppressors/littelfuse_pulseguard_pgb1_datasheet.pdf.pdf"
+			(at 200.66 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Littelfuse PULSE-GUARD PGB1010402, 0402, 0.06 pF typ."
+			(at 200.66 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "3a1e5481-a6f6-471d-a14f-a6f78448293f")
+		)
+		(pin "1"
+			(uuid "e9292060-8d6f-4178-bb0b-26ca12e62e05")
+		)
+		(instances
+			(project "SIRFA_RF"
+				(path "/d919106d-9758-4d74-9133-dc92fb12733b/b6a8fbbb-1b49-4415-9369-9b4436f8291d/4223e6c2-1092-4c7f-a736-2e70bdffac65"
+					(reference "D17")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GNDREF")
 		(at 219.71 93.98 0)
 		(mirror y)
@@ -15001,7 +16182,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Small")
-		(at 139.7 46.99 180)
+		(at 142.24 46.99 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -15011,7 +16192,7 @@
 		(dnp no)
 		(uuid "f2dbf830-1dd2-476f-9c26-bd986cab3ede")
 		(property "Reference" "C119"
-			(at 142.24 45.7199 0)
+			(at 144.78 45.7199 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15022,7 +16203,7 @@
 			)
 		)
 		(property "Value" "1uF"
-			(at 142.24 48.2599 0)
+			(at 144.78 48.2599 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15033,7 +16214,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric_Pad0.74x0.62mm_HandSolder"
-			(at 139.7 46.99 0)
+			(at 142.24 46.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15044,7 +16225,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 139.7 46.99 0)
+			(at 142.24 46.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15055,7 +16236,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 139.7 36.83 0)
+			(at 142.24 36.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15163,6 +16344,84 @@
 	)
 	(symbol
 		(lib_id "power:GNDREF")
+		(at 227.33 139.7 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "f5b3c189-9a75-4b50-b35b-e19556f63db1")
+		(property "Reference" "#PWR0902"
+			(at 227.33 146.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 227.33 144.78 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 227.33 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 227.33 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GNDREF\" , reference supply ground"
+			(at 227.33 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "3637269e-1c6f-4f79-baeb-82ea4b0e9d88")
+		)
+		(instances
+			(project "SIRFA_RF"
+				(path "/d919106d-9758-4d74-9133-dc92fb12733b/b6a8fbbb-1b49-4415-9369-9b4436f8291d/4223e6c2-1092-4c7f-a736-2e70bdffac65"
+					(reference "#PWR0902")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GNDREF")
 		(at 46.99 118.11 0)
 		(unit 1)
 		(body_style 1)
@@ -15238,95 +16497,9 @@
 			)
 		)
 	)
-(label "P1" (at 177.8 92.71 90)(effects(font(size 1 1))(justify left bottom))(uuid "679426d3-d2c7-494a-b866-508d86b365b4"))
-(label "P1" (at 200.66 128.27 0)(effects(font(size 1 1))(justify left bottom))(uuid "ed53c385-51a6-40fb-b36c-4310d6642d67"))
-(wire (pts(xy 200.66 128.27)(xy 200.66 130.81))(stroke(width 0)(type default))(uuid "9304d434-4339-46e1-8272-f1fcf390b3ce"))
-	(symbol
-		(lib_id "Diode:ESD131-B1-W0201")
-		(at 200.66000 134.62000 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "75a4e91a-cfba-42b9-99ce-01f41864a1fa")
-		(property "Reference" "D11"
-			(at 203.20000 133.34990 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "PGB1010402"
-			(at 203.20000 135.88990 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Diode_SMD:D_0402_1005Metric"
-			(at 200.66000 134.62000 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.littelfuse.com/~/media/electronics/datasheets/pulseguard_esd_suppressors/littelfuse_pulseguard_pgb1_datasheet.pdf.pdf"
-			(at 200.66000 134.62000 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Littelfuse PULSE-GUARD PGB1010402, 0402, 0.06 pF typ."
-			(at 200.66000 134.62000 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "fa47bd66-5669-457b-8e29-e111aacfc52d")
-		)
-		(pin "1"
-			(uuid "6a0678b6-ea1d-420a-9c1a-cd7adf91fc1e")
-		)
-		(instances
-			(project "SIRFA_RF"
-				(path "/d919106d-9758-4d74-9133-dc92fb12733b/b6a8fbbb-1b49-4415-9369-9b4436f8291d/4223e6c2-1092-4c7f-a736-2e70bdffac65"
-					(reference "D11")
-					(unit 1)
-				)
-			)
-		)
-	)
-(wire (pts(xy 200.66 138.43)(xy 200.66 139.7))(stroke(width 0)(type default))(uuid "74f8cf52-6b21-4c6e-bde4-c37035253f35"))
 	(symbol
 		(lib_id "power:GNDREF")
-		(at 200.66000 139.70000 0)
+		(at 200.66 139.7 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -15337,7 +16510,7 @@
 		(fields_autoplaced yes)
 		(uuid "fd95ec24-cb88-491e-85d3-d9cab9681c32")
 		(property "Reference" "#PWR0901"
-			(at 200.66000 146.05000 0)
+			(at 200.66 146.05 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15348,7 +16521,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 200.66000 144.78000 0)
+			(at 200.66 144.78 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15358,7 +16531,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 200.66000 139.70000 0)
+			(at 200.66 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15369,7 +16542,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 200.66000 139.70000 0)
+			(at 200.66 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15380,7 +16553,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GNDREF\" , reference supply ground"
-			(at 200.66000 139.70000 0)
+			(at 200.66 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15399,1125 +16572,6 @@
 					(reference "#PWR0901")
 					(unit 1)
 				)
-			)
-		)
-	)
-(label "P2" (at 177.8 97.79 90)(effects(font(size 1 1))(justify left bottom))(uuid "10363b1b-abd7-4fb2-a9d9-6933165bd2e6"))
-(label "P2" (at 227.32999999999998 128.27 0)(effects(font(size 1 1))(justify left bottom))(uuid "ed634183-1c6e-4762-88bc-cb5c3d4a6beb"))
-(wire (pts(xy 227.32999999999998 128.27)(xy 227.32999999999998 130.81))(stroke(width 0)(type default))(uuid "b22140cb-0fa2-436b-bbe1-28b7f311079e"))
-	(symbol
-		(lib_id "Diode:ESD131-B1-W0201")
-		(at 227.33000 134.62000 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "8a4902da-19ff-4e7b-aa5c-6cd1f3dfee02")
-		(property "Reference" "D12"
-			(at 229.87000 133.34990 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "PGB1010402"
-			(at 229.87000 135.88990 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Diode_SMD:D_0402_1005Metric"
-			(at 227.33000 134.62000 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.littelfuse.com/~/media/electronics/datasheets/pulseguard_esd_suppressors/littelfuse_pulseguard_pgb1_datasheet.pdf.pdf"
-			(at 227.33000 134.62000 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Littelfuse PULSE-GUARD PGB1010402, 0402, 0.06 pF typ."
-			(at 227.33000 134.62000 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "aca0c3f3-b754-47b2-bab7-2351ed14db41")
-		)
-		(pin "1"
-			(uuid "fb3a069d-5db5-4817-9b02-00cc964cef30")
-		)
-		(instances
-			(project "SIRFA_RF"
-				(path "/d919106d-9758-4d74-9133-dc92fb12733b/b6a8fbbb-1b49-4415-9369-9b4436f8291d/4223e6c2-1092-4c7f-a736-2e70bdffac65"
-					(reference "D12")
-					(unit 1)
-				)
-			)
-		)
-	)
-(wire (pts(xy 227.32999999999998 138.43)(xy 227.32999999999998 139.7))(stroke(width 0)(type default))(uuid "42993649-fdf3-49da-be74-cf952d6fda4d"))
-	(symbol
-		(lib_id "power:GNDREF")
-		(at 227.33000 139.70000 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "f5b3c189-9a75-4b50-b35b-e19556f63db1")
-		(property "Reference" "#PWR0902"
-			(at 227.33000 146.05000 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 227.33000 144.78000 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 227.33000 139.70000 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 227.33000 139.70000 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GNDREF\" , reference supply ground"
-			(at 227.33000 139.70000 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "3637269e-1c6f-4f79-baeb-82ea4b0e9d88")
-		)
-		(instances
-			(project "SIRFA_RF"
-				(path "/d919106d-9758-4d74-9133-dc92fb12733b/b6a8fbbb-1b49-4415-9369-9b4436f8291d/4223e6c2-1092-4c7f-a736-2e70bdffac65"
-					(reference "#PWR0902")
-					(unit 1)
-				)
-			)
-		)
-	)
-(label "P6" (at 177.8 55.88 90)(effects(font(size 1 1))(justify left bottom))(uuid "e5dfe9b7-0cc3-4330-bb67-a472ad59a4e0"))
-(label "P6" (at 254.0 128.27 0)(effects(font(size 1 1))(justify left bottom))(uuid "3910d7a6-116f-48e1-b5be-776dea7db898"))
-(wire (pts(xy 254.0 128.27)(xy 254.0 130.81))(stroke(width 0)(type default))(uuid "60d973fd-f721-4753-bb80-096b4ecf2bc0"))
-	(symbol
-		(lib_id "Diode:ESD131-B1-W0201")
-		(at 254.00000 134.62000 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "b842a935-6e5b-4a18-934c-af2e2c07a911")
-		(property "Reference" "D16"
-			(at 256.54000 133.34990 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "PGB1010402"
-			(at 256.54000 135.88990 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Diode_SMD:D_0402_1005Metric"
-			(at 254.00000 134.62000 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.littelfuse.com/~/media/electronics/datasheets/pulseguard_esd_suppressors/littelfuse_pulseguard_pgb1_datasheet.pdf.pdf"
-			(at 254.00000 134.62000 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Littelfuse PULSE-GUARD PGB1010402, 0402, 0.06 pF typ."
-			(at 254.00000 134.62000 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "3eccc711-69bc-449d-8e6f-312f83a662cd")
-		)
-		(pin "1"
-			(uuid "04bf5415-1520-4304-951e-607c50876038")
-		)
-		(instances
-			(project "SIRFA_RF"
-				(path "/d919106d-9758-4d74-9133-dc92fb12733b/b6a8fbbb-1b49-4415-9369-9b4436f8291d/4223e6c2-1092-4c7f-a736-2e70bdffac65"
-					(reference "D16")
-					(unit 1)
-				)
-			)
-		)
-	)
-(wire (pts(xy 254.0 138.43)(xy 254.0 139.7))(stroke(width 0)(type default))(uuid "f701f3ee-d85b-424d-82d3-7b36e57e4364"))
-	(symbol
-		(lib_id "power:GNDREF")
-		(at 254.00000 139.70000 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "435d153f-23e9-4618-a054-5851d9b24316")
-		(property "Reference" "#PWR0906"
-			(at 254.00000 146.05000 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 254.00000 144.78000 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 254.00000 139.70000 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 254.00000 139.70000 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GNDREF\" , reference supply ground"
-			(at 254.00000 139.70000 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "6187c740-0e55-419b-8708-a957f991e9e8")
-		)
-		(instances
-			(project "SIRFA_RF"
-				(path "/d919106d-9758-4d74-9133-dc92fb12733b/b6a8fbbb-1b49-4415-9369-9b4436f8291d/4223e6c2-1092-4c7f-a736-2e70bdffac65"
-					(reference "#PWR0906")
-					(unit 1)
-				)
-			)
-		)
-	)
-(label "P7" (at 177.8 50.8 90)(effects(font(size 1 1))(justify left bottom))(uuid "bd16cdab-89a6-45df-90e0-cf58719d4152"))
-(label "P7" (at 200.66 151.13 0)(effects(font(size 1 1))(justify left bottom))(uuid "cbe028bd-dfdb-4e62-a338-8044d4764fff"))
-(wire (pts(xy 200.66 151.13)(xy 200.66 153.67))(stroke(width 0)(type default))(uuid "47a26166-8704-4d70-a15b-4fa622761883"))
-	(symbol
-		(lib_id "Diode:ESD131-B1-W0201")
-		(at 200.66000 157.48000 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "f02e3804-2a2b-482c-946e-3be4f24ba93b")
-		(property "Reference" "D17"
-			(at 203.20000 156.20990 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "PGB1010402"
-			(at 203.20000 158.74990 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Diode_SMD:D_0402_1005Metric"
-			(at 200.66000 157.48000 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.littelfuse.com/~/media/electronics/datasheets/pulseguard_esd_suppressors/littelfuse_pulseguard_pgb1_datasheet.pdf.pdf"
-			(at 200.66000 157.48000 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Littelfuse PULSE-GUARD PGB1010402, 0402, 0.06 pF typ."
-			(at 200.66000 157.48000 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "3a1e5481-a6f6-471d-a14f-a6f78448293f")
-		)
-		(pin "1"
-			(uuid "e9292060-8d6f-4178-bb0b-26ca12e62e05")
-		)
-		(instances
-			(project "SIRFA_RF"
-				(path "/d919106d-9758-4d74-9133-dc92fb12733b/b6a8fbbb-1b49-4415-9369-9b4436f8291d/4223e6c2-1092-4c7f-a736-2e70bdffac65"
-					(reference "D17")
-					(unit 1)
-				)
-			)
-		)
-	)
-(wire (pts(xy 200.66 161.29)(xy 200.66 162.56))(stroke(width 0)(type default))(uuid "e51f6e70-ed2e-4a8a-ab92-90104188c734"))
-	(symbol
-		(lib_id "power:GNDREF")
-		(at 200.66000 162.56000 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "408e24ff-47c7-42f8-b158-96ea4fd39378")
-		(property "Reference" "#PWR0907"
-			(at 200.66000 168.91000 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 200.66000 167.64000 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 200.66000 162.56000 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 200.66000 162.56000 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GNDREF\" , reference supply ground"
-			(at 200.66000 162.56000 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "f5da1225-44bb-404e-bff4-69cbcfba86e5")
-		)
-		(instances
-			(project "SIRFA_RF"
-				(path "/d919106d-9758-4d74-9133-dc92fb12733b/b6a8fbbb-1b49-4415-9369-9b4436f8291d/4223e6c2-1092-4c7f-a736-2e70bdffac65"
-					(reference "#PWR0907")
-					(unit 1)
-				)
-			)
-		)
-	)
-(label "P11" (at 177.8 113.03 90)(effects(font(size 1 1))(justify left bottom))(uuid "65d4a381-822a-44c2-99fc-f4d6df4c54ad"))
-(label "P11" (at 227.32999999999998 151.13 0)(effects(font(size 1 1))(justify left bottom))(uuid "0016c9e9-0354-4eee-9b77-54a7c442f02e"))
-(wire (pts(xy 227.32999999999998 151.13)(xy 227.32999999999998 153.67))(stroke(width 0)(type default))(uuid "2cdf2cb4-7966-4ace-ad5d-88bf1f25794b"))
-	(symbol
-		(lib_id "Diode:ESD131-B1-W0201")
-		(at 227.33000 157.48000 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "e7a8382c-1d33-4715-b6e2-fc2736ee282a")
-		(property "Reference" "D21"
-			(at 229.87000 156.20990 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "PGB1010402"
-			(at 229.87000 158.74990 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Diode_SMD:D_0402_1005Metric"
-			(at 227.33000 157.48000 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.littelfuse.com/~/media/electronics/datasheets/pulseguard_esd_suppressors/littelfuse_pulseguard_pgb1_datasheet.pdf.pdf"
-			(at 227.33000 157.48000 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Littelfuse PULSE-GUARD PGB1010402, 0402, 0.06 pF typ."
-			(at 227.33000 157.48000 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "d02ad798-6d83-4cce-8c66-fa9726b6f5a3")
-		)
-		(pin "1"
-			(uuid "d637a589-247b-438e-b4c6-adb4b30a55f1")
-		)
-		(instances
-			(project "SIRFA_RF"
-				(path "/d919106d-9758-4d74-9133-dc92fb12733b/b6a8fbbb-1b49-4415-9369-9b4436f8291d/4223e6c2-1092-4c7f-a736-2e70bdffac65"
-					(reference "D21")
-					(unit 1)
-				)
-			)
-		)
-	)
-(wire (pts(xy 227.32999999999998 161.29)(xy 227.32999999999998 162.56))(stroke(width 0)(type default))(uuid "43a6a58c-7722-4653-a3e6-82c3e86992ea"))
-	(symbol
-		(lib_id "power:GNDREF")
-		(at 227.33000 162.56000 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "576f5e78-e7e3-4377-8a9c-fa5baac20533")
-		(property "Reference" "#PWR0911"
-			(at 227.33000 168.91000 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 227.33000 167.64000 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 227.33000 162.56000 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 227.33000 162.56000 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GNDREF\" , reference supply ground"
-			(at 227.33000 162.56000 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "e1689e4a-a92d-411d-870f-a4f799a346b0")
-		)
-		(instances
-			(project "SIRFA_RF"
-				(path "/d919106d-9758-4d74-9133-dc92fb12733b/b6a8fbbb-1b49-4415-9369-9b4436f8291d/4223e6c2-1092-4c7f-a736-2e70bdffac65"
-					(reference "#PWR0911")
-					(unit 1)
-				)
-			)
-		)
-	)
-(label "P12" (at 177.8 118.11 90)(effects(font(size 1 1))(justify left bottom))(uuid "b71cf15f-272d-4a15-bc49-819a486e43a0"))
-(label "P12" (at 254.0 151.13 0)(effects(font(size 1 1))(justify left bottom))(uuid "c778e3a2-74c9-419f-8473-f8e2904b752d"))
-(wire (pts(xy 254.0 151.13)(xy 254.0 153.67))(stroke(width 0)(type default))(uuid "ff5fbe55-3e3f-404a-9796-b1dcf00db93d"))
-	(symbol
-		(lib_id "Diode:ESD131-B1-W0201")
-		(at 254.00000 157.48000 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "c629575e-9cf7-4d16-a94a-193d26289636")
-		(property "Reference" "D22"
-			(at 256.54000 156.20990 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "PGB1010402"
-			(at 256.54000 158.74990 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Diode_SMD:D_0402_1005Metric"
-			(at 254.00000 157.48000 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.littelfuse.com/~/media/electronics/datasheets/pulseguard_esd_suppressors/littelfuse_pulseguard_pgb1_datasheet.pdf.pdf"
-			(at 254.00000 157.48000 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Littelfuse PULSE-GUARD PGB1010402, 0402, 0.06 pF typ."
-			(at 254.00000 157.48000 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "9427cac9-b871-4381-bd96-4fa2cda56722")
-		)
-		(pin "1"
-			(uuid "795b3422-f7be-4578-8bb3-f414b0454218")
-		)
-		(instances
-			(project "SIRFA_RF"
-				(path "/d919106d-9758-4d74-9133-dc92fb12733b/b6a8fbbb-1b49-4415-9369-9b4436f8291d/4223e6c2-1092-4c7f-a736-2e70bdffac65"
-					(reference "D22")
-					(unit 1)
-				)
-			)
-		)
-	)
-(wire (pts(xy 254.0 161.29)(xy 254.0 162.56))(stroke(width 0)(type default))(uuid "d0d173d8-9605-4830-af6f-eb195057f67b"))
-	(symbol
-		(lib_id "power:GNDREF")
-		(at 254.00000 162.56000 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "435306d8-9348-4103-9423-7646bc1a64c6")
-		(property "Reference" "#PWR0912"
-			(at 254.00000 168.91000 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 254.00000 167.64000 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 254.00000 162.56000 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 254.00000 162.56000 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GNDREF\" , reference supply ground"
-			(at 254.00000 162.56000 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "c9029d7e-3e0a-495d-b7cc-fa82716b312f")
-		)
-		(instances
-			(project "SIRFA_RF"
-				(path "/d919106d-9758-4d74-9133-dc92fb12733b/b6a8fbbb-1b49-4415-9369-9b4436f8291d/4223e6c2-1092-4c7f-a736-2e70bdffac65"
-					(reference "#PWR0912")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(hierarchical_label "VDD_3V3"
-		(shape input)
-		(at 100.33 41.91 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "793d93d6-20c2-4aaf-9090-6c8ee013794f")
-	)
-	(global_label "3V3_SYN_T"
-		(shape input)
-		(at 105.41 41.91 90)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "760545e7-05ac-42b5-a239-6853ca5004c0")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 105.41 30.91 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
-	(global_label "3V3_SYN_T"
-		(shape input)
-		(at 107.95 41.91 90)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "0b0107cc-0fe8-4856-9524-3e76356dee32")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 107.95 30.91 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
-	(global_label "3V3_SYN_T"
-		(shape input)
-		(at 125.73 41.91 90)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "2d4ff2c8-1dc0-463f-9f65-ee075996c8ac")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 125.73 30.91 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
-	(global_label "3V3_SYN_T"
-		(shape input)
-		(at 128.27 41.91 90)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "86a9e3f1-8cbf-41ae-985f-cf01fe7f8911")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 128.27 30.91 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
-	(global_label "3V3_SYN_G"
-		(shape input)
-		(at 110.49 41.91 90)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "c1712418-2fd0-4b79-b31c-1b2b95da83dc")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 110.49 30.91 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
-	(global_label "3V3_SYN_G"
-		(shape input)
-		(at 113.03 41.91 90)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "9391f60f-eb5a-441c-895e-e1ee40ce9f53")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 113.03 30.91 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
-	(global_label "3V3_SYN_G"
-		(shape input)
-		(at 130.81 41.91 90)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "3efa5684-d896-4e7e-b8c6-10d568386625")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 130.81 30.91 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
-	(global_label "3V3_SYN_G"
-		(shape input)
-		(at 133.35 41.91 90)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "1aef3e1b-c44a-42f8-97a8-b8d87e690b51")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 133.35 30.91 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
-	(global_label "3V3_SYN_G"
-		(shape input)
-		(at 139.7 41.91 90)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "ac9b42d6-f2b4-42f6-ad8c-cdf04e34cde1")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 139.7 30.91 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
-	(global_label "3V3_SYN_D"
-		(shape input)
-		(at 115.57 41.91 90)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "cf55dadc-851c-44df-91e6-330b23ac7d80")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 115.57 30.91 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
-	(global_label "3V3_SYN_B"
-		(shape input)
-		(at 118.11 48.26 90)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "86a498b5-9636-4e67-8a41-1800200a1ed8")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 118.11 37.26 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
-	(global_label "3V3_SYN_B"
-		(shape input)
-		(at 115.57 25.4 90)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "501f3e10-f1dc-4eb9-9c2a-285b82e5b5ef")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 115.57 14.4 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
 			)
 		)
 	)
