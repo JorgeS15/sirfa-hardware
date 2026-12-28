@@ -7,7 +7,7 @@
 	(title_block
 		(title "System of Interrogation via RF for Authentication")
 		(date "2026-12-28")
-		(rev "0.14")
+		(rev "0.15")
 		(company "University of Leiria e Oeste - School of Technology and Management")
 		(comment 1 "BSc in Electrical and Computer Engineering")
 		(comment 2 "Jorge Santos")
@@ -9405,7 +9405,7 @@
 	)
 	(hierarchical_label "DET_RX_VOUT"
 		(shape bidirectional)
-		(at 200.66 100.33 180)
+		(at 200.66 107.95 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9416,7 +9416,7 @@
 	)
 	(wire
 		(pts
-			(xy 203.2 100.33) (xy 200.66 100.33)
+			(xy 203.2 107.95) (xy 200.66 107.95)
 		)
 		(stroke
 			(width 0)
@@ -9426,17 +9426,17 @@
 	)
 	(global_label "5V_DET_S"
 		(shape passive)
-		(at 218.44 100.33 0)
+		(at 200.66 105.41 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left)
+			(justify right)
 		)
 		(uuid "d1847bae-9985-4ad0-afc5-e32872c2bccf")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 218.44 100.33 0)
+			(at 200.66 105.41 180)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9444,7 +9444,7 @@
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left)
+			(justify right)
 		)
 		)
 	)
@@ -9460,17 +9460,17 @@
 	)
 	(global_label "5V_DET"
 		(shape passive)
-		(at 200.66 102.87 180)
+		(at 218.44 107.95 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right)
+			(justify left)
 		)
 		(uuid "b8e6b18b-b528-4459-b2cb-f1aeec30775e")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 200.66 102.87 0)
+			(at 218.44 107.95 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9478,7 +9478,7 @@
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right)
+			(justify left)
 		)
 		)
 	)
@@ -9494,18 +9494,18 @@
 	)
 	(hierarchical_label "DET_RX_TEMP"
 		(shape bidirectional)
-		(at 218.44 102.87 0)
+		(at 200.66 102.87 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left)
+			(justify right)
 		)
 		(uuid "34882423-b271-4d31-9944-e7bc5ecda3ca")
 	)
 	(wire
 		(pts
-			(xy 215.9 102.87) (xy 218.44 102.87)
+			(xy 254 78.74) (xy 256.54 78.74)
 		)
 		(stroke
 			(width 0)
@@ -9515,12 +9515,12 @@
 	)
 	(hierarchical_label "DET_RX_EN"
 		(shape bidirectional)
-		(at 200.66 105.41 180)
+		(at 218.44 105.41 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right)
+			(justify left)
 		)
 		(uuid "d7975315-4010-45a9-96f2-0855b70071eb")
 	)
@@ -9536,7 +9536,7 @@
 	)
 	(global_label "3V3_CTRL"
 		(shape passive)
-		(at 218.44 105.41 0)
+		(at 256.54 78.74 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -9546,7 +9546,7 @@
 		)
 		(uuid "77e3d0fe-1a67-4363-9e6d-caa39b173ef5")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 218.44 105.41 0)
+			(at 256.54 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9570,7 +9570,7 @@
 	)
 	(symbol
 		(lib_id "power:GNDREF")
-		(at 203.2 107.95 270)
+		(at 203.2 100.33 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9580,7 +9580,7 @@
 		(dnp no)
 		(uuid "d2654043-2eb5-4081-bda4-7ecb406d0ec2")
 		(property "Reference" "#PWR0234"
-			(at 204.47 105.95 0)
+			(at 204.47 98.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9591,7 +9591,7 @@
 		)
 		)
 		(property "Value" "GND"
-			(at 204.47 111.45 0)
+			(at 204.47 103.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9602,7 +9602,7 @@
 		)
 		)
 		(property "Footprint" ""
-			(at 203.2 107.95 0)
+			(at 203.2 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9613,7 +9613,7 @@
 		)
 		)
 		(property "Datasheet" ""
-			(at 203.2 107.95 0)
+			(at 203.2 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9624,7 +9624,7 @@
 		)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GNDREF\" , reference supply ground"
-			(at 203.2 107.95 0)
+			(at 203.2 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9648,7 +9648,7 @@
 	)
 	(global_label "3V3_SYN_G"
 		(shape passive)
-		(at 218.44 107.95 0)
+		(at 218.44 100.33 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -9658,7 +9658,7 @@
 		)
 		(uuid "ba6ebff5-57aa-4999-abc8-dc3bfe49cd5b")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 218.44 107.95 0)
+			(at 218.44 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10124,6 +10124,84 @@
 	)
 	(symbol
 		(lib_id "power:GNDREF")
+		(at 215.9 102.87 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "07755544-513b-47c0-8fb3-14f70a376ef8")
+		(property "Reference" "#PWR0917"
+			(at 217.17 100.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		)
+		(property "Value" "GND"
+			(at 217.17 106.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		)
+		(property "Footprint" ""
+			(at 215.9 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		)
+		(property "Datasheet" ""
+			(at 215.9 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GNDREF\" , reference supply ground"
+			(at 215.9 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		)
+		(pin "1"
+			(uuid "30bee3a7-cbee-4b6f-afe2-c7330ad6ecbb")
+		)
+		(instances
+			(project "SIRFA_RF"
+				(path "/d919106d-9758-4d74-9133-dc92fb12733b/ca5ad1e5-a899-4f36-8a96-d5105009a034"
+					(reference "#PWR0917")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GNDREF")
 		(at 203.2 123.19 270)
 		(unit 1)
 		(body_style 1)
@@ -10556,7 +10634,7 @@
 		)
 		(uuid "27540777-49e3-481c-b403-8cbb0846e09c")
 	)
-	(text "GND support headers (mechanical, RF board to MB)"
+	(text "Support headers: J16 GND, J17 GND and 3V3_CTRL"
 		(exclude_from_sim no)
 		(at 236.22 45.72 0)
 		(effects
@@ -10568,8 +10646,8 @@
 		(uuid "c1caceb9-8105-4e59-ae2c-0cfa36c23de6")
 	)
 	(symbol
-		(lib_id "Connector_Generic:Conn_02x05_Odd_Even")
-		(at 246.38 58.42 0)
+		(lib_id "Connector_Generic:Conn_02x02_Odd_Even")
+		(at 246.38 60.96 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10579,7 +10657,7 @@
 		(dnp no)
 		(uuid "b26446ab-731e-41ac-b909-2b51661c8066")
 		(property "Reference" "J16"
-			(at 247.65 50.80 0)
+			(at 247.65 58.42 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10598,8 +10676,8 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_2x05_P2.54mm_Vertical"
-			(at 246.38 58.42 0)
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_2x02_P2.54mm_Vertical"
+			(at 246.38 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10610,7 +10688,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 246.38 58.42 0)
+			(at 246.38 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10621,7 +10699,7 @@
 			)
 		)
 		(property "Description" "Mechanical support header between RF board and MB, all pins GND"
-			(at 246.38 58.42 0)
+			(at 246.38 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10643,24 +10721,6 @@
 		(pin "4"
 			(uuid "5e60b5d7-f78b-4870-8fe5-2e402ce46425")
 		)
-		(pin "5"
-			(uuid "fe388cfd-5660-4021-9d7a-53d8af583fff")
-		)
-		(pin "6"
-			(uuid "c05c5b4e-ac23-4164-8555-d8596cd880d5")
-		)
-		(pin "7"
-			(uuid "e5ea0033-b387-4ccf-9527-26d3ac7b4c87")
-		)
-		(pin "8"
-			(uuid "cdd1b676-0754-4479-9740-7358404c1e3d")
-		)
-		(pin "9"
-			(uuid "61aea6aa-4aa7-42b9-a42b-f087f86870eb")
-		)
-		(pin "10"
-			(uuid "286cf6ae-93ae-44bb-a098-3ae656b9cc94")
-		)
 		(instances
 			(project "SIRFA_RF"
 				(path "/d919106d-9758-4d74-9133-dc92fb12733b/ca5ad1e5-a899-4f36-8a96-d5105009a034"
@@ -10672,36 +10732,6 @@
 	)
 	(wire
 		(pts
-			(xy 241.30 53.34) (xy 241.30 55.88)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3b36c87e-3a85-4367-9f76-af2823051a3f")
-	)
-	(wire
-		(pts
-			(xy 241.30 55.88) (xy 241.30 58.42)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d0d4ef88-72e2-45f9-a125-74208329c528")
-	)
-	(wire
-		(pts
-			(xy 241.30 58.42) (xy 241.30 60.96)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8bac8d4a-eb27-4869-93a6-5c7ffbc8d162")
-	)
-	(wire
-		(pts
 			(xy 241.30 60.96) (xy 241.30 63.50)
 		)
 		(stroke
@@ -10709,24 +10739,6 @@
 			(type default)
 		)
 		(uuid "c8170bc3-7a76-4a9c-aa10-54a2605ce5c9")
-	)
-	(junction
-		(at 241.30 55.88)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "07270403-5dc1-41b8-9a31-a5e24dcf46c0")
-	)
-	(junction
-		(at 241.30 58.42)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "d6095e53-d71d-4b8d-8042-8926974858a8")
-	)
-	(junction
-		(at 241.30 60.96)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "189f79f5-1c5e-4678-984f-06a0d9c92367")
 	)
 	(wire
 		(pts
@@ -10823,36 +10835,6 @@
 	)
 	(wire
 		(pts
-			(xy 254.00 53.34) (xy 254.00 55.88)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7d1ea185-81f3-4138-ad12-b0540c74a2ed")
-	)
-	(wire
-		(pts
-			(xy 254.00 55.88) (xy 254.00 58.42)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3929df56-bdeb-437f-8efc-3382a00c655e")
-	)
-	(wire
-		(pts
-			(xy 254.00 58.42) (xy 254.00 60.96)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "cc571e0d-3e77-4500-ae3a-c0624618bbf6")
-	)
-	(wire
-		(pts
 			(xy 254.00 60.96) (xy 254.00 63.50)
 		)
 		(stroke
@@ -10860,24 +10842,6 @@
 			(type default)
 		)
 		(uuid "feae0ee6-3995-4893-9705-0e790f6bbf31")
-	)
-	(junction
-		(at 254.00 55.88)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "494f65e0-d925-4f1d-aa61-2c5adfad9076")
-	)
-	(junction
-		(at 254.00 58.42)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "76129a3b-e88c-4668-b0b2-b02d02a2834e")
-	)
-	(junction
-		(at 254.00 60.96)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "4cc6ddba-4b53-4c30-b408-93c8ad2ab9df")
 	)
 	(wire
 		(pts
@@ -10993,7 +10957,7 @@
 				)
 			)
 		)
-		(property "Value" "GND support"
+		(property "Value" "3V3_CTRL + GND support"
 			(at 247.65 91.44 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11025,7 +10989,7 @@
 				)
 			)
 		)
-		(property "Description" "Mechanical support header between RF board and MB, all pins GND"
+		(property "Description" "Mechanical support header between RF board and MB, pin 2 3V3_CTRL, other pins GND"
 			(at 246.38 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -11228,16 +11192,6 @@
 	)
 	(wire
 		(pts
-			(xy 254.00 78.74) (xy 254.00 81.28)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "24f4dc73-e0ee-42fb-a6d6-95e325a7de20")
-	)
-	(wire
-		(pts
 			(xy 254.00 81.28) (xy 254.00 83.82)
 		)
 		(stroke
@@ -11265,12 +11219,6 @@
 			(type default)
 		)
 		(uuid "1ad50cc9-cf62-4625-8a2d-a2c5102fa5de")
-	)
-	(junction
-		(at 254.00 81.28)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "12858e59-09ac-4db1-b67a-e77e965432ab")
 	)
 	(junction
 		(at 254.00 83.82)
