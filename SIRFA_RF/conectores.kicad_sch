@@ -7,7 +7,7 @@
 	(title_block
 		(title "System of Interrogation via RF for Authentication")
 		(date "2026-12-28")
-		(rev "0.20")
+		(rev "0.21")
 		(company "University of Leiria e Oeste - School of Technology and Management")
 		(comment 1 "BSc in Electrical and Computer Engineering")
 		(comment 2 "Jorge Santos")
@@ -5016,26 +5016,6 @@
 	)
 	(wire
 		(pts
-			(xy 58.42 177.8) (xy 58.42 180.34)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0b45983b-e6d2-46a7-a1cb-cac0837c7c1b")
-	)
-	(wire
-		(pts
-			(xy 76.2 177.8) (xy 76.2 180.34)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0c6fb832-24a8-45f4-b00e-024e219fe740")
-	)
-	(wire
-		(pts
 			(xy 215.9 120.65) (xy 218.44 120.65)
 		)
 		(stroke
@@ -5416,16 +5396,6 @@
 	)
 	(wire
 		(pts
-			(xy 40.64 177.8) (xy 40.64 180.34)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "80a3ed60-7a67-41f4-88f2-a6eda71fcccc")
-	)
-	(wire
-		(pts
 			(xy 127 45.72) (xy 124.46 45.72)
 		)
 		(stroke
@@ -5566,16 +5536,6 @@
 	)
 	(wire
 		(pts
-			(xy 93.98 177.8) (xy 93.98 180.34)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b396a47e-47e3-4281-b44d-a3d258c4c570")
-	)
-	(wire
-		(pts
 			(xy 129.54 149.86) (xy 129.54 152.4)
 		)
 		(stroke
@@ -5683,16 +5643,6 @@
 			(type default)
 		)
 		(uuid "d1391715-e381-4ebc-8029-8aa5583344f7")
-	)
-	(wire
-		(pts
-			(xy 165.1 149.86) (xy 165.1 152.4)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "dcdceb7a-a43f-4225-8935-983ec7132b4d")
 	)
 	(wire
 		(pts
@@ -5882,29 +5832,16 @@
 			)
 		)
 	)
-	(global_label "RX1_ATT3"
-		(shape passive)
+	(hierarchical_label "RX1_ATT3"
+		(shape bidirectional)
 		(at 200.66 130.81 180)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify right)
 		)
-		(uuid "1ca133a2-7e5e-40b5-94a9-67524c305748")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 200.66 130.81 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
+		(uuid "883c1513-cb4d-4063-8237-bf7b4a133cfc")
 	)
 	(global_label "3V3_SYN"
 		(shape passive)
@@ -5919,30 +5856,6 @@
 		(uuid "26b6116d-f8db-410d-8f15-c307a5589cf0")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 48.26 45.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
-	(global_label "5V_D"
-		(shape passive)
-		(at 93.98 180.34 270)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "2deb2d50-451d-4d3d-bd71-60ab6e408a33")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 93.98 180.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5978,29 +5891,16 @@
 			)
 		)
 	)
-	(global_label "RX1_ATT6"
-		(shape passive)
+	(hierarchical_label "RX1_ATT6"
+		(shape bidirectional)
 		(at 218.44 133.35 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left)
 		)
-		(uuid "367bc9f8-7895-4a50-b99a-32dd8a1decb4")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 218.44 133.35 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
+		(uuid "67cde76c-5c98-45d7-87ee-7d7eac258454")
 	)
 	(global_label "6V_AMP"
 		(shape passive)
@@ -6026,29 +5926,16 @@
 			)
 		)
 	)
-	(global_label "RX1_ATT5"
-		(shape passive)
+	(hierarchical_label "RX1_ATT5"
+		(shape bidirectional)
 		(at 200.66 133.35 180)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify right)
 		)
-		(uuid "3ffc8fd0-f066-456e-98de-933b99d5b139")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 200.66 133.35 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
+		(uuid "a3a158b2-2adc-49bd-b4e9-4b22245aafe5")
 	)
 	(global_label "3V3_SYN"
 		(shape passive)
@@ -6074,30 +5961,6 @@
 			)
 		)
 	)
-	(global_label "5V_DET_S"
-		(shape passive)
-		(at 165.1 152.4 270)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "4939e05a-87fa-475b-9274-5ed93e3448ad")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 165.1 152.4 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
 	(global_label "-2V5"
 		(shape passive)
 		(at 200.66 55.88 180)
@@ -6111,30 +5974,6 @@
 		(uuid "4ca9df9d-54c5-4e90-b7db-f684650ad730")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 200.66 55.88 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
-	(global_label "5V_B"
-		(shape passive)
-		(at 58.42 180.34 270)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "4fd5d0b1-98dc-4614-bf44-da516c85e43f")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 58.42 180.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6290,7 +6129,7 @@
 			)
 		)
 	)
-	(global_label "5V_B"
+	(global_label "5V_DET"
 		(shape passive)
 		(at 142.24 60.96 0)
 		(fields_autoplaced yes)
@@ -6314,31 +6153,7 @@
 			)
 		)
 	)
-	(global_label "5V_A"
-		(shape passive)
-		(at 40.64 180.34 270)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "87d27297-43af-43ae-b82c-c112e80a52c7")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 40.64 180.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
-	(global_label "5V_A"
+	(global_label "5V_DET"
 		(shape passive)
 		(at 124.46 58.42 180)
 		(fields_autoplaced yes)
@@ -6375,30 +6190,6 @@
 		(uuid "8ef22d8f-65aa-4c89-8bff-6e45e58699e3")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 129.54 152.4 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
-	(global_label "5V_C"
-		(shape passive)
-		(at 76.2 180.34 270)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "906fcfb8-5df5-496d-bc74-281c7aa797a0")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 76.2 180.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6506,7 +6297,7 @@
 			)
 		)
 	)
-	(global_label "5V_D"
+	(global_label "5V_DET"
 		(shape passive)
 		(at 142.24 48.26 0)
 		(fields_autoplaced yes)
@@ -6530,7 +6321,7 @@
 			)
 		)
 	)
-	(global_label "5V_C"
+	(global_label "5V_DET"
 		(shape passive)
 		(at 142.24 53.34 0)
 		(fields_autoplaced yes)
@@ -6650,31 +6441,18 @@
 			)
 		)
 	)
-	(global_label "RX1_ATT1"
-		(shape passive)
+	(hierarchical_label "RX1_ATT1"
+		(shape bidirectional)
 		(at 200.66 128.27 180)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify right)
 		)
-		(uuid "ca5be446-36f2-489a-bfa8-4a72b6602290")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 200.66 128.27 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
+		(uuid "be64cb5c-a631-4dfa-a7ec-848c75a17bee")
 	)
-	(global_label "5V_DET_S"
+	(global_label "5V_DET"
 		(shape passive)
 		(at 200.66 105.41 180)
 		(fields_autoplaced yes)
@@ -6698,29 +6476,16 @@
 			)
 		)
 	)
-	(global_label "RX1_ATT4"
-		(shape passive)
+	(hierarchical_label "RX1_ATT4"
+		(shape bidirectional)
 		(at 218.44 130.81 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left)
 		)
-		(uuid "d3300bd7-8f84-4815-918f-01238b90bf8f")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 218.44 130.81 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
+		(uuid "a4559b06-27fb-463b-935f-75e5590f35ab")
 	)
 	(global_label "3V3_CTRL"
 		(shape passive)
@@ -6818,29 +6583,16 @@
 			)
 		)
 	)
-	(global_label "RX1_ATT2"
-		(shape passive)
+	(hierarchical_label "RX1_ATT2"
+		(shape bidirectional)
 		(at 218.44 128.27 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left)
 		)
-		(uuid "f19fa451-4089-4788-8c87-b98ddc7f7b22")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 218.44 128.27 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
+		(uuid "74265635-ce9a-4768-be7f-7966622c66f9")
 	)
 	(hierarchical_label "DET_TXI_EN"
 		(shape bidirectional)
@@ -6853,7 +6605,7 @@
 		)
 		(uuid "0343c5e0-d187-4921-8e05-5ee3e0fc4fe0")
 	)
-	(hierarchical_label "RX_ATT5"
+	(hierarchical_label "RX2_ATT5"
 		(shape bidirectional)
 		(at 200.66 120.65 180)
 		(effects
@@ -7040,7 +6792,7 @@
 		)
 		(uuid "8f36e872-29f4-4f65-b244-2a9f42aaa671")
 	)
-	(hierarchical_label "RX_ATT1"
+	(hierarchical_label "RX2_ATT1"
 		(shape bidirectional)
 		(at 200.66 115.57 180)
 		(effects
@@ -7062,7 +6814,7 @@
 		)
 		(uuid "93eb5b04-d8d5-4cb4-a223-318b2156fe61")
 	)
-	(hierarchical_label "RX_ATT2"
+	(hierarchical_label "RX2_ATT2"
 		(shape bidirectional)
 		(at 218.44 115.57 0)
 		(effects
@@ -7073,7 +6825,7 @@
 		)
 		(uuid "a1332ec7-8e3d-49b8-993c-5ed71d2921cc")
 	)
-	(hierarchical_label "RX_ATT6"
+	(hierarchical_label "RX2_ATT6"
 		(shape bidirectional)
 		(at 218.44 120.65 0)
 		(effects
@@ -7128,7 +6880,7 @@
 		)
 		(uuid "b30c186d-6c17-417b-ad56-6cb8b00d515f")
 	)
-	(hierarchical_label "RX_ATT3"
+	(hierarchical_label "RX2_ATT3"
 		(shape bidirectional)
 		(at 200.66 118.11 180)
 		(effects
@@ -7139,7 +6891,7 @@
 		)
 		(uuid "cf4b6ff6-6cc3-4637-87af-79512985e96f")
 	)
-	(hierarchical_label "RX_ATT4"
+	(hierarchical_label "RX2_ATT4"
 		(shape bidirectional)
 		(at 218.44 118.11 0)
 		(effects
@@ -7420,160 +7172,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:PWR_FLAG")
-		(at 40.64 177.8 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "130f92ee-4954-4ef6-9f16-fdf8fd4e572f")
-		(property "Reference" "#FLG032"
-			(at 41.91 175.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "PWR_FLAG"
-			(at 40.64 173.482 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 40.64 177.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 40.64 177.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Special symbol for telling ERC where power comes from"
-			(at 40.64 177.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "631aa701-520b-433e-b382-38870f7a3efe")
-		)
-		(instances
-			(project "SIRFA_RF"
-				(path "/d919106d-9758-4d74-9133-dc92fb12733b/ca5ad1e5-a899-4f36-8a96-d5105009a034"
-					(reference "#FLG032")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:PWR_FLAG")
-		(at 76.2 177.8 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "134c53d2-3695-4deb-93a3-04be56768386")
-		(property "Reference" "#FLG034"
-			(at 77.47 175.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "PWR_FLAG"
-			(at 76.2 173.482 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 76.2 177.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 76.2 177.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Special symbol for telling ERC where power comes from"
-			(at 76.2 177.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "68949dde-51d1-4614-af52-f3b828b0712a")
-		)
-		(instances
-			(project "SIRFA_RF"
-				(path "/d919106d-9758-4d74-9133-dc92fb12733b/ca5ad1e5-a899-4f36-8a96-d5105009a034"
-					(reference "#FLG034")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:GNDREF")
 		(at 241.3 66.04 0)
 		(unit 1)
@@ -7760,160 +7358,6 @@
 			(project "SIRFA_RF"
 				(path "/d919106d-9758-4d74-9133-dc92fb12733b/ca5ad1e5-a899-4f36-8a96-d5105009a034"
 					(reference "J9")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:PWR_FLAG")
-		(at 165.1 149.86 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "1fe3ce50-f9dc-4f7c-a5b5-e0b6f23770cf")
-		(property "Reference" "#FLG036"
-			(at 166.37 147.86 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "PWR_FLAG"
-			(at 165.1 145.542 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 165.1 149.86 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 165.1 149.86 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Special symbol for telling ERC where power comes from"
-			(at 165.1 149.86 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "b46904ba-6550-411a-ab71-42170cde8005")
-		)
-		(instances
-			(project "SIRFA_RF"
-				(path "/d919106d-9758-4d74-9133-dc92fb12733b/ca5ad1e5-a899-4f36-8a96-d5105009a034"
-					(reference "#FLG036")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:PWR_FLAG")
-		(at 58.42 177.8 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "2472a7e1-e475-4799-a481-964bf8d428d9")
-		(property "Reference" "#FLG033"
-			(at 59.69 175.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "PWR_FLAG"
-			(at 58.42 173.482 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 58.42 177.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 58.42 177.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Special symbol for telling ERC where power comes from"
-			(at 58.42 177.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "b3f08222-0e0f-4843-8690-e103d3474f12")
-		)
-		(instances
-			(project "SIRFA_RF"
-				(path "/d919106d-9758-4d74-9133-dc92fb12733b/ca5ad1e5-a899-4f36-8a96-d5105009a034"
-					(reference "#FLG033")
 					(unit 1)
 				)
 			)
@@ -8789,83 +8233,6 @@
 			(project "SIRFA_RF"
 				(path "/d919106d-9758-4d74-9133-dc92fb12733b/ca5ad1e5-a899-4f36-8a96-d5105009a034"
 					(reference "#FLG023")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:PWR_FLAG")
-		(at 93.98 177.8 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "632a7e0d-dcca-4d81-b83b-e2a0d28b9119")
-		(property "Reference" "#FLG035"
-			(at 95.25 175.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "PWR_FLAG"
-			(at 93.98 173.482 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 93.98 177.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 93.98 177.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Special symbol for telling ERC where power comes from"
-			(at 93.98 177.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "4e615f0f-5eda-4d23-bef5-d22aa80444e0")
-		)
-		(instances
-			(project "SIRFA_RF"
-				(path "/d919106d-9758-4d74-9133-dc92fb12733b/ca5ad1e5-a899-4f36-8a96-d5105009a034"
-					(reference "#FLG035")
 					(unit 1)
 				)
 			)

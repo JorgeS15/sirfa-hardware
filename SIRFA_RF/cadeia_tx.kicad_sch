@@ -7,7 +7,7 @@
 	(title_block
 		(title "System of Interrogation via RF for Authentication")
 		(date "2026-12-28")
-		(rev "0.20")
+		(rev "0.21")
 		(company "University of Leiria e Oeste - School of Technology and Management")
 		(comment 1 "BSc in Electrical and Computer Engineering")
 		(comment 2 "Jorge Santos")
@@ -432,16 +432,6 @@
 	)
 	(wire
 		(pts
-			(xy 176.53 120.65) (xy 173.99 120.65)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "872fc7a1-c0ee-400d-9b91-f2194e126a9d")
-	)
-	(wire
-		(pts
 			(xy 205.74 81.28) (xy 205.74 83.82)
 		)
 		(stroke
@@ -489,16 +479,6 @@
 			(type default)
 		)
 		(uuid "a8f6ab4d-6d9e-41ef-8fce-ad5a7c1e8163")
-	)
-	(wire
-		(pts
-			(xy 217.17 120.65) (xy 214.63 120.65)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b0211656-b5bb-4e2f-8d0a-d6e4cd83b49b")
 	)
 	(wire
 		(pts
@@ -868,54 +848,6 @@
 			)
 		)
 	)
-	(global_label "5V_D"
-		(shape input)
-		(at 173.99 120.65 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "4f52b541-c231-4549-a944-6f01e2835faf")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 162.99 120.65 180)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
-	(global_label "5V_B"
-		(shape input)
-		(at 214.63 120.65 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "57de7fea-49ad-4bc3-a2be-082c663b54ef")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 203.63 120.65 180)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
 	(global_label "3V3_SYN"
 		(shape input)
 		(at 45.72 55.88 90)
@@ -1036,7 +968,7 @@
 			)
 		)
 	)
-	(global_label "5V_C"
+	(global_label "5V_DET"
 		(shape input)
 		(at 173.99 118.11 180)
 		(fields_autoplaced yes)
@@ -1060,7 +992,7 @@
 			)
 		)
 	)
-	(global_label "5V_A"
+	(global_label "5V_DET"
 		(shape input)
 		(at 214.63 118.11 180)
 		(fields_autoplaced yes)
@@ -1965,19 +1897,9 @@
 				(justify left)
 			)
 		)
-		(pin "VDD_S" input
+		(pin "VDD" input
 			(at 217.17 118.11 180)
 			(uuid "cb8837db-ff5b-4196-b6df-901a5df4e326")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "VDD_P" input
-			(at 217.17 120.65 180)
-			(uuid "0671dbd4-1781-4c6e-a577-382c72b76877")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2159,19 +2081,9 @@
 				(justify left)
 			)
 		)
-		(pin "VDD_S" input
+		(pin "VDD" input
 			(at 176.53 118.11 180)
 			(uuid "f9b49ff9-b892-4a14-a117-8fea89c70ab5")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "VDD_P" input
-			(at 176.53 120.65 180)
-			(uuid "f93f0780-1900-41e9-8853-896c15c3a1f3")
 			(effects
 				(font
 					(size 1.27 1.27)

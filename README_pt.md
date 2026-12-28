@@ -66,7 +66,7 @@ As duas placas ligam-se por nove conectores de 2,54 mm: J8, J9, J10, J13, J14, J
 
 Estado em dezembro de 2026:
 
-- Placa RF: esquema rev. 0.20 e PCB rev. 0.19 (ainda por atualizar a partir do esquema), com os sinais encaminhados na camada de cima, exceto quatro ligações de alimentação junto ao sintetizador. Cada zona recebe as alimentações e o controlo pelo seu próprio conector, por isso 3V3_CTRL, -2V5, 6V_AMP e FILT_SEL só se juntam na placa-mãe, e o DRC desta placa sozinha indica 11 ligações em falta. As [blindagens](SIRFA_RF/Shielding.md) ainda não estão na placa.
+- Placa RF: esquema rev. 0.21 e PCB rev. 0.19 (ainda por atualizar a partir do esquema), com os sinais encaminhados na camada de cima, exceto quatro ligações de alimentação junto ao sintetizador. Cada zona recebe as alimentações e o controlo pelo seu próprio conector, por isso 3V3_CTRL, -2V5, 6V_AMP e FILT_SEL só se juntam na placa-mãe, e o DRC desta placa sozinha indica 11 ligações em falta. As [blindagens](SIRFA_RF/Shielding.md) ainda não estão na placa.
 - Em avaliação na placa RF: o divisor da cadeia RX (PDR06390 no esquema atual) e o encaixe dos conectores SMA e de 2,92 mm na espessura da placa.
 - Placa-mãe: esquema e primeiro layout, rev. 0.8. Alimentação por jack DC ou USB-C, para já sem bateria. Há peças por confirmar.
 - Nenhuma das placas foi ainda fabricada.

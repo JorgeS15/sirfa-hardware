@@ -7,7 +7,7 @@
 	(title_block
 		(title "System of Interrogation via RF for Authentication")
 		(date "2026-12-28")
-		(rev "0.20")
+		(rev "0.21")
 		(company "University of Leiria e Oeste - School of Technology and Management")
 		(comment 1 "BSc in Electrical and Computer Engineering")
 		(comment 2 "Jorge Santos")
@@ -1170,6 +1170,18 @@
 		(color 0 0 0 0)
 		(uuid "fb8edb56-9070-4671-8227-ebd5fc04e8ca")
 	)
+	(junction
+		(at 97.79 60.96)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "c6f2551d-624a-4b46-95d3-1f8b7b4830e8")
+	)
+	(junction
+		(at 182.88 69.85)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e368ace2-7b12-4609-9903-312ad04dd92e")
+	)
 	(wire
 		(pts
 			(xy 200.66 71.12) (xy 200.66 69.85)
@@ -1690,6 +1702,26 @@
 		)
 		(uuid "f152bb0b-b5e9-4a13-8498-264ae807c288")
 	)
+	(wire
+		(pts
+			(xy 82.55 60.96) (xy 97.79 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8789e3db-829e-488d-9434-a70f8718e062")
+	)
+	(wire
+		(pts
+			(xy 182.88 69.85) (xy 200.66 69.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "13ae25b0-7e8b-447a-9d88-09291e8caab6")
+	)
 	(label "RF_DET_INT"
 		(at 114.3 96.52 0)
 		(effects
@@ -1711,28 +1743,6 @@
 		)
 		(uuid "079a96ae-d1b2-47c6-a7b7-4c38e3b61b2a")
 	)
-	(hierarchical_label "VDD_P"
-		(shape input)
-		(at 200.66 69.85 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "15e9a694-6828-4025-ae4d-0bb18423c09a")
-	)
-	(hierarchical_label "VDD_S"
-		(shape input)
-		(at 82.55 60.96 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "264b6a3d-0a24-4ade-86d2-f7cf1ff1673d")
-	)
 	(hierarchical_label "RFIN"
 		(shape input)
 		(at 81.28 96.52 180)
@@ -1744,7 +1754,7 @@
 		)
 		(uuid "6eb74175-cee8-490c-a399-18ae074e5c89")
 	)
-	(hierarchical_label "VDD_P"
+	(hierarchical_label "VDD"
 		(shape input)
 		(at 97.79 59.69 90)
 		(effects
@@ -1755,7 +1765,7 @@
 		)
 		(uuid "a648459a-4a85-4b77-b79b-0694d2cf5c23")
 	)
-	(hierarchical_label "VDD_S"
+	(hierarchical_label "VDD"
 		(shape input)
 		(at 182.88 66.04 90)
 		(effects
@@ -2293,7 +2303,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric_Pad0.74x0.62mm_HandSolder"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
 			(at 200.66 73.66 0)
 			(hide yes)
 			(show_name no)

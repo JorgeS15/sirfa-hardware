@@ -7,7 +7,7 @@
 	(title_block
 		(title "System of Interrogation via RF for Authentication")
 		(date "2026-12-28")
-		(rev "0.20")
+		(rev "0.21")
 		(company "University of Leiria e Oeste - School of Technology and Management")
 		(comment 1 "BSc in Electrical and Computer Engineering")
 		(comment 2 "Jorge Santos")
@@ -886,16 +886,6 @@
 	)
 	(wire
 		(pts
-			(xy 33.02 66.04) (xy 33.02 63.5)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "50bc91ed-f313-4452-9d38-72ef98cf9883")
-	)
-	(wire
-		(pts
 			(xy 161.29 81.28) (xy 161.29 83.82)
 		)
 		(stroke
@@ -1328,29 +1318,16 @@
 			)
 		)
 	)
-	(global_label "RX1_ATT6"
+	(hierarchical_label "RX1_ATT6"
 		(shape input)
 		(at 189.23 83.82 270)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify right)
 		)
-		(uuid "185b2e60-d397-433c-8e76-db289fb5300a")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 189.23 94.82 270)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
+		(uuid "2ebd70f6-5909-4683-a380-1945ec44947d")
 	)
 	(global_label "-2V5"
 		(shape input)
@@ -1400,7 +1377,7 @@
 			)
 		)
 	)
-	(global_label "5V_DET_S"
+	(global_label "5V_DET"
 		(shape input)
 		(at 35.56 63.5 90)
 		(fields_autoplaced yes)
@@ -1424,53 +1401,16 @@
 			)
 		)
 	)
-	(global_label "5V_DET"
-		(shape input)
-		(at 33.02 63.5 90)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "4a87fd00-f27a-4e3d-9de5-46e89a727307")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 33.02 52.5 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
-	(global_label "RX1_ATT3"
+	(hierarchical_label "RX1_ATT3"
 		(shape input)
 		(at 196.85 83.82 270)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify right)
 		)
-		(uuid "4f1355b3-e94c-49bd-9fb8-d1c662780d72")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 196.85 94.82 270)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
+		(uuid "e51b0710-a88a-4e7e-81e5-92a2f8846ce2")
 	)
 	(global_label "6V_AMP"
 		(shape input)
@@ -1520,29 +1460,16 @@
 			)
 		)
 	)
-	(global_label "RX1_ATT5"
+	(hierarchical_label "RX1_ATT5"
 		(shape input)
 		(at 191.77 83.82 270)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify right)
 		)
-		(uuid "9d23d1c5-829b-44df-8390-645dc32b328c")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 191.77 94.82 270)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
+		(uuid "f89d277f-016b-4309-b86a-ce2de6406758")
 	)
 	(global_label "-2V5"
 		(shape input)
@@ -1592,53 +1519,27 @@
 			)
 		)
 	)
-	(global_label "RX1_ATT1"
+	(hierarchical_label "RX1_ATT1"
 		(shape input)
 		(at 201.93 83.82 270)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify right)
 		)
-		(uuid "b1626897-7d8b-4786-899f-3ee30edb1ba4")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 201.93 94.82 270)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
+		(uuid "797abad3-8994-461a-aa27-b24133280ae7")
 	)
-	(global_label "RX1_ATT4"
+	(hierarchical_label "RX1_ATT4"
 		(shape input)
 		(at 194.31 83.82 270)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify right)
 		)
-		(uuid "c9bf46cf-ab77-40ae-8d65-70eb79e1f400")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 194.31 94.82 270)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
+		(uuid "852b07ac-507e-44eb-813b-9d5209de8e7b")
 	)
 	(global_label "3V3_CTRL"
 		(shape input)
@@ -1664,31 +1565,18 @@
 			)
 		)
 	)
-	(global_label "RX1_ATT2"
+	(hierarchical_label "RX1_ATT2"
 		(shape input)
 		(at 199.39 83.82 270)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify right)
 		)
-		(uuid "fdd9c86c-fc5b-4c56-b4d9-ede65169865c")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 199.39 94.82 270)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
+		(uuid "e96394bd-ec8d-4a30-9aeb-c6b64dbc5c89")
 	)
-	(hierarchical_label "RX_ATT3"
+	(hierarchical_label "RX2_ATT3"
 		(shape input)
 		(at 168.91 83.82 270)
 		(effects
@@ -1699,7 +1587,7 @@
 		)
 		(uuid "03184faa-3a41-427d-8597-249cabaa1ccc")
 	)
-	(hierarchical_label "RX_ATT1"
+	(hierarchical_label "RX2_ATT1"
 		(shape input)
 		(at 173.99 83.82 270)
 		(effects
@@ -1721,7 +1609,7 @@
 		)
 		(uuid "16aa184d-5f76-455c-a8f8-80d1f45946f0")
 	)
-	(hierarchical_label "RX_ATT4"
+	(hierarchical_label "RX2_ATT4"
 		(shape input)
 		(at 166.37 83.82 270)
 		(effects
@@ -1743,7 +1631,7 @@
 		)
 		(uuid "5f8adbcc-a475-4089-b71a-8d7f7062f8fb")
 	)
-	(hierarchical_label "RX_ATT6"
+	(hierarchical_label "RX2_ATT6"
 		(shape input)
 		(at 161.29 83.82 270)
 		(effects
@@ -1776,7 +1664,7 @@
 		)
 		(uuid "bd540ec3-6835-424b-823c-f21b65acec48")
 	)
-	(hierarchical_label "RX_ATT2"
+	(hierarchical_label "RX2_ATT2"
 		(shape input)
 		(at 171.45 83.82 270)
 		(effects
@@ -1787,7 +1675,7 @@
 		)
 		(uuid "d33a3e69-d40c-4b6c-977a-e2293e3d906e")
 	)
-	(hierarchical_label "RX_ATT5"
+	(hierarchical_label "RX2_ATT5"
 		(shape input)
 		(at 163.83 83.82 270)
 		(effects
@@ -2558,19 +2446,9 @@
 				(justify left)
 			)
 		)
-		(pin "VDD_S" input
+		(pin "VDD" input
 			(at 35.56 66.04 90)
 			(uuid "e9ec35b2-a718-403a-ac1e-b57752035abf")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "VDD_P" input
-			(at 33.02 66.04 90)
-			(uuid "6af427e4-ed86-45ff-a837-4cb9e5927017")
 			(effects
 				(font
 					(size 1.27 1.27)
