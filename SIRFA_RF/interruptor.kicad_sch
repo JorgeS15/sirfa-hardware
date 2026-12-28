@@ -7,7 +7,7 @@
 	(title_block
 		(title "System of Interrogation via RF for Authentication")
 		(date "2026-12-28")
-		(rev "0.21")
+		(rev "0.22")
 		(company "University of Leiria e Oeste - School of Technology and Management")
 		(comment 1 "BSc in Electrical and Computer Engineering")
 		(comment 2 "Jorge Santos")
@@ -775,6 +775,32 @@
 			(embedded_fonts no)
 		)
 	)
+	(text "*(1)"
+		(exclude_from_sim no)
+		(at 110.49 82.55 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(bold yes)
+				(color 0 0 255 1)
+			)
+			(justify left)
+		)
+		(uuid "200960bd-391c-4ffb-83b8-425fc8bf5ee1")
+	)
+	(text "*(1) FILT_SEL (pin 10): the 1 kΩ series resistor and the pull-down\n     go on the motherboard (SIRFA_MB), not on this board.\n     LS (pin 11) needs neither: it is tied to GND or to 3V3_CTRL,\n     the same supply as VDD, so it never rises before VDD."
+		(exclude_from_sim no)
+		(at 112.395 142.24 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(bold yes)
+				(color 0 0 255 1)
+			)
+			(justify left)
+		)
+		(uuid "3983d03c-d8bb-4889-9c19-0c9c23f9ef50")
+	)
 	(junction
 		(at 127 113.03)
 		(diameter 0)
@@ -1094,32 +1120,6 @@
 			(type default)
 		)
 		(uuid "fc6bbd3b-286f-4801-bbda-b4aa7896f89d")
-	)
-	(text "*(1)"
-		(exclude_from_sim no)
-		(at 110.49 82.55 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-				(bold yes)
-				(color 0 0 255 1)
-			)
-			(justify left)
-		)
-		(uuid "200960bd-391c-4ffb-83b8-425fc8bf5ee1")
-	)
-	(text "*(1) FILT_SEL (pin 10): the 1 kΩ series resistor and the pull-down\n     go on the motherboard (SIRFA_MB), not on this board."
-		(exclude_from_sim no)
-		(at 112.395 142.24 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-				(bold yes)
-				(color 0 0 255 1)
-			)
-			(justify left)
-		)
-		(uuid "3983d03c-d8bb-4889-9c19-0c9c23f9ef50")
 	)
 	(image
 		(at 74.93 133.35)

@@ -7,7 +7,7 @@
 	(title_block
 		(title "System of Interrogation via RF for Authentication")
 		(date "2026-12-28")
-		(rev "0.21")
+		(rev "0.22")
 		(company "University of Leiria e Oeste - School of Technology and Management")
 		(comment 1 "BSc in Electrical and Computer Engineering")
 		(comment 2 "Jorge Santos")
@@ -5832,17 +5832,6 @@
 			)
 		)
 	)
-	(hierarchical_label "RX1_ATT3"
-		(shape bidirectional)
-		(at 200.66 130.81 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "883c1513-cb4d-4063-8237-bf7b4a133cfc")
-	)
 	(global_label "3V3_SYN"
 		(shape passive)
 		(at 48.26 45.72 180)
@@ -5891,17 +5880,6 @@
 			)
 		)
 	)
-	(hierarchical_label "RX1_ATT6"
-		(shape bidirectional)
-		(at 218.44 133.35 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "67cde76c-5c98-45d7-87ee-7d7eac258454")
-	)
 	(global_label "6V_AMP"
 		(shape passive)
 		(at 200.66 135.89 180)
@@ -5925,17 +5903,6 @@
 				(justify right)
 			)
 		)
-	)
-	(hierarchical_label "RX1_ATT5"
-		(shape bidirectional)
-		(at 200.66 133.35 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "a3a158b2-2adc-49bd-b4e9-4b22245aafe5")
 	)
 	(global_label "3V3_SYN"
 		(shape passive)
@@ -6441,17 +6408,6 @@
 			)
 		)
 	)
-	(hierarchical_label "RX1_ATT1"
-		(shape bidirectional)
-		(at 200.66 128.27 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "be64cb5c-a631-4dfa-a7ec-848c75a17bee")
-	)
 	(global_label "5V_DET"
 		(shape passive)
 		(at 200.66 105.41 180)
@@ -6475,17 +6431,6 @@
 				(justify right)
 			)
 		)
-	)
-	(hierarchical_label "RX1_ATT4"
-		(shape bidirectional)
-		(at 218.44 130.81 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "a4559b06-27fb-463b-935f-75e5590f35ab")
 	)
 	(global_label "3V3_CTRL"
 		(shape passive)
@@ -6582,17 +6527,6 @@
 				(justify right)
 			)
 		)
-	)
-	(hierarchical_label "RX1_ATT2"
-		(shape bidirectional)
-		(at 218.44 128.27 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "74265635-ce9a-4768-be7f-7966622c66f9")
 	)
 	(hierarchical_label "DET_TXI_EN"
 		(shape bidirectional)
@@ -6737,6 +6671,17 @@
 		)
 		(uuid "60bbffca-2ee1-4403-8f62-d757d618ebc6")
 	)
+	(hierarchical_label "RX1_ATT6"
+		(shape bidirectional)
+		(at 218.44 133.35 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "67cde76c-5c98-45d7-87ee-7d7eac258454")
+	)
 	(hierarchical_label "DET_TXC_VOUT"
 		(shape bidirectional)
 		(at 124.46 60.96 180)
@@ -6747,6 +6692,28 @@
 			(justify right)
 		)
 		(uuid "70b80aea-398c-4c62-81ed-1cc65b6ead0c")
+	)
+	(hierarchical_label "RX1_ATT2"
+		(shape bidirectional)
+		(at 218.44 128.27 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "74265635-ce9a-4768-be7f-7966622c66f9")
+	)
+	(hierarchical_label "RX1_ATT3"
+		(shape bidirectional)
+		(at 200.66 130.81 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "883c1513-cb4d-4063-8237-bf7b4a133cfc")
 	)
 	(hierarchical_label "TX_ATT4"
 		(shape bidirectional)
@@ -6836,6 +6803,28 @@
 		)
 		(uuid "a1fccce3-c7c2-48a7-9593-04ef024aa9a2")
 	)
+	(hierarchical_label "RX1_ATT5"
+		(shape bidirectional)
+		(at 200.66 133.35 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "a3a158b2-2adc-49bd-b4e9-4b22245aafe5")
+	)
+	(hierarchical_label "RX1_ATT4"
+		(shape bidirectional)
+		(at 218.44 130.81 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "a4559b06-27fb-463b-935f-75e5590f35ab")
+	)
 	(hierarchical_label "DET_TXI_VOUT"
 		(shape bidirectional)
 		(at 142.24 50.8 0)
@@ -6879,6 +6868,17 @@
 			(justify left)
 		)
 		(uuid "b30c186d-6c17-417b-ad56-6cb8b00d515f")
+	)
+	(hierarchical_label "RX1_ATT1"
+		(shape bidirectional)
+		(at 200.66 128.27 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "be64cb5c-a631-4dfa-a7ec-848c75a17bee")
 	)
 	(hierarchical_label "RX2_ATT3"
 		(shape bidirectional)

@@ -7,7 +7,7 @@
 	(title_block
 		(title "System of Interrogation via RF for Authentication")
 		(date "2026-12-28")
-		(rev "0.21")
+		(rev "0.22")
 		(company "University of Leiria e Oeste - School of Technology and Management")
 		(comment 1 "BSc in Electrical and Computer Engineering")
 		(comment 2 "Jorge Santos")
@@ -336,7 +336,7 @@
 	)
 	(text "Datasheet configuration 2: port 2 = input, 1 = output, 3 = coupled, 4 = isolated"
 		(exclude_from_sim no)
-		(at 120.65 76.2 0)
+		(at 181.61 68.326 0)
 		(effects
 			(font
 				(size 1.27 1.27)

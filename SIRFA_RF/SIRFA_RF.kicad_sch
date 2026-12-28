@@ -7,7 +7,7 @@
 	(title_block
 		(title "System of Interrogation via RF for Authentication")
 		(date "2026-12-28")
-		(rev "0.21")
+		(rev "0.22")
 		(company "University of Leiria e Oeste - School of Technology and Management")
 		(comment 1 "BSc in Electrical and Computer Engineering")
 		(comment 2 "Jorge Santos")
@@ -45,16 +45,6 @@
 	)
 	(wire
 		(pts
-			(xy 180.34 110.49) (xy 182.88 110.49)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "25d1d9ea-9dc5-4525-92c3-a1b99444cf6e")
-	)
-	(wire
-		(pts
 			(xy 180.34 128.27) (xy 182.88 128.27)
 		)
 		(stroke
@@ -75,16 +65,6 @@
 	)
 	(wire
 		(pts
-			(xy 238.76 118.11) (xy 236.22 118.11)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "411ec7c4-4538-48f4-89c1-fb1fe26dd001")
-	)
-	(wire
-		(pts
 			(xy 238.76 135.89) (xy 236.22 135.89)
 		)
 		(stroke
@@ -92,16 +72,6 @@
 			(type default)
 		)
 		(uuid "1a30a53e-72b6-426e-9529-289ff89f07a0")
-	)
-	(wire
-		(pts
-			(xy 180.34 102.87) (xy 182.88 102.87)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d9d3e3ca-71d3-4483-8e73-f5395a8137fc")
 	)
 	(wire
 		(pts
@@ -125,6 +95,16 @@
 	)
 	(wire
 		(pts
+			(xy 180.34 110.49) (xy 182.88 110.49)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "25d1d9ea-9dc5-4525-92c3-a1b99444cf6e")
+	)
+	(wire
+		(pts
 			(xy 180.34 59.69) (xy 182.88 59.69)
 		)
 		(stroke
@@ -142,6 +122,16 @@
 			(type default)
 		)
 		(uuid "297223eb-e543-4167-b5bc-a4ccd70c0120")
+	)
+	(wire
+		(pts
+			(xy 238.76 110.49) (xy 236.22 110.49)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2bb15a69-5d0c-4563-b5ee-0cdfca071202")
 	)
 	(wire
 		(pts
@@ -172,6 +162,16 @@
 			(type default)
 		)
 		(uuid "3e8c1642-e876-4af4-a1e0-52591faeb20e")
+	)
+	(wire
+		(pts
+			(xy 238.76 118.11) (xy 236.22 118.11)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "411ec7c4-4538-48f4-89c1-fb1fe26dd001")
 	)
 	(wire
 		(pts
@@ -235,16 +235,6 @@
 	)
 	(wire
 		(pts
-			(xy 238.76 105.41) (xy 236.22 105.41)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6b524073-6ee7-41af-8f6e-3f4a4a2461f2")
-	)
-	(wire
-		(pts
 			(xy 238.76 123.19) (xy 236.22 123.19)
 		)
 		(stroke
@@ -255,16 +245,6 @@
 	)
 	(wire
 		(pts
-			(xy 238.76 107.95) (xy 236.22 107.95)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8e21e8bb-f77c-4ea4-b6f0-51b1be86e387")
-	)
-	(wire
-		(pts
 			(xy 238.76 125.73) (xy 236.22 125.73)
 		)
 		(stroke
@@ -272,16 +252,6 @@
 			(type default)
 		)
 		(uuid "5373f7ef-3398-4a79-84ef-7ca2bc23aacb")
-	)
-	(wire
-		(pts
-			(xy 238.76 113.03) (xy 236.22 113.03)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5f14ffff-100f-4c1b-8167-162f0ab536a5")
 	)
 	(wire
 		(pts
@@ -315,16 +285,6 @@
 	)
 	(wire
 		(pts
-			(xy 180.34 113.03) (xy 182.88 113.03)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a8454fc4-ec88-4bb3-bad3-6775b93afb69")
-	)
-	(wire
-		(pts
 			(xy 180.34 130.81) (xy 182.88 130.81)
 		)
 		(stroke
@@ -335,13 +295,23 @@
 	)
 	(wire
 		(pts
-			(xy 238.76 110.49) (xy 236.22 110.49)
+			(xy 180.34 107.95) (xy 182.88 107.95)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "2bb15a69-5d0c-4563-b5ee-0cdfca071202")
+		(uuid "5ce046f5-91ae-444d-91b3-d42e1b95faa0")
+	)
+	(wire
+		(pts
+			(xy 238.76 113.03) (xy 236.22 113.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5f14ffff-100f-4c1b-8167-162f0ab536a5")
 	)
 	(wire
 		(pts
@@ -395,6 +365,16 @@
 	)
 	(wire
 		(pts
+			(xy 238.76 105.41) (xy 236.22 105.41)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6b524073-6ee7-41af-8f6e-3f4a4a2461f2")
+	)
+	(wire
+		(pts
 			(xy 180.34 74.93) (xy 182.88 74.93)
 		)
 		(stroke
@@ -435,13 +415,13 @@
 	)
 	(wire
 		(pts
-			(xy 180.34 105.41) (xy 182.88 105.41)
+			(xy 180.34 115.57) (xy 182.88 115.57)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "a27709a3-f87f-41a4-abc8-5ba8bc2c0a3a")
+		(uuid "81a08f0d-5a1f-428b-88bf-8b6daacb41ea")
 	)
 	(wire
 		(pts
@@ -465,13 +445,13 @@
 	)
 	(wire
 		(pts
-			(xy 180.34 107.95) (xy 182.88 107.95)
+			(xy 238.76 107.95) (xy 236.22 107.95)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "5ce046f5-91ae-444d-91b3-d42e1b95faa0")
+		(uuid "8e21e8bb-f77c-4ea4-b6f0-51b1be86e387")
 	)
 	(wire
 		(pts
@@ -495,16 +475,6 @@
 	)
 	(wire
 		(pts
-			(xy 238.76 115.57) (xy 236.22 115.57)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a0f443dd-8183-4ee4-ad55-7668b1e0cfdb")
-	)
-	(wire
-		(pts
 			(xy 238.76 133.35) (xy 236.22 133.35)
 		)
 		(stroke
@@ -525,6 +495,26 @@
 	)
 	(wire
 		(pts
+			(xy 238.76 115.57) (xy 236.22 115.57)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a0f443dd-8183-4ee4-ad55-7668b1e0cfdb")
+	)
+	(wire
+		(pts
+			(xy 180.34 105.41) (xy 182.88 105.41)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a27709a3-f87f-41a4-abc8-5ba8bc2c0a3a")
+	)
+	(wire
+		(pts
 			(xy 180.34 143.51) (xy 182.88 143.51)
 		)
 		(stroke
@@ -542,6 +532,16 @@
 			(type default)
 		)
 		(uuid "a409a44e-e2c0-4800-8c88-64795e4ed724")
+	)
+	(wire
+		(pts
+			(xy 180.34 113.03) (xy 182.88 113.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a8454fc4-ec88-4bb3-bad3-6775b93afb69")
 	)
 	(wire
 		(pts
@@ -645,6 +645,16 @@
 	)
 	(wire
 		(pts
+			(xy 180.34 102.87) (xy 182.88 102.87)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d9d3e3ca-71d3-4483-8e73-f5395a8137fc")
+	)
+	(wire
+		(pts
 			(xy 180.34 54.61) (xy 182.88 54.61)
 		)
 		(stroke
@@ -652,16 +662,6 @@
 			(type default)
 		)
 		(uuid "dfd16d2d-9923-415e-ba4b-f5b05d2a464a")
-	)
-	(wire
-		(pts
-			(xy 180.34 115.57) (xy 182.88 115.57)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "81a08f0d-5a1f-428b-88bf-8b6daacb41ea")
 	)
 	(wire
 		(pts
@@ -693,6 +693,26 @@
 		)
 		(uuid "041ffc6c-b128-4f46-82a7-0a5d084a61bd")
 	)
+	(label "RX1_ATT6"
+		(at 182.88 115.57 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "052e3d01-9c4b-4755-a28c-64d03aa18b01")
+	)
+	(label "RX1_ATT5"
+		(at 236.22 115.57 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "074a4b0f-af63-4571-9bb1-853e7e966458")
+	)
 	(label "SYN_SDIO"
 		(at 236.22 52.07 180)
 		(effects
@@ -703,6 +723,16 @@
 		)
 		(uuid "1249c388-b223-4b05-83a8-8d756beef237")
 	)
+	(label "RX1_ATT1"
+		(at 182.88 102.87 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "2843a8fc-c37b-478c-b872-df6d2634e241")
+	)
 	(label "TX_ATT6"
 		(at 182.88 62.23 0)
 		(effects
@@ -712,16 +742,6 @@
 			(justify left bottom)
 		)
 		(uuid "29f2fe08-da3a-48ec-88cf-5ac5daebace0")
-	)
-	(label "RX1_ATT4"
-		(at 236.22 113.03 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "dbab414d-5780-49ba-b396-d8e2c1d39da0")
 	)
 	(label "RX2_ATT4"
 		(at 236.22 130.81 180)
@@ -753,16 +773,6 @@
 		)
 		(uuid "39e59a2d-f7ab-44d8-bc52-31a7b9816b56")
 	)
-	(label "RX1_ATT6"
-		(at 182.88 115.57 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "052e3d01-9c4b-4755-a28c-64d03aa18b01")
-	)
 	(label "RX2_ATT6"
 		(at 182.88 133.35 0)
 		(effects
@@ -772,16 +782,6 @@
 			(justify left bottom)
 		)
 		(uuid "3ef1e577-1cf7-4a17-a649-9dbc00c09923")
-	)
-	(label "RX1_ATT2"
-		(at 236.22 107.95 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "64d7a78f-d4cf-483e-8057-c4d3086f8441")
 	)
 	(label "RX2_ATT2"
 		(at 236.22 125.73 180)
@@ -802,6 +802,16 @@
 			(justify right bottom)
 		)
 		(uuid "4e9f84f0-501b-466d-a506-2342688796fb")
+	)
+	(label "RX1_ATT3"
+		(at 182.88 107.95 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "54ef4299-4e55-41cf-b552-f40f370ebd48")
 	)
 	(label "DET_TXI_TEMP"
 		(at 236.22 97.79 180)
@@ -833,15 +843,15 @@
 		)
 		(uuid "5ce7303a-ae00-468b-8f71-d6a675e52f43")
 	)
-	(label "RX1_ATT5"
-		(at 236.22 115.57 180)
+	(label "RX1_ATT6"
+		(at 236.22 118.11 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify right bottom)
 		)
-		(uuid "074a4b0f-af63-4571-9bb1-853e7e966458")
+		(uuid "60825709-e8fa-48ad-bf26-88a302bb175e")
 	)
 	(label "RX2_ATT5"
 		(at 236.22 133.35 180)
@@ -852,6 +862,16 @@
 			(justify right bottom)
 		)
 		(uuid "6291a2fc-ddac-47d8-be92-4de3b9fdd2c1")
+	)
+	(label "RX1_ATT2"
+		(at 236.22 107.95 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "64d7a78f-d4cf-483e-8057-c4d3086f8441")
 	)
 	(label "DET_TXI_EN"
 		(at 182.88 85.09 0)
@@ -872,16 +892,6 @@
 			(justify left bottom)
 		)
 		(uuid "74496f40-7432-4c2a-adad-8a9cffcb5025")
-	)
-	(label "RX1_ATT5"
-		(at 182.88 113.03 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "c4ee0cd5-d061-465b-85f9-fa2967744ac5")
 	)
 	(label "RX2_ATT5"
 		(at 182.88 130.81 0)
@@ -933,6 +943,16 @@
 		)
 		(uuid "82012f21-ee70-41a3-910e-fffc546894ab")
 	)
+	(label "RX1_ATT2"
+		(at 182.88 105.41 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "871d92e4-bdde-4418-9ffd-b8294e031fc9")
+	)
 	(label "TX_ATT1"
 		(at 236.22 64.77 180)
 		(effects
@@ -963,16 +983,6 @@
 		)
 		(uuid "8a451efa-0870-4435-9231-9e229104267d")
 	)
-	(label "RX1_ATT3"
-		(at 182.88 107.95 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "54ef4299-4e55-41cf-b552-f40f370ebd48")
-	)
 	(label "RX2_ATT3"
 		(at 182.88 125.73 0)
 		(effects
@@ -993,16 +1003,6 @@
 		)
 		(uuid "8e891268-cdcf-4e72-bda2-28e441218dc9")
 	)
-	(label "RX1_ATT2"
-		(at 182.88 105.41 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "871d92e4-bdde-4418-9ffd-b8294e031fc9")
-	)
 	(label "RX2_ATT2"
 		(at 182.88 123.19 0)
 		(effects
@@ -1012,16 +1012,6 @@
 			(justify left bottom)
 		)
 		(uuid "92af7bfa-8ca7-4d79-8188-a248994acb8a")
-	)
-	(label "RX1_ATT1"
-		(at 236.22 105.41 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "aebdfa67-c89a-474b-8ea5-647681e62951")
 	)
 	(label "RX2_ATT1"
 		(at 236.22 123.19 180)
@@ -1042,16 +1032,6 @@
 			(justify right bottom)
 		)
 		(uuid "9c79e128-265b-4f69-b448-d3341f242b45")
-	)
-	(label "RX1_ATT1"
-		(at 182.88 102.87 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "2843a8fc-c37b-478c-b872-df6d2634e241")
 	)
 	(label "RX2_ATT1"
 		(at 182.88 120.65 0)
@@ -1103,16 +1083,6 @@
 		)
 		(uuid "a5dbdc86-8a6b-435a-88f2-5b04a8fb242e")
 	)
-	(label "RX1_ATT4"
-		(at 182.88 110.49 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "c4fcf47d-764a-4f0b-ac3a-44261bfbc5f6")
-	)
 	(label "RX2_ATT4"
 		(at 182.88 128.27 0)
 		(effects
@@ -1133,16 +1103,6 @@
 		)
 		(uuid "a9f21dd4-c75b-4aa3-b2a0-c331bd8e1654")
 	)
-	(label "RX1_ATT3"
-		(at 236.22 110.49 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "e765974a-4f3d-42bc-88f6-5e93d7d55405")
-	)
 	(label "RX2_ATT3"
 		(at 236.22 128.27 180)
 		(effects
@@ -1152,6 +1112,16 @@
 			(justify right bottom)
 		)
 		(uuid "ade12302-d5e8-4c2d-9166-cb40958b47d9")
+	)
+	(label "RX1_ATT1"
+		(at 236.22 105.41 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "aebdfa67-c89a-474b-8ea5-647681e62951")
 	)
 	(label "DET_TXC_TEMP"
 		(at 182.88 74.93 0)
@@ -1223,6 +1193,26 @@
 		)
 		(uuid "c3196c88-ec7c-4325-9a83-b4d0d48b32ad")
 	)
+	(label "RX1_ATT5"
+		(at 182.88 113.03 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "c4ee0cd5-d061-465b-85f9-fa2967744ac5")
+	)
+	(label "RX1_ATT4"
+		(at 182.88 110.49 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "c4fcf47d-764a-4f0b-ac3a-44261bfbc5f6")
+	)
 	(label "TX_ATT3"
 		(at 236.22 69.85 180)
 		(effects
@@ -1232,16 +1222,6 @@
 			(justify right bottom)
 		)
 		(uuid "d25805c3-b614-4741-8e3d-0ac3f6a816c6")
-	)
-	(label "RX1_ATT6"
-		(at 236.22 118.11 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "60825709-e8fa-48ad-bf26-88a302bb175e")
 	)
 	(label "RX2_ATT6"
 		(at 236.22 135.89 180)
@@ -1272,6 +1252,26 @@
 			(justify left bottom)
 		)
 		(uuid "db071476-d237-4869-9230-e9cafedfd2bc")
+	)
+	(label "RX1_ATT4"
+		(at 236.22 113.03 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "dbab414d-5780-49ba-b396-d8e2c1d39da0")
+	)
+	(label "RX1_ATT3"
+		(at 236.22 110.49 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "e765974a-4f3d-42bc-88f6-5e93d7d55405")
 	)
 	(label "TX_ATT1"
 		(at 182.88 49.53 0)

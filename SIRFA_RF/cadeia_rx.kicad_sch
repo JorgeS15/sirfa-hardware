@@ -7,7 +7,7 @@
 	(title_block
 		(title "System of Interrogation via RF for Authentication")
 		(date "2026-12-28")
-		(rev "0.21")
+		(rev "0.22")
 		(company "University of Leiria e Oeste - School of Technology and Management")
 		(comment 1 "BSc in Electrical and Computer Engineering")
 		(comment 2 "Jorge Santos")
@@ -1318,17 +1318,6 @@
 			)
 		)
 	)
-	(hierarchical_label "RX1_ATT6"
-		(shape input)
-		(at 189.23 83.82 270)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "2ebd70f6-5909-4683-a380-1945ec44947d")
-	)
 	(global_label "-2V5"
 		(shape input)
 		(at 71.12 63.5 90)
@@ -1401,17 +1390,6 @@
 			)
 		)
 	)
-	(hierarchical_label "RX1_ATT3"
-		(shape input)
-		(at 196.85 83.82 270)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "e51b0710-a88a-4e7e-81e5-92a2f8846ce2")
-	)
 	(global_label "6V_AMP"
 		(shape input)
 		(at 254 63.5 90)
@@ -1459,17 +1437,6 @@
 				(justify left)
 			)
 		)
-	)
-	(hierarchical_label "RX1_ATT5"
-		(shape input)
-		(at 191.77 83.82 270)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "f89d277f-016b-4309-b86a-ce2de6406758")
 	)
 	(global_label "-2V5"
 		(shape input)
@@ -1519,28 +1486,6 @@
 			)
 		)
 	)
-	(hierarchical_label "RX1_ATT1"
-		(shape input)
-		(at 201.93 83.82 270)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "797abad3-8994-461a-aa27-b24133280ae7")
-	)
-	(hierarchical_label "RX1_ATT4"
-		(shape input)
-		(at 194.31 83.82 270)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "852b07ac-507e-44eb-813b-9d5209de8e7b")
-	)
 	(global_label "3V3_CTRL"
 		(shape input)
 		(at 175.26 63.5 90)
@@ -1564,17 +1509,6 @@
 				(justify left)
 			)
 		)
-	)
-	(hierarchical_label "RX1_ATT2"
-		(shape input)
-		(at 199.39 83.82 270)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "e96394bd-ec8d-4a30-9aeb-c6b64dbc5c89")
 	)
 	(hierarchical_label "RX2_ATT3"
 		(shape input)
@@ -1609,6 +1543,17 @@
 		)
 		(uuid "16aa184d-5f76-455c-a8f8-80d1f45946f0")
 	)
+	(hierarchical_label "RX1_ATT6"
+		(shape input)
+		(at 189.23 83.82 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "2ebd70f6-5909-4683-a380-1945ec44947d")
+	)
 	(hierarchical_label "RX2_ATT4"
 		(shape input)
 		(at 166.37 83.82 270)
@@ -1642,6 +1587,17 @@
 		)
 		(uuid "6da553c4-6d81-41fb-b07a-2c4404295b3b")
 	)
+	(hierarchical_label "RX1_ATT1"
+		(shape input)
+		(at 201.93 83.82 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "797abad3-8994-461a-aa27-b24133280ae7")
+	)
 	(hierarchical_label "FILT_SEL"
 		(shape input)
 		(at 113.03 83.82 270)
@@ -1652,6 +1608,17 @@
 			(justify right)
 		)
 		(uuid "7b8fc89d-e0ec-4c8b-8156-f88aefb90a32")
+	)
+	(hierarchical_label "RX1_ATT4"
+		(shape input)
+		(at 194.31 83.82 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "852b07ac-507e-44eb-813b-9d5209de8e7b")
 	)
 	(hierarchical_label "DET_RX_TEMP"
 		(shape output)
@@ -1686,6 +1653,28 @@
 		)
 		(uuid "d378d870-df4f-4aad-85f4-db898a719cfa")
 	)
+	(hierarchical_label "RX1_ATT3"
+		(shape input)
+		(at 196.85 83.82 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "e51b0710-a88a-4e7e-81e5-92a2f8846ce2")
+	)
+	(hierarchical_label "RX1_ATT2"
+		(shape input)
+		(at 199.39 83.82 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "e96394bd-ec8d-4a30-9aeb-c6b64dbc5c89")
+	)
 	(hierarchical_label "DET_RX_EN"
 		(shape input)
 		(at 36.83 83.82 270)
@@ -1696,6 +1685,17 @@
 			(justify right)
 		)
 		(uuid "f6ff16db-ddb9-44c3-a701-0c888d63e130")
+	)
+	(hierarchical_label "RX1_ATT5"
+		(shape input)
+		(at 191.77 83.82 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "f89d277f-016b-4309-b86a-ce2de6406758")
 	)
 	(symbol
 		(lib_id "Connector:Conn_Coaxial")
