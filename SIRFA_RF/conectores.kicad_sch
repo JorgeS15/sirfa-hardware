@@ -7,7 +7,7 @@
 	(title_block
 		(title "System of Interrogation via RF for Authentication")
 		(date "2026-12-28")
-		(rev "0.15")
+		(rev "0.16")
 		(company "University of Leiria e Oeste - School of Technology and Management")
 		(comment 1 "BSc in Electrical and Computer Engineering")
 		(comment 2 "Jorge Santos")
@@ -4945,6 +4945,159 @@
 		)
 	)
 	(symbol
+		(lib_id "Mechanical:MountingHole_Pad")
+		(at 177.8 152.4 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "36ca7e0f-092e-41e0-ad83-3f20aaf6f01e")
+		(property "Reference" "H1"
+			(at 177.8 146.05 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "M3"
+			(at 177.8 147.95 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3_Pad"
+			(at 177.8 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 177.8 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mounting Hole with connection"
+			(at 177.8 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "9cadfa9e-4ca1-48bb-ae1a-2713fdfc7a04")
+		)
+		(instances
+			(project "SIRFA_RF"
+				(path "/d919106d-9758-4d74-9133-dc92fb12733b/ca5ad1e5-a899-4f36-8a96-d5105009a034"
+					(reference "H1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GNDREF")
+		(at 177.8 154.94 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "4eb09d19-ba9a-41a6-9ab5-6dea9e24a63b")
+		(property "Reference" "#PWR0919"
+			(at 177.8 158.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 177.8 160.02 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 177.8 154.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 177.8 154.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GNDREF\" , reference supply ground"
+			(at 177.8 154.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c82de01f-37e2-4236-a933-809420e9e53c")
+		)
+		(instances
+			(project "SIRFA_RF"
+				(path "/d919106d-9758-4d74-9133-dc92fb12733b/ca5ad1e5-a899-4f36-8a96-d5105009a034"
+					(reference "#PWR0919")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GNDREF")
 		(at 193.04 154.94 0)
 		(unit 1)
@@ -7675,7 +7828,7 @@
 	)
 	(symbol
 		(lib_id "power:GNDREF")
-		(at 127 45.72 270)
+		(at 127 53.34 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7685,7 +7838,7 @@
 		(dnp no)
 		(uuid "bde28ecd-d845-44ef-b14e-d0c3a26d83c0")
 		(property "Reference" "#PWR0228"
-			(at 128.27 43.72 0)
+			(at 128.27 51.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7696,7 +7849,7 @@
 		)
 		)
 		(property "Value" "GND"
-			(at 128.27 49.22 0)
+			(at 128.27 56.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7707,7 +7860,7 @@
 		)
 		)
 		(property "Footprint" ""
-			(at 127 45.72 0)
+			(at 127 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7718,7 +7871,7 @@
 		)
 		)
 		(property "Datasheet" ""
-			(at 127 45.72 0)
+			(at 127 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7729,7 +7882,7 @@
 		)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GNDREF\" , reference supply ground"
-			(at 127 45.72 0)
+			(at 127 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7941,7 +8094,7 @@
 	)
 	(global_label "3V3_CTRL"
 		(shape passive)
-		(at 124.46 53.34 180)
+		(at 124.46 45.72 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -7951,7 +8104,7 @@
 		)
 		(uuid "ee2263db-a168-41b7-bca9-f242348a91e1")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 124.46 53.34 0)
+			(at 124.46 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7965,7 +8118,7 @@
 	)
 	(wire
 		(pts
-			(xy 127 53.34) (xy 124.46 53.34)
+			(xy 127 45.72) (xy 124.46 45.72)
 		)
 		(stroke
 			(width 0)
@@ -9513,6 +9666,16 @@
 		)
 		(uuid "98362028-06ac-4923-b43c-e2dd22fb9987")
 	)
+	(wire
+		(pts
+			(xy 254 88.9) (xy 256.54 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6a5da8f6-7efa-4698-9956-17c75b964f7d")
+	)
 	(hierarchical_label "DET_RX_EN"
 		(shape bidirectional)
 		(at 218.44 105.41 0)
@@ -9547,6 +9710,30 @@
 		(uuid "77e3d0fe-1a67-4363-9e6d-caa39b173ef5")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 256.54 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		)
+	)
+	(global_label "3V3_CTRL"
+		(shape passive)
+		(at 256.54 88.9 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "95f018b0-7b88-4334-a837-059812351fd6")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 256.54 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10989,7 +11176,7 @@
 				)
 			)
 		)
-		(property "Description" "Mechanical support header between RF board and MB, pin 2 3V3_CTRL, other pins GND"
+		(property "Description" "Mechanical support header between RF board and MB, pins 2 and 10 3V3_CTRL, other pins GND"
 			(at 246.38 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -11210,47 +11397,15 @@
 		)
 		(uuid "1fdeedb5-1318-4a42-961b-95482a3fce58")
 	)
-	(wire
-		(pts
-			(xy 254.00 86.36) (xy 254.00 88.90)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1ad50cc9-cf62-4625-8a2d-a2c5102fa5de")
-	)
 	(junction
 		(at 254.00 83.82)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "4a246db4-a5bb-410d-af5d-ac684f7be5bc")
 	)
-	(junction
-		(at 254.00 86.36)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "5848a1d7-a2bf-42b3-8c85-a501ca004d62")
-	)
-	(wire
-		(pts
-			(xy 254.00 88.90) (xy 254.00 91.44)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "115d0d1d-4925-421e-84df-deb13bf78ae9")
-	)
-	(junction
-		(at 254.00 88.90)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "676aee1a-2a83-441a-82f9-5da37aa44117")
-	)
 	(symbol
 		(lib_id "power:GNDREF")
-		(at 254.00 91.44 0)
+		(at 254 83.82 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11258,68 +11413,69 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "66db12ad-96da-43c9-bfbc-66e66d81b2f1")
-		(property "Reference" "#PWR0916"
-			(at 254.00 95.25 0)
+		(uuid "73e62ec0-c16e-4146-9e48-760f1c371ff8")
+		(property "Reference" "#PWR0918"
+			(at 255.27 81.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
-				(font
-					(size 1.27 1.27)
-				)
+			(font
+				(size 1.27 1.27)
 			)
+		)
 		)
 		(property "Value" "GND"
-			(at 254.00 96.52 0)
+			(at 255.27 87.32 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
-				(font
-					(size 1.27 1.27)
-				)
+			(font
+				(size 1.27 1.27)
 			)
+		)
 		)
 		(property "Footprint" ""
-			(at 254.00 91.44 0)
+			(at 254 83.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
-				(font
-					(size 1.27 1.27)
-				)
+			(font
+				(size 1.27 1.27)
 			)
+		)
 		)
 		(property "Datasheet" ""
-			(at 254.00 91.44 0)
+			(at 254 83.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
-				(font
-					(size 1.27 1.27)
-				)
+			(font
+				(size 1.27 1.27)
 			)
+		)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GNDREF\" , reference supply ground"
-			(at 254.00 91.44 0)
+			(at 254 83.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
-				(font
-					(size 1.27 1.27)
-				)
+			(font
+				(size 1.27 1.27)
 			)
 		)
+		)
 		(pin "1"
-			(uuid "20fc327f-3355-4dab-9a78-2247a0d91319")
+			(uuid "abb1ac27-61b6-4731-8cfd-49d0fc7d5338")
 		)
 		(instances
 			(project "SIRFA_RF"
 				(path "/d919106d-9758-4d74-9133-dc92fb12733b/ca5ad1e5-a899-4f36-8a96-d5105009a034"
-					(reference "#PWR0916")
+					(reference "#PWR0918")
 					(unit 1)
 				)
 			)
