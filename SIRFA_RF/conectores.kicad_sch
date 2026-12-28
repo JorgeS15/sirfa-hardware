@@ -7,7 +7,7 @@
 	(title_block
 		(title "System of Interrogation via RF for Authentication")
 		(date "2026-12-28")
-		(rev "0.13")
+		(rev "0.14")
 		(company "University of Leiria e Oeste - School of Technology and Management")
 		(comment 1 "BSc in Electrical and Computer Engineering")
 		(comment 2 "Jorge Santos")
@@ -9808,142 +9808,6 @@
 	)
 	(global_label "RX1_ATT1"
 		(shape passive)
-		(at 200.66 123.19 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "ca5be446-36f2-489a-bfa8-4a72b6602290")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 200.66 123.19 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		)
-	)
-	(wire
-		(pts
-			(xy 203.2 123.19) (xy 200.66 123.19)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "51b845ab-0bdf-4ae8-8e9c-7aed2cee633c")
-	)
-	(global_label "RX1_ATT2"
-		(shape passive)
-		(at 218.44 123.19 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "f19fa451-4089-4788-8c87-b98ddc7f7b22")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 218.44 123.19 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		)
-	)
-	(wire
-		(pts
-			(xy 215.9 123.19) (xy 218.44 123.19)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8a205046-d3cc-41b7-b8fb-3fb611f4b274")
-	)
-	(global_label "RX1_ATT3"
-		(shape passive)
-		(at 200.66 125.73 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "1ca133a2-7e5e-40b5-94a9-67524c305748")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 200.66 125.73 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		)
-	)
-	(wire
-		(pts
-			(xy 203.2 125.73) (xy 200.66 125.73)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "63f9f5ee-8d8f-4c27-9769-87a541adcd3f")
-	)
-	(global_label "RX1_ATT4"
-		(shape passive)
-		(at 218.44 125.73 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "d3300bd7-8f84-4815-918f-01238b90bf8f")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 218.44 125.73 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		)
-	)
-	(wire
-		(pts
-			(xy 215.9 125.73) (xy 218.44 125.73)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "290a65f4-b6ae-4bc6-8f1c-c7ab989b5110")
-	)
-	(global_label "RX1_ATT5"
-		(shape passive)
 		(at 200.66 128.27 180)
 		(fields_autoplaced yes)
 		(effects
@@ -9952,7 +9816,7 @@
 			)
 			(justify right)
 		)
-		(uuid "3ffc8fd0-f066-456e-98de-933b99d5b139")
+		(uuid "ca5be446-36f2-489a-bfa8-4a72b6602290")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 200.66 128.27 0)
 			(hide yes)
@@ -9974,9 +9838,9 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "f6b3bb5a-b7b1-4f0d-9fe5-148a0d94ee54")
+		(uuid "51b845ab-0bdf-4ae8-8e9c-7aed2cee633c")
 	)
-	(global_label "RX1_ATT6"
+	(global_label "RX1_ATT2"
 		(shape passive)
 		(at 218.44 128.27 0)
 		(fields_autoplaced yes)
@@ -9986,7 +9850,7 @@
 			)
 			(justify left)
 		)
-		(uuid "367bc9f8-7895-4a50-b99a-32dd8a1decb4")
+		(uuid "f19fa451-4089-4788-8c87-b98ddc7f7b22")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 218.44 128.27 0)
 			(hide yes)
@@ -10008,9 +9872,9 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "9d5c5a18-b2a2-4868-a9d2-9e482cd0853c")
+		(uuid "8a205046-d3cc-41b7-b8fb-3fb611f4b274")
 	)
-	(global_label "6V_AMP"
+	(global_label "RX1_ATT3"
 		(shape passive)
 		(at 200.66 130.81 180)
 		(fields_autoplaced yes)
@@ -10020,7 +9884,7 @@
 			)
 			(justify right)
 		)
-		(uuid "37c4b590-91db-4b43-9f90-76ed7e2af349")
+		(uuid "1ca133a2-7e5e-40b5-94a9-67524c305748")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 200.66 130.81 0)
 			(hide yes)
@@ -10042,11 +9906,147 @@
 			(width 0)
 			(type default)
 		)
+		(uuid "63f9f5ee-8d8f-4c27-9769-87a541adcd3f")
+	)
+	(global_label "RX1_ATT4"
+		(shape passive)
+		(at 218.44 130.81 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "d3300bd7-8f84-4815-918f-01238b90bf8f")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 218.44 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		)
+	)
+	(wire
+		(pts
+			(xy 215.9 130.81) (xy 218.44 130.81)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "290a65f4-b6ae-4bc6-8f1c-c7ab989b5110")
+	)
+	(global_label "RX1_ATT5"
+		(shape passive)
+		(at 200.66 133.35 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "3ffc8fd0-f066-456e-98de-933b99d5b139")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 200.66 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		)
+	)
+	(wire
+		(pts
+			(xy 203.2 133.35) (xy 200.66 133.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f6b3bb5a-b7b1-4f0d-9fe5-148a0d94ee54")
+	)
+	(global_label "RX1_ATT6"
+		(shape passive)
+		(at 218.44 133.35 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "367bc9f8-7895-4a50-b99a-32dd8a1decb4")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 218.44 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		)
+	)
+	(wire
+		(pts
+			(xy 215.9 133.35) (xy 218.44 133.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9d5c5a18-b2a2-4868-a9d2-9e482cd0853c")
+	)
+	(global_label "6V_AMP"
+		(shape passive)
+		(at 200.66 135.89 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "37c4b590-91db-4b43-9f90-76ed7e2af349")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 200.66 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		)
+	)
+	(wire
+		(pts
+			(xy 203.2 135.89) (xy 200.66 135.89)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
 		(uuid "bb7338dc-f7d6-472d-b412-880dada1ed03")
 	)
 	(symbol
 		(lib_id "power:GNDREF")
-		(at 215.9 130.81 90)
+		(at 215.9 123.19 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10056,7 +10056,7 @@
 		(dnp no)
 		(uuid "f06d14f1-d937-4477-8447-8815a58c437d")
 		(property "Reference" "#PWR0235"
-			(at 217.17 128.81 0)
+			(at 217.17 121.19 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10067,7 +10067,7 @@
 		)
 		)
 		(property "Value" "GND"
-			(at 217.17 134.31 0)
+			(at 217.17 126.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10078,7 +10078,7 @@
 		)
 		)
 		(property "Footprint" ""
-			(at 215.9 130.81 0)
+			(at 215.9 123.19 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10089,7 +10089,7 @@
 		)
 		)
 		(property "Datasheet" ""
-			(at 215.9 130.81 0)
+			(at 215.9 123.19 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10100,7 +10100,7 @@
 		)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GNDREF\" , reference supply ground"
-			(at 215.9 130.81 0)
+			(at 215.9 123.19 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10124,7 +10124,7 @@
 	)
 	(symbol
 		(lib_id "power:GNDREF")
-		(at 203.2 133.35 270)
+		(at 203.2 123.19 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10134,7 +10134,7 @@
 		(dnp no)
 		(uuid "06d79f10-4617-4617-b5ac-0a23fd61537a")
 		(property "Reference" "#PWR0236"
-			(at 204.47 131.35 0)
+			(at 204.47 121.19 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10145,7 +10145,7 @@
 		)
 		)
 		(property "Value" "GND"
-			(at 204.47 136.85 0)
+			(at 204.47 126.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10156,7 +10156,7 @@
 		)
 		)
 		(property "Footprint" ""
-			(at 203.2 133.35 0)
+			(at 203.2 123.19 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10167,7 +10167,7 @@
 		)
 		)
 		(property "Datasheet" ""
-			(at 203.2 133.35 0)
+			(at 203.2 123.19 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10178,7 +10178,7 @@
 		)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GNDREF\" , reference supply ground"
-			(at 203.2 133.35 0)
+			(at 203.2 123.19 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10202,7 +10202,7 @@
 	)
 	(symbol
 		(lib_id "power:GNDREF")
-		(at 215.9 133.35 90)
+		(at 215.9 125.73 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10212,7 +10212,7 @@
 		(dnp no)
 		(uuid "c2382be7-f6da-4979-abe8-2d8bf85eb797")
 		(property "Reference" "#PWR0237"
-			(at 217.17 131.35 0)
+			(at 217.17 123.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10223,7 +10223,7 @@
 		)
 		)
 		(property "Value" "GND"
-			(at 217.17 136.85 0)
+			(at 217.17 129.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10234,7 +10234,7 @@
 		)
 		)
 		(property "Footprint" ""
-			(at 215.9 133.35 0)
+			(at 215.9 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10245,7 +10245,7 @@
 		)
 		)
 		(property "Datasheet" ""
-			(at 215.9 133.35 0)
+			(at 215.9 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10256,7 +10256,7 @@
 		)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GNDREF\" , reference supply ground"
-			(at 215.9 133.35 0)
+			(at 215.9 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10280,7 +10280,7 @@
 	)
 	(symbol
 		(lib_id "power:GNDREF")
-		(at 203.2 135.89 270)
+		(at 203.2 125.73 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10290,7 +10290,7 @@
 		(dnp no)
 		(uuid "d0e29c9e-dc6c-40ee-957b-2de256a039c9")
 		(property "Reference" "#PWR0238"
-			(at 204.47 133.89 0)
+			(at 204.47 123.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10301,7 +10301,7 @@
 		)
 		)
 		(property "Value" "GND"
-			(at 204.47 139.39 0)
+			(at 204.47 129.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10312,7 +10312,7 @@
 		)
 		)
 		(property "Footprint" ""
-			(at 203.2 135.89 0)
+			(at 203.2 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10323,7 +10323,7 @@
 		)
 		)
 		(property "Datasheet" ""
-			(at 203.2 135.89 0)
+			(at 203.2 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10334,7 +10334,7 @@
 		)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GNDREF\" , reference supply ground"
-			(at 203.2 135.89 0)
+			(at 203.2 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

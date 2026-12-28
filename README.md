@@ -66,7 +66,7 @@ The two boards connect through nine 2.54 mm connectors: J8, J9, J10, J13, J14, J
 
 State in December 2026:
 
-- RF board: schematic and PCB rev. 0.13, with the signals routed on the top layer, except four supply links next to the synthesizer. Each zone receives its supplies and control lines from its own connector, so 3V3_CTRL, -2V5, 6V_AMP and FILT_SEL are only joined on the motherboard, and the DRC of this board alone lists them as 10 missing connections. The [shields](SIRFA_RF/Shielding.md) are not on the board yet.
+- RF board: schematic and PCB rev. 0.14, with the signals routed on the top layer, except four supply links next to the synthesizer. Each zone receives its supplies and control lines from its own connector, so 3V3_CTRL, -2V5, 6V_AMP and FILT_SEL are only joined on the motherboard, and the DRC of this board alone lists them as 10 missing connections. The [shields](SIRFA_RF/Shielding.md) are not on the board yet.
 - Under evaluation on the RF board: the divider of the RX chain (PDR06390 in the current schematic) and the fit of the SMA and 2.92 mm connectors to the thickness of the board.
 - Motherboard: schematic and first layout, rev. 0.8. Powered from a DC jack or USB-C, without battery for now. Some parts are still to be confirmed.
 - Neither board has been fabricated yet.
