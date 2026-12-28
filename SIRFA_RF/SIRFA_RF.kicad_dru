@@ -37,9 +37,9 @@
 	(condition "A.hasNetclass('RF_50') && B.Type == 'Zone' && !A.intersectsCourtyard('U*')")
 	(constraint clearance (min 0.8mm)))
 
-# GND pins of the mezzanine connectors with thermal relief (for hand soldering).
+# GND pins of the motherboard headers with thermal relief (for hand soldering).
 # There are several GND pins in parallel, so one connection to the plane per pin is enough.
-(rule "mezzanine thermal relief"
+(rule "header thermal relief"
 	(condition "A.memberOfFootprint('J8') || A.memberOfFootprint('J9') || A.memberOfFootprint('J10') || A.memberOfFootprint('J13') || A.memberOfFootprint('J14') || A.memberOfFootprint('J15') || A.memberOfFootprint('J16') || A.memberOfFootprint('J17') || A.memberOfFootprint('J18')")
 	(constraint min_resolved_spokes 1)
 	(constraint thermal_relief_gap (min 0.2mm))
@@ -47,7 +47,7 @@
 
 # With 0.3 mm clearance the plane does not pass between the pins (2.54 mm pitch, 1.7 mm pad)
 # and leaves a slot the size of the connector. With 0.2 mm the plane passes between all pins.
-(rule "mezzanine plane between pins"
+(rule "header plane between pins"
 	(condition "A.Type == 'Zone' && (B.memberOfFootprint('J8') || B.memberOfFootprint('J9') || B.memberOfFootprint('J10') || B.memberOfFootprint('J13') || B.memberOfFootprint('J14') || B.memberOfFootprint('J15') || B.memberOfFootprint('J16') || B.memberOfFootprint('J17') || B.memberOfFootprint('J18'))")
 	(constraint clearance (min 0.2mm)))
 
@@ -63,13 +63,14 @@
  (condition "A.NetName == '/TX Chain/Synthesizer/P11' || A.NetName == '/TX Chain/Synthesizer/P12'")
  (constraint track_width (min 0.2mm) (opt 1.17mm) (max 1.17mm)))
 
+# Exceptions: short supply links around U1 and the 5V_DET links to C48 and C41, kept away from the RF lines.
 (rule "B.Cu GND only"
  (layer "B.Cu")
- (condition "A.NetName != 'GND'")
+ (condition "A.NetName != 'GND' && A.NetName != '3V3_SYN' && A.NetName != '5V_VCO' && A.NetName != '5V_DET' && A.NetName != 'Net-(U1-VCC_LDO_3V)'")
  (constraint disallow track via zone))
 (rule "Loop filter - signal clearance"
  (layer "F.Cu")
- (condition "(A.NetName == 'Net-(U1-CPOUT)' || A.NetName == 'Net-(U1-VTUNE)' || A.NetName == 'Net-(R11-Pad1)' || A.NetName == 'Net-(C32-Pad2)' || A.NetName == 'Net-(C33-Pad2)') && (B.NetName == 'SYN_SCLK' || B.NetName == 'SYN_MUXOUT' || B.NetName == 'SYN_CE' || B.NetName == 'SYN_*' || B.NetName == 'Net-(XTAL1-OUTPUT)' || B.NetName == 'Net-(J*-In)' || B.hasNetclass('RF_50') || B.hasNetclass('RF_DIFF')) && !A.intersectsCourtyard('U1')")
+ (condition "(A.NetName == 'Net-(U1-CPOUT)' || A.NetName == 'Net-(U1-VTUNE)' || A.NetName == 'Net-(R1-Pad1)' || A.NetName == 'Net-(C1-Pad2)' || A.NetName == 'Net-(C2-Pad2)') && (B.NetName == 'SYN_SCLK' || B.NetName == 'SYN_MUXOUT' || B.NetName == 'SYN_CE' || B.NetName == 'SYN_*' || B.NetName == 'Net-(XTAL1-OUTPUT)' || B.NetName == 'Net-(J*-In)' || B.hasNetclass('RF_50') || B.hasNetclass('RF_DIFF')) && !A.intersectsCourtyard('U1')")
  (constraint clearance (min 0.75mm)))
 
 

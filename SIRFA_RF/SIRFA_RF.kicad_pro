@@ -39,9 +39,9 @@
         "other_text_thickness": 0.15,
         "other_text_upright": false,
         "pads": {
-          "drill": 0.8,
-          "height": 1.27,
-          "width": 1.27
+          "drill": 1.0,
+          "height": 1.7,
+          "width": 1.7
         },
         "silk_line_width": 0.1,
         "silk_text_italic": false,
@@ -70,7 +70,160 @@
         }
       },
       "diff_pair_dimensions": [],
-      "drc_exclusions": [],
+      "drc_exclusions": [
+        [
+          "unconnected_items|107460000|120680000|01b6d1d8-7270-4e34-bd52-9b30e008ea0d|3e852606-d80e-4a16-9648-e572b80e7e6e",
+          "Joined on the motherboard (SIRFA_MB)"
+        ],
+        [
+          "unconnected_items|107460000|120680000|01b6d1d8-7270-4e34-bd52-9b30e008ea0d|58305aa4-8213-4556-9352-418c698b2d26",
+          "Joined on the motherboard (SIRFA_MB)"
+        ],
+        [
+          "unconnected_items|168060000|52400000|74006ba5-5ef3-4465-80fd-d33255362841|7c5c6f77-245d-43f6-a587-4148c3f4de64",
+          "Joined on the motherboard (SIRFA_MB)"
+        ],
+        [
+          "unconnected_items|173880000|54200000|af9a3f79-b4b3-467c-b7b3-bb9b3ff3d609|065aad83-5e54-4388-b9b1-e8341d2c3cd6",
+          "Joined on the motherboard (SIRFA_MB)"
+        ],
+        [
+          "unconnected_items|185447500|57050000|606e31cd-2bca-40ac-9f5b-6eab89a4da9b|d6a73e7a-1a20-4593-acd8-37a7bee636c1",
+          "Joined on the motherboard (SIRFA_MB)"
+        ],
+        [
+          "unconnected_items|133369999|136040000|de13b0c1-60b7-4164-8841-f8fa545bdc8f|bd051f7d-5e8f-4a8f-bab0-31c1113cad97",
+          "Joined on the motherboard (SIRFA_MB)"
+        ],
+        [
+          "unconnected_items|137357607|134500188|606d9e72-2d2f-47fb-a6ea-e8d45938f6fc|6cac5486-c1e2-43d7-8fcd-0615e3e4a383",
+          "Joined on the motherboard (SIRFA_MB)"
+        ],
+        [
+          "unconnected_items|153678300|144500000|1ad85148-7ea1-4b8c-901c-abbe0aa78802|a12379f3-eaa0-44cc-b262-d463ed5a197a",
+          "Joined on the motherboard (SIRFA_MB)"
+        ],
+        [
+          "unconnected_items|166789000|74718450|62c9388c-1639-4aa9-935e-ecb5fcf27aaf|e6b6aa8b-71ae-436d-97e7-f371d3be7930",
+          "Joined on the motherboard (SIRFA_MB)"
+        ],
+        [
+          "unconnected_items|174864000|79798451|17a20e42-aaef-4704-bac2-a1f3fbb44b3f|c512f923-10ea-4f7d-bc86-e416f0072d00",
+          "Joined on the motherboard (SIRFA_MB)"
+        ],
+        [
+          "unconnected_items|174864000|79798500|9c527f71-3d45-4ed4-b7a3-cb3c31bdce3c|233bb68e-2b03-4375-a833-7e5a6d30f241",
+          "Joined on the motherboard (SIRFA_MB)"
+        ],
+        [
+          "unconnected_items|170573300|118140000|61f42b64-7b33-4ab7-bac3-6aa597ae1254|406860fc-5278-4a5c-a829-1f397dcdaad8",
+          "Joined on the motherboard (SIRFA_MB)"
+        ],
+        [
+          "unconnected_items|121750000|78225800|bf2af45c-89cf-489c-b6bc-cbab8a057da8|568367cf-4efc-4560-b2e2-8d7baaabe2b4",
+          "Joined on the motherboard (SIRFA_MB)"
+        ],
+        [
+          "unconnected_items|123750001|71774200|1df6ca44-8b6f-403b-b3f4-3cc289e2c76b|face9eef-4c4a-4bf4-b6e4-6221f90d81e0",
+          "Joined on the motherboard (SIRFA_MB)"
+        ],
+        [
+          "unconnected_items|127350000|74350000|b250764b-9c20-4734-b631-ec7269b3a591|568367cf-4efc-4560-b2e2-8d7baaabe2b4",
+          "Joined on the motherboard (SIRFA_MB)"
+        ],
+        [
+          "unconnected_items|127970000|136040000|0088456f-3642-4f6f-b257-b548cbc46c75|5c66ff9e-10d0-4667-9c4a-5b550558fad3",
+          "Joined on the motherboard (SIRFA_MB)"
+        ],
+        [
+          "unconnected_items|166789000|79798500|be216a9d-0ec1-4ef5-848c-a0459f748e17|a181d01d-64a4-4ab5-8ee7-10137aae1632",
+          "Joined on the motherboard (SIRFA_MB)"
+        ],
+        [
+          "unconnected_items|169464000|79798451|ead65f27-0c3b-47ef-8e47-3681768af00f|72a107cd-1b8c-47e7-9beb-e71c3ea6e487",
+          "Joined on the motherboard (SIRFA_MB)"
+        ],
+        [
+          "unconnected_items|165476500|77258500|3e9210b9-8b39-4f1a-ae53-cd2c800d3c8a|9c83b62d-4cbe-4f1c-8c3f-678d8e443fd4",
+          "Joined on the motherboard (SIRFA_MB)"
+        ],
+        [
+          "unconnected_items|110000000|123220000|3e852606-d80e-4a16-9648-e572b80e7e6e|01b6d1d8-7270-4e34-bd52-9b30e008ea0d",
+          "Joined on the motherboard (SIRFA_MB)"
+        ],
+        [
+          "unconnected_items|157180000|59500000|58305aa4-8213-4556-9352-418c698b2d26|01b6d1d8-7270-4e34-bd52-9b30e008ea0d",
+          "Joined on the motherboard (SIRFA_MB)"
+        ],
+        [
+          "unconnected_items|164180000|51200000|7c5c6f77-245d-43f6-a587-4148c3f4de64|74006ba5-5ef3-4465-80fd-d33255362841",
+          "Joined on the motherboard (SIRFA_MB)"
+        ],
+        [
+          "unconnected_items|173900000|56000000|065aad83-5e54-4388-b9b1-e8341d2c3cd6|af9a3f79-b4b3-467c-b7b3-bb9b3ff3d609",
+          "Joined on the motherboard (SIRFA_MB)"
+        ],
+        [
+          "unconnected_items|188910000|57455000|d6a73e7a-1a20-4593-acd8-37a7bee636c1|606e31cd-2bca-40ac-9f5b-6eab89a4da9b",
+          "Joined on the motherboard (SIRFA_MB)"
+        ],
+        [
+          "unconnected_items|127970000|130960000|bd051f7d-5e8f-4a8f-bab0-31c1113cad97|de13b0c1-60b7-4164-8841-f8fa545bdc8f",
+          "Joined on the motherboard (SIRFA_MB)"
+        ],
+        [
+          "unconnected_items|153678300|136250000|6cac5486-c1e2-43d7-8fcd-0615e3e4a383|606d9e72-2d2f-47fb-a6ea-e8d45938f6fc",
+          "Joined on the motherboard (SIRFA_MB)"
+        ],
+        [
+          "unconnected_items|163838300|144500000|a12379f3-eaa0-44cc-b262-d463ed5a197a|1ad85148-7ea1-4b8c-901c-abbe0aa78802",
+          "Joined on the motherboard (SIRFA_MB)"
+        ],
+        [
+          "unconnected_items|154640000|62040000|e6b6aa8b-71ae-436d-97e7-f371d3be7930|62c9388c-1639-4aa9-935e-ecb5fcf27aaf",
+          "Joined on the motherboard (SIRFA_MB)"
+        ],
+        [
+          "unconnected_items|169464000|74718500|c512f923-10ea-4f7d-bc86-e416f0072d00|17a20e42-aaef-4704-bac2-a1f3fbb44b3f",
+          "Joined on the motherboard (SIRFA_MB)"
+        ],
+        [
+          "unconnected_items|166378300|134674998|233bb68e-2b03-4375-a833-7e5a6d30f241|9c527f71-3d45-4ed4-b7a3-cb3c31bdce3c",
+          "Joined on the motherboard (SIRFA_MB)"
+        ],
+        [
+          "unconnected_items|153160160|74096498|406860fc-5278-4a5c-a829-1f397dcdaad8|61f42b64-7b33-4ab7-bac3-6aa597ae1254",
+          "Joined on the motherboard (SIRFA_MB)"
+        ],
+        [
+          "unconnected_items|126225800|75750001|568367cf-4efc-4560-b2e2-8d7baaabe2b4|bf2af45c-89cf-489c-b6bc-cbab8a057da8",
+          "Joined on the motherboard (SIRFA_MB)"
+        ],
+        [
+          "unconnected_items|126225800|73750000|face9eef-4c4a-4bf4-b6e4-6221f90d81e0|1df6ca44-8b6f-403b-b3f4-3cc289e2c76b",
+          "Joined on the motherboard (SIRFA_MB)"
+        ],
+        [
+          "unconnected_items|126225800|75750001|568367cf-4efc-4560-b2e2-8d7baaabe2b4|b250764b-9c20-4734-b631-ec7269b3a591",
+          "Joined on the motherboard (SIRFA_MB)"
+        ],
+        [
+          "unconnected_items|133369999|130960000|5c66ff9e-10d0-4667-9c4a-5b550558fad3|0088456f-3642-4f6f-b257-b548cbc46c75",
+          "Joined on the motherboard (SIRFA_MB)"
+        ],
+        [
+          "unconnected_items|136045000|130960000|a181d01d-64a4-4ab5-8ee7-10137aae1632|be216a9d-0ec1-4ef5-848c-a0459f748e17",
+          "Joined on the motherboard (SIRFA_MB)"
+        ],
+        [
+          "unconnected_items|174864000|74718500|72a107cd-1b8c-47e7-9beb-e71c3ea6e487|ead65f27-0c3b-47ef-8e47-3681768af00f",
+          "Joined on the motherboard (SIRFA_MB)"
+        ],
+        [
+          "unconnected_items|137357607|133499937|9c83b62d-4cbe-4f1c-8c3f-678d8e443fd4|3e9210b9-8b39-4f1a-ae53-cd2c800d3c8a",
+          "Joined on the motherboard (SIRFA_MB)"
+        ]
+      ],
       "meta": {
         "version": 2
       },
@@ -204,7 +357,7 @@
         }
       ],
       "track_widths": [
-        0,
+        0.0,
         0.2,
         0.25,
         0.4,
@@ -248,7 +401,7 @@
       "internal_id": "",
       "mfg": "",
       "mpn": "",
-      "sch_revision": "0.9"
+      "sch_revision": "0.18"
     },
     "layer_pairs": [],
     "layer_presets": [],
@@ -753,38 +906,6 @@
       "SIRFA_RF"
     ],
     [
-      "50308338-9b76-41e4-800d-24eeca08a1cd",
-      "Regulators"
-    ],
-    [
-      "d10746ca-dba7-4491-a35f-06953e58b71c",
-      "LDO1_3V3"
-    ],
-    [
-      "c9b494c2-8ff2-43ac-bc9e-698bac0a8715",
-      "LDO2_3V3"
-    ],
-    [
-      "1a35b22f-e5e0-43dd-b43f-4d0c2a0e68b5",
-      "LDO3_-2V5"
-    ],
-    [
-      "82c252a7-edcb-4fe5-93a3-73ce5176a094",
-      "LDO4_5V"
-    ],
-    [
-      "49183bf2-c56e-4f94-b995-f8a7f25b5b7d",
-      "LDO5_5V"
-    ],
-    [
-      "5a6e6d37-cb72-445f-841d-92ebe9d3a8ca",
-      "LDO6_6V"
-    ],
-    [
-      "268d4fed-3131-4947-89c1-15cd442d2bb4",
-      "CPI"
-    ],
-    [
       "b6a8fbbb-1b49-4415-9369-9b4436f8291d",
       "TX Chain"
     ],
@@ -794,31 +915,31 @@
     ],
     [
       "cd7811b3-e835-4571-bdab-2b461031ef8f",
-      "Attenuator"
+      "TX Attenuator"
     ],
     [
       "07add5ed-0afa-45a1-ac76-af58932d45b2",
-      "AmplifierTX"
+      "TX Amplifier"
     ],
     [
       "fe0115bf-1325-4d06-b710-520bab95a138",
-      "LPF_8G_TX"
+      "TX LPF 8 GHz"
     ],
     [
       "c7630435-c63d-4a6d-ac17-3974554e11f4",
-      "SwitchTX1"
+      "TX Switch 1"
     ],
     [
       "397223fc-699f-457b-bb23-e672804bffea",
-      "LPF_6G_TX"
+      "TX LPF 6 GHz"
     ],
     [
       "300185d6-9a08-43e5-b93c-377f43705bf4",
-      "SwitchTX2"
+      "TX Switch 2"
     ],
     [
       "9f6dd8a8-613d-44a5-85f3-d8dd149acdac",
-      "Directional Coupler"
+      "TX Directional Coupler"
     ],
     [
       "650f5a2c-df3c-4982-ab94-4ea2b19b9b92",
@@ -830,7 +951,7 @@
     ],
     [
       "42464655-67fd-4f36-94cb-f211da2a238a",
-      "AntennaTX"
+      "TX Antenna"
     ],
     [
       "5ad4870f-0167-4b81-9d08-991e153d652c",
@@ -838,39 +959,39 @@
     ],
     [
       "d07b1708-6d4b-48a3-930a-c1ca53027562",
-      "AntennaRX"
+      "RX Antenna"
     ],
     [
       "9790255f-2dc7-4cfe-b685-230a65e7ea33",
-      "AmplifierRX"
+      "RX Amplifier"
     ],
     [
       "ee1a31a5-bedf-4b8c-b058-7829e2bab500",
-      "Divider"
+      "RX Divider"
     ],
     [
       "32255f74-497c-4286-aa8a-51e64c610011",
-      "AttenuatorRX1"
+      "RX Attenuator 1"
     ],
     [
       "7a3d3205-a229-4aae-890c-18916d0ba2f5",
-      "AttenuatorRX2"
+      "RX Attenuator 2"
     ],
     [
       "507ac093-4f40-4cbd-aaa0-8476712b8187",
-      "LPF_8G_RX"
+      "RX LPF 8 GHz"
     ],
     [
       "483a7914-a89e-4a64-9df8-aea4a588f895",
-      "SwitchRX1"
+      "RX Switch 1"
     ],
     [
       "06e5250b-978d-444e-be32-2724ed3f225e",
-      "LPF_6G_RX"
+      "RX LPF 6 GHz"
     ],
     [
       "ede68bb5-1835-45d5-afd5-7d47df9701bc",
-      "SwitchRX2"
+      "RX Switch 2"
     ],
     [
       "47a7de53-499f-4501-9943-54e2d713dea7",

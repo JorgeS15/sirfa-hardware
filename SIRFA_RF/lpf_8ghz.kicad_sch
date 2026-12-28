@@ -2,18 +2,174 @@
 	(version 20260306)
 	(generator "eeschema")
 	(generator_version "10.0")
-	(uuid "570174d2-6b99-46f2-b4de-2e22c1110188")
+	(uuid "9aa4ad93-ed8f-4e41-a721-1bf446a0f5ca")
 	(paper "A4")
 	(title_block
 		(title "System of Interrogation via RF for Authentication")
-		(date "2026-12-25")
-		(rev "0.10")
+		(date "2026-12-28")
+		(rev "0.26")
 		(company "University of Leiria e Oeste - School of Technology and Management")
 		(comment 1 "BSc in Electrical and Computer Engineering")
 		(comment 2 "Jorge Santos")
 	)
 	(lib_symbols
-		(symbol "SIRFA:LFCN6000D+"
+		(symbol "Device:C_Small"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.254)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "C"
+				(at 0.254 1.778 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "C_Small"
+				(at 0.254 -2.032 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Unpolarized capacitor, small symbol"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "capacitor cap"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "C_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "C_Small_0_1"
+				(polyline
+					(pts
+						(xy -1.524 0.508) (xy 1.524 0.508)
+					)
+					(stroke
+						(width 0.3048)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.524 -0.508) (xy 1.524 -0.508)
+					)
+					(stroke
+						(width 0.3302)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "C_Small_1_1"
+				(pin passive line
+					(at 0 2.54 270)
+					(length 2.032)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -2.54 90)
+					(length 2.032)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "SIRFA:LFCW-8000+"
 			(pin_names
 				(offset 0.254)
 			)
@@ -32,7 +188,7 @@
 					)
 				)
 			)
-			(property "Value" "LFCN6000D+"
+			(property "Value" "LFCW-8000+"
 				(at 25.4 7.62 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -42,7 +198,7 @@
 					)
 				)
 			)
-			(property "Footprint" "SIRFA:FV1206_MNC"
+			(property "Footprint" "SIRFA:JC0603C-1_MNC"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -54,7 +210,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "LFCN6000D+"
+			(property "Datasheet" "https://www.minicircuits.com/pdfs/LFCW-8000+.pdf"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -87,7 +243,7 @@
 					)
 				)
 			)
-			(property "ki_keywords" "LFCN6000D+"
+			(property "ki_keywords" "LFCW-8000+"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -98,7 +254,7 @@
 					)
 				)
 			)
-			(property "ki_fp_filters" "FV1206_MNC FV1206_MNC-M FV1206_MNC-L"
+			(property "ki_fp_filters" "JC0603C-1_MNC JC0603C-1_MNC-M JC0603C-1_MNC-L"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -109,7 +265,7 @@
 					)
 				)
 			)
-			(symbol "LFCN6000D+_0_1"
+			(symbol "LFCW-8000+_0_1"
 				(polyline
 					(pts
 						(xy 7.62 5.08) (xy 7.62 -22.86)
@@ -161,7 +317,7 @@
 				(pin passive line
 					(at 0 0 0)
 					(length 7.62)
-					(name "RF_IN"
+					(name "INPUT"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -197,7 +353,7 @@
 				(pin passive line
 					(at 50.8 0 180)
 					(length 7.62)
-					(name "RF_OUT"
+					(name "OUTPUT"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -386,76 +542,96 @@
 		)
 	)
 	(junction
-		(at 114.3 102.87)
+		(at 111.76 110.49)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "9f218c72-6050-4f3b-968f-fbe8d55ae8fb")
+		(uuid "599e8abf-7a54-48ec-8d40-cad6782a7df1")
 	)
 	(wire
 		(pts
-			(xy 114.3 100.33) (xy 114.3 102.87)
+			(xy 91.44 92.71) (xy 111.76 92.71)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "4094d872-423f-4194-b31f-53b8daf105a1")
+		(uuid "482a1e81-0a37-4930-b46e-ada495f46ae4")
 	)
 	(wire
 		(pts
-			(xy 110.49 85.09) (xy 114.3 85.09)
+			(xy 111.76 107.95) (xy 111.76 110.49)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "6569edca-b959-43a5-826e-4ece024d146f")
+		(uuid "514766f3-a49d-4cab-9554-b5e8a2050bf2")
 	)
 	(wire
 		(pts
-			(xy 114.3 102.87) (xy 114.3 106.68)
+			(xy 81.28 92.71) (xy 86.36 92.71)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "7b3fce2c-a004-48e9-b0e2-fe4274e08287")
+		(uuid "582a9a7f-c28e-4304-9e88-cc3494f7ea67")
 	)
 	(wire
 		(pts
-			(xy 167.64 85.09) (xy 165.1 85.09)
+			(xy 111.76 110.49) (xy 111.76 115.57)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "d11c2525-33af-4dc5-999e-cae3e07ced0d")
+		(uuid "721a64b5-0ed9-4018-a86e-31a8f234cffe")
 	)
-	(hierarchical_label "RF_IN"
-		(shape input)
-		(at 110.49 85.09 180)
+	(wire
+		(pts
+			(xy 165.1 92.71) (xy 162.56 92.71)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a2f95c97-6b36-452e-8bcc-124a5c3439ab")
+	)
+	(label "RF_LPF8_IN_INT"
+		(at 92.71 92.71 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right)
+			(justify left bottom)
 		)
-		(uuid "06e31be3-8cee-4622-96e1-2600ef864898")
+		(uuid "77c9aa60-5d37-46d5-a3a7-f3ff75db0b06")
 	)
 	(hierarchical_label "RF_OUT"
 		(shape output)
-		(at 167.64 85.09 0)
+		(at 165.1 92.71 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left)
 		)
-		(uuid "b69a761f-083d-488a-a444-2359d2d4634d")
+		(uuid "8222f1cb-d19a-4e7f-ab45-31ffc5483bd4")
+	)
+	(hierarchical_label "RF_IN"
+		(shape input)
+		(at 81.28 92.71 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "fdc8e432-4b2a-4189-b169-ee5a37da0460")
 	)
 	(symbol
-		(lib_id "SIRFA:LFCN6000D+")
-		(at 114.3 85.09 0)
+		(lib_id "SIRFA:LFCW-8000+")
+		(at 111.76 92.71 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -464,9 +640,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "3112b035-0280-461a-8030-493b7e40b225")
-		(property "Reference" "U18"
-			(at 139.7 74.93 0)
+		(uuid "50963e98-0149-49ef-b651-a9735b2e2769")
+		(property "Reference" "U5"
+			(at 137.16 82.55 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -475,8 +651,8 @@
 				)
 			)
 		)
-		(property "Value" "LFCN6000D+"
-			(at 139.7 77.47 0)
+		(property "Value" "LFCW-8000+"
+			(at 137.16 85.09 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -485,8 +661,8 @@
 				)
 			)
 		)
-		(property "Footprint" "SIRFA:FV1206_MNC"
-			(at 114.3 85.09 0)
+		(property "Footprint" "SIRFA:JC0603C-1_MNC"
+			(at 111.76 92.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -497,8 +673,8 @@
 				)
 			)
 		)
-		(property "Datasheet" "LFCN6000D+"
-			(at 114.3 85.09 0)
+		(property "Datasheet" "https://www.minicircuits.com/pdfs/LFCW-8000+.pdf"
+			(at 111.76 92.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -510,7 +686,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 114.3 85.09 0)
+			(at 111.76 92.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -521,25 +697,25 @@
 			)
 		)
 		(pin "1"
-			(uuid "0980ebf4-ef61-4b69-9cee-ada4a7563fe2")
-		)
-		(pin "3"
-			(uuid "5b28a3f8-0f89-4b32-850c-f58ce547fcc9")
+			(uuid "c39e8dbd-a6ee-4415-a581-58fae090de3c")
 		)
 		(pin "2"
-			(uuid "9377762b-deca-4105-94dc-38fb4312b504")
+			(uuid "9df23b69-e9d1-484d-987e-a703801f0799")
 		)
 		(pin "4"
-			(uuid "042c834c-64a7-409e-8ef6-d2836a7fbfda")
+			(uuid "66837173-7aaa-44ef-b753-e00a19fb0e71")
+		)
+		(pin "3"
+			(uuid "d8e83ca4-8823-4ac4-b017-19dbe62c5121")
 		)
 		(instances
 			(project "SIRFA_RF"
-				(path "/d919106d-9758-4d74-9133-dc92fb12733b/5ad4870f-0167-4b81-9d08-991e153d652c/06e5250b-978d-444e-be32-2724ed3f225e"
-					(reference "U19")
+				(path "/d919106d-9758-4d74-9133-dc92fb12733b/5ad4870f-0167-4b81-9d08-991e153d652c/507ac093-4f40-4cbd-aaa0-8476712b8187"
+					(reference "U17")
 					(unit 1)
 				)
-				(path "/d919106d-9758-4d74-9133-dc92fb12733b/b6a8fbbb-1b49-4415-9369-9b4436f8291d/397223fc-699f-457b-bb23-e672804bffea"
-					(reference "U18")
+				(path "/d919106d-9758-4d74-9133-dc92fb12733b/b6a8fbbb-1b49-4415-9369-9b4436f8291d/fe0115bf-1325-4d06-b710-520bab95a138"
+					(reference "U5")
 					(unit 1)
 				)
 			)
@@ -547,7 +723,7 @@
 	)
 	(symbol
 		(lib_id "power:GNDREF")
-		(at 114.3 106.68 0)
+		(at 111.76 115.57 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -556,9 +732,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "31b0f406-f48b-4417-a9b7-2ce9e8936c7f")
-		(property "Reference" "#PWR0132"
-			(at 114.3 113.03 0)
+		(uuid "9d348569-ffaa-4705-80c2-d868ff0c14bb")
+		(property "Reference" "#PWR0134"
+			(at 111.76 121.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -569,7 +745,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 114.3 111.76 0)
+			(at 111.76 120.65 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -579,7 +755,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 114.3 106.68 0)
+			(at 111.76 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -590,7 +766,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 114.3 106.68 0)
+			(at 111.76 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -601,7 +777,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GNDREF\" , reference supply ground"
-			(at 114.3 106.68 0)
+			(at 111.76 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -612,16 +788,101 @@
 			)
 		)
 		(pin "1"
-			(uuid "5fa43966-a5cd-4fa2-bbc6-f6e4c65b1aed")
+			(uuid "da124178-1d7e-4623-99c7-25bbc6c8cb58")
 		)
 		(instances
 			(project "SIRFA_RF"
-				(path "/d919106d-9758-4d74-9133-dc92fb12733b/5ad4870f-0167-4b81-9d08-991e153d652c/06e5250b-978d-444e-be32-2724ed3f225e"
-					(reference "#PWR0133")
+				(path "/d919106d-9758-4d74-9133-dc92fb12733b/5ad4870f-0167-4b81-9d08-991e153d652c/507ac093-4f40-4cbd-aaa0-8476712b8187"
+					(reference "#PWR0135")
 					(unit 1)
 				)
-				(path "/d919106d-9758-4d74-9133-dc92fb12733b/b6a8fbbb-1b49-4415-9369-9b4436f8291d/397223fc-699f-457b-bb23-e672804bffea"
-					(reference "#PWR0132")
+				(path "/d919106d-9758-4d74-9133-dc92fb12733b/b6a8fbbb-1b49-4415-9369-9b4436f8291d/fe0115bf-1325-4d06-b710-520bab95a138"
+					(reference "#PWR0134")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Small")
+		(at 88.9 92.71 90)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "cf64ff49-f0a8-4221-a8a3-c7047acf3a9d")
+		(property "Reference" "C31"
+			(at 88.9 86.36 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "100pF"
+			(at 88.9 88.9 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric_Pad0.74x0.62mm_HandSolder"
+			(at 88.9 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 88.9 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 99.06 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "940bc4a8-2f59-412c-ad76-7694a57ca67d")
+		)
+		(pin "2"
+			(uuid "ba2385cb-5b18-405b-bdf3-8468455b2e97")
+		)
+		(instances
+			(project "SIRFA_RF"
+				(path "/d919106d-9758-4d74-9133-dc92fb12733b/5ad4870f-0167-4b81-9d08-991e153d652c/507ac093-4f40-4cbd-aaa0-8476712b8187"
+					(reference "C74")
+					(unit 1)
+				)
+				(path "/d919106d-9758-4d74-9133-dc92fb12733b/b6a8fbbb-1b49-4415-9369-9b4436f8291d/fe0115bf-1325-4d06-b710-520bab95a138"
+					(reference "C31")
 					(unit 1)
 				)
 			)

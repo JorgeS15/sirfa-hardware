@@ -692,7 +692,7 @@
 					)
 				)
 				(pin output line
-					(at 25.4 -20.32 180)
+					(at 25.4 -22.86 180)
 					(length 2.54)
 					(name "RF32N"
 						(effects
@@ -710,7 +710,7 @@
 					)
 				)
 				(pin output line
-					(at 25.4 -22.86 180)
+					(at 25.4 -20.32 180)
 					(length 2.54)
 					(name "RF32P"
 						(effects
@@ -2682,7 +2682,7 @@
 				(pin input line
 					(at 0 -2.54 0)
 					(length 7.62)
-					(name "VCRTL"
+					(name "VCTRL"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2867,7 +2867,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "CCHD-575-50-100.000"
+		(property "Datasheet" "https://www.crystek.com/Specification/CCHD-575"
 			(at 27.432 11.938 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3688,7 +3688,7 @@
 					)
 				)
 			)
-			(property "Value" "LFCN6000D+"
+			(property "Value" "LFCN-6000D+"
 				(at 25.4 7.62 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -3710,7 +3710,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "LFCN6000D+"
+			(property "Datasheet" "https://www.minicircuits.com/pdfs/LFCN-6000D+.pdf"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -3930,7 +3930,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "LFCW-8000+"
+			(property "Datasheet" "https://www.minicircuits.com/pdfs/LFCW-8000+.pdf"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -4760,7 +4760,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "NCR2-113+"
+		(property "Datasheet" "https://www.minicircuits.com/WebStore/dashboard.html?model=NCR2-113%2B"
 			(at 32.004 20.828 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5311,7 +5311,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "PMA3-14LN+"
+			(property "Datasheet" "https://www.minicircuits.com/WebStore/dashboard.html?model=PMA3-14LN%2B"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)

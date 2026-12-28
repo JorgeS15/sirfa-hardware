@@ -1,8 +1,8 @@
 """Summary of the ERC and DRC reports of the two boards.
 
 It fails when a schematic has errors. The errors of the layouts are listed with their
-position and do not fail, because four nets of the RF board are only joined on the
-motherboard and KiCad reports them as missing connections.
+position and do not fail. The supply and control connections of the RF board that are only
+joined on the motherboard are DRC exclusions in SIRFA_RF.kicad_pro and are left out.
 
 Usage: python3 summary.py <folder with the .erc.json and .drc.json reports>"""
 

@@ -6,8 +6,8 @@
 	(paper "A4")
 	(title_block
 		(title "System of Interrogation via RF for Authentication")
-		(date "2026-12-25")
-		(rev "0.10")
+		(date "2026-12-28")
+		(rev "0.26")
 		(company "University of Leiria e Oeste - School of Technology and Management")
 		(comment 1 "BSc in Electrical and Computer Engineering")
 		(comment 2 "Jorge Santos")
@@ -333,6 +333,16 @@
 	)
 	(wire
 		(pts
+			(xy 156.21 100.33) (xy 152.4 100.33)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "aafafd71-35ff-4371-b8bc-119269b1a13b")
+	)
+	(wire
+		(pts
 			(xy 116.84 97.79) (xy 137.16 97.79)
 		)
 		(stroke
@@ -350,16 +360,6 @@
 			(justify left bottom)
 		)
 		(uuid "a1d1dd23-ab3a-487d-b5ba-d7db96dfcc3a")
-	)
-	(wire
-		(pts
-			(xy 156.21 100.33) (xy 152.4 100.33)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "aafafd71-35ff-4371-b8bc-119269b1a13b")
 	)
 	(hierarchical_label "COM"
 		(shape passive)
@@ -407,7 +407,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "2642f94a-415a-46ac-9be8-34a8fde4485a")
-		(property "Reference" "C79"
+		(property "Reference" "C58"
 			(at 114.3 91.44 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -469,7 +469,7 @@
 		(instances
 			(project "SIRFA_RF"
 				(path "/d919106d-9758-4d74-9133-dc92fb12733b/5ad4870f-0167-4b81-9d08-991e153d652c/ee1a31a5-bedf-4b8c-b058-7829e2bab500"
-					(reference "C79")
+					(reference "C58")
 					(unit 1)
 				)
 			)
@@ -488,7 +488,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "638866e2-0e56-4c0f-b803-5976eca5dc7f")
-		(property "Reference" "U17"
+		(property "Reference" "U13"
 			(at 144.78 88.9 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -553,7 +553,7 @@
 		(instances
 			(project "SIRFA_RF"
 				(path "/d919106d-9758-4d74-9133-dc92fb12733b/5ad4870f-0167-4b81-9d08-991e153d652c/ee1a31a5-bedf-4b8c-b058-7829e2bab500"
-					(reference "U17")
+					(reference "U13")
 					(unit 1)
 				)
 			)

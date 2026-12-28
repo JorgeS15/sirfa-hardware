@@ -5,7 +5,7 @@ The shields are not on the PCB yet. These are the requirements and the calculati
 ## Areas under study
 
 1. The loop filter of the synthesizer.
-2. The TX amplifier (U3), with a wall between the input and the output to avoid feedback.
+2. The TX amplifier (U4), with a wall between the input and the output to avoid feedback.
 3. The TX chain.
 4. The RX chain.
 
@@ -31,7 +31,7 @@ One cover over each whole chain would resonate inside the 4 to 8 GHz band. Ways 
 ## Points to respect
 
 - The RF lines cross the walls, so the walls need openings there. The same applies to the loop filter lines (CPOUT and VTUNE) and to the edges with connectors.
-- The wall over U3 cannot be soldered on the part. Its pins under the wall (4, 5, 6, 10, 11 and 12) are not connected, so no signal is cut.
+- The wall over U4 cannot be soldered on the part. Its pins under the wall (4, 5, 6, 10, 11 and 12) are not connected, so no signal is cut.
 - A cover inside another one has to be lower.
 - A soldered frame with a removable lid keeps the access for measurements and repairs.
 

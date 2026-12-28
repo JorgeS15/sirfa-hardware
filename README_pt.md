@@ -32,7 +32,7 @@ Está dividido em quatro repositórios:
 | `tools/viewer3d/` | Scripts que geram o modelo do visualizador 3D |
 | `tools/checks/` | Resumo das verificações do KiCad (ERC e DRC), que correm no GitHub quando uma placa muda |
 
-As duas placas ligam-se por nove conectores de 2,54 mm: J8, J9, J10, J13, J14, J15 e J18 levam alimentações e sinais, J16 e J17 são apoios a GND. Os LDO e os conversores comutados ficam na placa-mãe, com os LDO numa zona de baixo ruído separada.
+As duas placas ligam-se por nove conectores de 2,54 mm: J8, J9, J10, J13, J14, J15 e J18 levam alimentações e sinais, a J17 leva o 3V3_CTRL dos atenuadores RX e GND, e a J16 (2x2) é um apoio a GND. Os LDO e os conversores comutados ficam na placa-mãe, com os LDO numa zona de baixo ruído separada.
 
 ### Placa RF (`SIRFA_RF`)
 
@@ -66,7 +66,7 @@ As duas placas ligam-se por nove conectores de 2,54 mm: J8, J9, J10, J13, J14, J
 
 Estado em dezembro de 2026:
 
-- Placa RF: esquema rev. 0.10, com todos os sinais encaminhados na camada de cima. Cada zona recebe as alimentações e o controlo pelo seu próprio conector, por isso 3V3_CTRL, -2V5, 6V_AMP e FILT_SEL só se juntam na placa-mãe, e o DRC desta placa sozinha indica 10 ligações em falta. As [blindagens](SIRFA_RF/Shielding.md) ainda não estão na placa.
+- Placa RF: rev. 0.26 (esquema e PCB), com os sinais encaminhados na camada de cima, exceto quatro ligações de alimentação junto ao sintetizador e as ligações do 5V_DET ao C48 e ao C41. Cada zona recebe as alimentações e o controlo pelo seu próprio conector, por isso 3V3_CTRL, 3V3_SYN, 5V_DET, -2V5, 6V_AMP e FILT_SEL só se juntam na placa-mãe, e as 19 ligações em falta desta placa sozinha estão registadas como exclusões do DRC. As [blindagens](SIRFA_RF/Shielding.md) ainda não estão na placa.
 - Em avaliação na placa RF: o divisor da cadeia RX (PDR06390 no esquema atual) e o encaixe dos conectores SMA e de 2,92 mm na espessura da placa.
 - Placa-mãe: esquema e primeiro layout, rev. 0.8. Alimentação por jack DC ou USB-C, para já sem bateria. Há peças por confirmar.
 - Nenhuma das placas foi ainda fabricada.
