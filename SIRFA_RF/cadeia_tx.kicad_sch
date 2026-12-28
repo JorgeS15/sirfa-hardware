@@ -7,7 +7,7 @@
 	(title_block
 		(title "System of Interrogation via RF for Authentication")
 		(date "2026-12-28")
-		(rev "0.18")
+		(rev "0.19")
 		(company "University of Leiria e Oeste - School of Technology and Management")
 		(comment 1 "BSc in Electrical and Computer Engineering")
 		(comment 2 "Jorge Santos")
@@ -177,6 +177,19 @@
 		)
 		(uuid "1a8357d3-1ddb-4c8a-9747-6467544b9013")
 	)
+	(text "Filter path (ADRF5019 truth table, Table 5):\nFILT_SEL = 0: bypass, only the 8 GHz filter in the path\nFILT_SEL = 1: 6 GHz low-pass filter in the path"
+		(exclude_from_sim no)
+		(at 118.11 109.22 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(bold yes)
+				(color 0 0 255 1)
+			)
+			(justify left)
+		)
+		(uuid "ace4312f-e6ca-45fc-9972-4b5892cc8dd8")
+	)
 	(text "RF Power Control"
 		(exclude_from_sim no)
 		(at 61.722 49.784 0)
@@ -276,6 +289,16 @@
 			(type default)
 		)
 		(uuid "17ae54eb-8c22-4579-9768-19265296af2e")
+	)
+	(wire
+		(pts
+			(xy 22.86 58.42) (xy 22.86 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "33a8461b-fa39-4c95-8ae6-96e94184d9ea")
 	)
 	(wire
 		(pts
@@ -419,6 +442,16 @@
 	)
 	(wire
 		(pts
+			(xy 27.94 58.42) (xy 27.94 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "86c15848-20fa-4818-adc2-3a4e6d330eae")
+	)
+	(wire
+		(pts
 			(xy 176.53 120.65) (xy 173.99 120.65)
 		)
 		(stroke
@@ -526,6 +559,16 @@
 			(type default)
 		)
 		(uuid "c04461b4-dc92-4727-92e6-661a41db232d")
+	)
+	(wire
+		(pts
+			(xy 30.48 58.42) (xy 30.48 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c1e9901f-1ae2-4b51-9896-6b9840ee4f4f")
 	)
 	(wire
 		(pts
@@ -686,6 +729,16 @@
 			(type default)
 		)
 		(uuid "fe9f7d24-47e9-4400-b177-c1bfa3cdeb95")
+	)
+	(wire
+		(pts
+			(xy 25.4 58.42) (xy 25.4 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ff389f0e-a977-47e1-a02b-342b03582560")
 	)
 	(wire
 		(pts
@@ -855,6 +908,30 @@
 			)
 		)
 	)
+	(global_label "3V3_SYN_D"
+		(shape input)
+		(at 27.94 55.88 90)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "4a7db4cd-5509-4ee7-9c44-511ad9e2a539")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 27.94 44.791 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
 	(global_label "5V_D"
 		(shape input)
 		(at 173.99 120.65 180)
@@ -916,6 +993,30 @@
 		(uuid "5b099dbf-30df-4602-8b9d-ac67d22c1f66")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 45.72 44.791 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "3V3_SYN_B"
+		(shape input)
+		(at 30.48 55.88 90)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "604fa9d4-44a5-4aa9-8abe-e99e61768a78")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 30.48 44.791 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1108,6 +1209,54 @@
 		(uuid "ba6bf347-4b1f-4136-bb4a-b92c5c93f1ce")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 208.28 55.4348 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "3V3_SYN_G"
+		(shape input)
+		(at 25.4 55.88 90)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "ced58cd6-6680-42aa-9b79-d73f931892e1")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 25.4 44.791 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "3V3_SYN_T"
+		(shape input)
+		(at 22.86 55.88 90)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "cf51df1a-e9fa-4152-b928-c9c6649b1b35")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 22.86 44.791 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1351,19 +1500,6 @@
 			(justify right)
 		)
 		(uuid "fd6cc664-feba-4133-83c9-c5cfb5d45e7f")
-	)
-	(text "Filter path (ADRF5019 truth table, Table 5):\nFILT_SEL = 0: bypass, only the 8 GHz filter in the path\nFILT_SEL = 1: 6 GHz low-pass filter in the path"
-		(exclude_from_sim no)
-		(at 118.11 109.22 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-				(bold yes)
-				(color 0 0 255 1)
-			)
-			(justify left)
-		)
-		(uuid "ace4312f-e6ca-45fc-9972-4b5892cc8dd8")
 	)
 	(symbol
 		(lib_id "power:GNDREF")
@@ -1876,142 +2012,6 @@
 				(path "/d919106d-9758-4d74-9133-dc92fb12733b/b6a8fbbb-1b49-4415-9369-9b4436f8291d"
 					(page "3")
 				)
-			)
-		)
-	)
-	(wire
-		(pts
-			(xy 22.86 58.42) (xy 22.86 55.88)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "33a8461b-fa39-4c95-8ae6-96e94184d9ea")
-	)
-	(global_label "3V3_SYN_T"
-		(shape input)
-		(at 22.86 55.88 90)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "cf51df1a-e9fa-4152-b928-c9c6649b1b35")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 22.86 44.791 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
-	(wire
-		(pts
-			(xy 25.4 58.42) (xy 25.4 55.88)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ff389f0e-a977-47e1-a02b-342b03582560")
-	)
-	(global_label "3V3_SYN_G"
-		(shape input)
-		(at 25.4 55.88 90)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "ced58cd6-6680-42aa-9b79-d73f931892e1")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 25.4 44.791 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
-	(wire
-		(pts
-			(xy 27.94 58.42) (xy 27.94 55.88)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "86c15848-20fa-4818-adc2-3a4e6d330eae")
-	)
-	(global_label "3V3_SYN_D"
-		(shape input)
-		(at 27.94 55.88 90)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "4a7db4cd-5509-4ee7-9c44-511ad9e2a539")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 27.94 44.791 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
-	(wire
-		(pts
-			(xy 30.48 58.42) (xy 30.48 55.88)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c1e9901f-1ae2-4b51-9896-6b9840ee4f4f")
-	)
-	(global_label "3V3_SYN_B"
-		(shape input)
-		(at 30.48 55.88 90)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "604fa9d4-44a5-4aa9-8abe-e99e61768a78")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 30.48 44.791 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
 			)
 		)
 	)

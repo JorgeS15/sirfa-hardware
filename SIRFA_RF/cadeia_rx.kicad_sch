@@ -7,7 +7,7 @@
 	(title_block
 		(title "System of Interrogation via RF for Authentication")
 		(date "2026-12-28")
-		(rev "0.18")
+		(rev "0.19")
 		(company "University of Leiria e Oeste - School of Technology and Management")
 		(comment 1 "BSc in Electrical and Computer Engineering")
 		(comment 2 "Jorge Santos")
@@ -685,6 +685,25 @@
 			(embedded_fonts no)
 		)
 	)
+	(text "Filter path (ADRF5019 truth table, Table 5):\nFILT_SEL = 0: bypass, only the 8 GHz filter in the path\nFILT_SEL = 1: 6 GHz low-pass filter in the path"
+		(exclude_from_sim no)
+		(at 67.056 103.124 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(bold yes)
+				(color 0 0 255 1)
+			)
+			(justify left)
+		)
+		(uuid "f01b5d2e-6c5a-4802-ac00-0149200ba821")
+	)
+	(junction
+		(at 233.68 106.68)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "09a43b37-c8b0-4b95-8374-328c6d3a5e88")
+	)
 	(wire
 		(pts
 			(xy 119.38 66.04) (xy 119.38 63.5)
@@ -737,6 +756,16 @@
 	)
 	(wire
 		(pts
+			(xy 233.68 106.68) (xy 233.68 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2625c908-ccdb-41af-909e-379d6bf17a54")
+	)
+	(wire
+		(pts
 			(xy 50.8 73.66) (xy 43.18 73.66)
 		)
 		(stroke
@@ -754,6 +783,26 @@
 			(type default)
 		)
 		(uuid "296e3de1-457a-4926-a253-9cc4abcb2155")
+	)
+	(wire
+		(pts
+			(xy 220.98 106.68) (xy 233.68 106.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2a48e253-327c-4bc9-96eb-a85d25519556")
+	)
+	(wire
+		(pts
+			(xy 233.68 116.84) (xy 233.68 118.11)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2b5d17e8-7853-489b-bf15-742230f7cdf5")
 	)
 	(wire
 		(pts
@@ -867,6 +916,16 @@
 	)
 	(wire
 		(pts
+			(xy 220.98 81.28) (xy 220.98 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "60ed5260-743d-4642-8eb3-5617da5b293b")
+	)
+	(wire
+		(pts
 			(xy 101.6 78.74) (xy 104.14 78.74)
 		)
 		(stroke
@@ -897,6 +956,16 @@
 	)
 	(wire
 		(pts
+			(xy 220.98 106.68) (xy 220.98 102.87)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6f9769d9-8771-4490-8199-c2d3e2f35c06")
+	)
+	(wire
+		(pts
 			(xy 64.77 81.28) (xy 64.77 83.82)
 		)
 		(stroke
@@ -904,6 +973,16 @@
 			(type default)
 		)
 		(uuid "71e58e76-e6cf-4fc2-92fa-d9d9478e0e75")
+	)
+	(wire
+		(pts
+			(xy 233.68 106.68) (xy 246.38 106.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "72e435b3-7899-4a3f-a4ac-300baae72ba8")
 	)
 	(wire
 		(pts
@@ -1166,7 +1245,7 @@
 		(uuid "555997b0-6843-4ad0-8906-fa4176f6d306")
 	)
 	(label "RF_RX_DIV_J5"
-		(at 220.98 101.6 90)
+		(at 220.98 96.52 90)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1206,7 +1285,7 @@
 		(uuid "d2bc7b70-d2bb-4001-b8cc-52686d84175a")
 	)
 	(label "RF_RX_BYPASS"
-		(at 78.74 86.36 0)
+		(at 81.28 86.36 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1730,88 +1809,9 @@
 		)
 		(uuid "f6ff16db-ddb9-44c3-a701-0c888d63e130")
 	)
-	(text "Filter path (ADRF5019 truth table, Table 5):\nFILT_SEL = 0: bypass, only the 8 GHz filter in the path\nFILT_SEL = 1: 6 GHz low-pass filter in the path"
-		(exclude_from_sim no)
-		(at 60.96 109.22 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-				(bold yes)
-				(color 0 0 255 1)
-			)
-			(justify left)
-		)
-		(uuid "f01b5d2e-6c5a-4802-ac00-0149200ba821")
-	)
-	(wire
-		(pts
-			(xy 220.98 81.28) (xy 220.98 106.68)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f414f6d6-e5b9-4e5b-a9a2-19043534723d")
-	)
-	(wire
-		(pts
-			(xy 220.98 106.68) (xy 223.52 106.68)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7e61bd28-cd59-4e1c-8287-4c59c3265eb0")
-	)
-	(wire
-		(pts
-			(xy 228.6 106.68) (xy 237.49 106.68)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "540eace5-b42b-4661-b2e1-700217a29f9d")
-	)
-	(wire
-		(pts
-			(xy 237.49 106.68) (xy 251.46 106.68)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d5825c5b-401b-4045-801a-9e7838ab4d06")
-	)
-	(wire
-		(pts
-			(xy 237.49 106.68) (xy 237.49 109.22)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2625c908-ccdb-41af-909e-379d6bf17a54")
-	)
-	(wire
-		(pts
-			(xy 237.49 116.84) (xy 237.49 118.11)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2b5d17e8-7853-489b-bf15-742230f7cdf5")
-	)
-	(junction
-		(at 237.49 106.68)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "5e897207-3ec8-4bcc-a38e-9c7056886a23")
-	)
 	(symbol
 		(lib_id "Connector:Conn_Coaxial")
-		(at 256.54 106.68 0)
+		(at 251.46 106.68 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1821,7 +1821,7 @@
 		(dnp no)
 		(uuid "517a8641-da92-4155-a0b3-52b6f9d5d717")
 		(property "Reference" "J5"
-			(at 259.08 105.41 0)
+			(at 254 105.41 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1832,7 +1832,7 @@
 			)
 		)
 		(property "Value" "RX_OUT"
-			(at 259.08 107.95 0)
+			(at 254 107.95 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1843,7 +1843,7 @@
 			)
 		)
 		(property "Footprint" "Connector_Coaxial:SMA_Amphenol_132289_EdgeMount"
-			(at 256.54 106.68 0)
+			(at 251.46 106.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1854,7 +1854,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 256.54 106.68 0)
+			(at 251.46 106.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1865,7 +1865,7 @@
 			)
 		)
 		(property "Description" "coaxial connector (BNC, SMA, SMB, SMC, Cinch/RCA, LEMO, ...)"
-			(at 256.54 106.68 0)
+			(at 251.46 106.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1892,7 +1892,7 @@
 	)
 	(symbol
 		(lib_id "power:GNDREF")
-		(at 256.54 111.76 0)
+		(at 251.46 111.76 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1903,7 +1903,7 @@
 		(fields_autoplaced yes)
 		(uuid "55b1b993-5fd4-48ee-b64e-6e7406c927af")
 		(property "Reference" "#PWR0127"
-			(at 256.54 118.11 0)
+			(at 251.46 118.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1914,7 +1914,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 256.54 116.84 0)
+			(at 251.46 116.84 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1924,7 +1924,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 256.54 111.76 0)
+			(at 251.46 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1935,7 +1935,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 256.54 111.76 0)
+			(at 251.46 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1946,7 +1946,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GNDREF\" , reference supply ground"
-			(at 256.54 111.76 0)
+			(at 251.46 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1970,7 +1970,7 @@
 	)
 	(symbol
 		(lib_id "Diode:ESD131-B1-W0201")
-		(at 237.49 113.03 270)
+		(at 233.68 113.03 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1981,7 +1981,7 @@
 		(fields_autoplaced yes)
 		(uuid "59f0c8d1-4f58-47ea-a4c4-07e8c574789e")
 		(property "Reference" "D15"
-			(at 240.03 111.76 90)
+			(at 236.22 111.76 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1992,7 +1992,7 @@
 			)
 		)
 		(property "Value" "PGB1010402"
-			(at 240.03 114.3 90)
+			(at 236.22 114.3 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2003,7 +2003,7 @@
 			)
 		)
 		(property "Footprint" "Diode_SMD:D_0402_1005Metric"
-			(at 237.49 113.03 0)
+			(at 233.68 113.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2014,7 +2014,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.littelfuse.com/~/media/electronics/datasheets/pulseguard_esd_suppressors/littelfuse_pulseguard_pgb1_datasheet.pdf.pdf"
-			(at 237.49 113.03 0)
+			(at 233.68 113.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2025,7 +2025,7 @@
 			)
 		)
 		(property "Description" "Littelfuse PULSE-GUARD PGB1010402, 0402, 0.06 pF typ."
-			(at 237.49 113.03 0)
+			(at 233.68 113.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2052,7 +2052,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Small")
-		(at 226.06 106.68 270)
+		(at 220.98 100.33 0)
 		(mirror x)
 		(unit 1)
 		(body_style 1)
@@ -2063,7 +2063,7 @@
 		(dnp no)
 		(uuid "92b25ae0-ef42-4664-ad45-051b54477b7f")
 		(property "Reference" "C123"
-			(at 226.06 101.6 90)
+			(at 226.06 100.33 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2073,7 +2073,7 @@
 			)
 		)
 		(property "Value" "100pF"
-			(at 226.06 103.886 90)
+			(at 223.774 100.33 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2083,7 +2083,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric_Pad0.74x0.62mm_HandSolder"
-			(at 226.06 106.68 0)
+			(at 220.98 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2094,7 +2094,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 226.06 106.68 0)
+			(at 220.98 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2105,7 +2105,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 215.9 106.68 0)
+			(at 220.98 90.17 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2209,7 +2209,7 @@
 	)
 	(symbol
 		(lib_id "power:GNDREF")
-		(at 237.49 118.11 0)
+		(at 233.68 118.11 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2220,7 +2220,7 @@
 		(fields_autoplaced yes)
 		(uuid "ee00ae2e-6abb-471e-9c80-84c1b8cce182")
 		(property "Reference" "#PWR0905"
-			(at 237.49 124.46 0)
+			(at 233.68 124.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2231,7 +2231,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 237.49 122.428 0)
+			(at 233.68 122.428 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2241,7 +2241,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 237.49 118.11 0)
+			(at 233.68 118.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2252,7 +2252,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 237.49 118.11 0)
+			(at 233.68 118.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2263,7 +2263,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GNDREF\" , reference supply ground"
-			(at 237.49 118.11 0)
+			(at 233.68 118.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

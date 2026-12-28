@@ -248,7 +248,7 @@
       "internal_id": "",
       "mfg": "",
       "mpn": "",
-      "sch_revision": "0.9"
+      "sch_revision": "0.18"
     },
     "layer_pairs": [],
     "layer_presets": [],
@@ -751,38 +751,6 @@
     [
       "d919106d-9758-4d74-9133-dc92fb12733b",
       "SIRFA_RF"
-    ],
-    [
-      "50308338-9b76-41e4-800d-24eeca08a1cd",
-      "Regulators"
-    ],
-    [
-      "d10746ca-dba7-4491-a35f-06953e58b71c",
-      "LDO1_3V3"
-    ],
-    [
-      "c9b494c2-8ff2-43ac-bc9e-698bac0a8715",
-      "LDO2_3V3"
-    ],
-    [
-      "1a35b22f-e5e0-43dd-b43f-4d0c2a0e68b5",
-      "LDO3_-2V5"
-    ],
-    [
-      "82c252a7-edcb-4fe5-93a3-73ce5176a094",
-      "LDO4_5V"
-    ],
-    [
-      "49183bf2-c56e-4f94-b995-f8a7f25b5b7d",
-      "LDO5_5V"
-    ],
-    [
-      "5a6e6d37-cb72-445f-841d-92ebe9d3a8ca",
-      "LDO6_6V"
-    ],
-    [
-      "268d4fed-3131-4947-89c1-15cd442d2bb4",
-      "CPI"
     ],
     [
       "b6a8fbbb-1b49-4415-9369-9b4436f8291d",
