@@ -9,8 +9,8 @@
 	(paper "A4")
 	(title_block
 		(title "System of Interrogation via RF for Authentication")
-		(date "2026-12-28")
-		(rev "0.27")
+		(date "2026-12-29")
+		(rev "0.28")
 		(company "University of Leiria e Oeste - School of Technology and Management")
 		(comment 1 "BSc in Electrical and Computer Engineering")
 		(comment 2 "Jorge Santos")
@@ -21879,13 +21879,13 @@
 		(descr "Amphenol CDI TMB-E9F2-1L1-01, 2.92 mm jack, solderless narrow-body edge launch, DC-40 GHz. Outline, 2x 2.18 mm NPTH (4.06 apart, 3.18 from edge) and 6.35x6.53 mm keep-out from drawing TMB-E9F2-1L1-01 (rev - and rev D agree). Launch: 0.135 mm CPWG gap and 0.58 mm signal width derived from rev - sheet 2 option 1 (0.457 mm substrate, 0.55/0.82 mm), widened to the same calculated impedance on RO4350B 0.508 mm (er 3.66). Rev D only gives references for 0.203 mm CPW and 0.127 mm stripline. NOTE: rev D PCB slot is 1.57 mm; clamping a thinner board is not stated by the drawing. Ground vias 0.3/0.6 mm, skipped near the screw holes. Origin at the board edge on the line axis; board towards +X.")
 		(tags "2.92mm K connector edge launch end launch solderless 40GHz Amphenol CDI")
 		(property "Reference" "J12"
-			(at -5 -4.2 0)
+			(at 4.3 -4.385 0)
 			(layer "F.SilkS")
 			(uuid "0af99825-9c28-4e38-9d23-fb13f3942e4a")
 			(effects
 				(font
-					(size 0.8 0.8)
-					(thickness 0.12)
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -36714,13 +36714,13 @@
 		(descr "Amphenol CDI TMB-E9F2-1L1-01, 2.92 mm jack, solderless narrow-body edge launch, DC-40 GHz. Outline, 2x 2.18 mm NPTH (4.06 apart, 3.18 from edge) and 6.35x6.53 mm keep-out from drawing TMB-E9F2-1L1-01 (rev - and rev D agree). Launch: 0.135 mm CPWG gap and 0.58 mm signal width derived from rev - sheet 2 option 1 (0.457 mm substrate, 0.55/0.82 mm), widened to the same calculated impedance on RO4350B 0.508 mm (er 3.66). Rev D only gives references for 0.203 mm CPW and 0.127 mm stripline. NOTE: rev D PCB slot is 1.57 mm; clamping a thinner board is not stated by the drawing. Ground vias 0.3/0.6 mm, skipped near the screw holes. Origin at the board edge on the line axis; board towards +X.")
 		(tags "2.92mm K connector edge launch end launch solderless 40GHz Amphenol CDI")
 		(property "Reference" "J11"
-			(at -5 -4.2 0)
+			(at 4.3 -4.385 0)
 			(layer "F.SilkS")
 			(uuid "1fdb6296-b32c-47ab-b3a0-e595a4c4f98e")
 			(effects
 				(font
-					(size 0.8 0.8)
-					(thickness 0.12)
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -48158,6 +48158,7 @@
 		(property "Reference" "C64"
 			(at 0 1.43 180)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "100f2a3e-cd24-42ba-88af-81120c52fab0")
 			(effects
 				(font
@@ -49641,6 +49642,7 @@
 		(property "Reference" "C41"
 			(at 0 1.43 0)
 			(layer "B.SilkS")
+			(hide yes)
 			(uuid "bce3ae7c-d69d-4723-bba7-7c9f89d87b88")
 			(effects
 				(font
@@ -49972,6 +49974,7 @@
 		(property "Reference" "C48"
 			(at 0 1.43 0)
 			(layer "B.SilkS")
+			(hide yes)
 			(uuid "01959cf1-a503-4688-a0e1-86f87da187dd")
 			(effects
 				(font
@@ -55854,6 +55857,14 @@
 		(layers "F.Cu" "B.Cu")
 		(net "GND")
 		(uuid "0989d8c7-2164-49c7-a6c5-ecd7681dad92")
+	)
+	(via
+		(at 186.710592 77.692451)
+		(size 0.6)
+		(drill 0.3)
+		(layers "F.Cu" "B.Cu")
+		(net "GND")
+		(uuid "0995171a-9d82-47bd-9cda-8c0aa58f91ef")
 	)
 	(via
 		(at 150 60)
@@ -65302,6 +65313,14 @@
 		(layers "F.Cu" "B.Cu")
 		(net "GND")
 		(uuid "9d86a71e-6969-499c-b6a9-98e88b04b4f0")
+	)
+	(via
+		(at 186.710592 74.792451)
+		(size 0.6)
+		(drill 0.3)
+		(layers "F.Cu" "B.Cu")
+		(net "GND")
+		(uuid "9d99227a-a24c-4d24-9a6c-7e7a4ce1bc8f")
 	)
 	(via
 		(at 108.598152 107.985033)

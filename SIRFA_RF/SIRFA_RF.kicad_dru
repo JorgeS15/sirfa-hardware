@@ -88,3 +88,13 @@
 (rule "J11 J12 CPWG ground pour"
  (condition "(A.NetName == '/TX Chain/Synthesizer/P11' || A.NetName == '/TX Chain/Synthesizer/P12') && A.Type == 'Track' && B.Type == 'Zone' && (A.intersectsCourtyard('J11') || A.intersectsCourtyard('J12'))")
  (constraint clearance (min 0.13mm)))
+
+# The decoupling capacitors sit close to the switch headers and to the detectors on purpose.
+# Only the courtyard margins overlap: the parts are at least 1.0 mm apart and the pads 0.25 mm.
+(rule "capacitors next to the switch headers"
+ (condition "(A.Reference == 'J10' || A.Reference == 'J14') && B.Reference == 'C*'")
+ (constraint courtyard_clearance (min -0.3mm)))
+
+(rule "detector supply and input parts"
+ (condition "(A.Reference == 'R13' && B.Reference == 'C37') || (A.Reference == 'R20' && B.Reference == 'C44') || (A.Reference == 'R28' && B.Reference == 'C60')")
+ (constraint courtyard_clearance (min -0.3mm)))

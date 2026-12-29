@@ -6,8 +6,8 @@
 	(paper "A4")
 	(title_block
 		(title "System of Interrogation via RF for Authentication")
-		(date "2026-12-28")
-		(rev "0.27")
+		(date "2026-12-29")
+		(rev "0.28")
 		(company "University of Leiria e Oeste - School of Technology and Management")
 		(comment 1 "BSc in Electrical and Computer Engineering")
 		(comment 2 "Jorge Santos")
@@ -836,7 +836,7 @@
 	)
 	(wire
 		(pts
-			(xy 157.48 73.66) (xy 149.86 73.66)
+			(xy 157.48 73.66) (xy 152.4 73.66)
 		)
 		(stroke
 			(width 0)
@@ -996,7 +996,7 @@
 	)
 	(wire
 		(pts
-			(xy 104.14 73.66) (xy 96.52 73.66)
+			(xy 104.14 73.66) (xy 99.06 73.66)
 		)
 		(stroke
 			(width 0)
@@ -1225,7 +1225,7 @@
 		(uuid "3d899d15-0872-4d19-b993-d42ba9ab4c8b")
 	)
 	(label "RF_RX_ATT2_LPF8"
-		(at 153.67 73.66 90)
+		(at 156.21 73.66 90)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1255,7 +1255,7 @@
 		(uuid "67a604c4-c4a7-4fe9-9062-676339fb0d00")
 	)
 	(label "RF_RX_SW1_LPF6"
-		(at 100.33 73.66 90)
+		(at 102.87 73.66 90)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2187,7 +2187,7 @@
 	)
 	(sheet
 		(at 81.28 66.04)
-		(size 15.24 15.24)
+		(size 17.78 15.24)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -2225,7 +2225,7 @@
 			)
 		)
 		(pin "RF_IN" input
-			(at 96.52 73.66 0)
+			(at 99.06 73.66 0)
 			(uuid "73ee08ff-4b7f-475b-866d-ba51e04e92fd")
 			(effects
 				(font
@@ -2604,7 +2604,7 @@
 	)
 	(sheet
 		(at 134.62 66.04)
-		(size 15.24 15.24)
+		(size 17.78 15.24)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -2642,7 +2642,7 @@
 			)
 		)
 		(pin "RF_IN" input
-			(at 149.86 73.66 0)
+			(at 152.4 73.66 0)
 			(uuid "4151699a-23e8-4926-8155-a55d480b37d0")
 			(effects
 				(font
