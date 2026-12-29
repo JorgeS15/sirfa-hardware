@@ -1036,6 +1036,16 @@
 	)
 	(wire
 		(pts
+			(xy 251.46 118.11) (xy 251.46 111.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a6cb8773-8be0-4ece-83c8-46fc7a89fe09")
+	)
+	(wire
+		(pts
 			(xy 185.42 73.66) (xy 177.8 73.66)
 		)
 		(stroke
@@ -1780,7 +1790,7 @@
 	)
 	(symbol
 		(lib_id "power:GNDREF")
-		(at 251.46 111.76 0)
+		(at 251.46 118.11 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1791,7 +1801,7 @@
 		(fields_autoplaced yes)
 		(uuid "55b1b993-5fd4-48ee-b64e-6e7406c927af")
 		(property "Reference" "#PWR0127"
-			(at 251.46 118.11 0)
+			(at 251.46 124.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1802,7 +1812,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 251.46 116.84 0)
+			(at 251.46 123.19 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1812,7 +1822,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 251.46 111.76 0)
+			(at 251.46 118.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1823,7 +1833,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 251.46 111.76 0)
+			(at 251.46 118.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1834,7 +1844,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GNDREF\" , reference supply ground"
-			(at 251.46 111.76 0)
+			(at 251.46 118.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
