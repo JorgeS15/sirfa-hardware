@@ -724,7 +724,7 @@
       },
       {
         "netclass": "RF_50",
-        "pattern": "Net-(D3-A1)"
+        "pattern": "Net-(D7-A1)"
       },
       {
         "netclass": "Default",
