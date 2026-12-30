@@ -6,8 +6,8 @@
 	(paper "A4")
 	(title_block
 		(title "System of Interrogation via RF for Authentication")
-		(date "2026-12-29")
-		(rev "0.29")
+		(date "2026-12-30")
+		(rev "0.30")
 		(company "University of Leiria e Oeste - School of Technology and Management")
 		(comment 1 "BSc in Electrical and Computer Engineering")
 		(comment 2 "Jorge Santos")
@@ -2927,7 +2927,7 @@
 		)
 		(uuid "74f44535-8038-4da6-9671-b7ff01b12891")
 	)
-	(text "*(1) RFAUX8 pair up to the balun: as short as possible (3 mm).\n     Single lines: 50 Ω.\n\n*(2) Edge-coupled pairs, 100 Ω differential (0.87 mm wide, 0.60 mm gap),\n     then two 50 Ω lines to the connectors.\n\n*(3) The reference oscillator and the synthesizer are powered by the same LDO.\n\n*(4) One ESD suppressor per RF connector, placed between\n     the series capacitor and the connector.\n\n*(5) 3V3_SYN (AVDD) enters through several header pins: Header A (J8 pins 1 and 11),\n     Header D (J13 pin 9) and Header F (J15 pin 2).\n     These pins are joined on the motherboard (SIRFA_MB)."
+	(text "*(1) RFAUX8 pair up to the balun: as short as possible (3 mm).\n     Single lines: 50 Ω.\n\n*(2) Edge-coupled pairs, 100 Ω differential (0.87 mm wide, 0.60 mm gap),\n     then two 50 Ω lines to the connectors.\n\n*(3) The reference oscillator and the synthesizer are powered by the same LDO.\n\n*(4) One ESD suppressor per RF connector, placed between\n     the series capacitor and the connector.\n\n*(5) 3V3_SYN (AVDD) enters through several header pins: Header A (J8 pins 1 and 12),\n     Header D (J13 pin 9) and Header F (J15 pin 2).\n     These pins are joined on the motherboard (SIRFA_MB)."
 		(exclude_from_sim no)
 		(at 20.32 160.02 0)
 		(effects
