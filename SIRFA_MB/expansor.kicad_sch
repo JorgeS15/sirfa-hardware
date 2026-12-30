@@ -1007,7 +1007,7 @@
 			(embedded_fonts no)
 		)
 	)
-	(text "All pins start as inputs: 10 kohm pull-downs keep every EN low (regulators on this board, detectors on the RF board).\nThe PG outputs of the regulators are open-drain: pull-ups here."
+	(text "All pins start as inputs: 10 kohm pull-downs keep every EN low (regulators on this board, detectors on the RF board).\nThe PG outputs of the regulators are open-drain: pull-ups here.\nLT3045 (LDO2, LDO4, LDO5, LDO6): PG does not work in shutdown, so its pull-up goes to the EN line of the same regulator\n(datasheet rev. D, p. 20) and PG reads low while the regulator is off."
 		(exclude_from_sim no)
 		(at 58.42 129.54 0)
 		(effects
@@ -1032,10 +1032,90 @@
 		(uuid "f6deb19f-3d27-5a4f-af58-f06c203525e2")
 	)
 	(junction
-		(at 208.28 83.82)
+		(at 198.12 71.12)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "0a67e63d-65ac-56d6-9959-1b5869bc183a")
+		(uuid "ff81ae26-2e2f-5003-a6eb-383779781de8")
+	)
+	(wire
+		(pts
+			(xy 177.8 86.36) (xy 177.8 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c64ba2e4-2d83-5f64-803f-2d81fc539528")
+	)
+	(wire
+		(pts
+			(xy 177.8 71.12) (xy 198.12 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "397aa83c-9e49-5bb0-add5-9416efbccc6f")
+	)
+	(wire
+		(pts
+			(xy 198.12 71.12) (xy 198.12 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "feed5ae5-b969-5089-907a-2cd5d5776e36")
+	)
+	(wire
+		(pts
+			(xy 198.12 71.12) (xy 203.2 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8d71c7ec-b703-5b7a-9d10-ec19b72748c1")
+	)
+	(label "LDO2_EN"
+		(at 187.96 83.82 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "2dc0e3db-775c-5739-81a8-54b9c137304a")
+	)
+	(label "LDO4_EN"
+		(at 208.28 83.82 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "9e079339-e544-5f0e-a086-c35a7155a58e")
+	)
+	(label "LDO5_EN"
+		(at 218.44 83.82 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "cc23d809-d7ae-5612-863f-950dab9cbb8b")
+	)
+	(label "LDO6_EN"
+		(at 228.6 83.82 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "a63640e7-3820-50c5-ab53-98d9094d9b51")
 	)
 	(junction
 		(at 198.12 104.14)
@@ -1056,34 +1136,10 @@
 		(uuid "1ede3fa1-8a9e-5777-90ee-66a492d83938")
 	)
 	(junction
-		(at 218.44 83.82)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "2b6e41b5-f52c-5347-8e41-19f59f8fcfcd")
-	)
-	(junction
 		(at 208.28 106.68)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "47a52faf-559d-5df8-8d01-8b6c7443c6c5")
-	)
-	(junction
-		(at 198.12 83.82)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "5aa37c7c-83d7-58bd-a1d8-544a4c0f0b26")
-	)
-	(junction
-		(at 187.96 83.82)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "6107d5c3-d187-57c0-897f-71371e6377f9")
-	)
-	(junction
-		(at 228.6 83.82)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "9ef89767-61ac-57c9-8856-a123e447c113")
 	)
 	(junction
 		(at 124.46 48.26)
@@ -1178,16 +1234,6 @@
 			(type default)
 		)
 		(uuid "091e81fa-981d-53c2-bb8c-12860806c2d0")
-	)
-	(wire
-		(pts
-			(xy 228.6 83.82) (xy 233.68 83.82)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0d42d937-e90b-55b8-9fe2-ba7d196fec46")
 	)
 	(wire
 		(pts
@@ -1311,16 +1357,6 @@
 	)
 	(wire
 		(pts
-			(xy 208.28 83.82) (xy 218.44 83.82)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "41c3048d-8544-5a93-ae57-22037a09f0ad")
-	)
-	(wire
-		(pts
 			(xy 88.9 66.04) (xy 88.9 76.2)
 		)
 		(stroke
@@ -1441,16 +1477,6 @@
 	)
 	(wire
 		(pts
-			(xy 198.12 83.82) (xy 198.12 86.36)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "700b4e14-b6c3-54a3-a77e-16e6854c5d8b")
-	)
-	(wire
-		(pts
 			(xy 76.2 58.42) (xy 88.9 58.42)
 		)
 		(stroke
@@ -1478,16 +1504,6 @@
 			(type default)
 		)
 		(uuid "791c2cca-6b47-5854-8387-27ca7b7ae4c0")
-	)
-	(wire
-		(pts
-			(xy 177.8 83.82) (xy 187.96 83.82)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8199e0d7-6761-5203-8668-c40911ac987c")
 	)
 	(wire
 		(pts
@@ -1561,16 +1577,6 @@
 	)
 	(wire
 		(pts
-			(xy 218.44 83.82) (xy 228.6 83.82)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "96a3da2c-dc9f-5c79-a162-ac00ff4fa915")
-	)
-	(wire
-		(pts
 			(xy 160.02 48.26) (xy 160.02 50.8)
 		)
 		(stroke
@@ -1598,16 +1604,6 @@
 			(type default)
 		)
 		(uuid "b3f95f45-c87e-515c-a768-52f687b59a83")
-	)
-	(wire
-		(pts
-			(xy 198.12 83.82) (xy 208.28 83.82)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ba6d8676-309b-5f6c-aa89-cd808991f91a")
 	)
 	(wire
 		(pts
@@ -1651,16 +1647,6 @@
 	)
 	(wire
 		(pts
-			(xy 187.96 83.82) (xy 198.12 83.82)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d394f050-469e-5619-9930-fde8ff617ea9")
-	)
-	(wire
-		(pts
 			(xy 147.32 48.26) (xy 160.02 48.26)
 		)
 		(stroke
@@ -1698,16 +1684,6 @@
 			(type default)
 		)
 		(uuid "e43c471a-4b6c-5c08-9c35-0385ef93b7df")
-	)
-	(wire
-		(pts
-			(xy 177.8 83.82) (xy 177.8 86.36)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e5842aee-0244-5bbd-9221-8d241eab8095")
 	)
 	(wire
 		(pts
@@ -1936,7 +1912,7 @@
 	)
 	(hierarchical_label "VDD_3V3"
 		(shape input)
-		(at 233.68 83.82 0)
+		(at 203.2 71.12 0)
 		(effects
 			(font
 				(size 1.27 1.27)
