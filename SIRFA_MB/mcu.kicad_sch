@@ -6166,10 +6166,6 @@
 		(uuid "1ecf7461-e8c5-540e-b3bd-c9ac6180e3f9")
 	)
 	(no_connect
-		(at 254 81.28)
-		(uuid "27c8bb7a-4a13-598e-a1f2-7b3afdfbb486")
-	)
-	(no_connect
 		(at 167.64 124.46)
 		(uuid "2d0654ee-6beb-5617-857c-151c230adb8c")
 	)
@@ -6184,10 +6180,6 @@
 	(no_connect
 		(at 254 78.74)
 		(uuid "60f30990-a30d-5575-95e6-7741a271d5b7")
-	)
-	(no_connect
-		(at 254 165.1)
-		(uuid "6d0bb343-86b5-5944-92ab-5dac93ccca9a")
 	)
 	(no_connect
 		(at 254 121.92)
@@ -6232,6 +6224,48 @@
 	(no_connect
 		(at 254 134.62)
 		(uuid "f1db17d8-c365-5be1-a545-a4502ded2c83")
+	)
+	(wire
+		(pts
+			(xy 254 165.1) (xy 259.08 165.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "688d4745-3cd2-5b89-87a7-8f30409dea0f")
+	)
+	(hierarchical_label "PWR_HOLD"
+		(shape output)
+		(at 259.08 165.1 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "2bce87f3-7af5-545f-a3e1-22ba5baf13a3")
+	)
+	(wire
+		(pts
+			(xy 254 81.28) (xy 259.08 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e094af7d-5453-5229-9e4d-cd9b0a36332f")
+	)
+	(hierarchical_label "PWR_OFF"
+		(shape input)
+		(at 259.08 81.28 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "7e9472e3-c9d0-565d-a993-d9d2104957dd")
 	)
 	(wire
 		(pts
@@ -10204,7 +10238,7 @@
 		)
 		(uuid "8004932a-31a8-5b3f-8ad4-760ac2bd082d")
 	)
-	(hierarchical_label "JACK_DET"
+	(hierarchical_label "JACK_DET_N"
 		(shape input)
 		(at 259.08 203.2 0)
 		(effects

@@ -27,6 +27,106 @@
 	)
 	(wire
 		(pts
+			(xy 162.56 167.64) (xy 165.1 167.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e0509006-06c2-5fec-9d76-6a7706e2c5e6")
+	)
+	(label "PWR_OFF"
+		(at 165.1 167.64 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "ab07997c-1c57-550a-9e75-fba62e8b4f44")
+	)
+	(wire
+		(pts
+			(xy 162.56 165.1) (xy 165.1 165.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "88bd8839-776d-590c-8f76-e1705b59a510")
+	)
+	(label "PWR_HOLD"
+		(at 165.1 165.1 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "a2165b49-9998-59d5-9df0-ed3955dc5baa")
+	)
+	(wire
+		(pts
+			(xy 73.66 195.58) (xy 76.2 195.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "44fe9b0f-71d6-5967-a505-5b2b762fe67c")
+	)
+	(label "PWR_OFF"
+		(at 76.2 195.58 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "4356d2f8-022e-5e64-b415-25ec79727d17")
+	)
+	(wire
+		(pts
+			(xy 73.66 193.04) (xy 76.2 193.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "eb59eb61-b3a3-5247-ad07-f59cb4bffddc")
+	)
+	(label "PWR_HOLD"
+		(at 76.2 193.04 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "0322f158-a678-5a77-85ba-d079bd8f7902")
+	)
+	(wire
+		(pts
+			(xy 73.66 167.64) (xy 76.2 167.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "21ee37a7-47c6-5778-a3ae-19c88fc93ac0")
+	)
+	(label "JACK_DET_N"
+		(at 76.2 167.64 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "801598e5-3175-51f2-8468-1802c2dc39b9")
+	)
+	(wire
+		(pts
 			(xy 162.56 96.52) (xy 165.1 96.52)
 		)
 		(stroke
@@ -2965,7 +3065,7 @@
 		)
 		(uuid "98949fff-8617-5144-9aa0-dd4c5e46fc3e")
 	)
-	(label "JACK_DET"
+	(label "JACK_DET_N"
 		(at 165.1 147.32 0)
 		(effects
 			(font
@@ -4635,6 +4735,36 @@
 				(justify right)
 			)
 		)
+		(pin "JACK_DET_N" output
+			(at 73.66 167.64 0)
+			(uuid "3f493188-54cb-5b60-bf33-9476f1b2aa46")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "PWR_HOLD" input
+			(at 73.66 193.04 0)
+			(uuid "aa9e3002-60d2-55f2-916b-5676bab74d9c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "PWR_OFF" output
+			(at 73.66 195.58 0)
+			(uuid "d4230573-c92e-5ad5-b4ac-0339413b15ef")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
 		(instances
 			(project "SIRFA_MB"
 				(path "/d8a1e6bb-900b-467b-b9ac-6892da177175"
@@ -4645,7 +4775,7 @@
 	)
 	(sheet
 		(at 119.38 17.78)
-		(size 43.18 148.59)
+		(size 43.18 152.4)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -5531,7 +5661,7 @@
 				(justify right)
 			)
 		)
-		(pin "JACK_DET" input
+		(pin "JACK_DET_N" input
 			(at 162.56 147.32 0)
 			(uuid "46415593-1e83-5934-89e9-5e43d0a3d4e7")
 			(effects
@@ -5594,6 +5724,26 @@
 		(pin "BOOST_SYNC" output
 			(at 162.56 162.56 0)
 			(uuid "c7dcf829-f602-5ff2-9a43-227e0783f0f1")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "PWR_HOLD" output
+			(at 162.56 165.1 0)
+			(uuid "fec49000-bda6-5fb6-8999-04a11e2deb8f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "PWR_OFF" input
+			(at 162.56 167.64 0)
+			(uuid "5010ce71-bd12-52fc-9a60-8b1534f69cb1")
 			(effects
 				(font
 					(size 1.27 1.27)

@@ -2273,6 +2273,18 @@
 		)
 		(uuid "84abbbdc-fcf8-5b84-874d-cb15f79ee74e")
 	)
+	(text "JACK_DET to the MCU: Q3 isolates it, so the 3.3 V of V3_AUX never\nreach the MCU while it is off. JACK_DET_N low = jack in use."
+		(exclude_from_sim no)
+		(at 290.83 171.45 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 0 0 255 1)
+			)
+			(justify left top)
+		)
+		(uuid "c0b1ef5d-2f82-5315-9465-26a1eb15a19b")
+	)
 	(text "Jack channel (priority). Turn-on at 4.4 V, overvoltage cut-off at 12.8 V (the MAX77757 accepts up to 13.4 V).\nCurrent limit 3.5 A (3.34 kV / RILM), auto-retry. Blocks reverse polarity (down to -15 V) and reverse current."
 		(exclude_from_sim no)
 		(at 96.52 35.56 0)
@@ -2474,6 +2486,346 @@
 	(no_connect
 		(at 236.22 68.58)
 		(uuid "d61ee513-177a-5792-8cf4-eca40689097c")
+	)
+	(symbol
+		(lib_id "Transistor_FET:BSS138")
+		(at 284.48 200.66 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "886de4bd-2546-5279-9b68-e0ab979adf77")
+		(property "Reference" "Q3"
+			(at 289.56 199.898 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "BSS138"
+			(at 289.56 202.184 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+			(at 284.48 200.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.onsemi.com/pub/Collateral/BSS138-D.PDF"
+			(at 284.48 200.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "50V Vds, 0.22A Id, N-Channel MOSFET, SOT-23"
+			(at 284.48 200.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "38d55c82-5549-5c27-a59d-7ea7066e3921")
+		)
+		(pin "2"
+			(uuid "f8c217eb-948b-5d37-8ff8-f9625749053f")
+		)
+		(pin "3"
+			(uuid "f545be90-5884-5273-b7e4-311cf744ad9a")
+		)
+		(instances
+			(project "SIRFA_MB"
+				(path "/d8a1e6bb-900b-467b-b9ac-6892da177175/997682cd-7428-42fa-b83a-42f4abf52d01/cbc87b61-924f-555c-85ce-8985230f58cf"
+					(reference "Q3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_Small_US")
+		(at 287.02 187.96 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "5e74f5e1-ec6b-59f1-95ce-dfd96d84bbe0")
+		(property "Reference" "R94"
+			(at 289.179 186.944 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100k"
+			(at 289.179 188.976 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric_Pad0.72x0.64mm_HandSolder"
+			(at 287.02 187.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 287.02 187.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor, small US symbol"
+			(at 287.02 187.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "56a92333-d648-5442-a200-ad8ff0c74fcb")
+		)
+		(pin "2"
+			(uuid "3e2b926d-af81-55e6-8c5d-7e918cdcf6ff")
+		)
+		(instances
+			(project "SIRFA_MB"
+				(path "/d8a1e6bb-900b-467b-b9ac-6892da177175/997682cd-7428-42fa-b83a-42f4abf52d01/cbc87b61-924f-555c-85ce-8985230f58cf"
+					(reference "R94")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GNDREF")
+		(at 287.02 205.74 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "40682b2c-22cc-5b40-adf1-f9ed1802e23b")
+		(property "Reference" "#PWR0264"
+			(at 287.02 201.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 287.02 210.058 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 287.02 205.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 287.02 205.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GNDREF\" , reference supply ground"
+			(at 287.02 205.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ec731c84-ad01-59f6-966b-d4c14b774ab4")
+		)
+		(instances
+			(project "SIRFA_MB"
+				(path "/d8a1e6bb-900b-467b-b9ac-6892da177175/997682cd-7428-42fa-b83a-42f4abf52d01/cbc87b61-924f-555c-85ce-8985230f58cf"
+					(reference "#PWR0264")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 274.32 200.66) (xy 279.4 200.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "134748f2-4162-5ea1-8092-7c8853acf308")
+	)
+	(label "JACK_DET"
+		(at 274.32 200.66 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "de1007a8-c073-5f18-8bd3-ff6c7a90016e")
+	)
+	(wire
+		(pts
+			(xy 287.02 195.58) (xy 287.02 193.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "efb0a42e-f1a3-56fb-8c6c-f1e5b70d6a34")
+	)
+	(wire
+		(pts
+			(xy 287.02 193.04) (xy 287.02 190.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f0daeb11-a491-5780-acb7-07d36c700cf3")
+	)
+	(wire
+		(pts
+			(xy 287.02 193.04) (xy 297.18 193.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3582657f-7b2e-5899-a071-d4f824baa9f4")
+	)
+	(junction
+		(at 287.02 193.04)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a2b0a8e5-e4b0-5cb7-9a9c-f6d199016b76")
+	)
+	(hierarchical_label "JACK_DET_N"
+		(shape output)
+		(at 297.18 193.04 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "aabdcda9-7df0-5900-96fb-7c90264f63ef")
+	)
+	(wire
+		(pts
+			(xy 287.02 185.42) (xy 287.02 182.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "66079859-321b-5473-919e-e75d9be11b27")
+	)
+	(wire
+		(pts
+			(xy 287.02 182.88) (xy 292.1 182.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5776cec9-edc9-5bdc-b643-9ead79aabb06")
+	)
+	(hierarchical_label "VDD_3V3"
+		(shape input)
+		(at 292.1 182.88 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "917db34b-c636-5e8b-9fae-f2f8b33a4ed9")
 	)
 	(wire
 		(pts
