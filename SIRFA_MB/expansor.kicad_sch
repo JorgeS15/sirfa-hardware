@@ -1007,7 +1007,7 @@
 			(embedded_fonts no)
 		)
 	)
-	(text "All pins start as inputs: 10 kohm pull-downs keep every EN low (regulators on this board, detectors on the RF board).\nThe PG outputs of the regulators are open-drain: pull-ups here.\nLT3045 (LDO2, LDO4, LDO5, LDO6): PG does not work in shutdown, so its pull-up goes to the EN line of the same regulator\n(datasheet rev. D, p. 20) and PG reads low while the regulator is off."
+	(text "All pins start as inputs: 10 kohm pull-downs keep every EN low (regulators on this board, detectors on the RF board).\nThe PG outputs of the regulators are open-drain: pull-ups here.\nLT3045 (LDO2, LDO4, LDO5, LDO6): PG does not work in shutdown, so its pull-up goes to the EN line of the same regulator\n(datasheet rev. D, p. 20) and PG reads low while the regulator is off.\nLT3041 (LDO1): same connection; its datasheet (rev. A, p. 7 and 25) does not describe PG in shutdown."
 		(exclude_from_sim no)
 		(at 58.42 129.54 0)
 		(effects
@@ -1031,32 +1031,6 @@
 		)
 		(uuid "f6deb19f-3d27-5a4f-af58-f06c203525e2")
 	)
-	(junction
-		(at 198.12 71.12)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "ff81ae26-2e2f-5003-a6eb-383779781de8")
-	)
-	(wire
-		(pts
-			(xy 177.8 86.36) (xy 177.8 71.12)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c64ba2e4-2d83-5f64-803f-2d81fc539528")
-	)
-	(wire
-		(pts
-			(xy 177.8 71.12) (xy 198.12 71.12)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "397aa83c-9e49-5bb0-add5-9416efbccc6f")
-	)
 	(wire
 		(pts
 			(xy 198.12 71.12) (xy 198.12 86.36)
@@ -1076,6 +1050,26 @@
 			(type default)
 		)
 		(uuid "8d71c7ec-b703-5b7a-9d10-ec19b72748c1")
+	)
+	(label "LDO1_EN"
+		(at 177.8 83.82 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "9072ffa4-c7b1-59dc-b810-07d4d3ea701f")
+	)
+	(wire
+		(pts
+			(xy 177.8 83.82) (xy 177.8 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9bb975ab-22de-5f20-866d-122f63b58e02")
 	)
 	(label "LDO2_EN"
 		(at 187.96 83.82 90)
