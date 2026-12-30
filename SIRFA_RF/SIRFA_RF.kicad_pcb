@@ -10,7 +10,7 @@
 	(title_block
 		(title "System of Interrogation via RF for Authentication")
 		(date "2026-12-30")
-		(rev "0.30")
+		(rev "0.31")
 		(company "University of Leiria e Oeste - School of Technology and Management")
 		(comment 1 "BSc in Electrical and Computer Engineering")
 		(comment 2 "Jorge Santos")
@@ -1604,7 +1604,7 @@
 				)
 			)
 		)
-		(property "Value" "1pF"
+		(property "Value" "1.5pF"
 			(at 0 1.16 270)
 			(layer "F.Fab")
 			(uuid "668d5658-d900-497c-8402-a3888dda5a16")
@@ -17376,7 +17376,7 @@
 				)
 			)
 		)
-		(property "Value" "1pF"
+		(property "Value" "1.5pF"
 			(at 0 1.16 270)
 			(layer "F.Fab")
 			(uuid "bdcd9559-3d38-4f1f-b5b9-7ea0532a197b")
@@ -26091,7 +26091,7 @@
 				)
 			)
 		)
-		(property "Value" "4.7pF"
+		(property "Value" "10pF"
 			(at 0 1.16 180)
 			(layer "F.Fab")
 			(uuid "b29a9390-3a57-4e8e-81d0-c8192c93498e")
@@ -46355,7 +46355,7 @@
 				)
 			)
 		)
-		(property "Value" "1pF"
+		(property "Value" "1.5pF"
 			(at 0 1.16 0)
 			(layer "F.Fab")
 			(uuid "33a2cfb3-ad5c-454c-b16c-0e608794b875")
@@ -49298,7 +49298,7 @@
 				)
 			)
 		)
-		(property "Value" "1pF"
+		(property "Value" "1.5pF"
 			(at 0 1.16 5.68434e-14)
 			(layer "F.Fab")
 			(uuid "0fd538d4-8152-4618-8fd5-5ec37a8912ad")
@@ -49459,7 +49459,7 @@
 				)
 			)
 		)
-		(property "Value" "4.7pF"
+		(property "Value" "10pF"
 			(at 0 1.16 180)
 			(layer "F.Fab")
 			(uuid "1b602479-d362-4fb5-9bff-139e3d086c22")
