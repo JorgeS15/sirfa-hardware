@@ -6,7 +6,7 @@ O **SIRFA** (*Sistema de Interrogação por Radiofrequência para Autenticação
 
 Este repositório contém os esquemas e as PCB do leitor, desenhados em KiCad.
 
-**[Ver as placas em 3D](https://jorges15.github.io/sirfa-hardware/)**: placa RF, placa-mãe e ecrã, em conjunto ou uma de cada vez.
+**[Ver as placas em 3D](https://jorges15.github.io/sirfa-hardware/)**: placa RF na sua base de alumínio, placa-mãe e ecrã, em conjunto ou uma de cada vez.
 
 ## Sobre o projeto
 

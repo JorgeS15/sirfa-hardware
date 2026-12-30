@@ -6,7 +6,7 @@
 
 This repository holds the schematics and the PCBs of the reader, designed in KiCad.
 
-**[See the boards in 3D](https://jorges15.github.io/sirfa-hardware/)**: RF board, motherboard and display, together or one at a time.
+**[See the boards in 3D](https://jorges15.github.io/sirfa-hardware/)**: RF board on its aluminium base, motherboard and display, together or one at a time.
 
 ## About the project
 

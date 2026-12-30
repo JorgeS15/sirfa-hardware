@@ -2,15 +2,16 @@
 
 `docs/` is the page published at <https://jorges15.github.io/sirfa-hardware/>. It has no dependencies: `viewer.js` draws `scene.bin.gz` with WebGL2.
 
-The model is not in the repository. When a board, a library or the page changes on `main`, the workflow `.github/workflows/pages.yml` exports both boards with KiCad 10, builds the model and publishes the page. If a step fails, the page that is online stays as it was. On a pull request the same steps run without publishing.
+The model is not in the repository. When a board, a library or the page changes on `main`, the workflow `.github/workflows/pages.yml` exports both boards with KiCad 10, makes the aluminium base from the RF board, builds the model and publishes the page. If a step fails, the page that is online stays as it was. On a pull request the same steps run without publishing.
 
 `docs/site.css` is the common look of the SIRFA pages, copied by the simulator (`sirfa-firmware`).
 
-To build it on the PC, with KiCad 10 and Node.js 18 or later (in Git Bash on Windows):
+To build it on the PC, with KiCad 10, Node.js 18 or later and Python with `cadquery` and `shapely` (in Git Bash on Windows):
 
 ```
 tools/viewer3d/export.sh export
-node tools/viewer3d/build.mjs export/SIRFA_RF.glb export/SIRFA_MB.glb tools/viewer3d/waveshare_4.3inch.stp
+python mechanical/rf_base/rf_base.py --stl export/SIRFA_RF_base.stl
+node tools/viewer3d/build.mjs export/SIRFA_RF.glb export/SIRFA_MB.glb tools/viewer3d/waveshare_4.3inch.stp export/SIRFA_RF_base.stl
 python -m http.server -d docs
 ```
 
@@ -21,6 +22,7 @@ What the build does:
 - Keeps only the outer copper faces, the ones that can be seen, and draws the via rings with 12 segments.
 - Puts the motherboard where its sockets touch the plastic of the RF board headers, measured on the connector models. J10 and J14 (SMD) end up 0.27 mm apart in this position.
 - Puts the display on J4, with its header fully inserted.
+- Puts the aluminium base against the bottom of the RF board.
 - Lists on the page the parts that have no 3D model. They are not drawn.
 
 The build stops if J4 is turned, and the script assumes boards of 100 x 100 mm.

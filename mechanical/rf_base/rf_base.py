@@ -23,7 +23,7 @@ HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent.parent
 
 # ---- Values to choose (mm) --------------------------------------------------------------
-THICKNESS = 6.0        # total thickness of the base
+THICKNESS = 5.0        # total thickness of the base: leaves 1.5 mm under the deep pockets
 DEEP = 3.5             # pockets of the header pins and SMA legs
 SHALLOW = 2.0          # pockets of the capacitors, tracks and vias on the bottom layer
 CLEARANCE = 1.0        # from the edge of a pocket to the copper or part inside it
@@ -126,6 +126,9 @@ class Board:
             return Polygon([place(xa, ya), place(xb, ya), place(xb, yb), place(xa, yb)])
 
         if fp[1].startswith("MountingHole"):
+            drill = numbers(first(every(fp, "pad")[0], "drill"))[0]
+            if abs(drill - 3.2) > 0.01:
+                raise SystemExit(f"{ref}: hole of {drill} mm, but the base only has {THREAD} threads")
             self.holes[ref] = place(0, 0)
             return
         if EDGE_LAUNCH in fp[1]:
@@ -319,6 +322,7 @@ def main():
     args = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     args.add_argument("--pcb", default=ROOT / "SIRFA_RF/SIRFA_RF.kicad_pcb")
     args.add_argument("--out", default=HERE, type=Path)
+    args.add_argument("--stl", type=Path, help="write only this STL file, for the 3D viewer")
     args = args.parse_args()
     board = Board(args.pcb)
     plan = layout(board)
@@ -328,8 +332,12 @@ def main():
     print("\n".join(lines))
     if not good:
         raise SystemExit("The base does not fit the board: nothing was exported")
-    cq.exporters.export(solid, str(args.out / "SIRFA_RF_base.step"))
-    print("Exported SIRFA_RF_base.step")
+    if args.stl:
+        cq.exporters.export(solid, str(args.stl), tolerance=0.01, angularTolerance=0.15, opt={"ascii": False})
+        print(f"Exported {args.stl.name}")
+    else:
+        cq.exporters.export(solid, str(args.out / "SIRFA_RF_base.step"))
+        print("Exported SIRFA_RF_base.step")
 
 
 if __name__ == "__main__":

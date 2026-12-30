@@ -3,7 +3,7 @@ const TEXT = {
   en: {
     boards: 'Boards in 3D', simulator: 'Simulator', budget: 'RF budget', title: 'SIRFA reader boards', loading: 'Loading the 3D model…',
     help: 'Drag to rotate, scroll or pinch to zoom, right-drag or use two fingers to move. Click a part to identify it.',
-    show: 'Show', full: 'Full assembly', nodisplay: 'Without display', mb: 'Motherboard', rf: 'RF board', layers: 'Layers', display: 'Display', parts: 'Components',
+    show: 'Show', full: 'Full assembly', nodisplay: 'Without display', mb: 'Motherboard', rf: 'RF board', onbase: 'RF board on its base', base: 'Aluminium base', layers: 'Layers', display: 'Display', parts: 'Components',
     gap: 'Separate the boards', view: 'View', iso: 'Perspective', side: 'Side', top: 'Top', bottom: 'Bottom', files: 'Schematics and PCB files on GitHub',
     canvas: '3D view of the boards. Drag or use the arrow keys to rotate, plus and minus to zoom.',
     source: (s) => `Made from the KiCad files of commit ${s.commit} (${s.date}).`,
@@ -13,7 +13,7 @@ const TEXT = {
   pt: {
     boards: 'Placas em 3D', simulator: 'Simulador', budget: 'Balanço RF', title: 'Placas do leitor SIRFA', loading: 'A carregar o modelo 3D…',
     help: 'Arrasta para rodar, usa a roda ou dois dedos para ampliar, e o botão direito ou dois dedos para mover. Clica numa peça para a identificar.',
-    show: 'Mostrar', full: 'Conjunto completo', nodisplay: 'Sem display', mb: 'Placa-mãe', rf: 'Placa RF', layers: 'Camadas', display: 'Display', parts: 'Componentes',
+    show: 'Mostrar', full: 'Conjunto completo', nodisplay: 'Sem display', mb: 'Placa-mãe', rf: 'Placa RF', onbase: 'Placa RF na base', base: 'Base de alumínio', layers: 'Camadas', display: 'Display', parts: 'Componentes',
     gap: 'Afastar as placas', view: 'Vista', iso: 'Perspetiva', side: 'Lado', top: 'Cima', bottom: 'Baixo', files: 'Esquemas e PCB no GitHub',
     canvas: 'Vista 3D das placas. Arrasta ou usa as setas para rodar, mais e menos para ampliar.',
     source: (s) => `Feito a partir dos ficheiros KiCad do commit ${s.commit} (${s.date}).`,

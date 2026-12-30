@@ -1,9 +1,9 @@
 // Builds docs/scene.bin.gz, the model shown by docs/index.html.
 //
-//   node build.mjs <SIRFA_RF.glb> <SIRFA_MB.glb> <display 1.stp>
+//   node build.mjs <SIRFA_RF.glb> <SIRFA_MB.glb> <display 1.stp> <SIRFA_RF_base.stl>
 //
 // The two GLB files come from kicad-cli (see README.md in this folder). The display is the
-// Waveshare 3D drawing. The only positions set here are the ones of the display on J4; the
+// Waveshare 3D drawing and the base comes from mechanical/rf_base/rf_base.py. The only positions set here are the ones of the display on J4; the
 // distances between boards are measured on the connector bodies of the models.
 import fs from 'node:fs';
 import path from 'node:path';
@@ -13,8 +13,8 @@ import { fileURLToPath } from 'node:url';
 import { readStep } from './step.mjs';
 
 const here = path.dirname(fileURLToPath(import.meta.url)), repo = path.join(here, '..', '..');
-const [rfFile, mbFile, stepFile] = process.argv.slice(2);
-if (!stepFile) { console.error('usage: node build.mjs SIRFA_RF.glb SIRFA_MB.glb display.stp'); process.exit(1); }
+const [rfFile, mbFile, stepFile, baseFile] = process.argv.slice(2);
+if (!baseFile) { console.error('usage: node build.mjs SIRFA_RF.glb SIRFA_MB.glb display.stp SIRFA_RF_base.stl'); process.exit(1); }
 
 const HALF = 50;          // both boards are 100 x 100 mm; the export origin is their top left corner
 const COPPER = [214, 164, 62, 200], PAD = [205, 190, 150, 170], MASK = [20, 51, 36, 0], SILK = [240, 240, 236, 0], CORE = [170, 168, 128, 0];
@@ -206,6 +206,17 @@ readStep(fs.readFileSync(stepFile, 'latin1')).forEach((tris, solid) => {
 });
 lcd.write();
 console.log(`motherboard at ${mbZ.toFixed(2)} mm, display at ${dz.toFixed(2)} mm, x ${dx.toFixed(2)}, y ${dy.toFixed(2)}`);
+
+// ---------- aluminium base ----------
+// Its top face (z = 0 in the STL) touches the solder mask of the bottom of the RF board.
+const under = Math.min(...rf.filter((m) => m.name === 'SIRFA_RF_soldermask').map((m) => { let lo = 1e9; for (let k = 2; k < m.pos.length; k += 3) lo = Math.min(lo, m.pos[k]); return lo; }));
+if (!Number.isFinite(under)) throw new Error('the RF board has no solder mask in the export');
+const base = new Part('base', 'board'), stl = fs.readFileSync(baseFile), baseId = components.push({ ref: 'RF base', value: 'Aluminium', group: 'base' });
+for (let k = 0, at = 84; k < stl.readUInt32LE(80); k++, at += 50) {
+  const v = (q) => [0, 4, 8].map((o) => stl.readFloatLE(at + q * 12 + o));
+  base.tri([1, 2, 3].map((q) => { const [x, y, z] = v(q); return [x - HALF, y - HALF, z + under]; }), v(0), [196, 200, 206, 120], baseId);
+}
+base.write();
 
 const git = (...a) => execFileSync('git', ['-C', repo, ...a], { encoding: 'utf8' }).trim();
 const src = ['SIRFA_RF/SIRFA_RF.kicad_pcb', 'SIRFA_MB/SIRFA_MB.kicad_pcb'];
