@@ -7,7 +7,7 @@
 	(title_block
 		(title "System of Interrogation via RF for Authentication")
 		(date "2026-12-30")
-		(rev "0.32")
+		(rev "0.33")
 		(company "University of Leiria e Oeste - School of Technology and Management")
 		(comment 1 "BSc in Electrical and Computer Engineering")
 		(comment 2 "Jorge Santos")
@@ -11154,7 +11154,7 @@
 		)
 		(uuid "35f3bc03-db81-4cd4-bf73-36cf41095dbb")
 	)
-	(hierarchical_label "CS"
+	(hierarchical_label "!CS"
 		(shape input)
 		(at 82.55 78.74 180)
 		(effects
