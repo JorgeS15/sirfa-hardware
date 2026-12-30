@@ -6,8 +6,8 @@
 	(paper "A4")
 	(title_block
 		(title "System of Interrogation via RF for Authentication")
-		(date "2026-12-24")
-		(rev "0.8")
+		(date "2026-12-30")
+		(rev "0.9")
 		(company "University of Leiria e Oeste - School of Technology and Management")
 		(comment 1 "BSc in Electrical and Computer Engineering")
 		(comment 2 "Jorge Santos")
@@ -279,6 +279,166 @@
 			(justify left top)
 		)
 		(uuid "7bb33944-110b-5fc2-86b2-c51c3e0c4d73")
+	)
+	(symbol
+		(lib_id "power:VBUS")
+		(at 43.18 114.3 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "673dc229-0177-5bff-ba18-3b0a6135ecfe")
+		(property "Reference" "#PWR0267"
+			(at 43.18 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3V3_D"
+			(at 43.18 109.728 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 43.18 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 43.18 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"VBUS\\"
+			(at 43.18 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "4fca5212-6991-50de-bb52-1aa9ae985e12")
+		)
+		(instances
+			(project "SIRFA_MB"
+				(path "/d8a1e6bb-900b-467b-b9ac-6892da177175/997682cd-7428-42fa-b83a-42f4abf52d01"
+					(reference "#PWR0267")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 43.18 114.3) (xy 43.18 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "261bfda2-54a4-5f6e-8479-36f15bb26a13")
+	)
+	(wire
+		(pts
+			(xy 43.18 116.84) (xy 60.96 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "80c3e0d7-8812-5729-b081-ba9c88d8c62f")
+	)
+	(wire
+		(pts
+			(xy 208.28 129.54) (xy 212.09 129.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "afb7e203-c4ae-53fe-8a2e-c6f9b3f4ce67")
+	)
+	(hierarchical_label "PWR_OFF"
+		(shape output)
+		(at 212.09 129.54 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "2d424142-e8ba-5a27-83e1-d83d5ca55147")
+	)
+	(wire
+		(pts
+			(xy 165.1 129.54) (xy 161.29 129.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "626c63f1-ab09-55c8-94be-ceb8da5fd180")
+	)
+	(hierarchical_label "PWR_HOLD"
+		(shape input)
+		(at 161.29 129.54 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "1267d780-06e1-54bf-a728-3523a5bfadf5")
+	)
+	(wire
+		(pts
+			(xy 106.68 116.84) (xy 110.49 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0b3d3422-b924-5c8c-832b-f605c57ccbea")
+	)
+	(hierarchical_label "JACK_DET_N"
+		(shape output)
+		(at 110.49 116.84 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "5f5b1cbf-5869-5027-97ec-24b857b30748")
 	)
 	(wire
 		(pts
@@ -1857,6 +2017,26 @@
 				(justify right)
 			)
 		)
+		(pin "PWR_HOLD" input
+			(at 165.1 129.54 180)
+			(uuid "913fff57-967d-5dc3-aab7-c7c305ffc152")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "PWR_OFF" output
+			(at 208.28 129.54 0)
+			(uuid "8e091581-9fa9-5e1c-bbc1-b3fdb9438bc0")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
 		(instances
 			(project "SIRFA_MB"
 				(path "/d8a1e6bb-900b-467b-b9ac-6892da177175/997682cd-7428-42fa-b83a-42f4abf52d01"
@@ -2289,6 +2469,26 @@
 					(size 1.27 1.27)
 				)
 				(justify right)
+			)
+		)
+		(pin "JACK_DET_N" output
+			(at 106.68 116.84 0)
+			(uuid "a260ead8-3adc-50a9-a555-6a9f18b5c327")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "VDD_3V3" input
+			(at 60.96 116.84 180)
+			(uuid "5a0e84f8-ae44-565c-87a6-d1e131effc5f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
 			)
 		)
 		(instances

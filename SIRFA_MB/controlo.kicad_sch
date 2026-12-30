@@ -6,8 +6,8 @@
 	(paper "A4")
 	(title_block
 		(title "System of Interrogation via RF for Authentication")
-		(date "2026-12-24")
-		(rev "0.8")
+		(date "2026-12-30")
+		(rev "0.9")
 		(company "University of Leiria e Oeste - School of Technology and Management")
 		(comment 1 "BSc in Electrical and Computer Engineering")
 		(comment 2 "Jorge Santos")
@@ -164,6 +164,48 @@
 			(justify left top)
 		)
 		(uuid "75573584-b613-5b0a-b0e4-080dd4608ce4")
+	)
+	(wire
+		(pts
+			(xy 93.98 139.7) (xy 96.52 139.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "546439ca-cbe3-5a54-9c17-14cb9c1f31f6")
+	)
+	(hierarchical_label "PWR_OFF"
+		(shape input)
+		(at 96.52 139.7 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "c9493878-59b2-52c7-8976-6c45deb69474")
+	)
+	(wire
+		(pts
+			(xy 93.98 137.16) (xy 96.52 137.16)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2765967e-66d4-56e4-96de-070c64696418")
+	)
+	(hierarchical_label "PWR_HOLD"
+		(shape output)
+		(at 96.52 137.16 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "126aca6c-ac80-5e0f-b339-aa005888e582")
 	)
 	(wire
 		(pts
@@ -1979,7 +2021,7 @@
 		)
 		(uuid "acec12a5-8424-5136-9762-7800687f6d30")
 	)
-	(hierarchical_label "JACK_DET"
+	(hierarchical_label "JACK_DET_N"
 		(shape input)
 		(at 96.52 106.68 0)
 		(effects
@@ -3632,7 +3674,7 @@
 				(justify right)
 			)
 		)
-		(pin "JACK_DET" input
+		(pin "JACK_DET_N" input
 			(at 93.98 106.68 0)
 			(uuid "6f6394f9-5e69-5b25-83fe-5503b01b5612")
 			(effects
@@ -3735,6 +3777,26 @@
 		(pin "VDD_3V3" input
 			(at 72.39 25.4 90)
 			(uuid "d7b7ae74-bc03-57a3-bc07-95ca67251ec8")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "PWR_HOLD" output
+			(at 93.98 137.16 0)
+			(uuid "a66d01e1-ac89-59f6-8338-8ba7c5045f96")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "PWR_OFF" input
+			(at 93.98 139.7 0)
+			(uuid "bc5e6f7b-771b-5275-b3f7-d2feee91c2f7")
 			(effects
 				(font
 					(size 1.27 1.27)

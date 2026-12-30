@@ -6,8 +6,8 @@
 	(paper "A3")
 	(title_block
 		(title "System of Interrogation via RF for Authentication")
-		(date "2026-12-24")
-		(rev "0.8")
+		(date "2026-12-30")
+		(rev "0.9")
 		(company "University of Leiria e Oeste - School of Technology and Management")
 		(comment 1 "BSc in Electrical and Computer Engineering")
 		(comment 2 "Jorge Santos")
@@ -5645,6 +5645,18 @@
 		)
 		(uuid "75b3fb55-236e-5fc0-a6f4-af4b28900c3d")
 	)
+	(text "FILT_SEL to the ADRF5019 (datasheet rev. 0, p. 10).\nR95 limits the current into the control pin while VDD is off.\nR96 selects the bypass path while the MCU does not drive the pin;\nit is on the MCU side, so the high level stays at 3.3 V."
+		(exclude_from_sim no)
+		(at 304.8 213.36 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 0 0 255 1)
+			)
+			(justify left top)
+		)
+		(uuid "23114502-839d-5df9-b452-109c10ceb1af")
+	)
 	(text "Detector outputs: anti-aliasing filters close to the ADC pins"
 		(exclude_from_sim no)
 		(at 304.8 114.3 0)
@@ -6166,10 +6178,6 @@
 		(uuid "1ecf7461-e8c5-540e-b3bd-c9ac6180e3f9")
 	)
 	(no_connect
-		(at 254 81.28)
-		(uuid "27c8bb7a-4a13-598e-a1f2-7b3afdfbb486")
-	)
-	(no_connect
 		(at 167.64 124.46)
 		(uuid "2d0654ee-6beb-5617-857c-151c230adb8c")
 	)
@@ -6184,10 +6192,6 @@
 	(no_connect
 		(at 254 78.74)
 		(uuid "60f30990-a30d-5575-95e6-7741a271d5b7")
-	)
-	(no_connect
-		(at 254 165.1)
-		(uuid "6d0bb343-86b5-5944-92ab-5dac93ccca9a")
 	)
 	(no_connect
 		(at 254 121.92)
@@ -6232,6 +6236,372 @@
 	(no_connect
 		(at 254 134.62)
 		(uuid "f1db17d8-c365-5be1-a545-a4502ded2c83")
+	)
+	(symbol
+		(lib_id "Device:R_Small_US")
+		(at 330.2 228.6 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "05dc6d91-2927-533c-b7a3-85c6dbe9f9d6")
+		(property "Reference" "R95"
+			(at 330.2 224.282 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "1k"
+			(at 330.2 226.441 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric_Pad0.72x0.64mm_HandSolder"
+			(at 330.2 228.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 330.2 228.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor, small US symbol"
+			(at 330.2 228.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "85928ff2-f7f5-509d-b433-27647409f0d3")
+		)
+		(pin "2"
+			(uuid "21ac16f2-0b88-50aa-8ce5-092759df51ec")
+		)
+		(instances
+			(project "SIRFA_MB"
+				(path "/d8a1e6bb-900b-467b-b9ac-6892da177175/9c8319d1-bae5-429a-9006-0daab81fcd27/bf083f6b-8755-46d7-8fcb-0f22b2710012"
+					(reference "R95")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_Small_US")
+		(at 320.04 233.68 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "4b68f5d1-65be-57e4-b643-453ba25e0462")
+		(property "Reference" "R96"
+			(at 322.199 232.664 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10k"
+			(at 322.199 234.696 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric_Pad0.72x0.64mm_HandSolder"
+			(at 320.04 233.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 320.04 233.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor, small US symbol"
+			(at 320.04 233.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "440c31be-6486-59cf-a653-c96abcf487a9")
+		)
+		(pin "2"
+			(uuid "ce2c231e-4c46-51b6-9042-d25d33304c61")
+		)
+		(instances
+			(project "SIRFA_MB"
+				(path "/d8a1e6bb-900b-467b-b9ac-6892da177175/9c8319d1-bae5-429a-9006-0daab81fcd27/bf083f6b-8755-46d7-8fcb-0f22b2710012"
+					(reference "R96")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GNDREF")
+		(at 320.04 236.22 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "116c2c5c-71f1-5ceb-915d-73d89e98fce7")
+		(property "Reference" "#PWR0268"
+			(at 320.04 232.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 320.04 240.538 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 320.04 236.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 320.04 236.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GNDREF\" , reference supply ground"
+			(at 320.04 236.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "aa59e6d9-51cf-5637-b227-0743c28d7f87")
+		)
+		(instances
+			(project "SIRFA_MB"
+				(path "/d8a1e6bb-900b-467b-b9ac-6892da177175/9c8319d1-bae5-429a-9006-0daab81fcd27/bf083f6b-8755-46d7-8fcb-0f22b2710012"
+					(reference "#PWR0268")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 307.34 228.6) (xy 320.04 228.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ad818842-fd4a-59e9-b971-8df147a77ee6")
+	)
+	(wire
+		(pts
+			(xy 320.04 228.6) (xy 327.66 228.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ce5b6ab8-2b47-55ad-9c7e-1235fcb67273")
+	)
+	(label "FILT_SEL_R"
+		(at 307.34 228.6 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "c4773229-bf1a-5671-8f37-b52210f33379")
+	)
+	(junction
+		(at 320.04 228.6)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "2c62fb60-0092-5013-bbb8-e21e614b3218")
+	)
+	(wire
+		(pts
+			(xy 320.04 228.6) (xy 320.04 231.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "516773a6-29c5-5eb7-8740-a240e8f5174d")
+	)
+	(wire
+		(pts
+			(xy 332.74 228.6) (xy 340.36 228.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6dcb58d0-4c4f-5ac1-8e01-7df9eedb43fd")
+	)
+	(hierarchical_label "FILT_SEL"
+		(shape output)
+		(at 340.36 228.6 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "65998121-27ba-505a-be18-ffc4de5d6f5d")
+	)
+	(wire
+		(pts
+			(xy 254 220.98) (xy 273.05 220.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6a46b937-4b51-5182-b357-2d8220c1c7a7")
+	)
+	(label "FILT_SEL_R"
+		(at 273.05 220.98 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "7fe94265-7422-5b0b-bc20-a99e5f3e24b2")
+	)
+	(wire
+		(pts
+			(xy 254 165.1) (xy 259.08 165.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "688d4745-3cd2-5b89-87a7-8f30409dea0f")
+	)
+	(hierarchical_label "PWR_HOLD"
+		(shape output)
+		(at 259.08 165.1 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "2bce87f3-7af5-545f-a3e1-22ba5baf13a3")
+	)
+	(wire
+		(pts
+			(xy 254 81.28) (xy 259.08 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e094af7d-5453-5229-9e4d-cd9b0a36332f")
+	)
+	(hierarchical_label "PWR_OFF"
+		(shape input)
+		(at 259.08 81.28 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "7e9472e3-c9d0-565d-a993-d9d2104957dd")
 	)
 	(wire
 		(pts
@@ -8835,16 +9205,6 @@
 	)
 	(wire
 		(pts
-			(xy 254 220.98) (xy 259.08 220.98)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d2886d0a-8e39-52a7-938c-bd264db571fc")
-	)
-	(wire
-		(pts
 			(xy 48.26 220.98) (xy 55.88 220.98)
 		)
 		(stroke
@@ -10204,7 +10564,7 @@
 		)
 		(uuid "8004932a-31a8-5b3f-8ad4-760ac2bd082d")
 	)
-	(hierarchical_label "JACK_DET"
+	(hierarchical_label "JACK_DET_N"
 		(shape input)
 		(at 259.08 203.2 0)
 		(effects
@@ -10236,17 +10596,6 @@
 			(justify right)
 		)
 		(uuid "8567aaf2-edaf-5125-98ac-6d3131ea1696")
-	)
-	(hierarchical_label "FILT_SEL"
-		(shape output)
-		(at 259.08 220.98 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "867a626a-34f8-5dc4-bf69-10053f278111")
 	)
 	(hierarchical_label "SYN_CS"
 		(shape output)
