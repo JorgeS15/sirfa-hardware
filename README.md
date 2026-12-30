@@ -28,6 +28,7 @@ It is divided into four repositories:
 | `SIRFA_RF/` | RF board: synthesizer, TX chain, RX chain and connectors to the motherboard |
 | `SIRFA_MB/` | Motherboard: power supply, low-noise regulators, control (MCU), peripherals and connectors to the RF board |
 | `libs/` | Libraries shared by the two boards: symbols (`SIRFA.kicad_sym`) and footprints (`SIRFA.pretty/`), and those of the motherboard (`SIRFA_MB.kicad_sym` and `SIRFA_MB.pretty/`) |
+| `mechanical/` | Mechanical parts: aluminium base of the RF board, generated from its PCB file |
 | `docs/` | 3D viewer of the boards, published on GitHub Pages |
 | `tools/viewer3d/` | Scripts that build the model of the 3D viewer |
 | `tools/checks/` | Summary of the KiCad checks (ERC and DRC), which run on GitHub when a board changes |
