@@ -12823,7 +12823,7 @@
 		(layer "F.Cu")
 		(uuid "4ffd5949-3698-4fd9-8631-82d4b3891eb4")
 		(at 192.110001 60.6 180)
-		(tags "AD8318SCPZ-EP-RL7 ")
+		(tags "AD8318ACPZ-REEL7 ")
 		(property "Reference" "U11"
 			(at 0 0 180)
 			(unlocked yes)
@@ -12837,7 +12837,7 @@
 				)
 			)
 		)
-		(property "Value" "AD8318SCPZ-EP-RL7"
+		(property "Value" "AD8318ACPZ-REEL7"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -40237,7 +40237,7 @@
 		(layer "F.Cu")
 		(uuid "e512f4e7-0460-48d5-93f8-1fce798b7077")
 		(at 181.310001 60.6 180)
-		(tags "AD8318SCPZ-EP-RL7 ")
+		(tags "AD8318ACPZ-REEL7 ")
 		(property "Reference" "U10"
 			(at 0 0 180)
 			(unlocked yes)
@@ -40251,7 +40251,7 @@
 				)
 			)
 		)
-		(property "Value" "AD8318SCPZ-EP-RL7"
+		(property "Value" "AD8318ACPZ-REEL7"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -42421,7 +42421,7 @@
 		(layer "F.Cu")
 		(uuid "eef19787-c942-4dc5-951d-969a66c194ad")
 		(at 112.495112 133.174999 -90)
-		(tags "AD8318SCPZ-EP-RL7 ")
+		(tags "AD8318ACPZ-REEL7 ")
 		(property "Reference" "U14"
 			(at 0 0 270)
 			(unlocked yes)
@@ -42435,7 +42435,7 @@
 				)
 			)
 		)
-		(property "Value" "AD8318SCPZ-EP-RL7"
+		(property "Value" "AD8318ACPZ-REEL7"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
