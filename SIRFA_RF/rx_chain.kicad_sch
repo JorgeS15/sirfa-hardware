@@ -7,7 +7,7 @@
 	(title_block
 		(title "System of Interrogation via RF for Authentication")
 		(date "2026-12-31")
-		(rev "0.36")
+		(rev "0.37")
 		(company "University of Leiria e Oeste - School of Technology and Management")
 		(comment 1 "BSc in Electrical and Computer Engineering")
 		(comment 2 "Jorge Santos")
@@ -1740,7 +1740,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Connector_Coaxial:SMA_Amphenol_132289_EdgeMount"
+		(property "Footprint" "SIRFA:JZW_Clamp_EdgeLaunch_2.92mm_SMA"
 			(at 251.46 106.68 0)
 			(hide yes)
 			(show_name no)
