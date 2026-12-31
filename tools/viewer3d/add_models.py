@@ -6,7 +6,8 @@ import sys
 from pathlib import Path
 
 SHAPES = Path(__file__).resolve().parents[2] / "libs" / "SIRFA.3dshapes"
-MODELS = {  # footprint -> model made by libs/SIRFA.3dshapes/make_models.py
+KICAD = "${KICAD10_3DMODEL_DIR}/"
+MODELS = {  # footprint -> model made by libs/SIRFA.3dshapes/make_models.py, or one of KiCad
     "Connector_BarrelJack:BarrelJack_Wuerth_6941xx301002": "BarrelJack_Wuerth_694106301002",
     "Inductor_SMD:L_Coilcraft_XxL4020": "L_Coilcraft_XFL4020",
     "SIRFA:Amphenol_TMB-E9F2-1L1-01_EdgeLaunch": "Amphenol_TMB-E9F2-1L1-01",
@@ -14,6 +15,9 @@ MODELS = {  # footprint -> model made by libs/SIRFA.3dshapes/make_models.py
     "SIRFA_MB:Maxim_FC2QFN-24_3x3mm_P0.4mm_F243A3F": "FC2QFN-24_Maxim_F243A3F_3x3mm",
     "SIRFA_MB:Oscillator_SMD_Abracon_ATX-H11-4Pin_3.2x2.5mm": "Oscillator_Abracon_ATX-H11",
     "SIRFA_MB:Texas_RPW0010A_VQFN-HR-10_2x2mm": "VQFN-HR-10_TI_RPW_2x2mm",
+    # Changed copy of a KiCad footprint: the model keeps the name of the original.
+    "SIRFA_MB:USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal_HoleClearance":
+        KICAD + "Connector_USB.3dshapes/USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal",
     "SIRFA_MB:VSON-14-1EP_3x4mm_P0.5mm_DSJ": "VSON-14_TI_DSJ_3x4mm",
 }
 START, END = "\n\t(footprint ", "\n\t)"
@@ -26,8 +30,9 @@ for part in rest:
     if name:
         body, end, after = part.partition(END)
         body = re.sub(r"\n\t\t\(model .*?\n\t\t\)", "", body, flags=re.S)
+        file = name if name.startswith(KICAD) else (SHAPES / name).as_posix()
         zero, one = "(xyz 0 0 0)", "(xyz 1 1 1)"
-        part = (f'{body}\n\t\t(model "{(SHAPES / name).as_posix()}.step"\n\t\t\t(offset {zero})'
+        part = (f'{body}\n\t\t(model "{file}.step"\n\t\t\t(offset {zero})'
                 f'\n\t\t\t(scale {one})\n\t\t\t(rotate {zero})\n\t\t){end}{after}')
         print("model added:", re.search(r'"Reference" "([^"]*)"', body)[1], name)
     out.append(part)
