@@ -2,7 +2,8 @@
 """Aluminium base of the RF board, generated from the PCB files.
 
 A tray: the RF board lies on the floor and the walls go up to the bottom face of the motherboard,
-which is as large as the tray, rests on the walls and closes the box. The outline, the threaded holes, the pockets and the openings of the
+which rests on the walls and closes the box. A rim outside the motherboard makes the base flush with
+the printed cover. The outline, the threaded holes, the pockets and the openings of the
 connectors come from the PCB files, so the part is rebuilt by running this script again after a change to the board:
 
     pip install cadquery shapely
@@ -306,7 +307,10 @@ class Walls:
         self.outer = board.outline.buffer(out, join_style=2)
         self.threads = [strip(board, *clamp, BARREL, 0, out) for clamp in board.clamps]
         slots = [strip(board, *clamp, BARREL + 2 * FIT, 0, out + 5) for clamp in board.clamps]
-        slots += [strip(board, *clamp, NUT, inner, out + 5) for clamp in board.clamps]
+        # Joined where the metal between two connectors would be thin, with corners for the cutter.
+        nuts = unary_union([strip(board, *clamp, NUT, inner, out + 9) for clamp in board.clamps])
+        nuts = nuts.buffer(RIM, join_style=2).buffer(-RIM, join_style=2)
+        slots.append(nuts.buffer(-WALL_RADIUS).buffer(WALL_RADIUS))
         cavity = board.outline.buffer(GAP, join_style=2)
 
         def cutter(area, radius):
@@ -316,7 +320,8 @@ class Walls:
         # The corners of the boards are square, so the cutter goes a little into each corner.
         x0, y0, x1, y1 = cavity.bounds
         reliefs = [Point(x, y).buffer(WALL_RADIUS) for x in (x0 + 0.5, x1 - 0.5) for y in (y0 + 0.5, y1 - 0.5)]
-        self.slots = unary_union(slots)     # they go on outside the part
+        # They go on outside the part, up to a straight line.
+        self.slots = unary_union(slots).intersection(self.outer.buffer(2, join_style=2))
         self.cavity = unary_union([cutter(cavity, WALL_RADIUS), *reliefs, self.slots]).intersection(self.outer)
         # Recesses in the top of the walls for what comes out below the motherboard.
         legs, self.screws, display = [], [], []
@@ -324,7 +329,8 @@ class Walls:
             fx, fy, *rot = numbers(first(fp, "at"))
             angle = math.radians(rot[0] if rot else 0)
             if next(p[2] for p in every(fp, "property") if p[1] == "Reference") == USB[0]:
-                usb = strip(board, "bottom", board.point(fx, fy)[0], USB[1], inner, out)
+                usb = strip(board, "bottom", board.point(fx, fy)[0], USB[1], inner, out + 9)
+                usb = usb.buffer(-WALL_RADIUS).buffer(WALL_RADIUS)
             if "MountingHole" in fp[1]:
                 hole = Point(board.point(fx, fy))
                 if LID_HOLE in fp[1]:
@@ -356,7 +362,16 @@ def cut(solid, area, top, bottom):
         tool = outline_of(poly.exterior).extrude(bottom - top)
         for ring in poly.interiors:
             tool = tool.cut(outline_of(ring).extrude(bottom - top))
-        solid = solid.cut(tool.translate((0, 0, top)))
+        # A cut that fails gives no error, so its volume is compared with the common part of both.
+        tool = tool.translate((0, 0, top))
+        for tolerance in (None, 1e-4, 1e-3, 5e-3):
+            result = solid.cut(tool, tol=tolerance)
+            removed = solid.val().Volume() - result.val().Volume()
+            if abs(removed - solid.intersect(tool, tol=tolerance).val().Volume()) < 0.01 * removed + 0.5:
+                break
+        else:
+            raise SystemExit(f"The cut at {poly.representative_point().wkt} from {top} to {bottom} mm failed")
+        solid = result
     return solid
 
 

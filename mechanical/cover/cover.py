@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Printed cover of the reader, with a window for the display, generated from the motherboard PCB.
 
-It stands on the motherboard, held by four of its M2 screws, and its sides go down past the edge
-of the motherboard. The holes, the openings and the window come from the PCB file, so the part is
+It stands on the motherboard, held by four of its M2 screws, and its sides go around the edge
+of the motherboard, flush with the aluminium base. The holes, the openings and the window come from the PCB file, so the part is
 rebuilt by running this script again after a change to the motherboard:
 
     pip install cadquery shapely
