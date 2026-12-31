@@ -38,13 +38,14 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.13'
-      - name: Make the aluminium base
+      - name: Make the aluminium base and the cover
         run: |
           pip install -q cadquery==2.8.0 shapely==2.2.0
           python mechanical/rf_base/rf_base.py --stl export/SIRFA_RF_base.stl
+          python mechanical/cover/cover.py --stl export/SIRFA_cover.stl
       - name: Build the model of the page
         shell: bash # stops when the build fails, also before a pipe
-        run: node tools/viewer3d/build.mjs export/SIRFA_RF.glb export/SIRFA_MB.glb tools/viewer3d/waveshare_4.3inch.stp export/SIRFA_RF_base.stl | tee -a "$GITHUB_STEP_SUMMARY"
+        run: node tools/viewer3d/build.mjs export/SIRFA_RF.glb export/SIRFA_MB.glb tools/viewer3d/waveshare_4.3inch.stp export/SIRFA_RF_base.stl export/SIRFA_cover.stl | tee -a "$GITHUB_STEP_SUMMARY"
       - uses: actions/upload-pages-artifact@v3
         with:
           path: docs

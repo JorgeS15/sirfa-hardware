@@ -6,7 +6,7 @@ O **SIRFA** (*Sistema de Interrogação por Radiofrequência para Autenticação
 
 Este repositório contém os esquemas e as PCB do leitor, desenhados em KiCad.
 
-**[Ver as placas em 3D](https://jorges15.github.io/sirfa-hardware/)**: placa RF na sua base de alumínio, placa-mãe e ecrã, em conjunto ou uma de cada vez.
+**[Ver as placas em 3D](https://jorges15.github.io/sirfa-hardware/)**: placa RF na sua base de alumínio, placa-mãe, ecrã e tampa impressa, em conjunto ou uma de cada vez.
 
 ## Sobre o projeto
 
@@ -28,7 +28,7 @@ Está dividido em quatro repositórios:
 | `SIRFA_RF/` | Placa RF: sintetizador, cadeia TX, cadeia RX e conectores para a placa-mãe |
 | `SIRFA_MB/` | Placa-mãe: alimentação, reguladores de baixo ruído, controlo (MCU), periféricos e conectores para a placa RF |
 | `libs/` | Bibliotecas partilhadas pelas duas placas: símbolos (`SIRFA.kicad_sym`) e footprints (`SIRFA.pretty/`), e os da placa-mãe (`SIRFA_MB.kicad_sym` e `SIRFA_MB.pretty/`) |
-| `mechanical/` | Peças mecânicas: base de alumínio da placa RF, gerada a partir do ficheiro da PCB |
+| `mechanical/` | Peças mecânicas: base de alumínio da placa RF e tampa impressa do leitor, geradas a partir dos ficheiros das PCB |
 | `docs/` | Visualizador 3D das placas, publicado no GitHub Pages |
 | `tools/viewer3d/` | Scripts que geram o modelo do visualizador 3D |
 | `tools/checks/` | Resumo das verificações do KiCad (ERC e DRC), que correm no GitHub quando uma placa muda |
