@@ -60,7 +60,7 @@ As duas placas ligam-se por nove conectores de 2,54 mm: J8, J9, J10, J13, J14, J
 ## PCB da placa-mãe
 
 - 108 x 108 mm, mais 4 mm do que a placa RF de cada lado, 6 camadas: F.Cu componentes e sinais, In1 GND, In2 sinais, In3 alimentações, In4 sinais, B.Cu GND (virada para a placa RF).
-- Fichas fêmea J8, J9, J10 e J13 a J18 na face de baixo (J10 e J14 são SMD), nas mesmas posições dos headers da placa RF. Ficha do ecrã J4 na face de cima; o ecrã prende em H5, H6, H7 e H8.
+- Fichas fêmea J8, J9, J10 e J13 a J18 na face de baixo (J10 e J14 são SMD), nas mesmas posições dos headers da placa RF. Ficha do ecrã J4 na face de cima; o ecrã prende em H5 a H8.
 - A placa é a tampa da caixa de alumínio: uma faixa de 3,5 mm de cobre GND sem máscara, ao longo do bordo da face de baixo, assenta nas paredes e é presa por 19 parafusos M2.
 - Os valores do dielétrico do stack-up ainda são os do KiCad por defeito, a substituir pelos do fabricante.
 
@@ -70,7 +70,7 @@ Estado em dezembro de 2026:
 
 - Placa RF: rev. 0.37 (esquema e PCB), com os sinais encaminhados na camada de cima, exceto as ligações de alimentação à volta do sintetizador e as ligações do 5V_DET ao C48 e ao C41. Cada zona recebe as alimentações e o controlo pelo seu próprio conector, por isso 3V3_CTRL, 3V3_SYN, 5V_DET, -2V5, 6V_AMP e FILT_SEL só se juntam na placa-mãe, e as 17 ligações em falta desta placa sozinha estão registadas como exclusões do DRC. As [blindagens](SIRFA_RF/Shielding.md) ainda não estão na placa.
 - Em avaliação na placa RF: o divisor da cadeia RX (PDR06390 no esquema atual) e os conectores de aperto (2,92 mm no J11 e no J12, SMA nos restantes, com o mesmo footprint), cujas medidas falta confirmar numa amostra.
-- Placa-mãe: esquema e primeiro layout, rev. 0.12. Alimentação por jack DC ou USB-C, para já sem bateria. Há peças por confirmar.
+- Placa-mãe: esquema e primeiro layout, rev. 0.13. Alimentação por jack DC ou USB-C, para já sem bateria. Há peças por confirmar.
 - Nenhuma das placas foi ainda fabricada.
 
 ## Autor
