@@ -72,6 +72,14 @@
       "diff_pair_dimensions": [],
       "drc_exclusions": [
         [
+          "unconnected_items|126200000|73800000|F.Cu|4|d6e20db3-a5f1-489a-859b-01f1f37d7c56|568367cf-4efc-4560-b2e2-8d7baaabe2b4",
+          "Joined on the motherboard (SIRFA_MB)"
+        ],
+        [
+          "unconnected_items|126225800|75750001|F.Cu|4|568367cf-4efc-4560-b2e2-8d7baaabe2b4|d6e20db3-a5f1-489a-859b-01f1f37d7c56",
+          "Joined on the motherboard (SIRFA_MB)"
+        ],
+        [
           "unconnected_items|107460000|120680000|F.Cu|4|01b6d1d8-7270-4e34-bd52-9b30e008ea0d|3e852606-d80e-4a16-9648-e572b80e7e6e",
           "Joined on the motherboard (SIRFA_MB)"
         ],
