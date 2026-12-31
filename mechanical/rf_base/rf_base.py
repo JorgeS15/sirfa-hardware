@@ -43,16 +43,13 @@ WALL_RADIUS = 2.0      # inner corners of the walls (4 mm cutter)
 SMA_FLANGE = (9.52, 1.55)    # width and thickness of the flange, outside the board edge
 SMA_BARREL = 6.35            # diameter of the thread
 FIT = 0.6                    # around the connectors, in the walls
-# Screws of the motherboard, in the middle of the walls: positions along each side of the board.
-LID_SCREWS = {"left": (4, 27, 64, 94), "right": (4, 32, 94),
-              "bottom": (5.5, 21.4, 34.5, 52, 64, 84, 97), "top": (4, 44, 62, 80, 96)}
+# Screws of the motherboard: the M2 holes of its PCB, which stand in the middle of the walls.
+LID_HOLE = "MountingHole_2.2mm_M2"
 LID_TAP = 1.6          # M2 x 0.4
 LID_DEPTH = (6.0, 7.0) # thread and hole
-LID_HEAD = 4.0         # diameter kept free on the motherboard
 LEG_FIT = 0.3          # around the pads of the motherboard that fall on the wall
 LEG_DEPTH = 2.5        # recess of the wall under the pins of the motherboard that fall on it
-DISPLAY_SCREWS = [(-0.2, 36.0)]   # screw of the display that falls on the wall
-DISPLAY_HEAD = (4.4, 3.0)         # diameter and depth of its recess
+DISPLAY_HEAD = (4.4, 3.0)         # diameter and depth of the recess for a screw of the display
 # -----------------------------------------------------------------------------------------
 
 EDGE_LAUNCH = "TMB-E9F2"      # 2.92 mm connector: its body goes around the board edge
@@ -337,12 +334,19 @@ class Walls:
         self.cavity = unary_union([cutter(unary_union([cavity, self.deep, self.through]), WALL_RADIUS), *reliefs,
                                    self.deep, self.through]).intersection(self.outer)
         # Recesses in the top of the walls for what comes out below the motherboard.
-        legs = []
+        legs, self.screws, display = [], [], []
         for fp in every(motherboard, "footprint"):
             fx, fy, *rot = numbers(first(fp, "at"))
             angle = math.radians(rot[0] if rot else 0)
+            if "MountingHole" in fp[1]:
+                hole = Point(board.point(fx, fy))
+                if LID_HOLE in fp[1]:
+                    self.screws.append((hole.x, hole.y))
+                elif hole.distance(self.outer.difference(self.cavity)) < DISPLAY_HEAD[0] / 2:
+                    display.append(hole)
+                continue
             for pad in every(fp, "pad"):
-                if pad[2] == "smd" or fp[1].startswith("MountingHole"):
+                if pad[2] == "smd":
                     continue
                 x, y = numbers(first(pad, "at"))[:2]
                 size = max(numbers(first(pad, "size"))[:2])
@@ -351,11 +355,9 @@ class Walls:
         self.legs = [leg for leg in legs if leg.distance(self.outer.difference(self.cavity)) < LEG_FIT]
         near = unary_union([leg.envelope.buffer(LEG_FIT, join_style=2) for leg in self.legs])
         near = near.union(near.buffer(2, join_style=2).buffer(-2, join_style=2)) if self.legs else Polygon()
-        half = GAP + WALL / 2
-        self.screws = [{"left": (-half, at), "right": (board.width + half, at), "bottom": (at, -half),
-                        "top": (at, board.height + half)}[side] for side, places in LID_SCREWS.items() for at in places]
+        self.screws.sort()
         self.recesses = [(near, LEG_DEPTH),
-                         (unary_union([Point(p).buffer(DISPLAY_HEAD[0] / 2) for p in DISPLAY_SCREWS]), DISPLAY_HEAD[1])]
+                         (unary_union([p.buffer(DISPLAY_HEAD[0] / 2) for p in display]), DISPLAY_HEAD[1])]
         self.recesses = [(area.intersection(self.outer), depth) for area, depth in self.recesses]
         removed = unary_union([self.cavity] + [area for area, _ in self.recesses])
         self.rim = self.outer.buffer(-3).buffer(3).difference(removed)
@@ -413,6 +415,8 @@ def check(board, plan, walls, solid):
         good &= gap >= least
         lines.append(f"{name}: {len(shapes)} items, smallest distance to the metal {gap:.2f} mm")
     good &= bosses.within(contact.buffer(0.01))
+    if not screws:
+        raise SystemExit(f"The motherboard has no {LID_HOLE} holes for the walls")
     wall = min(p.distance(walls.rim.boundary) for p in screws) - LID_TAP / 2
     good &= wall >= 0.8 and all(walls.rim.contains(p) for p in screws)
     lines.append(f"motherboard screws M2: {len(screws)} threads, thinnest metal around them {wall:.2f} mm")
@@ -424,7 +428,7 @@ def check(board, plan, walls, solid):
         f"face in contact with the board: {contact.area:.0f} mm2 of {board.outline.area:.0f} mm2 "
         f"({100 * contact.area / board.outline.area:.0f} %)",
         f"volume {volume / 1000:.1f} cm3, about {volume * 2.7e-3:.0f} g in aluminium (2.70 g/cm3)",
-        "motherboard screws: " + ", ".join(f"({x:g}, {y:g})" for x, y in walls.screws),
+        "motherboard screws: " + ", ".join(f"({x:.2f}, {y:.2f})" for x, y in walls.screws),
         f"threads {THREAD}: " + ", ".join(f"{r} ({x:.2f}, {y:.2f})" for r, (x, y) in sorted(board.holes.items())),
     ]
     return good, lines
