@@ -44,9 +44,9 @@ void main() {
 }`;
 
 const gl = canvas.getContext('webgl2', { antialias: true, alpha: true, premultipliedAlpha: false });
-const state = { groups: { display: true, posts: true, mb: true, spacers: true, rf: true, base: true }, parts: { mb: true, rf: true }, gap: 0, picked: 0 };
+const state = { groups: { cover: true, display: true, posts: true, mb: true, spacers: true, rf: true, base: true }, parts: { mb: true, rf: true }, gap: 0, picked: 0 };
 const cam = { yaw: -0.6, pitch: 0.62, dist: 260, target: [0, 0, 0] };
-const LEVEL = { base: 0, rf: 1, spacers: 1.5, mb: 2, posts: 2.5, display: 3 };
+const LEVEL = { base: 0, rf: 1, spacers: 1.5, mb: 2, posts: 2.5, display: 3, cover: 4 };
 let scene, draws = [], prog, U = {}, pickBuffer, queued = false;
 
 const dot = (a, b) => a[0] * b[0] + a[1] * b[1] + a[2] * b[2];
