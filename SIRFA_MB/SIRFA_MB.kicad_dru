@@ -1,0 +1,7 @@
+(version 1)
+
+# H16 (M2, case wall) and H6 (M3, display) are 4.785 mm apart, between the corner of the
+# box and J4. An M2 head of 3.8 mm and a spacer of 5 mm across flats fit side by side.
+(rule "M2 screw next to the display spacer"
+	(condition "(A.Reference == 'H6' && B.Reference == 'H16') || (A.Reference == 'H16' && B.Reference == 'H6')")
+	(constraint courtyard_clearance (min -0.7mm)))
