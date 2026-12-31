@@ -17,7 +17,7 @@ python -m http.server -d docs
 
 `waveshare_4.3inch.stp` is `1.stp` of the Waveshare 3D drawing of the 4.3inch Capacitive Touch LCD.
 
-Parts that have no model in KiCad get the ones in `libs/SIRFA.3dshapes`, drawn by `make_models.py` from the datasheet dimensions. `add_models.py` adds them to copies of the PCB files made for the export, so the PCB files do not change. A new part without a model needs a line in both scripts.
+Parts that have no model in KiCad get the ones in `libs/SIRFA.3dshapes`, drawn by `make_models.py` from the datasheet dimensions. The RF connectors (`make_clamp_launch.py`) are already in their footprint. `add_models.py` adds them to copies of the PCB files made for the export, so the PCB files do not change. A new part without a model needs a line in both scripts.
 
 What the build does:
 
@@ -26,7 +26,7 @@ What the build does:
 - Puts the display on J4, with its header fully inserted.
 - Puts the aluminium base against the bottom of the RF board.
 - Puts a spacer (hexagon of 5.5 mm, as high as the space between the boards) at each mounting hole that both boards have at the same place.
-- Puts a spacer (hexagon of 5 mm) between the motherboard and each spacer of the display module that has a hole under it: H6, H7 and H8. There is none at the fourth corner, over J8.
+- Puts a spacer (hexagon of 5 mm) between the motherboard and each spacer of the display module that has a hole under it: H5 to H8.
 - Lists on the page the parts that have no 3D model. They are not drawn.
 
 The build stops if J4 is turned, and the script assumes that the RF board has 100 x 100 mm. The motherboard may be larger: each board keeps its KiCad position, and the build prints the limits of each one.
