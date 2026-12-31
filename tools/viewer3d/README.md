@@ -17,12 +17,15 @@ python -m http.server -d docs
 
 `waveshare_4.3inch.stp` is `1.stp` of the Waveshare 3D drawing of the 4.3inch Capacitive Touch LCD.
 
+Parts that have no model in KiCad get the ones in `libs/SIRFA.3dshapes`, drawn by `make_models.py` from the datasheet dimensions. `add_models.py` adds them to copies of the PCB files made for the export, so the PCB files do not change. A new part without a model needs a line in both scripts.
+
 What the build does:
 
 - Keeps only the outer copper faces, the ones that can be seen, and draws the via rings with 12 segments.
 - Puts the motherboard where its sockets touch the plastic of the RF board headers, measured on the connector models. J10 and J14 (SMD) end up 0.27 mm apart in this position.
 - Puts the display on J4, with its header fully inserted.
 - Puts the aluminium base against the bottom of the RF board.
+- Puts a spacer (hexagon of 5.5 mm, as high as the space between the boards) at each mounting hole that both boards have at the same place.
 - Lists on the page the parts that have no 3D model. They are not drawn.
 
 The build stops if J4 is turned, and the script assumes boards of 100 x 100 mm.
