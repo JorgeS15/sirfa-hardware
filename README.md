@@ -60,7 +60,7 @@ The two boards connect through nine 2.54 mm connectors: J8, J9, J10, J13, J14, J
 ## Motherboard PCB
 
 - 108 x 108 mm, 4 mm more than the RF board on each side, 6 layers: F.Cu parts and signals, In1 GND, In2 signals, In3 power, In4 signals, B.Cu GND (facing the RF board).
-- Sockets J8, J9, J10 and J13 to J18 on the bottom side (J10 and J14 are SMD), at the same positions as the headers of the RF board. Display socket J4 on the top side; the display is fixed at H6, H7 and H8. Its fourth hole would fall on J8.
+- Sockets J8, J9, J10 and J13 to J18 on the bottom side (J10 and J14 are SMD), at the same positions as the headers of the RF board. Display socket J4 on the top side; the display is fixed at H5, H6, H7 and H8.
 - The board is the lid of the aluminium box: a 3.5 mm strip of bare GND copper along the edge of the bottom side lies on the walls, held by 19 M2 screws.
 - The stack-up dielectric values are still the KiCad defaults, to be replaced by those of the manufacturer.
 

@@ -8,6 +8,7 @@ show size and position; they are not the manufacturers' models. To write the STE
     python libs/SIRFA.3dshapes/make_models.py
 
 As in any KiCad model: mm, origin of the footprint, X to the right, Y up, Z = 0 on the board.
+Values marked "measured" have no dimension in the drawing and were read off it.
 """
 from pathlib import Path
 
@@ -58,6 +59,38 @@ def barrel_jack():
     save("BarrelJack_Wuerth_694106301002", (body, DARK), (pin, GOLD), *[(leg, TIN) for leg in legs])
 
 
+def edge_launch():
+    """Amphenol CDI TMB-E9F2-1L1-01, drawing rev. D: 17.77 mm long, body 6.35 mm wide, thread
+    1/4-36, slot of 1.57 mm for the board, screws 4.06 mm apart. Heights are measured.
+    Drawn with the slot as in the drawing; a thinner board leaves space under it."""
+    edge = 11.42  # from the front face to the board edge: screws at 14.60, holes 3.18 from the edge
+
+    def along(a, b, diameter):
+        return rod("YZ", (a - edge, 0, 0.03), diameter, b - a)
+
+    barrel = along(0, 9.4, 5.35)
+    for k in range(6):
+        barrel = barrel.union(along(0.75 + 0.7056 * k, 1.15 + 0.7056 * k, 6.35))
+    barrel = barrel.cut(along(0, 2.4, 4.6)).cut(along(0, 4.5, 2.92))
+    body = block(9.3 - edge, 17.77 - edge, -3.175, 3.175, 0, 2.0)
+    body = body.union(block(9.3 - edge, 0, -3.175, 3.175, -1.3, 0)).union(block(10.4 - edge, 0, -3.175, 3.175, -2.4, 0))
+    body = body.cut(block(0, 6.5, -0.89, 0.89, -0.1, 0.84)).cut(rod("XY", (12.82 - edge, 0, 0), 1.78, 3))
+    clamp = block(9.39 - edge, 17.77 - edge, -3.175, 3.175, -3.9, -1.65)
+    clamp = clamp.cut(block(10.4 - edge, 17.0 - edge, -3.175, 3.175, -2.64, 0))
+    lock = block(11.67 - edge, 17.0 - edge, -3.0, 3.0, -2.64, -1.57)
+    screws = cq.Workplane("XY")
+    for y in (-2.03, 2.03):
+        screw = rod("XY", (14.6 - edge, y, -4.3), 1.52, 6.35).union(
+            rod("XY", (14.6 - edge, y, 2.0), 2.8, 0.85).faces(">Z").edges().fillet(0.35))
+        slots = block(14.6 - edge - 0.8, 14.6 - edge + 0.8, y - 0.15, y + 0.15, 2.45, 3).union(
+            block(14.6 - edge - 0.15, 14.6 - edge + 0.15, y - 0.8, y + 0.8, 2.45, 3))
+        screws = screws.add(screw.cut(slots).val())
+    screws = cq.Compound.makeCompound(screws.vals())
+    contact = along(3.0, edge, 1.27).cut(along(3.0, 5.0, 0.9)).union(along(edge, edge + 0.71, 0.178))
+    save("Amphenol_TMB-E9F2-1L1-01", (barrel.union(body).cut(screws), STEEL), (clamp.cut(screws), STEEL),
+         (lock.cut(screws), TIN), (screws, STEEL), (contact, GOLD), (along(4.5, 4.9, 2.92).cut(along(4.5, 4.9, 1.27)), WHITE))
+
+
 def inductor(name, length, width, height, terminal):
     """Moulded inductor with a flat terminal (length, width) at each end."""
     t, w = terminal
@@ -76,6 +109,7 @@ def oscillator():
 
 
 barrel_jack()
+edge_launch()
 inductor("L_Coilcraft_XFL4020", 4.0, 4.0, 2.1, (0.98, 3.4))      # height: maximum
 inductor("L_TDK_SPM6530", 7.1, 6.5, 3.0, (1.55, 3.2))            # height: maximum
 oscillator()

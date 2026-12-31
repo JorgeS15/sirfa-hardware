@@ -60,7 +60,7 @@ As duas placas ligam-se por nove conectores de 2,54 mm: J8, J9, J10, J13, J14, J
 ## PCB da placa-mãe
 
 - 108 x 108 mm, mais 4 mm do que a placa RF de cada lado, 6 camadas: F.Cu componentes e sinais, In1 GND, In2 sinais, In3 alimentações, In4 sinais, B.Cu GND (virada para a placa RF).
-- Fichas fêmea J8, J9, J10 e J13 a J18 na face de baixo (J10 e J14 são SMD), nas mesmas posições dos headers da placa RF. Ficha do ecrã J4 na face de cima; o ecrã prende em H6, H7 e H8. O quarto furo ficaria em cima da J8.
+- Fichas fêmea J8, J9, J10 e J13 a J18 na face de baixo (J10 e J14 são SMD), nas mesmas posições dos headers da placa RF. Ficha do ecrã J4 na face de cima; o ecrã prende em H5, H6, H7 e H8.
 - A placa é a tampa da caixa de alumínio: uma faixa de 3,5 mm de cobre GND sem máscara, ao longo do bordo da face de baixo, assenta nas paredes e é presa por 19 parafusos M2.
 - Os valores do dielétrico do stack-up ainda são os do KiCad por defeito, a substituir pelos do fabricante.
 
