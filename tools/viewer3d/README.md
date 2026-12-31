@@ -28,4 +28,4 @@ What the build does:
 - Puts a spacer (hexagon of 5.5 mm, as high as the space between the boards) at each mounting hole that both boards have at the same place.
 - Lists on the page the parts that have no 3D model. They are not drawn.
 
-The build stops if J4 is turned, and the script assumes boards of 100 x 100 mm.
+The build stops if J4 is turned, and the script assumes that the RF board has 100 x 100 mm. The motherboard may be larger: each board keeps its KiCad position, and the build prints the limits of each one.
