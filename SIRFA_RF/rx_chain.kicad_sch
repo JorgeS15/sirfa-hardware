@@ -6,8 +6,8 @@
 	(paper "A4")
 	(title_block
 		(title "System of Interrogation via RF for Authentication")
-		(date "2026-12-29")
-		(rev "0.29")
+		(date "2026-12-31")
+		(rev "0.36")
 		(company "University of Leiria e Oeste - School of Technology and Management")
 		(comment 1 "BSc in Electrical and Computer Engineering")
 		(comment 2 "Jorge Santos")

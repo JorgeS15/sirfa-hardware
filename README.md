@@ -6,7 +6,7 @@
 
 This repository holds the schematics and the PCBs of the reader, designed in KiCad.
 
-**[See the boards in 3D](https://jorges15.github.io/sirfa-hardware/)**: RF board, motherboard and display, together or one at a time.
+**[See the boards in 3D](https://jorges15.github.io/sirfa-hardware/)**: RF board on its aluminium base, motherboard and display, together or one at a time.
 
 ## About the project
 
@@ -28,6 +28,7 @@ It is divided into four repositories:
 | `SIRFA_RF/` | RF board: synthesizer, TX chain, RX chain and connectors to the motherboard |
 | `SIRFA_MB/` | Motherboard: power supply, low-noise regulators, control (MCU), peripherals and connectors to the RF board |
 | `libs/` | Libraries shared by the two boards: symbols (`SIRFA.kicad_sym`) and footprints (`SIRFA.pretty/`), and those of the motherboard (`SIRFA_MB.kicad_sym` and `SIRFA_MB.pretty/`) |
+| `mechanical/` | Mechanical parts: aluminium base of the RF board, generated from its PCB file |
 | `docs/` | 3D viewer of the boards, published on GitHub Pages |
 | `tools/viewer3d/` | Scripts that build the model of the 3D viewer |
 | `tools/checks/` | Summary of the KiCad checks (ERC and DRC), which run on GitHub when a board changes |
@@ -58,17 +59,18 @@ The two boards connect through nine 2.54 mm connectors: J8, J9, J10, J13, J14, J
 
 ## Motherboard PCB
 
-- 100 x 100 mm, same outline as the RF board, 6 layers: F.Cu parts and signals, In1 GND, In2 signals, In3 power, In4 signals, B.Cu GND (facing the RF board).
-- Sockets J8, J9, J10 and J13 to J18 on the bottom side (J10 and J14 are SMD), at the same positions as the headers of the RF board. Display socket J4 on the top side; the display is fixed at H6 and H8 and its left side needs support from the case.
+- 108 x 108 mm, 4 mm more than the RF board on each side, 6 layers: F.Cu parts and signals, In1 GND, In2 signals, In3 power, In4 signals, B.Cu GND (facing the RF board).
+- Sockets J8, J9, J10 and J13 to J18 on the bottom side (J10 and J14 are SMD), at the same positions as the headers of the RF board. Display socket J4 on the top side; the display is fixed at H6, H7 and H8. Its fourth hole would fall on J8.
+- The board is the lid of the aluminium box: a 3.5 mm strip of bare GND copper along the edge of the bottom side lies on the walls, held by 19 M2 screws.
 - The stack-up dielectric values are still the KiCad defaults, to be replaced by those of the manufacturer.
 
 ## Current status
 
 State in December 2026:
 
-- RF board: rev. 0.29 (schematic and PCB), with the signals routed on the top layer, except four supply links next to the synthesizer and the 5V_DET links to C48 and C41. Each zone receives its supplies and control lines from its own connector, so 3V3_CTRL, 3V3_SYN, 5V_DET, -2V5, 6V_AMP and FILT_SEL are only joined on the motherboard, and the 19 connections missing on this board alone are recorded as DRC exclusions. The [shields](SIRFA_RF/Shielding.md) are not on the board yet.
+- RF board: rev. 0.36 (schematic and PCB), with the signals routed on the top layer, except the supply links around the synthesizer and the 5V_DET links to C48 and C41. Each zone receives its supplies and control lines from its own connector, so 3V3_CTRL, 3V3_SYN, 5V_DET, -2V5, 6V_AMP and FILT_SEL are only joined on the motherboard, and the 17 connections missing on this board alone are recorded as DRC exclusions. The [shields](SIRFA_RF/Shielding.md) are not on the board yet.
 - Under evaluation on the RF board: the divider of the RX chain (PDR06390 in the current schematic) and the fit of the SMA and 2.92 mm connectors to the thickness of the board.
-- Motherboard: schematic and first layout, rev. 0.9. Powered from a DC jack or USB-C, without battery for now. Some parts are still to be confirmed.
+- Motherboard: schematic and first layout, rev. 0.12. Powered from a DC jack or USB-C, without battery for now. Some parts are still to be confirmed.
 - Neither board has been fabricated yet.
 
 ## Author

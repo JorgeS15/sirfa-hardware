@@ -2,7 +2,7 @@
 	(version 20241209)
 	(generator "eeschema")
 	(generator_version "10.0")
-	(symbol "AD8318SCPZ-EP-RL7"
+	(symbol "AD8318ACPZ-REEL7"
 			(pin_names
 				(offset 0.254)
 			)
@@ -21,7 +21,7 @@
 					)
 				)
 			)
-			(property "Value" "AD8318SCPZ-EP-RL7"
+			(property "Value" "AD8318ACPZ-REEL7"
 				(at 22.86 7.62 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -76,7 +76,7 @@
 					)
 				)
 			)
-			(property "ki_keywords" "AD8318SCPZ-EP-RL7"
+			(property "ki_keywords" "AD8318ACPZ-REEL7"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -98,7 +98,7 @@
 					)
 				)
 			)
-			(symbol "AD8318SCPZ-EP-RL7_0_1"
+			(symbol "AD8318ACPZ-REEL7_0_1"
 				(polyline
 					(pts
 						(xy 7.62 5.08) (xy 7.62 -35.56)

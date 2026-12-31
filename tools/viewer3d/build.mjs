@@ -1,10 +1,11 @@
 // Builds docs/scene.bin.gz, the model shown by docs/index.html.
 //
-//   node build.mjs <SIRFA_RF.glb> <SIRFA_MB.glb> <display 1.stp>
+//   node build.mjs <SIRFA_RF.glb> <SIRFA_MB.glb> <display 1.stp> <SIRFA_RF_base.stl>
 //
 // The two GLB files come from kicad-cli (see README.md in this folder). The display is the
-// Waveshare 3D drawing. The only positions set here are the ones of the display on J4; the
-// distances between boards are measured on the connector bodies of the models.
+// Waveshare 3D drawing and the base comes from mechanical/rf_base/rf_base.py. The only positions
+// set here are the ones of the display on J4; the distances between boards are measured on the
+// connector bodies of the models.
 import fs from 'node:fs';
 import path from 'node:path';
 import zlib from 'node:zlib';
@@ -13,10 +14,10 @@ import { fileURLToPath } from 'node:url';
 import { readStep } from './step.mjs';
 
 const here = path.dirname(fileURLToPath(import.meta.url)), repo = path.join(here, '..', '..');
-const [rfFile, mbFile, stepFile] = process.argv.slice(2);
-if (!stepFile) { console.error('usage: node build.mjs SIRFA_RF.glb SIRFA_MB.glb display.stp'); process.exit(1); }
+const [rfFile, mbFile, stepFile, baseFile] = process.argv.slice(2);
+if (!baseFile) { console.error('usage: node build.mjs SIRFA_RF.glb SIRFA_MB.glb display.stp SIRFA_RF_base.stl'); process.exit(1); }
 
-const HALF = 50;          // both boards are 100 x 100 mm; the export origin is their top left corner
+const HALF = 50;          // half of the RF board, 100 x 100 mm; the export origin is its top left corner, for both boards
 const COPPER = [214, 164, 62, 200], PAD = [205, 190, 150, 170], MASK = [20, 51, 36, 0], SILK = [240, 240, 236, 0], CORE = [170, 168, 128, 0];
 const srgb = (c) => Math.round(255 * (c <= 0.0031308 ? 12.92 * c : 1.055 * c ** (1 / 2.4) - 0.055));
 
@@ -37,7 +38,7 @@ function readGlb(file) {
       2 * (x * y - z * w) * s[1], (1 - 2 * (x * x + z * z)) * s[1], 2 * (y * z + x * w) * s[1], 0,
       2 * (x * z + y * w) * s[2], 2 * (y * z - x * w) * s[2], (1 - 2 * (x * x + y * y)) * s[2], 0, ...t, 1];
   };
-  // From glTF (metres, y up) to the page (mm, z up, origin in the centre of the board).
+  // From glTF (metres, y up) to the page (mm, z up, origin in the centre of the RF board).
   const base = [1000, 0, 0, 0, 0, 0, 1000, 0, 0, -1000, 0, 0, -HALF, HALF, 0, 1];
   const meshes = [];
   const walk = (i, m, ref) => {
@@ -125,7 +126,7 @@ function values(board) { // reference -> value, from the PCB file
   const t = fs.readFileSync(path.join(repo, board, `${board}.kicad_pcb`), 'utf8'), out = {};
   for (const f of t.split(/\n\t\(footprint /).slice(1)) {
     const ref = f.match(/"Reference" "([^"]*)"/)?.[1];
-    if (ref) out[ref] = { value: f.match(/"Value" "([^"]*)"/)?.[1] || '', model: /\n\t\t\(model "/.test(f), dnp: /\n\t\t\(attr [^)]*\bdnp\b/.test(f), skip: /^"(MountingHole|TestPoint)/.test(f) };
+    if (ref) out[ref] = { value: f.match(/"Value" "([^"]*)"/)?.[1] || '', model: /\n\t\t\(model "/.test(f), dnp: /\n\t\t\(attr [^)]*\bdnp\b/.test(f), skip: /^"([^":]*:)?(MountingHole|TestPoint)/.test(f) };
   }
   return out;
 }
@@ -180,6 +181,46 @@ const mbZ = Math.max(...pairs.map((p) => p[1]));
 const j4 = zRange(mb, 'J4', dark)[1] + mbZ;
 const missing = { rf: board('rf', 'SIRFA_RF', rf, 0), mb: board('mb', 'SIRFA_MB', mb, mbZ) };
 
+// ---------- spacers ----------
+// Hexagonal spacers with a hole: from the RF board to the motherboard at each hole that both boards
+// have at the same place, and from the motherboard to the spacers of the display (further down).
+function hexagon(part, x, y, from, to, across, bore, turn, id) { // turn: direction of a flat side
+  const N = 24, color = [196, 192, 182, 200], step = Math.PI / 3;
+  const hex = (k) => { const a = (k * 2 * Math.PI) / N, r = across / 2 / Math.cos(((a + step / 2) % step) - step / 2); return [x + r * Math.cos(a + turn), y + r * Math.sin(a + turn)]; };
+  const hole = (k) => { const a = (k * 2 * Math.PI) / N + turn; return [x + (bore / 2) * Math.cos(a), y + (bore / 2) * Math.sin(a)]; };
+  const quad = (a, b, c, d, n) => { part.tri([a, b, c], n, color, id); part.tri([a, c, d], n, color, id); };
+  for (let k = 0; k < N; k++) {
+    const side = Math.round(((k + 0.5) * 6) / N) * step + turn, a = ((k + 0.5) * 2 * Math.PI) / N + turn;
+    const [p, q, u, v] = [hex(k), hex(k + 1), hole(k), hole(k + 1)];
+    quad([...p, from], [...q, from], [...q, to], [...p, to], [Math.cos(side), Math.sin(side), 0]);
+    quad([...u, from], [...v, from], [...v, to], [...u, to], [-Math.cos(a), -Math.sin(a), 0]);
+    quad([...p, to], [...q, to], [...v, to], [...u, to], [0, 0, 1]);
+    quad([...p, from], [...q, from], [...v, from], [...u, from], [0, 0, -1]);
+  }
+}
+const face = (meshes, name, end) => { // outer face of the solder mask, top (1) or bottom (0)
+  const [lo, hi] = [Infinity, -Infinity].map((x, k) => meshes.filter((m) => m.name === `${name}_soldermask`).reduce((a, m) => { for (let q = 2; q < m.pos.length; q += 3) a = (k ? Math.max : Math.min)(a, m.pos[q]); return a; }, x));
+  if (!Number.isFinite(lo)) throw new Error(`${name} has no solder mask in the export`);
+  return end ? hi : lo;
+};
+function holes(board) { // mounting holes: "x y" in the page -> reference
+  const t = fs.readFileSync(path.join(repo, board, `${board}.kicad_pcb`), 'utf8'), out = new Map();
+  for (const f of t.split(/\n\t\(footprint /).slice(1)) {
+    const at = f.match(/\n\t\t\(at ([\d.]+) ([\d.]+)/);
+    if (/^"([^":]*:)?MountingHole/.test(f)) out.set(`${(+at[1] - 100 - HALF).toFixed(2)} ${(HALF + 50 - at[2]).toFixed(2)}`, f.match(/"Reference" "([^"]*)"/)[1]);
+  }
+  return out;
+}
+const spacers = new Part('spacers', 'board'), from = face(rf, 'SIRFA_RF', 1), to = face(mb, 'SIRFA_MB', 0), shared = holes('SIRFA_MB');
+const placed = [...holes('SIRFA_RF')].filter(([at]) => shared.has(at));
+if (!placed.length) throw new Error('the boards have no mounting hole in common');
+for (const [at, ref] of placed) {
+  const id = components.push({ ref, value: `M3, ${(to - from).toFixed(1)} mm`, group: 'spacers' });
+  hexagon(spacers, ...at.split(' ').map(Number), from, to, 5.5, 3.2, 0, id);
+}
+spacers.write();
+console.log(`spacers at ${placed.map((p) => p[1]).join(', ')}: ${(to - from).toFixed(2)} mm between the boards`);
+
 // ---------- display ----------
 const j4at = fs.readFileSync(path.join(repo, 'SIRFA_MB', 'SIRFA_MB.kicad_pcb'), 'utf8').split(/\n\t\(footprint /).find((f) => /"Reference" "J4"/.test(f)).match(/\n\t\t\(at ([\d.]+) ([\d.]+) 180\)/);
 if (!j4at) throw new Error('J4 moved or turned: check the position of the display');
@@ -187,6 +228,7 @@ const row = [+j4at[1] - 1.27, +j4at[2] - 9.5 * 2.54]; // middle of the 2x20 sock
 const HEADER_X = 49.1, PLASTIC = 2.6;                  // header centre and plastic height in the Waveshare model
 const dx = row[0] - 100 - HALF - HEADER_X, dy = -(row[1] - 50 - HALF), dz = j4 + PLASTIC;
 const lcd = new Part('display', 'board'), id = components.push({ ref: 'Display', value: 'Waveshare 4.3inch Capacitive Touch LCD', group: 'display' });
+const feet = {}; // spacers fixed to the display module: corner -> x, y and z limits
 readStep(fs.readFileSync(stepFile, 'latin1')).forEach((tris, solid) => {
   for (const P of tris) {
     const zs = P.map((p) => p[2]), lo = Math.min(...zs), hi = Math.max(...zs), xs = P.map((p) => p[0]), far = (p) => Math.hypot(Math.abs(p[0]) - 49.1, Math.abs(p[1]) - 30.05) < 2.8;
@@ -194,7 +236,11 @@ readStep(fs.readFileSync(stepFile, 'latin1')).forEach((tris, solid) => {
     if (solid === 1) c = lo > 8.7 && hi < 8.76 ? [16, 20, 27, 0] : [8, 9, 11, 0];            // glass: active area and frame
     else if (solid === 2) c = [188, 192, 196, 160];                                            // LCD
     else if (hi > 0) c = [24, 62, 104, 0];                                                     // module board
-    else if (P.every(far)) c = [214, 188, 120, 200];                                           // spacers
+    else if (P.every(far)) {                                                                   // spacers
+      c = [214, 188, 120, 200];
+      const f = (feet[`${P[0][0] > 0} ${P[0][1] > 0}`] ??= [[1e9, -1e9], [1e9, -1e9], [1e9, -1e9]]);
+      for (const p of P) f.forEach((l, k) => { const v = p[k] + [dx, dy, dz][k]; l[0] = Math.min(l[0], v); l[1] = Math.max(l[1], v); });
+    }
     else if (Math.min(...xs) > 46.5) c = lo < -2.65 ? [214, 188, 120, 200] : [22, 22, 24, 0];  // 2x20 header
     else if (lo > -1e-6) c = [24, 62, 104, 0];
     else c = [226, 222, 208, 0];                                                               // flat cable connectors
@@ -206,6 +252,33 @@ readStep(fs.readFileSync(stepFile, 'latin1')).forEach((tris, solid) => {
 });
 lcd.write();
 console.log(`motherboard at ${mbZ.toFixed(2)} mm, display at ${dz.toFixed(2)} mm, x ${dx.toFixed(2)}, y ${dy.toFixed(2)}`);
+
+// ---------- spacers of the display ----------
+// They continue the ones of the display module down to the motherboard, where it has a hole. At
+// most 5 mm across the flats, turned 30 degrees: the head of the M2 screw H16 is next to H6.
+const posts = new Part('posts', 'board'), top = face(mb, 'SIRFA_MB', 1), heights = [];
+for (const [xs, ys, zs] of Object.values(feet)) {
+  const mid = [xs, ys].map(([a, b]) => (a + b) / 2);
+  const hole = [...shared].find(([at]) => { const [x, y] = at.split(' ').map(Number); return Math.hypot(x - mid[0], y - mid[1]) < 0.6; });
+  if (!hole) continue;
+  const height = zs[0] - top, id = components.push({ ref: hole[1], value: `${height.toFixed(1)} mm`, group: 'posts' });
+  hexagon(posts, ...hole[0].split(' ').map(Number), top, zs[0], 5, 2.7, Math.PI / 6, id);
+  heights.push(`${hole[1]} ${height.toFixed(2)}`);
+}
+if (!heights.length) throw new Error('no hole of the motherboard is under a spacer of the display');
+posts.write();
+console.log(`spacers of the display, mm: ${heights.join(', ')}`);
+
+// ---------- aluminium base ----------
+// Its top face (z = 0 in the STL) touches the solder mask of the bottom of the RF board.
+const under = face(rf, 'SIRFA_RF', 0);
+const base = new Part('base', 'board'), stl = fs.readFileSync(baseFile), baseId = components.push({ ref: 'RF base', value: 'Aluminium', group: 'base' });
+for (let k = 0, at = 84; k < stl.readUInt32LE(80); k++, at += 50) {
+  const v = (q) => [0, 4, 8].map((o) => stl.readFloatLE(at + q * 12 + o));
+  base.tri([1, 2, 3].map((q) => { const [x, y, z] = v(q); return [x - HALF, y - HALF, z + under]; }), v(0), [196, 200, 206, 120], baseId);
+}
+base.write();
+for (const p of parts) if (p.kind === 'board') console.log(p.group, ['x', 'y', 'z'].map((a, k) => `${a} ${p.min[k].toFixed(2)} to ${p.max[k].toFixed(2)}`).join(', '));
 
 const git = (...a) => execFileSync('git', ['-C', repo, ...a], { encoding: 'utf8' }).trim();
 const src = ['SIRFA_RF/SIRFA_RF.kicad_pcb', 'SIRFA_MB/SIRFA_MB.kicad_pcb'];

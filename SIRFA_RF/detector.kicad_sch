@@ -6,8 +6,8 @@
 	(paper "A4")
 	(title_block
 		(title "System of Interrogation via RF for Authentication")
-		(date "2026-12-29")
-		(rev "0.29")
+		(date "2026-12-31")
+		(rev "0.36")
 		(company "University of Leiria e Oeste - School of Technology and Management")
 		(comment 1 "BSc in Electrical and Computer Engineering")
 		(comment 2 "Jorge Santos")
@@ -323,7 +323,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "SIRFA:AD8318SCPZ-EP-RL7"
+		(symbol "SIRFA:AD8318ACPZ-REEL7"
 			(pin_names
 				(offset 0.254)
 			)
@@ -342,7 +342,7 @@
 					)
 				)
 			)
-			(property "Value" "AD8318SCPZ-EP-RL7"
+			(property "Value" "AD8318ACPZ-REEL7"
 				(at 22.86 7.62 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -397,7 +397,7 @@
 					)
 				)
 			)
-			(property "ki_keywords" "AD8318SCPZ-EP-RL7"
+			(property "ki_keywords" "AD8318ACPZ-REEL7"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -419,7 +419,7 @@
 					)
 				)
 			)
-			(symbol "AD8318SCPZ-EP-RL7_0_1"
+			(symbol "AD8318ACPZ-REEL7_0_1"
 				(polyline
 					(pts
 						(xy 7.62 5.08) (xy 7.62 -35.56)
@@ -2538,7 +2538,7 @@
 		)
 	)
 	(symbol
-		(lib_id "SIRFA:AD8318SCPZ-EP-RL7")
+		(lib_id "SIRFA:AD8318ACPZ-REEL7")
 		(at 127 81.28 0)
 		(unit 1)
 		(body_style 1)
@@ -2559,7 +2559,7 @@
 				)
 			)
 		)
-		(property "Value" "AD8318SCPZ-EP-RL7"
+		(property "Value" "AD8318ACPZ-REEL7"
 			(at 149.86 73.66 0)
 			(show_name no)
 			(do_not_autoplace no)
