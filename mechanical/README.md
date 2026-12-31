@@ -16,6 +16,8 @@
 
 ![Base alone](rf_base/renders/base_perspective.png)
 
+![Section through the spacers H2 and H3](rf_base/renders/box_section.png)
+
 The base is generated from the PCB files by `rf_base.py`, so it follows the boards:
 
 - **Threads:** one M3 through each mounting hole of the board. The model has the 2.5 mm hole; the thread goes in the 2D drawing of the order.
