@@ -17,7 +17,7 @@ const here = path.dirname(fileURLToPath(import.meta.url)), repo = path.join(here
 const [rfFile, mbFile, stepFile, baseFile] = process.argv.slice(2);
 if (!baseFile) { console.error('usage: node build.mjs SIRFA_RF.glb SIRFA_MB.glb display.stp SIRFA_RF_base.stl'); process.exit(1); }
 
-const HALF = 50;          // both boards are 100 x 100 mm; the export origin is their top left corner
+const HALF = 50;          // half of the RF board, 100 x 100 mm; the export origin is its top left corner, for both boards
 const COPPER = [214, 164, 62, 200], PAD = [205, 190, 150, 170], MASK = [20, 51, 36, 0], SILK = [240, 240, 236, 0], CORE = [170, 168, 128, 0];
 const srgb = (c) => Math.round(255 * (c <= 0.0031308 ? 12.92 * c : 1.055 * c ** (1 / 2.4) - 0.055));
 
@@ -38,7 +38,7 @@ function readGlb(file) {
       2 * (x * y - z * w) * s[1], (1 - 2 * (x * x + z * z)) * s[1], 2 * (y * z + x * w) * s[1], 0,
       2 * (x * z + y * w) * s[2], 2 * (y * z - x * w) * s[2], (1 - 2 * (x * x + y * y)) * s[2], 0, ...t, 1];
   };
-  // From glTF (metres, y up) to the page (mm, z up, origin in the centre of the board).
+  // From glTF (metres, y up) to the page (mm, z up, origin in the centre of the RF board).
   const base = [1000, 0, 0, 0, 0, 0, 1000, 0, 0, -1000, 0, 0, -HALF, HALF, 0, 1];
   const meshes = [];
   const walk = (i, m, ref) => {
@@ -126,7 +126,7 @@ function values(board) { // reference -> value, from the PCB file
   const t = fs.readFileSync(path.join(repo, board, `${board}.kicad_pcb`), 'utf8'), out = {};
   for (const f of t.split(/\n\t\(footprint /).slice(1)) {
     const ref = f.match(/"Reference" "([^"]*)"/)?.[1];
-    if (ref) out[ref] = { value: f.match(/"Value" "([^"]*)"/)?.[1] || '', model: /\n\t\t\(model "/.test(f), dnp: /\n\t\t\(attr [^)]*\bdnp\b/.test(f), skip: /^"(MountingHole|TestPoint)/.test(f) };
+    if (ref) out[ref] = { value: f.match(/"Value" "([^"]*)"/)?.[1] || '', model: /\n\t\t\(model "/.test(f), dnp: /\n\t\t\(attr [^)]*\bdnp\b/.test(f), skip: /^"([^":]*:)?(MountingHole|TestPoint)/.test(f) };
   }
   return out;
 }
@@ -193,7 +193,7 @@ function holes(board) { // mounting holes: "x y" in the page -> reference
   const t = fs.readFileSync(path.join(repo, board, `${board}.kicad_pcb`), 'utf8'), out = new Map();
   for (const f of t.split(/\n\t\(footprint /).slice(1)) {
     const at = f.match(/\n\t\t\(at ([\d.]+) ([\d.]+)/);
-    if (/^"MountingHole/.test(f)) out.set(`${(+at[1] - 100 - HALF).toFixed(2)} ${(HALF + 50 - at[2]).toFixed(2)}`, f.match(/"Reference" "([^"]*)"/)[1]);
+    if (/^"([^":]*:)?MountingHole/.test(f)) out.set(`${(+at[1] - 100 - HALF).toFixed(2)} ${(HALF + 50 - at[2]).toFixed(2)}`, f.match(/"Reference" "([^"]*)"/)[1]);
   }
   return out;
 }
@@ -253,6 +253,7 @@ for (let k = 0, at = 84; k < stl.readUInt32LE(80); k++, at += 50) {
   base.tri([1, 2, 3].map((q) => { const [x, y, z] = v(q); return [x - HALF, y - HALF, z + under]; }), v(0), [196, 200, 206, 120], baseId);
 }
 base.write();
+for (const p of parts) if (p.kind === 'board') console.log(p.group, ['x', 'y', 'z'].map((a, k) => `${a} ${p.min[k].toFixed(2)} to ${p.max[k].toFixed(2)}`).join(', '));
 
 const git = (...a) => execFileSync('git', ['-C', repo, ...a], { encoding: 'utf8' }).trim();
 const src = ['SIRFA_RF/SIRFA_RF.kicad_pcb', 'SIRFA_MB/SIRFA_MB.kicad_pcb'];
