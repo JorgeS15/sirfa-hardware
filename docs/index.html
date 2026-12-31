@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>SIRFA reader boards in 3D</title>
-<meta name="description" content="Interactive 3D view of the SIRFA reader: RF board, motherboard and display.">
+<meta name="description" content="Interactive 3D view of the SIRFA reader: RF board on its aluminium base, motherboard and display.">
 <link rel="icon" href="data:,">
 <link rel="stylesheet" href="site.css">
 <link rel="stylesheet" href="viewer.css">
@@ -32,10 +32,12 @@
 
   <h2 data-t="show">Show</h2>
   <div class="buttons" id="presets">
-    <button data-show="display mb rf" data-t="full">Full assembly</button>
-    <button data-show="mb rf" data-t="nodisplay">Without display</button>
+    <button data-show="display mb rf base" data-t="full">Full assembly</button>
+    <button data-show="mb rf base" data-t="nodisplay">Without display</button>
     <button data-show="mb" data-t="mb">Motherboard</button>
     <button data-show="rf" data-t="rf">RF board</button>
+    <button data-show="rf base" data-t="onbase">RF board on its base</button>
+    <button data-show="base" data-t="base">Aluminium base</button>
   </div>
 
   <h2 data-t="layers">Layers</h2>
@@ -45,6 +47,7 @@
     <label class="sub"><input type="checkbox" data-parts="mb" checked> <span data-t="parts">Components</span></label>
     <label><input type="checkbox" data-group="rf" checked> <span data-t="rf">RF board</span></label>
     <label class="sub"><input type="checkbox" data-parts="rf" checked> <span data-t="parts">Components</span></label>
+    <label><input type="checkbox" data-group="base" checked> <span data-t="base">Aluminium base</span></label>
   </div>
 
   <h2><label for="gap" data-t="gap">Separate the boards</label></h2>
