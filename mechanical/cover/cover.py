@@ -5,7 +5,7 @@ It stands on the motherboard, held by four of its M2 screws, and its sides go do
 of the motherboard. The holes, the openings and the window come from the PCB file, so the part is
 rebuilt by running this script again after a change to the motherboard:
 
-    pip install cadquery
+    pip install cadquery shapely
     python mechanical/cover/cover.py
 
 Coordinates of the part: X to the right and Y up, seen from above, with the same origin as the
@@ -16,11 +16,13 @@ import sys
 from pathlib import Path
 
 import cadquery as cq
+from shapely.geometry import LineString
+from shapely.ops import unary_union
 
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent.parent
 sys.path.insert(0, str(HERE.parent / "rf_base"))
-from rf_base import every, first, numbers, parse  # noqa: E402
+from rf_base import every, first, numbers, outline_of, parse, polygons  # noqa: E402
 
 # ---- Values to choose (mm) --------------------------------------------------------------
 WALL = 2.4             # sides: six lines of a 0.4 mm nozzle
@@ -40,7 +42,9 @@ JACK = (13.0, 13.5)    # opening for the plug of J5: width, height above the mot
 LOW = 6.2              # height of the opening for SW1 and the USB plug
 USB_SIDE = 7.0         # from the centre of J1 to the end of the opening
 PIN = 3.0              # holes over the RESET and BOOT buttons and over the LEDs
-VENT = (2.0, 16.0, 5.0)   # slots of the top: width, length, pitch
+LETTERS = (12.0, 16.0, 3.0, 4.0)   # word of the top: width and height of a letter, line, space between letters
+BRIDGE = 2.0           # plastic that holds the inside of the R and of the A
+WORD_GAP = 6.0         # from the edge of the window to the word
 SIDE_VENT = (2.4, 12.0, 6.0, 4.0)  # slots of the sides: width, height, pitch, start above the motherboard
 # Display, from the Waveshare 3D drawing (tools/viewer3d/waveshare_4.3inch.stp) placed on J4 with
 # its header fully inserted. Distances from the middle of J4: the two ends of each side.
@@ -105,6 +109,26 @@ def steps(start, end, pitch, width):
     return [first_one + k * pitch for k in range(count)]
 
 
+def word():
+    """SIRFA as openings for the air, from (0, 0). Returns the area and its width."""
+    width, high, line, space = LETTERS
+    a, right, top, mid = line / 2, width - line / 2, high - line / 2, high / 2
+    off = line + BRIDGE         # a line that starts here leaves the bridge next to the left one
+    letters = [
+        (width, [[(right, top), (a, top), (a, mid), (right, mid), (right, a), (a, a)]]),
+        (line, [[(a, 0), (a, high)]]),
+        (width, [[(a, 0), (a, top), (right, top), (right, mid), (off, mid)],
+                 [(right - 2.5, mid), (right, 0)]]),
+        (width, [[(width, top), (a, top), (a, 0)], [(a, mid), (width - 1.5, mid)]]),
+        (width, [[(a, 0), (a, top), (right, top), (right, 0)], [(a, mid - 1), (width - off, mid - 1)]]),
+    ]
+    x, areas = 0, []
+    for size, lines in letters:
+        areas += [LineString([(x + px, py) for px, py in points]).buffer(line / 2, cap_style=2) for points in lines]
+        x += size + space
+    return unary_union(areas), x - space
+
+
 def build(mb):
     x0, y0, x1, y1 = mb.box
     under = HEIGHT - TOP
@@ -137,14 +161,13 @@ def build(mb):
     jack, usb = mb.at["J5"][0] + 0.2, mb.at["J1"][0]
     solid = solid.cut(block(jack - JACK[0] / 2, front[0], jack + JACK[0] / 2, front[1], -SKIRT - 1, JACK[1]))
     solid = solid.cut(block(jack, front[0], usb + USB_SIDE, front[1], -SKIRT - 1, LOW))
-    # Top: buttons, LEDs and slots over the charger.
+    # Top: buttons, LEDs and the word SIRFA, over the charger, as openings for the air.
     for ref in ("SW2", "SW3", "D1", "D2", "D3"):
         solid = solid.cut(cylinder(*mb.at[ref], PIN if ref[0] == "S" else 2.0, under - 1, HEIGHT + 1))
-    width, length, pitch = VENT
-    cx, cy = mb.at["U1"]
-    for k in range(-7, 3):
-        solid = solid.cut(block(cx + k * pitch - width / 2, cy - length + 1, cx + k * pitch + width / 2, cy + 1,
-                                under - 1, HEIGHT + 1))
+    area, width = word()
+    for shape in polygons(area):
+        solid = solid.cut(outline_of(shape.exterior).extrude(TOP + 2)
+                          .translate((middle[0] - width / 2, wy0 - WORD_GAP - LETTERS[1], under - 1)))
     # Sides and back, between the columns.
     width, height, pitch, low = SIDE_VENT
     ends = {ref: mb.at[ref] for ref in SCREWS}
