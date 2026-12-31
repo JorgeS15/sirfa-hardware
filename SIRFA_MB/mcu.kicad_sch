@@ -7,7 +7,7 @@
 	(title_block
 		(title "System of Interrogation via RF for Authentication")
 		(date "2026-12-31")
-		(rev "0.12")
+		(rev "0.13")
 		(company "University of Leiria e Oeste - School of Technology and Management")
 		(comment 1 "BSc in Electrical and Computer Engineering")
 		(comment 2 "Jorge Santos")
@@ -1444,7 +1444,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "SIRFA_MB:STM32H7B3ZIT6Q"
+		(symbol "SIRFA_MB:STM32H7A3ZIT6Q"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -1461,7 +1461,7 @@
 					(justify left)
 				)
 			)
-			(property "Value" "STM32H7B3ZIT6Q"
+			(property "Value" "STM32H7A3ZIT6Q"
 				(at 27.94 90.17 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1484,7 +1484,7 @@
 					(justify right)
 				)
 			)
-			(property "Datasheet" "https://www.st.com/resource/en/datasheet/stm32h7b3zi.pdf"
+			(property "Datasheet" "https://www.st.com/resource/en/datasheet/stm32h7a3zi.pdf"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1528,7 +1528,7 @@
 					)
 				)
 			)
-			(symbol "STM32H7B3ZIT6Q_0_1"
+			(symbol "STM32H7A3ZIT6Q_0_1"
 				(rectangle
 					(start -38.1 -88.9)
 					(end 38.1 88.9)
@@ -1541,7 +1541,7 @@
 					)
 				)
 			)
-			(symbol "STM32H7B3ZIT6Q_1_1"
+			(symbol "STM32H7A3ZIT6Q_1_1"
 				(pin bidirectional line
 					(at -43.18 -2.54 0)
 					(length 5.08)
@@ -11512,7 +11512,7 @@
 		)
 	)
 	(symbol
-		(lib_id "SIRFA_MB:STM32H7B3ZIT6Q")
+		(lib_id "SIRFA_MB:STM32H7A3ZIT6Q")
 		(at 210.82 139.7 0)
 		(unit 1)
 		(body_style 1)
@@ -11533,7 +11533,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "STM32H7B3ZIT6Q"
+		(property "Value" "STM32H7A3ZIT6Q"
 			(at 182.88 49.149 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11555,7 +11555,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.st.com/resource/en/datasheet/stm32h7b3zi.pdf"
+		(property "Datasheet" "https://www.st.com/resource/en/datasheet/stm32h7a3zi.pdf"
 			(at 210.82 139.7 0)
 			(hide yes)
 			(show_name no)
