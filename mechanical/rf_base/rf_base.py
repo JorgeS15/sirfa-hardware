@@ -447,12 +447,15 @@ def main():
     print("\n".join(lines))
     if not good:
         raise SystemExit("The base does not fit the board: nothing was exported")
+    file = args.stl or args.out / "SIRFA_RF_base.step"
+    file.unlink(missing_ok=True)
     if args.stl:
-        cq.exporters.export(solid, str(args.stl), tolerance=0.01, angularTolerance=0.15, opt={"ascii": False})
-        print(f"Exported {args.stl.name}")
+        cq.exporters.export(solid, str(file), tolerance=0.01, angularTolerance=0.15, opt={"ascii": False})
     else:
-        cq.exporters.export(solid, str(args.out / "SIRFA_RF_base.step"))
-        print("Exported SIRFA_RF_base.step")
+        cq.exporters.export(solid, str(file))
+    if not file.exists():       # the exporter does not complain when it cannot write
+        raise SystemExit(f"{file} could not be written")
+    print(f"Exported {file.name}")
 
 
 if __name__ == "__main__":

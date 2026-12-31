@@ -31,6 +31,7 @@ jobs:
         run: docker pull -q kicad/kicad:10.0-full
       - name: Export the boards
         run: |
+          mkdir -p export # made here, or it belongs to root and the base cannot be written
           docker run --rm --user root -v "$PWD:/work" -w /work kicad/kicad:10.0-full \
             tools/viewer3d/export.sh /work/export 2>&1 | tee export.log
           test -s export/SIRFA_RF.glb && test -s export/SIRFA_MB.glb
@@ -42,6 +43,7 @@ jobs:
           pip install -q cadquery==2.8.0 shapely==2.2.0
           python mechanical/rf_base/rf_base.py --stl export/SIRFA_RF_base.stl
       - name: Build the model of the page
+        shell: bash # stops when the build fails, also before a pipe
         run: node tools/viewer3d/build.mjs export/SIRFA_RF.glb export/SIRFA_MB.glb tools/viewer3d/waveshare_4.3inch.stp export/SIRFA_RF_base.stl | tee -a "$GITHUB_STEP_SUMMARY"
       - uses: actions/upload-pages-artifact@v3
         with:
