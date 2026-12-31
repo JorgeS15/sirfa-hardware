@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
-"""Aluminium base of the RF board, generated from SIRFA_RF.kicad_pcb.
+"""Aluminium base of the RF board, generated from the PCB files.
 
-The outline, the threaded holes and every pocket come from the PCB file, so the part is
-rebuilt by running this script again after a change to the board:
+A tray: the RF board lies on the floor and the walls go up to the top face of the motherboard,
+which closes the box. The outline, the threaded holes, the pockets and the openings of the
+connectors come from the PCB files, so the part is rebuilt by running this script again after a change to the board:
 
     pip install cadquery shapely
     python mechanical/rf_base/rf_base.py
@@ -23,7 +24,7 @@ HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent.parent
 
 # ---- Values to choose (mm) --------------------------------------------------------------
-THICKNESS = 5.0        # total thickness of the base: leaves 1.5 mm under the deep pockets
+THICKNESS = 5.0        # thickness of the floor: leaves 1.5 mm under the deep pockets
 DEEP = 3.5             # pockets of the header pins and SMA legs
 SHALLOW = 2.0          # pockets of the capacitors, tracks and vias on the bottom layer
 CLEARANCE = 1.0        # from the edge of a pocket to the copper or part inside it
@@ -35,6 +36,17 @@ THREAD = "M3"          # thread of the holes under the mounting holes of the boa
 TAP_DRILL = 2.5        # hole modelled for the thread (M3 x 0.5)
 BOSS = 7.0             # diameter kept flat around each hole (the pad has 6.4 mm)
 SMA_TONGUE = True      # keep a support under the signal pin, between the two legs of the SMA
+WALL = 3.5             # thickness of the walls
+GAP = 0.5              # between the edge of the boards and the walls
+WALL_TOP = 13.36       # top face of the motherboard above the floor, from the 3D viewer
+MB_BOTTOM = 11.70      # bottom face of the motherboard above the floor
+WALL_RADIUS = 2.0      # inner corners of the walls (4 mm cutter)
+SMA_FLANGE = (9.52, 1.55)    # width and thickness of the flange, outside the board edge
+SMA_BARREL = 6.35            # diameter of the thread
+FIT = 0.6                    # around the connectors, in the walls
+# Openings in the top of the wall for the connectors of the motherboard: width and lowest point.
+# USB-C: 12.35 x 6.5 mm plug body, centred on the connector. To be checked with the cable.
+WALL_OPENINGS = {"J1": (13.5, 11.3), "SW1": (9.8, MB_BOTTOM)}
 # -----------------------------------------------------------------------------------------
 
 EDGE_LAUNCH = "TMB-E9F2"      # 2.92 mm connector: its body goes around the board edge
@@ -90,6 +102,7 @@ class Board:
         self.pins = []       # solder pads of the through-hole pins
         self.headers = []    # area of the pins of each header
         self.sma = []        # bottom pads of the SMA legs, by connector
+        self.barrels = []    # the same connectors outside the board, up to the cable
         self.launch = []     # part of the 2.92 mm connectors inside the board
         self.bottom = []     # capacitors, tracks and vias that are not GND
         for fp in every(pcb, "footprint"):
@@ -137,6 +150,9 @@ class Board:
             xa, ya = numbers(first(body, "start"))
             xb, yb = numbers(first(body, "end"))
             self.launch.append(rectangle(xa, ya, xb, yb))
+            barrel = next(r for r in every(fp, "fp_rect")
+                          if first(r, "layer")[1] == "F.Fab" and numbers(first(r, "end"))[0] < 0)
+            self.barrels.append(rectangle(*numbers(first(barrel, "start")), *numbers(first(barrel, "end"))))
             return
         bottom_pads, pins = [], []
         for pad in every(fp, "pad"):
@@ -179,9 +195,10 @@ def pocket(shapes, clearance=CLEARANCE, wall=MIN_WALL):
     return area
 
 
-def boxes(shapes, board, clearance=CLEARANCE):
+def boxes(shapes, board, clearance=CLEARANCE, reach=None):
     """Rectangles around the shapes: joined when the wall between them would be too thin, and
-    open to the outside when they are too near the edge of the board."""
+    extended up to the wall when they are too near the edge of the board (or by reach)."""
+    reach = GAP - clearance if reach is None else reach
     todo = [s.envelope for s in shapes]
     joined = []
     while todo:
@@ -196,9 +213,9 @@ def boxes(shapes, board, clearance=CLEARANCE):
     result = []
     for shape in joined:
         x0, y0, x1, y1 = shape.bounds
-        result.append(box(-5 if x0 < limit else x0, -5 if y0 < limit else y0,
-                          board.width + 5 if board.width - x1 < limit else x1,
-                          board.height + 5 if board.height - y1 < limit else y1))
+        result.append(box(min(x0, -reach) if x0 < limit else x0, min(y0, -reach) if y0 < limit else y0,
+                          max(x1, board.width + reach) if board.width - x1 < limit else x1,
+                          max(y1, board.height + reach) if board.height - y1 < limit else y1))
     return result
 
 
@@ -207,13 +224,13 @@ def layout(board):
     bosses = unary_union([Point(p).buffer(BOSS / 2) for p in board.holes.values()])
     through = pocket(board.launch)
     legs = [leg for pads in board.sma for leg in (pads if SMA_TONGUE else [unary_union(pads)])]
-    deep = pocket(boxes(board.headers + legs, board)).difference(bosses)
-    at_edge = [b for b in boxes(board.bottom, board, SMALL_CLEARANCE) if not b.within(board.outline)]
+    deep = pocket(boxes(board.headers, board) + boxes(legs, board, reach=5)).difference(bosses)
+    at_edge = [b for b in boxes(board.bottom, board, SMALL_CLEARANCE) if b.distance(board.outline.exterior) < 1]
     shallow = pocket(board.bottom + at_edge, SMALL_CLEARANCE, SMALL_WALL).difference(bosses)
     # A thin wall between two depths is removed as well.
     joined = pocket([through, deep, shallow], 0).difference(bosses)
     shallow = joined.difference(unary_union([through, deep]))
-    return tuple(area.intersection(board.outline) for area in (through, deep, shallow))
+    return tuple(area.intersection(board.outline.buffer(GAP, join_style=2)) for area in (through, deep, shallow))
 
 
 def polygons(area):
@@ -264,50 +281,116 @@ def outline_of(ring):
     return path.close() if math.dist(points[0], points[count]) > 1e-9 else path.wire()
 
 
-def cut(solid, area, depth):
+def side_of(shape, board):
+    """Edge of the board nearest to a shape, and the position of the shape along it."""
+    x0, y0, x1, y1 = shape.bounds
+    near = {"left": x0, "right": board.width - x1, "bottom": y0, "top": board.height - y1}
+    side = min(near, key=near.get)
+    return side, (y0 + y1) / 2 if side in ("left", "right") else (x0 + x1) / 2
+
+
+def strip(board, side, centre, width, start, end):
+    """Rectangle across an edge of the board, from start to end millimetres outside it."""
+    a, b = centre - width / 2, centre + width / 2
+    return {"left": lambda: box(-end, a, -start, b),
+            "right": lambda: box(board.width + start, a, board.width + end, b),
+            "bottom": lambda: box(a, -end, b, -start),
+            "top": lambda: box(a, board.height + start, b, board.height + end)}[side]()
+
+
+class Walls:
+    """Plan of the walls: the cavity, the openings of each connector and what passes there."""
+
+    def __init__(self, board, motherboard):
+        out = GAP + WALL
+        self.outer = board.outline.buffer(out, join_style=2)
+        self.flanges, self.threads, slots = [], [], []
+        for pads in board.sma:
+            side, centre = side_of(unary_union(pads), board)
+            self.flanges.append(strip(board, side, centre, SMA_FLANGE[0], 0, SMA_FLANGE[1]))
+            self.threads.append(strip(board, side, centre, SMA_BARREL, 0, out))
+            # The corners of the cutter stay clear of the corners of the flange.
+            slots.append(strip(board, side, centre, SMA_FLANGE[0] + 2 * WALL_RADIUS, -4, SMA_FLANGE[1] + FIT / 2))
+            slots.append(strip(board, side, centre, SMA_BARREL + 2 * FIT, 0, out + 5))
+        launch = []
+        for body, barrel in zip(board.launch, board.barrels):
+            side, centre = side_of(body, board)
+            launch += [body.envelope.buffer(CLEARANCE, join_style=2),
+                       strip(board, side, centre, barrel.bounds[3] - barrel.bounds[1] + 2 * FIT, 0, out + 5)]
+        cavity = board.outline.buffer(GAP, join_style=2)
+
+        def cutter(area, radius):
+            area = area.buffer(MIN_WALL / 2, join_style=2).buffer(-MIN_WALL / 2, join_style=2)
+            return area.buffer(-radius).buffer(radius)
+
+        # The corners of the boards are square, so the cutter goes a little into each corner.
+        x0, y0, x1, y1 = cavity.bounds
+        reliefs = [Point(x, y).buffer(WALL_RADIUS) for x in (x0 + 0.5, x1 - 0.5) for y in (y0 + 0.5, y1 - 0.5)]
+        self.through = cutter(unary_union(launch), CORNER_RADIUS).intersection(self.outer)
+        self.deep = cutter(unary_union(slots), WALL_RADIUS).intersection(self.outer).difference(board.outline)
+        self.cavity = unary_union([cutter(unary_union([cavity, self.deep, self.through]), WALL_RADIUS), *reliefs,
+                                   self.deep, self.through]).intersection(self.outer)
+        self.openings = []
+        for fp in every(motherboard, "footprint"):
+            ref = next(p[2] for p in every(fp, "property") if p[1] == "Reference")
+            if ref in WALL_OPENINGS:
+                width, low = WALL_OPENINGS[ref]
+                x, y = board.point(*numbers(first(fp, "at"))[:2])
+                side, centre = side_of(Point(x, y), board)
+                self.openings.append((strip(board, side, centre, width, 0, out + 1).intersection(self.outer), low))
+
+
+def cut(solid, area, top, bottom):
     for poly in polygons(area):
-        tool = outline_of(poly.exterior).extrude(-depth)
+        tool = outline_of(poly.exterior).extrude(bottom - top)
         for ring in poly.interiors:
-            tool = tool.cut(outline_of(ring).extrude(-depth))
-        solid = solid.cut(tool)
+            tool = tool.cut(outline_of(ring).extrude(bottom - top))
+        solid = solid.cut(tool.translate((0, 0, top)))
     return solid
 
 
-def build(board, plan):
+def build(board, plan, walls):
     through, deep, shallow = plan
-    solid = cq.Workplane("XY").box(board.width, board.height, THICKNESS, centered=False)
-    solid = solid.translate((0, 0, -THICKNESS))
-    solid = cut(solid, shallow, SHALLOW)
-    solid = cut(solid, deep, DEEP)
-    solid = cut(solid, through, THICKNESS)
+    x0, y0, x1, y1 = walls.outer.bounds
+    solid = cq.Workplane("XY").box(x1 - x0, y1 - y0, THICKNESS + WALL_TOP, centered=False)
+    solid = solid.edges("|Z").fillet(3).translate((x0, y0, -THICKNESS))
+    solid = cut(solid, walls.cavity, WALL_TOP + 1, 0)
+    for area, low in walls.openings:
+        solid = cut(solid, area, WALL_TOP + 1, low)
+    solid = cut(solid, shallow, 0, -SHALLOW)
+    # The pockets that end at the edge of the board go on up to the wall or through its openings.
+    solid = cut(solid, unary_union([deep, walls.deep]), 0, -DEEP)
+    solid = cut(solid, unary_union([through, walls.through]), 0, -THICKNESS)
     for x, y in board.holes.values():
         solid = solid.cut(cq.Workplane("XY").center(x, y).circle(TAP_DRILL / 2).extrude(-THICKNESS))
     return solid
 
 
-def check(board, plan, solid):
+def check(board, plan, walls, solid):
     """Measures the finished plan against the board. Stops if something would touch the base."""
     through, deep, shallow = plan
-    pockets = unary_union(plan)
-    contact = board.outline.difference(pockets)
+    contact = board.outline.difference(unary_union([*plan, walls.deep, walls.through]))
     bosses = unary_union([Point(p).buffer(BOSS / 2) for p in board.holes.values()])
+    floor = board.outline.difference(deep.union(through))
+    around = walls.outer.difference(walls.cavity)
     groups = {
-        "header pins": (board.pins, board.outline.difference(deep.union(through))),
-        "SMA legs": ([p for c in board.sma for p in c], board.outline.difference(deep.union(through))),
-        "2.92 mm connectors": (board.launch, board.outline.difference(through)),
-        "bottom parts, tracks and vias": (board.bottom, contact),
+        "header pins": (board.pins, floor, 0.6),
+        "SMA legs": ([p for c in board.sma for p in c], floor, 0.6),
+        "2.92 mm connectors, floor": (board.launch, board.outline.difference(through), 0.6),
+        "bottom parts, tracks and vias": (board.bottom, contact, 0.6),
+        "edge of the boards to the walls": ([board.outline], around, 0.45),
+        "SMA flanges to the walls": (walls.flanges, around, 0.25),
+        "SMA threads to the walls": (walls.threads, around, 0.5),
+        "2.92 mm connectors to the walls": (board.launch + [b.intersection(walls.outer) for b in board.barrels], around, 0.5),
     }
     lines, good = [], True
-    for name, (shapes, metal) in groups.items():
+    for name, (shapes, metal, least) in groups.items():
         gap = min(s.distance(metal) for s in shapes)
-        good &= gap >= 0.6
+        good &= gap >= least
         lines.append(f"{name}: {len(shapes)} items, smallest distance to the metal {gap:.2f} mm")
     good &= bosses.within(contact.buffer(0.01))
     shape = solid.val()
     volume = shape.Volume()
-    expected = (board.outline.area * THICKNESS - shallow.area * SHALLOW - deep.area * DEEP - through.area * THICKNESS
-                - len(board.holes) * math.pi * (TAP_DRILL / 2) ** 2 * THICKNESS)
-    good &= abs(volume - expected) < 5
     good &= shape.isValid() and len(solid.solids().vals()) == 1
     lines += [
         f"face in contact with the board: {contact.area:.0f} mm2 of {board.outline.area:.0f} mm2 "
@@ -321,14 +404,17 @@ def check(board, plan, solid):
 def main():
     args = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     args.add_argument("--pcb", default=ROOT / "SIRFA_RF/SIRFA_RF.kicad_pcb")
+    args.add_argument("--mb", default=ROOT / "SIRFA_MB/SIRFA_MB.kicad_pcb")
     args.add_argument("--out", default=HERE, type=Path)
     args.add_argument("--stl", type=Path, help="write only this STL file, for the 3D viewer")
     args = args.parse_args()
     board = Board(args.pcb)
     plan = layout(board)
-    solid = build(board, plan)
-    good, lines = check(board, plan, solid)
-    print(f"RF board rev. {board.revision}, base {board.width:g} x {board.height:g} x {THICKNESS:g} mm")
+    walls = Walls(board, parse(Path(args.mb).read_text(encoding="utf-8")))
+    solid = build(board, plan, walls)
+    good, lines = check(board, plan, walls, solid)
+    print(f"RF board rev. {board.revision}, base "
+          f"{board.width + 2 * (GAP + WALL):g} x {board.height + 2 * (GAP + WALL):g} x {THICKNESS + WALL_TOP:.2f} mm")
     print("\n".join(lines))
     if not good:
         raise SystemExit("The base does not fit the board: nothing was exported")

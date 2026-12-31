@@ -8,18 +8,22 @@
 
 ## Base of the RF board
 
-**Draft, not ready to be ordered.** The RF board is only 0.6 mm thick, so it lies directly on an aluminium base with the same 100 x 100 mm outline, 5 mm thick.
+**Draft, not ready to be ordered.** The RF board is only 0.6 mm thick, so it lies directly on the floor of an aluminium tray. The walls go up to the top face of the motherboard, which closes the tray and makes it a shielded box. Outside it measures 108 x 108 x 18.4 mm, with a 5 mm floor and 3.5 mm walls.
 
-![RF board above its base](rf_base/renders/base_with_board.png)
+![Both boards in the box](rf_base/renders/box_closed.png)
+
+![Boards above the base](rf_base/renders/base_with_board.png)
 
 ![Base alone](rf_base/renders/base_perspective.png)
 
-The base is generated from the PCB file by `rf_base.py`, so it follows the board:
+The base is generated from the PCB files by `rf_base.py`, so it follows the boards:
 
 - **Threads:** one M3 through each mounting hole of the board. The model has the 2.5 mm hole; the thread goes in the 2D drawing of the order.
 - **Deep pockets (3.5 mm):** pins of the through-hole headers and legs of the SMA connectors. In the KiCad 3D models they go 2.4 mm and 2.95 mm below the board.
 - **Shallow pockets (2 mm):** capacitors, tracks and vias on the bottom layer that are not GND.
 - **Notches through the base:** bodies of the 2.92 mm connectors J11 and J12, which go around the edge of the board.
+- **Openings in the walls:** the SMA and 2.92 mm connectors, open at the top so that the RF board goes in from above, and lower parts of the wall in front of the USB-C connector and the ON/OFF switch.
+- **Motherboard:** its edge stays 0.5 mm from the walls, without electrical contact with them. It is held by the headers and by spacers.
 - **Ground:** the pads of the mounting holes are GND and touch the aluminium, so the base must be bare metal around the holes. The rest of the bottom face is GND under the solder mask.
 
 ### Limits of the manufacturer
@@ -29,7 +33,7 @@ From the JLCCNC [design guideline](https://jlccnc.com/help/article/cnc-machining
 | Rule | Limit | Base |
 |---|---|---|
 | Wall thickness, metal | 0.8 mm recommended, 0.5 mm minimum | 1.5 mm |
-| Inner corner radius, R = H/10 + 0.5 | 0.85 mm at 3.5 mm deep, 1.0 mm through the base | 1.5 mm |
+| Inner corner radius, R = H/10 + 0.5 | 0.85 mm at 3.5 mm deep, 1.0 mm through the base, 1.9 mm in the walls | 1.5 mm, 2.0 mm in the walls |
 | Hole for an M3 thread | 2.5 mm | 2.5 mm |
 | Thread length | up to 3 times the diameter (9 mm) | 5 mm |
 
