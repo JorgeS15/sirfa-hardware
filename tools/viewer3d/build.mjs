@@ -182,8 +182,22 @@ const j4 = zRange(mb, 'J4', dark)[1] + mbZ;
 const missing = { rf: board('rf', 'SIRFA_RF', rf, 0), mb: board('mb', 'SIRFA_MB', mb, mbZ) };
 
 // ---------- spacers ----------
-// One at each hole that both boards have at the same place, from the RF board to the motherboard.
-const SPACER = 5.5, BORE = 3.2; // across the flats of the hexagon, and hole
+// Hexagonal spacers with a hole: from the RF board to the motherboard at each hole that both boards
+// have at the same place, and from the motherboard to the spacers of the display (further down).
+function hexagon(part, x, y, from, to, across, bore, turn, id) { // turn: direction of a flat side
+  const N = 24, color = [196, 192, 182, 200], step = Math.PI / 3;
+  const hex = (k) => { const a = (k * 2 * Math.PI) / N, r = across / 2 / Math.cos(((a + step / 2) % step) - step / 2); return [x + r * Math.cos(a + turn), y + r * Math.sin(a + turn)]; };
+  const hole = (k) => { const a = (k * 2 * Math.PI) / N + turn; return [x + (bore / 2) * Math.cos(a), y + (bore / 2) * Math.sin(a)]; };
+  const quad = (a, b, c, d, n) => { part.tri([a, b, c], n, color, id); part.tri([a, c, d], n, color, id); };
+  for (let k = 0; k < N; k++) {
+    const side = Math.round(((k + 0.5) * 6) / N) * step + turn, a = ((k + 0.5) * 2 * Math.PI) / N + turn;
+    const [p, q, u, v] = [hex(k), hex(k + 1), hole(k), hole(k + 1)];
+    quad([...p, from], [...q, from], [...q, to], [...p, to], [Math.cos(side), Math.sin(side), 0]);
+    quad([...u, from], [...v, from], [...v, to], [...u, to], [-Math.cos(a), -Math.sin(a), 0]);
+    quad([...p, to], [...q, to], [...v, to], [...u, to], [0, 0, 1]);
+    quad([...p, from], [...q, from], [...v, from], [...u, from], [0, 0, -1]);
+  }
+}
 const face = (meshes, name, end) => { // outer face of the solder mask, top (1) or bottom (0)
   const [lo, hi] = [Infinity, -Infinity].map((x, k) => meshes.filter((m) => m.name === `${name}_soldermask`).reduce((a, m) => { for (let q = 2; q < m.pos.length; q += 3) a = (k ? Math.max : Math.min)(a, m.pos[q]); return a; }, x));
   if (!Number.isFinite(lo)) throw new Error(`${name} has no solder mask in the export`);
@@ -201,18 +215,8 @@ const spacers = new Part('spacers', 'board'), from = face(rf, 'SIRFA_RF', 1), to
 const placed = [...holes('SIRFA_RF')].filter(([at]) => shared.has(at));
 if (!placed.length) throw new Error('the boards have no mounting hole in common');
 for (const [at, ref] of placed) {
-  const [x, y] = at.split(' ').map(Number), id = components.push({ ref, value: `M3, ${(to - from).toFixed(1)} mm`, group: 'spacers' }), N = 24, color = [196, 192, 182, 200];
-  const hex = (k) => { const a = (k * 2 * Math.PI) / N, r = SPACER / 2 / Math.cos(((a + Math.PI / 6) % (Math.PI / 3)) - Math.PI / 6); return [x + r * Math.cos(a), y + r * Math.sin(a)]; };
-  const bore = (k) => { const a = (k * 2 * Math.PI) / N; return [x + (BORE / 2) * Math.cos(a), y + (BORE / 2) * Math.sin(a)]; };
-  const quad = (a, b, c, d, n) => { spacers.tri([a, b, c], n, color, id); spacers.tri([a, c, d], n, color, id); };
-  for (let k = 0; k < N; k++) {
-    const side = Math.round(((k + 0.5) * 6) / N) * (Math.PI / 3), a = ((k + 0.5) * 2 * Math.PI) / N;
-    const [p, q, u, v] = [hex(k), hex(k + 1), bore(k), bore(k + 1)];
-    quad([...p, from], [...q, from], [...q, to], [...p, to], [Math.cos(side), Math.sin(side), 0]);
-    quad([...u, from], [...v, from], [...v, to], [...u, to], [-Math.cos(a), -Math.sin(a), 0]);
-    quad([...p, to], [...q, to], [...v, to], [...u, to], [0, 0, 1]);
-    quad([...p, from], [...q, from], [...v, from], [...u, from], [0, 0, -1]);
-  }
+  const id = components.push({ ref, value: `M3, ${(to - from).toFixed(1)} mm`, group: 'spacers' });
+  hexagon(spacers, ...at.split(' ').map(Number), from, to, 5.5, 3.2, 0, id);
 }
 spacers.write();
 console.log(`spacers at ${placed.map((p) => p[1]).join(', ')}: ${(to - from).toFixed(2)} mm between the boards`);
@@ -224,6 +228,7 @@ const row = [+j4at[1] - 1.27, +j4at[2] - 9.5 * 2.54]; // middle of the 2x20 sock
 const HEADER_X = 49.1, PLASTIC = 2.6;                  // header centre and plastic height in the Waveshare model
 const dx = row[0] - 100 - HALF - HEADER_X, dy = -(row[1] - 50 - HALF), dz = j4 + PLASTIC;
 const lcd = new Part('display', 'board'), id = components.push({ ref: 'Display', value: 'Waveshare 4.3inch Capacitive Touch LCD', group: 'display' });
+const feet = {}; // spacers fixed to the display module: corner -> x, y and z limits
 readStep(fs.readFileSync(stepFile, 'latin1')).forEach((tris, solid) => {
   for (const P of tris) {
     const zs = P.map((p) => p[2]), lo = Math.min(...zs), hi = Math.max(...zs), xs = P.map((p) => p[0]), far = (p) => Math.hypot(Math.abs(p[0]) - 49.1, Math.abs(p[1]) - 30.05) < 2.8;
@@ -231,7 +236,11 @@ readStep(fs.readFileSync(stepFile, 'latin1')).forEach((tris, solid) => {
     if (solid === 1) c = lo > 8.7 && hi < 8.76 ? [16, 20, 27, 0] : [8, 9, 11, 0];            // glass: active area and frame
     else if (solid === 2) c = [188, 192, 196, 160];                                            // LCD
     else if (hi > 0) c = [24, 62, 104, 0];                                                     // module board
-    else if (P.every(far)) c = [214, 188, 120, 200];                                           // spacers
+    else if (P.every(far)) {                                                                   // spacers
+      c = [214, 188, 120, 200];
+      const f = (feet[`${P[0][0] > 0} ${P[0][1] > 0}`] ??= [[1e9, -1e9], [1e9, -1e9], [1e9, -1e9]]);
+      for (const p of P) f.forEach((l, k) => { const v = p[k] + [dx, dy, dz][k]; l[0] = Math.min(l[0], v); l[1] = Math.max(l[1], v); });
+    }
     else if (Math.min(...xs) > 46.5) c = lo < -2.65 ? [214, 188, 120, 200] : [22, 22, 24, 0];  // 2x20 header
     else if (lo > -1e-6) c = [24, 62, 104, 0];
     else c = [226, 222, 208, 0];                                                               // flat cable connectors
@@ -243,6 +252,22 @@ readStep(fs.readFileSync(stepFile, 'latin1')).forEach((tris, solid) => {
 });
 lcd.write();
 console.log(`motherboard at ${mbZ.toFixed(2)} mm, display at ${dz.toFixed(2)} mm, x ${dx.toFixed(2)}, y ${dy.toFixed(2)}`);
+
+// ---------- spacers of the display ----------
+// They continue the ones of the display module down to the motherboard, where it has a hole. At
+// most 5 mm across the flats, turned 30 degrees: the head of the M2 screw H16 is next to H6.
+const posts = new Part('posts', 'board'), top = face(mb, 'SIRFA_MB', 1), heights = [];
+for (const [xs, ys, zs] of Object.values(feet)) {
+  const mid = [xs, ys].map(([a, b]) => (a + b) / 2);
+  const hole = [...shared].find(([at]) => { const [x, y] = at.split(' ').map(Number); return Math.hypot(x - mid[0], y - mid[1]) < 0.6; });
+  if (!hole) continue;
+  const height = zs[0] - top, id = components.push({ ref: hole[1], value: `${height.toFixed(1)} mm`, group: 'posts' });
+  hexagon(posts, ...hole[0].split(' ').map(Number), top, zs[0], 5, 2.7, Math.PI / 6, id);
+  heights.push(`${hole[1]} ${height.toFixed(2)}`);
+}
+if (!heights.length) throw new Error('no hole of the motherboard is under a spacer of the display');
+posts.write();
+console.log(`spacers of the display, mm: ${heights.join(', ')}`);
 
 // ---------- aluminium base ----------
 // Its top face (z = 0 in the STL) touches the solder mask of the bottom of the RF board.
