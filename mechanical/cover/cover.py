@@ -28,7 +28,7 @@ from rf_base import every, first, numbers, outline_of, parse, polygons  # noqa: 
 WALL = 2.4             # sides: six lines of a 0.4 mm nozzle
 TOP = 2.4              # thickness of the top
 FIT = 0.6              # between the edge of the motherboard and the sides
-SKIRT = 4.6            # sides below the top face of the motherboard: 3 mm over the aluminium
+SKIRT = 1.3            # sides below the top face of the motherboard, 0.3 mm above the aluminium
 GLASS_GAP = 0.8        # between the glass of the display and the top, which must not press it
 WINDOW = 1.0           # from the active area of the display to the edge of the window
 CORNER = 4.0           # outer corners

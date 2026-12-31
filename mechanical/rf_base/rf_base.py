@@ -37,7 +37,10 @@ TIP = 0.3              # radius given to the sharp tips where two pockets meet
 THREAD = "M3"          # thread of the holes under the mounting holes of the board
 TAP_DRILL = 2.5        # hole modelled for the thread (M3 x 0.5)
 BOSS = 7.0             # diameter kept flat around each hole (the pad has 6.4 mm)
-WALL = 3.5             # thickness of the walls
+WALL = 3.5             # thickness of the walls under the motherboard
+RIM = 3.0              # added outside them, flush with the printed cover that goes around the motherboard
+NUT = 14.0             # width of the recess of the rim at each RF connector, for the nut of the cable
+USB = ("J1", 14.0, 1.0)    # recess of the rim under the USB plug: connector, width and depth
 GAP = 0.5              # between the edge of the boards and the walls
 WALL_TOP = 11.70       # bottom face of the motherboard above the floor: RF board and 11 mm spacers
 WALL_RADIUS = 2.0      # inner corners of the walls (4 mm cutter)
@@ -299,10 +302,11 @@ class Walls:
     """Plan of the walls: the cavity, the openings of each connector and what passes there."""
 
     def __init__(self, board, motherboard):
-        out = GAP + WALL
+        inner, out = GAP + WALL, GAP + WALL + RIM
         self.outer = board.outline.buffer(out, join_style=2)
         self.threads = [strip(board, *clamp, BARREL, 0, out) for clamp in board.clamps]
         slots = [strip(board, *clamp, BARREL + 2 * FIT, 0, out + 5) for clamp in board.clamps]
+        slots += [strip(board, *clamp, NUT, inner, out + 5) for clamp in board.clamps]
         cavity = board.outline.buffer(GAP, join_style=2)
 
         def cutter(area, radius):
@@ -319,6 +323,8 @@ class Walls:
         for fp in every(motherboard, "footprint"):
             fx, fy, *rot = numbers(first(fp, "at"))
             angle = math.radians(rot[0] if rot else 0)
+            if next(p[2] for p in every(fp, "property") if p[1] == "Reference") == USB[0]:
+                usb = strip(board, "bottom", board.point(fx, fy)[0], USB[1], inner, out)
             if "MountingHole" in fp[1]:
                 hole = Point(board.point(fx, fy))
                 if LID_HOLE in fp[1]:
@@ -338,7 +344,8 @@ class Walls:
         near = near.union(near.buffer(2, join_style=2).buffer(-2, join_style=2)) if self.legs else Polygon()
         self.screws.sort()
         self.recesses = [(near, LEG_DEPTH),
-                         (unary_union([p.buffer(DISPLAY_HEAD[0] / 2) for p in display]), DISPLAY_HEAD[1])]
+                         (unary_union([p.buffer(DISPLAY_HEAD[0] / 2) for p in display]), DISPLAY_HEAD[1]),
+                         (usb, USB[2])]
         self.recesses = [(area.intersection(self.outer), depth) for area, depth in self.recesses]
         removed = unary_union([self.cavity] + [area for area, _ in self.recesses])
         self.rim = self.outer.buffer(-3).buffer(3).difference(removed)
@@ -432,7 +439,7 @@ def main():
     solid = build(board, plan, walls)
     good, lines = check(board, plan, walls, solid)
     print(f"RF board rev. {board.revision}, base "
-          f"{board.width + 2 * (GAP + WALL):g} x {board.height + 2 * (GAP + WALL):g} x {THICKNESS + WALL_TOP:.2f} mm")
+          f"{board.width + 2 * (GAP + WALL + RIM):g} x {board.height + 2 * (GAP + WALL + RIM):g} x {THICKNESS + WALL_TOP:.2f} mm")
     print("\n".join(lines))
     if not good:
         raise SystemExit("The base does not fit the board: nothing was exported")
