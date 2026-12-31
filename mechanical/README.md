@@ -10,8 +10,6 @@
 
 **Draft, not ready to be ordered.** The RF board is only 0.6 mm thick, so it lies directly on the floor of an aluminium tray. The walls go up to the bottom face of the motherboard, which rests on them and is the lid of the box. Outside it measures 108 x 108 x 16.7 mm, with a 5 mm floor and 3.5 mm walls.
 
-The images show the motherboard with the new outline of 108 x 108 mm, which is not in its PCB file yet. J1, J5 and SW1 go 4 mm towards the new edge, and the display 3 mm to the right.
-
 ![Both boards in the box](rf_base/renders/box_closed.png)
 
 ![Boards above the base](rf_base/renders/base_with_board.png)
@@ -25,7 +23,7 @@ The base is generated from the PCB files by `rf_base.py`, so it follows the boar
 - **Shallow pockets (2 mm):** capacitors, tracks and vias on the bottom layer that are not GND.
 - **Notches through the base:** bodies of the 2.92 mm connectors J11 and J12, which go around the edge of the board.
 - **Openings in the walls:** the SMA and 2.92 mm connectors, open at the top so that the RF board goes in from above. The gap above each connector stays open.
-- **Motherboard:** lies on the walls with a strip of exposed GND copper and is held by 19 M2 screws. The walls have recesses for its pins that fall on them and for one screw of the display.
+- **Motherboard:** 108 x 108 mm, as the outside of the tray. It lies on the walls with a strip of exposed GND copper and is held by 19 M2 screws. The walls have recesses for its pins that fall on them and for one screw of the display.
 - **Ground:** the pads of the mounting holes are GND and touch the aluminium, so the base must be bare metal around the holes. The rest of the bottom face is GND under the solder mask.
 
 ### Limits of the manufacturer
