@@ -92,27 +92,11 @@
           "Joined on the motherboard (SIRFA_MB)"
         ],
         [
-          "unconnected_items|123750001|71774200|F.Cu|4|1df6ca44-8b6f-403b-b3f4-3cc289e2c76b|face9eef-4c4a-4bf4-b6e4-6221f90d81e0",
-          "Joined on the motherboard (SIRFA_MB)"
-        ],
-        [
-          "unconnected_items|126225800|73750000|F.Cu|4|face9eef-4c4a-4bf4-b6e4-6221f90d81e0|1df6ca44-8b6f-403b-b3f4-3cc289e2c76b",
-          "Joined on the motherboard (SIRFA_MB)"
-        ],
-        [
-          "unconnected_items|126225800|75750001|F.Cu|4|568367cf-4efc-4560-b2e2-8d7baaabe2b4|b250764b-9c20-4734-b631-ec7269b3a591",
-          "Joined on the motherboard (SIRFA_MB)"
-        ],
-        [
           "unconnected_items|126225800|77250001|F.Cu|4|568367cf-4efc-4560-b2e2-8d7baaabe2b4|bf2af45c-89cf-489c-b6bc-cbab8a057da8",
           "Joined on the motherboard (SIRFA_MB)"
         ],
         [
           "unconnected_items|126225800|77250001|F.Cu|4|f90c2834-9036-4504-b16c-6c7e627b8172|bf2af45c-89cf-489c-b6bc-cbab8a057da8",
-          "Joined on the motherboard (SIRFA_MB)"
-        ],
-        [
-          "unconnected_items|127350000|74350000|F.Cu|4|b250764b-9c20-4734-b631-ec7269b3a591|568367cf-4efc-4560-b2e2-8d7baaabe2b4",
           "Joined on the motherboard (SIRFA_MB)"
         ],
         [
@@ -313,10 +297,10 @@
         "min_silk_clearance": 0.0,
         "min_text_height": 0.8,
         "min_text_thickness": 0.08,
-        "min_through_hole_diameter": 0.3,
+        "min_through_hole_diameter": 0.2,
         "min_track_width": 0.2,
         "min_via_annular_width": 0.1,
-        "min_via_diameter": 0.5,
+        "min_via_diameter": 0.4,
         "solder_mask_to_copper_clearance": 0.0,
         "use_height_for_length_calcs": true
       },
