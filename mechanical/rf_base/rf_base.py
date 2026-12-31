@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Aluminium base of the RF board, generated from the PCB files.
 
-A tray: the RF board lies on the floor and the walls go up to the top face of the motherboard,
-which closes the box. The outline, the threaded holes, the pockets and the openings of the
+A tray: the RF board lies on the floor and the walls go up to the bottom face of the motherboard,
+which is as large as the tray, rests on the walls and closes the box. The outline, the threaded holes, the pockets and the openings of the
 connectors come from the PCB files, so the part is rebuilt by running this script again after a change to the board:
 
     pip install cadquery shapely
@@ -38,15 +38,21 @@ BOSS = 7.0             # diameter kept flat around each hole (the pad has 6.4 mm
 SMA_TONGUE = True      # keep a support under the signal pin, between the two legs of the SMA
 WALL = 3.5             # thickness of the walls
 GAP = 0.5              # between the edge of the boards and the walls
-WALL_TOP = 13.36       # top face of the motherboard above the floor, from the 3D viewer
-MB_BOTTOM = 11.70      # bottom face of the motherboard above the floor
+WALL_TOP = 11.70       # bottom face of the motherboard above the floor: RF board and 11 mm spacers
 WALL_RADIUS = 2.0      # inner corners of the walls (4 mm cutter)
 SMA_FLANGE = (9.52, 1.55)    # width and thickness of the flange, outside the board edge
 SMA_BARREL = 6.35            # diameter of the thread
 FIT = 0.6                    # around the connectors, in the walls
-# Openings in the top of the wall for the connectors of the motherboard: width and lowest point.
-# USB-C: 12.35 x 6.5 mm plug body, centred on the connector. To be checked with the cable.
-WALL_OPENINGS = {"J1": (13.5, 11.3), "SW1": (9.8, MB_BOTTOM)}
+# Screws of the motherboard, in the middle of the walls: positions along each side of the board.
+LID_SCREWS = {"left": (4, 27, 64, 94), "right": (4, 32, 94),
+              "bottom": (5.5, 21.4, 34.5, 52, 64, 84, 97), "top": (4, 44, 62, 80, 96)}
+LID_TAP = 1.6          # M2 x 0.4
+LID_DEPTH = (6.0, 7.0) # thread and hole
+LID_HEAD = 4.0         # diameter kept free on the motherboard
+LEG_FIT = 0.3          # around the pads of the motherboard that fall on the wall
+LEG_DEPTH = 2.5        # recess of the wall under the pins of the motherboard that fall on it
+DISPLAY_SCREWS = [(-0.2, 36.0)]   # screw of the display that falls on the wall
+DISPLAY_HEAD = (4.4, 3.0)         # diameter and depth of its recess
 # -----------------------------------------------------------------------------------------
 
 EDGE_LAUNCH = "TMB-E9F2"      # 2.92 mm connector: its body goes around the board edge
@@ -330,14 +336,29 @@ class Walls:
         self.deep = cutter(unary_union(slots), WALL_RADIUS).intersection(self.outer).difference(board.outline)
         self.cavity = unary_union([cutter(unary_union([cavity, self.deep, self.through]), WALL_RADIUS), *reliefs,
                                    self.deep, self.through]).intersection(self.outer)
-        self.openings = []
+        # Recesses in the top of the walls for what comes out below the motherboard.
+        legs = []
         for fp in every(motherboard, "footprint"):
-            ref = next(p[2] for p in every(fp, "property") if p[1] == "Reference")
-            if ref in WALL_OPENINGS:
-                width, low = WALL_OPENINGS[ref]
-                x, y = board.point(*numbers(first(fp, "at"))[:2])
-                side, centre = side_of(Point(x, y), board)
-                self.openings.append((strip(board, side, centre, width, 0, out + 1).intersection(self.outer), low))
+            fx, fy, *rot = numbers(first(fp, "at"))
+            angle = math.radians(rot[0] if rot else 0)
+            for pad in every(fp, "pad"):
+                if pad[2] == "smd" or fp[1].startswith("MountingHole"):
+                    continue
+                x, y = numbers(first(pad, "at"))[:2]
+                size = max(numbers(first(pad, "size"))[:2])
+                legs.append(Point(board.point(fx + x * math.cos(angle) + y * math.sin(angle),
+                                              fy - x * math.sin(angle) + y * math.cos(angle))).buffer(size / 2))
+        self.legs = [leg for leg in legs if leg.distance(self.outer.difference(self.cavity)) < LEG_FIT]
+        near = unary_union([leg.envelope.buffer(LEG_FIT, join_style=2) for leg in self.legs])
+        near = near.union(near.buffer(2, join_style=2).buffer(-2, join_style=2)) if self.legs else Polygon()
+        half = GAP + WALL / 2
+        self.screws = [{"left": (-half, at), "right": (board.width + half, at), "bottom": (at, -half),
+                        "top": (at, board.height + half)}[side] for side, places in LID_SCREWS.items() for at in places]
+        self.recesses = [(near, LEG_DEPTH),
+                         (unary_union([Point(p).buffer(DISPLAY_HEAD[0] / 2) for p in DISPLAY_SCREWS]), DISPLAY_HEAD[1])]
+        self.recesses = [(area.intersection(self.outer), depth) for area, depth in self.recesses]
+        removed = unary_union([self.cavity] + [area for area, _ in self.recesses])
+        self.rim = self.outer.buffer(-3).buffer(3).difference(removed)
 
 
 def cut(solid, area, top, bottom):
@@ -355,8 +376,10 @@ def build(board, plan, walls):
     solid = cq.Workplane("XY").box(x1 - x0, y1 - y0, THICKNESS + WALL_TOP, centered=False)
     solid = solid.edges("|Z").fillet(3).translate((x0, y0, -THICKNESS))
     solid = cut(solid, walls.cavity, WALL_TOP + 1, 0)
-    for area, low in walls.openings:
-        solid = cut(solid, area, WALL_TOP + 1, low)
+    for area, depth in walls.recesses:
+        solid = cut(solid, area, WALL_TOP + 1, WALL_TOP - depth)
+    for x, y in walls.screws:
+        solid = solid.cut(cq.Workplane("XY", origin=(x, y, WALL_TOP)).circle(LID_TAP / 2).extrude(-LID_DEPTH[1]))
     solid = cut(solid, shallow, 0, -SHALLOW)
     # The pockets that end at the edge of the board go on up to the wall or through its openings.
     solid = cut(solid, unary_union([deep, walls.deep]), 0, -DEEP)
@@ -383,12 +406,17 @@ def check(board, plan, walls, solid):
         "SMA threads to the walls": (walls.threads, around, 0.5),
         "2.92 mm connectors to the walls": (board.launch + [b.intersection(walls.outer) for b in board.barrels], around, 0.5),
     }
+    screws = [Point(p) for p in walls.screws]
     lines, good = [], True
     for name, (shapes, metal, least) in groups.items():
         gap = min(s.distance(metal) for s in shapes)
         good &= gap >= least
         lines.append(f"{name}: {len(shapes)} items, smallest distance to the metal {gap:.2f} mm")
     good &= bosses.within(contact.buffer(0.01))
+    wall = min(p.distance(walls.rim.boundary) for p in screws) - LID_TAP / 2
+    good &= wall >= 0.8 and all(walls.rim.contains(p) for p in screws)
+    lines.append(f"motherboard screws M2: {len(screws)} threads, thinnest metal around them {wall:.2f} mm")
+    lines.append(f"motherboard on the walls: {walls.rim.area:.0f} mm2, {len(walls.legs)} pins over a recess")
     shape = solid.val()
     volume = shape.Volume()
     good &= shape.isValid() and len(solid.solids().vals()) == 1
@@ -396,6 +424,7 @@ def check(board, plan, walls, solid):
         f"face in contact with the board: {contact.area:.0f} mm2 of {board.outline.area:.0f} mm2 "
         f"({100 * contact.area / board.outline.area:.0f} %)",
         f"volume {volume / 1000:.1f} cm3, about {volume * 2.7e-3:.0f} g in aluminium (2.70 g/cm3)",
+        "motherboard screws: " + ", ".join(f"({x:g}, {y:g})" for x, y in walls.screws),
         f"threads {THREAD}: " + ", ".join(f"{r} ({x:.2f}, {y:.2f})" for r, (x, y) in sorted(board.holes.items())),
     ]
     return good, lines
