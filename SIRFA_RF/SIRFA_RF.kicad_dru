@@ -21,7 +21,7 @@
  (condition "A.NetName == '*/RF_DIFF_BAL_*'")
  (constraint diff_pair_gap (min 1.0mm) (opt 1.0mm) (max 1.0mm)))
 
-# Edge-mount SMA connectors: the pad has to reach the board edge
+# Edge launch connectors: the pad has to reach the board edge
 (rule "SMA at the edge"
 	(condition "A.memberOfFootprint('J*') || B.memberOfFootprint('J*')")
 	(constraint edge_clearance (min 0mm)))
@@ -78,15 +78,15 @@
  (condition "A.NetName == '*/RF_DIFF_*' && A.NetName != '*/RF_DIFF_BAL_*' && B.Type == 'Zone' && !A.intersectsCourtyard('U*')")
  (constraint clearance (min 0.8mm)))
 
-# J11/J12 2.92 mm edge launch (Amphenol CDI TMB-E9F2-1L1-01): grounded coplanar entry.
-# 0.135 mm gap from the manufacturer's drawing (0.82 mm slot, option 1). Inside the connector
-# courtyard the top ground may come to the gap; outside it, the 0.8 mm microstrip rule applies.
-(rule "J11 J12 CPWG gap"
- (condition "(A.NetName == '/TX Chain/Synthesizer/P11' || A.NetName == '/TX Chain/Synthesizer/P12') && (B.memberOfFootprint('J11') || B.memberOfFootprint('J12'))")
+# RF connectors (JZW clamp-on edge launch): grounded coplanar entry, line of 0.58 mm and gap of 0.135 mm
+# (0.85 mm slot, after layout option 1 of the TMB-E9F2-1L1 drawing). Inside the connector courtyard the
+# top ground may come to the gap; outside it, the 0.8 mm microstrip rule applies.
+(rule "edge launch CPWG gap"
+ (condition "(B.memberOfFootprint('J1') || B.memberOfFootprint('J2') || B.memberOfFootprint('J3') || B.memberOfFootprint('J4') || B.memberOfFootprint('J5') || B.memberOfFootprint('J6') || B.memberOfFootprint('J7') || B.memberOfFootprint('J11') || B.memberOfFootprint('J12')) && A.Layer == 'F.Cu'")
  (constraint clearance (min 0.13mm)))
 
-(rule "J11 J12 CPWG ground pour"
- (condition "(A.NetName == '/TX Chain/Synthesizer/P11' || A.NetName == '/TX Chain/Synthesizer/P12') && A.Type == 'Track' && B.Type == 'Zone' && (A.intersectsCourtyard('J11') || A.intersectsCourtyard('J12'))")
+(rule "edge launch CPWG ground pour"
+ (condition "A.Type == 'Track' && B.Type == 'Zone' && (A.intersectsCourtyard('J1') || A.intersectsCourtyard('J2') || A.intersectsCourtyard('J3') || A.intersectsCourtyard('J4') || A.intersectsCourtyard('J5') || A.intersectsCourtyard('J6') || A.intersectsCourtyard('J7') || A.intersectsCourtyard('J11') || A.intersectsCourtyard('J12'))")
  (constraint clearance (min 0.13mm)))
 
 # The decoupling capacitors sit close to the switch headers and to the detectors on purpose.
