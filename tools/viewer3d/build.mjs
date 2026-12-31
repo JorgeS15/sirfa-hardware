@@ -3,8 +3,9 @@
 //   node build.mjs <SIRFA_RF.glb> <SIRFA_MB.glb> <display 1.stp> <SIRFA_RF_base.stl>
 //
 // The two GLB files come from kicad-cli (see README.md in this folder). The display is the
-// Waveshare 3D drawing and the base comes from mechanical/rf_base/rf_base.py. The only positions set here are the ones of the display on J4; the
-// distances between boards are measured on the connector bodies of the models.
+// Waveshare 3D drawing and the base comes from mechanical/rf_base/rf_base.py. The only positions
+// set here are the ones of the display on J4; the distances between boards are measured on the
+// connector bodies of the models.
 import fs from 'node:fs';
 import path from 'node:path';
 import zlib from 'node:zlib';
@@ -180,6 +181,42 @@ const mbZ = Math.max(...pairs.map((p) => p[1]));
 const j4 = zRange(mb, 'J4', dark)[1] + mbZ;
 const missing = { rf: board('rf', 'SIRFA_RF', rf, 0), mb: board('mb', 'SIRFA_MB', mb, mbZ) };
 
+// ---------- spacers ----------
+// One at each hole that both boards have at the same place, from the RF board to the motherboard.
+const SPACER = 5.5, BORE = 3.2; // across the flats of the hexagon, and hole
+const face = (meshes, name, end) => { // outer face of the solder mask, top (1) or bottom (0)
+  const [lo, hi] = [Infinity, -Infinity].map((x, k) => meshes.filter((m) => m.name === `${name}_soldermask`).reduce((a, m) => { for (let q = 2; q < m.pos.length; q += 3) a = (k ? Math.max : Math.min)(a, m.pos[q]); return a; }, x));
+  if (!Number.isFinite(lo)) throw new Error(`${name} has no solder mask in the export`);
+  return end ? hi : lo;
+};
+function holes(board) { // mounting holes: "x y" in the page -> reference
+  const t = fs.readFileSync(path.join(repo, board, `${board}.kicad_pcb`), 'utf8'), out = new Map();
+  for (const f of t.split(/\n\t\(footprint /).slice(1)) {
+    const at = f.match(/\n\t\t\(at ([\d.]+) ([\d.]+)/);
+    if (/^"MountingHole/.test(f)) out.set(`${(+at[1] - 100 - HALF).toFixed(2)} ${(HALF + 50 - at[2]).toFixed(2)}`, f.match(/"Reference" "([^"]*)"/)[1]);
+  }
+  return out;
+}
+const spacers = new Part('spacers', 'board'), from = face(rf, 'SIRFA_RF', 1), to = face(mb, 'SIRFA_MB', 0), shared = holes('SIRFA_MB');
+const placed = [...holes('SIRFA_RF')].filter(([at]) => shared.has(at));
+if (!placed.length) throw new Error('the boards have no mounting hole in common');
+for (const [at, ref] of placed) {
+  const [x, y] = at.split(' ').map(Number), id = components.push({ ref, value: `M3, ${(to - from).toFixed(1)} mm`, group: 'spacers' }), N = 24, color = [196, 192, 182, 200];
+  const hex = (k) => { const a = (k * 2 * Math.PI) / N, r = SPACER / 2 / Math.cos(((a + Math.PI / 6) % (Math.PI / 3)) - Math.PI / 6); return [x + r * Math.cos(a), y + r * Math.sin(a)]; };
+  const bore = (k) => { const a = (k * 2 * Math.PI) / N; return [x + (BORE / 2) * Math.cos(a), y + (BORE / 2) * Math.sin(a)]; };
+  const quad = (a, b, c, d, n) => { spacers.tri([a, b, c], n, color, id); spacers.tri([a, c, d], n, color, id); };
+  for (let k = 0; k < N; k++) {
+    const side = Math.round(((k + 0.5) * 6) / N) * (Math.PI / 3), a = ((k + 0.5) * 2 * Math.PI) / N;
+    const [p, q, u, v] = [hex(k), hex(k + 1), bore(k), bore(k + 1)];
+    quad([...p, from], [...q, from], [...q, to], [...p, to], [Math.cos(side), Math.sin(side), 0]);
+    quad([...u, from], [...v, from], [...v, to], [...u, to], [-Math.cos(a), -Math.sin(a), 0]);
+    quad([...p, to], [...q, to], [...v, to], [...u, to], [0, 0, 1]);
+    quad([...p, from], [...q, from], [...v, from], [...u, from], [0, 0, -1]);
+  }
+}
+spacers.write();
+console.log(`spacers at ${placed.map((p) => p[1]).join(', ')}: ${(to - from).toFixed(2)} mm between the boards`);
+
 // ---------- display ----------
 const j4at = fs.readFileSync(path.join(repo, 'SIRFA_MB', 'SIRFA_MB.kicad_pcb'), 'utf8').split(/\n\t\(footprint /).find((f) => /"Reference" "J4"/.test(f)).match(/\n\t\t\(at ([\d.]+) ([\d.]+) 180\)/);
 if (!j4at) throw new Error('J4 moved or turned: check the position of the display');
@@ -209,8 +246,7 @@ console.log(`motherboard at ${mbZ.toFixed(2)} mm, display at ${dz.toFixed(2)} mm
 
 // ---------- aluminium base ----------
 // Its top face (z = 0 in the STL) touches the solder mask of the bottom of the RF board.
-const under = Math.min(...rf.filter((m) => m.name === 'SIRFA_RF_soldermask').map((m) => { let lo = 1e9; for (let k = 2; k < m.pos.length; k += 3) lo = Math.min(lo, m.pos[k]); return lo; }));
-if (!Number.isFinite(under)) throw new Error('the RF board has no solder mask in the export');
+const under = face(rf, 'SIRFA_RF', 0);
 const base = new Part('base', 'board'), stl = fs.readFileSync(baseFile), baseId = components.push({ ref: 'RF base', value: 'Aluminium', group: 'base' });
 for (let k = 0, at = 84; k < stl.readUInt32LE(80); k++, at += 50) {
   const v = (q) => [0, 4, 8].map((o) => stl.readFloatLE(at + q * 12 + o));
