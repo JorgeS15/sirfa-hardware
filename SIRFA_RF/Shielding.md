@@ -1,6 +1,6 @@
 # Shields of the RF board
 
-The shields are not on the PCB yet. These are the requirements and the calculations for their choice.
+Only the shield of the loop filter is on the PCB. For the others, these are the requirements and the calculations for their choice.
 
 ## Areas under study
 
@@ -10,6 +10,17 @@ The shields are not on the PCB yet. These are the requirements and the calculati
 4. The RX chain.
 
 Bought shields that can be soldered are preferred.
+
+## Loop filter
+
+SH1 is the Masach [MS087-10](https://www.masach.com/media/catalog/product/file/MS087-10.pdf): a soldered frame (MS087-10F, 8.7 x 6.3 x 3.0 mm) with a cover (MS087-10C, 9.3 x 6.9 mm).
+
+- The ground strip follows the drawing, 1.5 mm wide. On the two short sides it has 1.4 mm, to keep 0.29 mm to the pads of the filter.
+- CPOUT and VTUNE enter on the top layer, straight under one short side. The strip is open 0.8 mm at each track, and there the wall stands on the solder mask and the silkscreen.
+- There are no vias in the strip.
+- The cover is 0.76 mm from the body of the oscillator.
+
+To check on the first assembly, before the board is powered: that CPOUT and VTUNE are not shorted to the frame.
 
 ## Resonances
 
