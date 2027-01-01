@@ -23,7 +23,7 @@ Parts that have no model in KiCad get the ones in `libs/SIRFA.3dshapes`, drawn b
 What the build does:
 
 - Keeps only the outer copper faces, the ones that can be seen, and draws the via rings with 12 segments.
-- Puts the motherboard where its sockets touch the plastic of the RF board headers, measured on the connector models. J10 and J14 (SMD) end up 0.27 mm apart in this position.
+- Puts the motherboard where its sockets touch the plastic of the RF board headers, measured on the connector models, or on the walls of the aluminium base if they are higher. J10 and J14 (SMD) end up about 0.3 mm apart in this position.
 - Puts the display on J4, with its header fully inserted.
 - Puts the aluminium base against the bottom of the RF board and the printed cover on the motherboard.
 - Puts a spacer (hexagon of 5.5 mm, as high as the space between the boards) at each mounting hole that both boards have at the same place.

@@ -171,13 +171,22 @@ function board(group, name, meshes, dz) {
 }
 
 const rf = readGlb(rfFile), mb = readGlb(mbFile);
-// Motherboard height: the sockets of the motherboard rest on the plastic of the RF board headers.
+const face = (meshes, name, end) => { // outer face of the solder mask, top (1) or bottom (0)
+  const [lo, hi] = [Infinity, -Infinity].map((x, k) => meshes.filter((m) => m.name === `${name}_soldermask`).reduce((a, m) => { for (let q = 2; q < m.pos.length; q += 3) a = (k ? Math.max : Math.min)(a, m.pos[q]); return a; }, x));
+  if (!Number.isFinite(lo)) throw new Error(`${name} has no solder mask in the export`);
+  return end ? hi : lo;
+};
+// Motherboard height: its sockets rest on the plastic of the RF board headers, or the board rests on
+// the walls of the base if they are higher.
 const pairs = ['J8', 'J9', 'J10', 'J13', 'J14', 'J15', 'J16', 'J17', 'J18'].map((r) => {
   const plastic = (m) => dark(m);
   return [r, zRange(rf, r, plastic)[1] - zRange(mb, r, plastic)[0]];
 });
 console.log('gap per connector', pairs.map(([r, d]) => `${r} ${d.toFixed(2)}`).join(', '));
-const mbZ = Math.max(...pairs.map((p) => p[1]));
+const baseStl = fs.readFileSync(baseFile);
+let wall = 0;
+for (let at = 96; at < baseStl.length; at += 50) for (const o of [8, 20, 32]) wall = Math.max(wall, baseStl.readFloatLE(at + o));
+const mbZ = Math.max(...pairs.map((p) => p[1]), face(rf, 'SIRFA_RF', 0) + wall - face(mb, 'SIRFA_MB', 0));
 const j4 = zRange(mb, 'J4', dark)[1] + mbZ;
 const missing = { rf: board('rf', 'SIRFA_RF', rf, 0), mb: board('mb', 'SIRFA_MB', mb, mbZ) };
 
@@ -198,11 +207,6 @@ function hexagon(part, x, y, from, to, across, bore, turn, id) { // turn: direct
     quad([...p, from], [...q, from], [...v, from], [...u, from], [0, 0, -1]);
   }
 }
-const face = (meshes, name, end) => { // outer face of the solder mask, top (1) or bottom (0)
-  const [lo, hi] = [Infinity, -Infinity].map((x, k) => meshes.filter((m) => m.name === `${name}_soldermask`).reduce((a, m) => { for (let q = 2; q < m.pos.length; q += 3) a = (k ? Math.max : Math.min)(a, m.pos[q]); return a; }, x));
-  if (!Number.isFinite(lo)) throw new Error(`${name} has no solder mask in the export`);
-  return end ? hi : lo;
-};
 function holes(board) { // mounting holes: "x y" in the page -> reference
   const t = fs.readFileSync(path.join(repo, board, `${board}.kicad_pcb`), 'utf8'), out = new Map();
   for (const f of t.split(/\n\t\(footprint /).slice(1)) {
