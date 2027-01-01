@@ -7,7 +7,7 @@
 	(title_block
 		(title "System of Interrogation via RF for Authentication")
 		(date "2027-01-01")
-		(rev "0.14")
+		(rev "0.15")
 		(company "University of Leiria e Oeste - School of Technology and Management")
 		(comment 1 "BSc in Electrical and Computer Engineering")
 		(comment 2 "Jorge Santos")
@@ -3649,7 +3649,7 @@
 				)
 			)
 		)
-		(property "MPN" "CIGT252008LMR47MNE"
+		(property "MPN" "DFE252012F-R47M=P2"
 			(at 180.34 63.5 0)
 			(hide yes)
 			(show_name no)
