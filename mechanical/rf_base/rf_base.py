@@ -43,7 +43,10 @@ RIM = 3.0              # added outside them, flush with the printed cover that g
 NUT = 14.0             # width of the recess of the rim at each RF connector, for the nut of the cable
 USB = ("J1", 14.0, 1.0)    # recess of the rim under the USB plug: connector, width and depth
 GAP = 0.5              # between the edge of the boards and the walls
-WALL_TOP = 11.70       # bottom face of the motherboard above the floor: RF board and 11 mm spacers
+BOARD = (0.65, 0.1)    # finished thickness of the RF board and its tolerance, from JLCPCB
+SPACER = 11.0          # spacers between the boards, at H1, H2 and H3
+HEADERS = 11.11        # between the boards with the headers pushed to the end, in their KiCad 3D models
+WALL_TOP = sum(BOARD) + SPACER    # bottom face of the motherboard above the floor: never lower than the spacers
 WALL_RADIUS = 2.0      # inner corners of the walls (4 mm cutter)
 # Clamp connector JZW, 2.92 mm or SMA. Only the width and the length of 14.5 mm have a dimension
 # in its drawing; the others are measured on it, to be checked with a real part.
@@ -428,6 +431,10 @@ def check(board, plan, walls, solid):
     good &= wall >= 0.8 and all(walls.rim.contains(p) for p in screws)
     lines.append(f"motherboard screws M2: {len(screws)} threads, thinnest metal around them {wall:.2f} mm")
     lines.append(f"motherboard on the walls: {walls.rim.area:.0f} mm2, {len(walls.legs)} pins over a recess")
+    for name, height in (("spacers", SPACER), ("headers", HEADERS)):
+        gap = WALL_TOP - BOARD[0] - height + 1e-9
+        lines.append(f"top of the walls above the {name}: {gap:.2f} mm, from {gap - BOARD[1]:.2f} to {gap + BOARD[1]:.2f} mm "
+                     "with the tolerance of the board")
     shape = solid.val()
     volume = shape.Volume()
     good &= shape.isValid() and len(solid.solids().vals()) == 1

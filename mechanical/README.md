@@ -9,7 +9,7 @@
 
 ## Base of the RF board
 
-**Draft, not ready to be ordered.** The RF board is only 0.6 mm thick, so it lies directly on the floor of an aluminium tray. The walls go up to the bottom face of the motherboard, which rests on them and is the lid of the box. Outside it measures 114 x 114 x 18.2 mm, with a 6.5 mm floor and 6.5 mm walls, and is flush with the [printed cover](#cover).
+**Draft, not ready to be ordered.** The RF board is only about 0.65 mm thick, so it lies directly on the floor of an aluminium tray. The walls go up to the bottom face of the motherboard, which rests on them and is the lid of the box. Outside it measures 114 x 114 x 18.25 mm, with a 6.5 mm floor and 6.5 mm walls, and is flush with the [printed cover](#cover).
 
 ![Both boards in the box](rf_base/renders/box_closed.png)
 
@@ -28,6 +28,7 @@ The base is generated from the PCB files by `rf_base.py`, so it follows the boar
 - **Openings in the walls:** the threads of the nine connectors, open at the top so that the RF board goes in from above. The gap above each connector stays open. In the outer 3 mm of the walls they are 14 mm wide, for the nut of the cable: the connectors come out 2.6 mm from the outer face and 5.6 mm from the bottom of this recess.
 - **Rim:** the outer 3 mm of the walls go around the motherboard and make a single outer face with the cover. Under the USB plug it is 1 mm lower.
 - **Motherboard:** 108 x 108 mm. It lies on the inner 3.5 mm of the walls with a strip of exposed GND copper and is held by 19 M2 screws. The walls have recesses for its pins that fall on them and for one screw of the display.
+- **Height of the walls:** 11.75 mm above the floor, the thickest RF board (0.65 mm ± 0.1 mm) and the 11 mm spacers of H1, H2 and H3. The motherboard then lies on the walls and not on the spacers, which end 0.1 mm below it (0 to 0.2 mm). In the KiCad 3D models the headers reach the end at 11.76 mm, so their real height is to be measured before the order.
 - **Ground:** the pads of the mounting holes are GND and touch the aluminium, so the base must be bare metal around the holes. The rest of the bottom face is GND under the solder mask.
 
 ### Limits of the manufacturer
