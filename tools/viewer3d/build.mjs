@@ -1,9 +1,9 @@
 // Builds docs/scene.bin.gz, the model shown by docs/index.html.
 //
-//   node build.mjs <SIRFA_RF.glb> <SIRFA_MB.glb> <display 1.stp> <SIRFA_RF_base.stl>
+//   node build.mjs <SIRFA_RF.glb> <SIRFA_MB.glb> <display 1.stp> <SIRFA_RF_base.stl> <SIRFA_cover.stl>
 //
 // The two GLB files come from kicad-cli (see README.md in this folder). The display is the
-// Waveshare 3D drawing and the base comes from mechanical/rf_base/rf_base.py. The only positions
+// Waveshare 3D drawing; the base and the cover come from the scripts in mechanical/. The only positions
 // set here are the ones of the display on J4; the distances between boards are measured on the
 // connector bodies of the models.
 import fs from 'node:fs';
@@ -14,8 +14,8 @@ import { fileURLToPath } from 'node:url';
 import { readStep } from './step.mjs';
 
 const here = path.dirname(fileURLToPath(import.meta.url)), repo = path.join(here, '..', '..');
-const [rfFile, mbFile, stepFile, baseFile] = process.argv.slice(2);
-if (!baseFile) { console.error('usage: node build.mjs SIRFA_RF.glb SIRFA_MB.glb display.stp SIRFA_RF_base.stl'); process.exit(1); }
+const [rfFile, mbFile, stepFile, baseFile, coverFile] = process.argv.slice(2);
+if (!coverFile) { console.error('usage: node build.mjs SIRFA_RF.glb SIRFA_MB.glb display.stp SIRFA_RF_base.stl SIRFA_cover.stl'); process.exit(1); }
 
 const HALF = 50;          // half of the RF board, 100 x 100 mm; the export origin is its top left corner, for both boards
 const COPPER = [214, 164, 62, 200], PAD = [205, 190, 150, 170], MASK = [20, 51, 36, 0], SILK = [240, 240, 236, 0], CORE = [170, 168, 128, 0];
@@ -269,15 +269,18 @@ if (!heights.length) throw new Error('no hole of the motherboard is under a spac
 posts.write();
 console.log(`spacers of the display, mm: ${heights.join(', ')}`);
 
-// ---------- aluminium base ----------
-// Its top face (z = 0 in the STL) touches the solder mask of the bottom of the RF board.
-const under = face(rf, 'SIRFA_RF', 0);
-const base = new Part('base', 'board'), stl = fs.readFileSync(baseFile), baseId = components.push({ ref: 'RF base', value: 'Aluminium', group: 'base' });
-for (let k = 0, at = 84; k < stl.readUInt32LE(80); k++, at += 50) {
-  const v = (q) => [0, 4, 8].map((o) => stl.readFloatLE(at + q * 12 + o));
-  base.tri([1, 2, 3].map((q) => { const [x, y, z] = v(q); return [x - HALF, y - HALF, z + under]; }), v(0), [196, 200, 206, 120], baseId);
+// ---------- aluminium base and printed cover ----------
+function solid(group, file, z0, color, ref, value) { // binary STL, with z = 0 at the height z0
+  const part = new Part(group, 'board'), stl = fs.readFileSync(file), id = components.push({ ref, value, group });
+  for (let k = 0, at = 84; k < stl.readUInt32LE(80); k++, at += 50) {
+    const v = (q) => [0, 4, 8].map((o) => stl.readFloatLE(at + q * 12 + o));
+    part.tri([1, 2, 3].map((q) => { const [x, y, z] = v(q); return [x - HALF, y - HALF, z + z0]; }), v(0), color, id);
+  }
+  part.write();
 }
-base.write();
+// The base touches the bottom of the RF board and the cover stands on the top of the motherboard.
+solid('base', baseFile, face(rf, 'SIRFA_RF', 0), [196, 200, 206, 120], 'RF base', 'Aluminium');
+solid('cover', coverFile, face(mb, 'SIRFA_MB', 1), [58, 64, 72, 0], 'Cover', 'PLA');
 for (const p of parts) if (p.kind === 'board') console.log(p.group, ['x', 'y', 'z'].map((a, k) => `${a} ${p.min[k].toFixed(2)} to ${p.max[k].toFixed(2)}`).join(', '));
 
 const git = (...a) => execFileSync('git', ['-C', repo, ...a], { encoding: 'utf8' }).trim();

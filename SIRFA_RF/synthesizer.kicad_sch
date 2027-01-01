@@ -7,7 +7,7 @@
 	(title_block
 		(title "System of Interrogation via RF for Authentication")
 		(date "2026-12-31")
-		(rev "0.36")
+		(rev "0.37")
 		(company "University of Leiria e Oeste - School of Technology and Management")
 		(comment 1 "BSc in Electrical and Computer Engineering")
 		(comment 2 "Jorge Santos")
@@ -13911,7 +13911,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "SIRFA:Amphenol_TMB-E9F2-1L1-01_EdgeLaunch"
+		(property "Footprint" "SIRFA:JZW_Clamp_EdgeLaunch_2.92mm_SMA"
 			(at 200.66 142.24 0)
 			(hide yes)
 			(show_name no)
@@ -13922,7 +13922,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/5341/TMB-E9F2-1L1-01.PDF"
+		(property "Datasheet" ""
 			(at 200.66 142.24 0)
 			(hide yes)
 			(show_name no)
@@ -14455,7 +14455,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Connector_Coaxial:SMA_Amphenol_132289_EdgeMount"
+		(property "Footprint" "SIRFA:JZW_Clamp_EdgeLaunch_2.92mm_SMA"
 			(at 200.66 40.64 0)
 			(hide yes)
 			(show_name no)
@@ -15108,7 +15108,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "SIRFA:Amphenol_TMB-E9F2-1L1-01_EdgeLaunch"
+		(property "Footprint" "SIRFA:JZW_Clamp_EdgeLaunch_2.92mm_SMA"
 			(at 200.66 147.32 0)
 			(hide yes)
 			(show_name no)
@@ -15119,7 +15119,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/5341/TMB-E9F2-1L1-01.PDF"
+		(property "Datasheet" ""
 			(at 200.66 147.32 0)
 			(hide yes)
 			(show_name no)
@@ -15845,7 +15845,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Connector_Coaxial:SMA_Amphenol_132289_EdgeMount"
+		(property "Footprint" "SIRFA:JZW_Clamp_EdgeLaunch_2.92mm_SMA"
 			(at 200.66 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -16086,7 +16086,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Connector_Coaxial:SMA_Amphenol_132289_EdgeMount"
+		(property "Footprint" "SIRFA:JZW_Clamp_EdgeLaunch_2.92mm_SMA"
 			(at 200.66 106.68 0)
 			(hide yes)
 			(show_name no)
@@ -16647,7 +16647,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Connector_Coaxial:SMA_Amphenol_132289_EdgeMount"
+		(property "Footprint" "SIRFA:JZW_Clamp_EdgeLaunch_2.92mm_SMA"
 			(at 200.66 45.72 0)
 			(hide yes)
 			(show_name no)
