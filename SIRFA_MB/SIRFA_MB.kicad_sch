@@ -7,7 +7,7 @@
 	(title_block
 		(title "System of Interrogation via RF for Authentication")
 		(date "2027-01-01")
-		(rev "0.15")
+		(rev "0.16")
 		(company "University of Leiria e Oeste - School of Technology and Management")
 		(comment 1 "BSc in Electrical and Computer Engineering")
 		(comment 2 "Jorge Santos")
@@ -527,16 +527,6 @@
 	)
 	(wire
 		(pts
-			(xy 73.66 190.5) (xy 76.2 190.5)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2e3c7b04-b46b-5317-a972-ff20f9a374fb")
-	)
-	(wire
-		(pts
 			(xy 162.56 25.4) (xy 165.1 25.4)
 		)
 		(stroke
@@ -794,16 +784,6 @@
 			(type default)
 		)
 		(uuid "4f3bd6c5-cdb9-56cc-9c6b-8000afe95f78")
-	)
-	(wire
-		(pts
-			(xy 162.56 162.56) (xy 165.1 162.56)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "52452915-d09a-5294-8253-f516dd27b5f9")
 	)
 	(wire
 		(pts
@@ -2555,16 +2535,6 @@
 		)
 		(uuid "4df0ac0f-81e2-537a-a434-f198808153a6")
 	)
-	(label "BOOST_SYNC"
-		(at 165.1 162.56 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "50f95758-1828-5696-9a2c-d77c524aa739")
-	)
 	(label "LCD_R3"
 		(at 76.2 71.12 0)
 		(effects
@@ -2714,16 +2684,6 @@
 			(justify left bottom)
 		)
 		(uuid "6100ccf0-4b6c-5ce9-90fd-ab4514df7de6")
-	)
-	(label "BOOST_SYNC"
-		(at 76.2 190.5 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "616ab694-a7ce-5140-a784-22c8288cd111")
 	)
 	(label "OSPI_IO0"
 		(at 76.2 35.56 0)
@@ -4725,16 +4685,6 @@
 				(justify right)
 			)
 		)
-		(pin "BOOST_SYNC" input
-			(at 73.66 190.5 0)
-			(uuid "86fbace4-0f56-5809-939e-054f85947d27")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
 		(pin "JACK_DET_N" output
 			(at 73.66 167.64 0)
 			(uuid "3f493188-54cb-5b60-bf33-9476f1b2aa46")
@@ -5714,16 +5664,6 @@
 		(pin "BOOST_EN" output
 			(at 162.56 160.02 0)
 			(uuid "235589c3-79bc-5ecd-b02b-cd0f25e5c46c")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "BOOST_SYNC" output
-			(at 162.56 162.56 0)
-			(uuid "c7dcf829-f602-5ff2-9a43-227e0783f0f1")
 			(effects
 				(font
 					(size 1.27 1.27)
