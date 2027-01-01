@@ -99,7 +99,7 @@
  (condition "(A.Reference == 'R13' && B.Reference == 'C37') || (A.Reference == 'R20' && B.Reference == 'C44') || (A.Reference == 'R28' && B.Reference == 'C60')")
  (constraint courtyard_clearance (min -0.3mm)))
 
-# Pin 21 of U1 is fed by a 0.4/0.2 mm via in the pad: 0.175 mm to the pads next to it (0.5 mm pitch).
-(rule "U1 pin 21 via in pad"
+# Pin 21 of U1 is fed by a 0.4/0.2 mm via beside the pad, between the ground of pin 20 and the line of pin 22.
+(rule "U1 pin 21 via"
  (condition "A.Type == 'Via' && A.NetName == '3V3_SYN' && A.Hole == 0.2mm && A.intersectsCourtyard('U1')")
  (constraint clearance (min 0.15mm)))
