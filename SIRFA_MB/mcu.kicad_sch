@@ -7,7 +7,7 @@
 	(title_block
 		(title "System of Interrogation via RF for Authentication")
 		(date "2027-01-01")
-		(rev "0.15")
+		(rev "0.16")
 		(company "University of Leiria e Oeste - School of Technology and Management")
 		(comment 1 "BSc in Electrical and Computer Engineering")
 		(comment 2 "Jorge Santos")
@@ -6178,6 +6178,10 @@
 		(uuid "1ecf7461-e8c5-540e-b3bd-c9ac6180e3f9")
 	)
 	(no_connect
+		(at 254 162.56)
+		(uuid "ffaeb6ce-0a66-47c3-8b3c-aa24108580d7")
+	)
+	(no_connect
 		(at 167.64 124.46)
 		(uuid "2d0654ee-6beb-5617-857c-151c230adb8c")
 	)
@@ -9295,16 +9299,6 @@
 	)
 	(wire
 		(pts
-			(xy 254 162.56) (xy 259.08 162.56)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "db040595-a669-54d1-9033-8b5351b0ab18")
-	)
-	(wire
-		(pts
 			(xy 231.14 41.91) (xy 233.68 41.91)
 		)
 		(stroke
@@ -10882,17 +10876,6 @@
 			(justify left)
 		)
 		(uuid "c4783627-fb98-5af5-97fb-731481cc1f2a")
-	)
-	(hierarchical_label "BOOST_SYNC"
-		(shape output)
-		(at 259.08 162.56 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "c7dd5c8b-d621-5649-a822-2033ed55999a")
 	)
 	(hierarchical_label "RX_ATT2"
 		(shape output)

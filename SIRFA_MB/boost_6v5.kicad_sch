@@ -7,7 +7,7 @@
 	(title_block
 		(title "System of Interrogation via RF for Authentication")
 		(date "2027-01-01")
-		(rev "0.15")
+		(rev "0.16")
 		(company "University of Leiria e Oeste - School of Technology and Management")
 		(comment 1 "BSc in Electrical and Computer Engineering")
 		(comment 2 "Jorge Santos")
@@ -1183,7 +1183,7 @@
 		)
 		(uuid "d572cff3-cc83-58fe-b79a-97618925b9d4")
 	)
-	(text "SYNC high (default) = fixed-frequency PWM."
+	(text "PWM/SYNC tied to VSYS through R12 = fixed-frequency PWM."
 		(exclude_from_sim no)
 		(at 43.18 101.6 0)
 		(effects
@@ -1195,7 +1195,7 @@
 		)
 		(uuid "30dc080b-7ca4-53d8-aa94-a5f12ad81a01")
 	)
-	(text "VOUT = 1.202 V x (1 + 1.02M / 226k) = 6.63 V -> VBOOST\nLoad: LDO4, LDO5 and LDO6 (626 mA).\nfosc = 57.6 / 64.9 = 0.89 MHz, synchronised to 1 MHz by BOOST_SYNC."
+	(text "VOUT = 1.202 V x (1 + 1.02M / 226k) = 6.63 V -> VBOOST\nLoad: LDO4, LDO5 and LDO6 (626 mA).\nfosc = 57.6 / 57.6 = 1.0 MHz."
 		(exclude_from_sim no)
 		(at 66.04 22.86 0)
 		(effects
@@ -1254,12 +1254,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "42c02491-ebf5-5b58-837d-29408436f383")
-	)
-	(junction
-		(at 91.44 96.52)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "4fd0efc0-66c7-586a-8d02-58cdd1dc7a15")
 	)
 	(junction
 		(at 214.63 63.5)
@@ -1486,16 +1480,6 @@
 			(type default)
 		)
 		(uuid "73e843eb-2b39-59ab-8f64-095639cc0e42")
-	)
-	(wire
-		(pts
-			(xy 66.04 96.52) (xy 91.44 96.52)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "772a9c32-155c-5a27-ac54-aabe2b9c3fdf")
 	)
 	(wire
 		(pts
@@ -1769,18 +1753,7 @@
 		)
 		(uuid "30ccdd7c-12f2-5f1c-8a9c-e9ca8a2b56c2")
 	)
-	(hierarchical_label "SYNC"
-		(shape input)
-		(at 66.04 96.52 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "573b8116-99fe-5929-8f39-74ebfe65487d")
-	)
-	(hierarchical_label "VDD_3V3"
+	(hierarchical_label "VIN"
 		(shape input)
 		(at 86.36 88.9 180)
 		(effects
@@ -2907,7 +2880,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "64.9k 1%"
+		(property "Value" "57.6k 1%"
 			(at 118.999 122.936 0)
 			(show_name no)
 			(do_not_autoplace no)
