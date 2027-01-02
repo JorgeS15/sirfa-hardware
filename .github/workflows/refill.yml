@@ -1,0 +1,23 @@
+name: Refill zones
+on:
+  push:
+    branches: [scratch-refill]
+permissions:
+  contents: read
+jobs:
+  refill:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - run: docker pull -q kicad/kicad:10.0-full
+      - run: |
+          cp SIRFA_RF/SIRFA_RF.kicad_pcb /tmp/a; mkdir reports; chmod 777 reports
+          docker run --rm --user root -v "$PWD:/work" -w /work kicad/kicad:10.0-full sh -c 'b=SIRFA_RF; kicad-cli pcb drc --refill-zones --save-board --format json --severity-all --schematic-parity -o reports/$b.drc.json $b/$b.kicad_pcb; chmod -R a+rw .'
+          python3 tools/checks/summary.py reports
+          python3 -c "
+          import json;r=json.load(open('reports/SIRFA_RF.drc.json'))
+          print('excluded',sum(bool(i.get('excluded')) for g in ('violations','unconnected_items') for i in r[g]))
+          for i in r['violations']: print('W',i['type'],[(x['description'][:60],x['pos']) for x in i['items']])"
+      - run: |
+          diff /tmp/a SIRFA_RF/SIRFA_RF.kicad_pcb > /tmp/d || true
+          sha256sum SIRFA_RF/SIRFA_RF.kicad_pcb; wc /tmp/d; echo BEGINB64; gzip -9c /tmp/d | base64 -w 20000; echo ENDB64
